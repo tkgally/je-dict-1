@@ -1611,6 +1611,18 @@
     "date": "2026-09-08"
    }
   },
+  "いつごろ": {
+   "target": "32859_itsugoro",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "いつごろ is always the compound question word 'about when'.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
+   }
+  },
   "いつでも": {
    "target": "03826_itsudemo",
    "tier": "unique",
@@ -3153,6 +3165,18 @@
     "date": "2026-09-08"
    }
   },
+  "おじさま": {
+   "target": "34097_ojisama",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "伯父様/叔父様 (uncle) and 小父様 (older gentleman) are senses of the same word already in this entry, and おじいさま is a different string.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
+   }
+  },
   "おじさん": {
    "target": "00803_ojisan",
    "tier": "verify",
@@ -3171,6 +3195,18 @@
     "reviewed": 14,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "おじちゃん": {
+   "target": "34087_ojichan",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "おじちゃん is only the familiar 'uncle; mister', and おじいちゃん is a distinct string.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
    }
   },
   "おじゃまする": {
@@ -3767,6 +3803,18 @@
     "reviewed": 30,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "おばさま": {
+   "target": "34098_obasama",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "伯母様/叔母様 and 小母様 are the same word, and おばあさま is a distinct string.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
    }
   },
   "おばさん": {
@@ -17048,6 +17096,18 @@
     "date": "2026-11-12"
    },
    "tier_locked": true
+  },
+  "にすぎない": {
+   "target": "34077_nisuginai",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "にすぎない is practically always the 'merely' expression, but the context highlights only すぎない, which on its own is ambiguous with 〜すぎない 'not too ~', so the link span should include に.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
+   }
   },
   "にたにた": {
    "target": "05935_nitanita",

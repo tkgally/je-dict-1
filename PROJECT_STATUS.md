@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-29 (6 new entries, eighth cycle of the 01:16 UTC run)
+
+34097–34102, a short cycle at the end of the run. Brainstorm (seeds おじさん, おばさん, コーヒー, 教室; field consumption): おじさま, おばさま (a pair, each with a REGISTER list from the child's word up), ブラックコーヒー (WATCH OUT: Japanese "black" also means no sugar), インスタントコーヒー, 音楽室, 断食 (the reading じき).
+Self-check: gpt-6.1-sol reviewed the 6, clean. 13 kana links judged, 0 flagged; 1 link removed by my own decision (ハンガー in ハンガーストライキ had gone to the clothes-hanger entry).
+
 ### 2026-11-29 (20 new entries, first cycle of the 01:16 UTC run)
 
 34077–34096. Closure: ～にすぎない (seen in entry 00367). Brainstorm (fields color, communication, consumption; seeds コーヒー, おじさん, 汚い, 重い, お風呂, 背中, たぶん, あさって, 出かける, 最近): ブラウン, 浅黒い, どす黒い, 白黒をつける, 紅一点, 黄色い声, 歓談, 誤訳, 缶コーヒー, おじちゃん, 薄汚い, 口が重い, 長風呂, がぶ飲み, 背を向ける, 多分に (distinguished from たぶん "probably"), 翌々日, 出歩く, このところ. The harvester added reciprocal cross-references in 20 existing entries.
@@ -68,8 +73,3 @@ Self-check: gpt-6.1-sol reviewed 18 (16 new + 2 neighbours), 2 applied: 日増�
 
 34041–34060. Closure (from cycle 1's notes on 知的財産): 知財, 意匠権. Brainstorm (seeds 背中, すぐ, 嬉しい, だんだん, 楽しい, 悲しい, 困る, 味, 場所, 出かける; fields color, cooking, communication): 背中を押す, すぐさま, 嬉し涙, 日に日に, お楽しみ, 悲しげ, 楽しげ, 困り果てる, 味をしめる, くすむ, 色分け, 火が通る, 火を通す (paired in prominent see-also), ひとつまみ, 粗熱, お出かけ, 置き場所, 言いふらす. The harvester added reciprocal cross-references in 14 existing entries. Candidates queued from the new notes: 悔し涙, 感涙, 日増しに, 触れ回る.
 Self-check: gpt-6.1-sol reviewed the 20 new entries, clean. 19 kana links judged, 1 removed (として in 意匠権 is quotative とする, "on the grounds that").
-
-### 2026-11-27 (14 new entries, sixth cycle of the 10:44 UTC run)
-
-34027–34040. Closure (from the notes of this run's first cycle): 加味, 破竹の勢い, 日の出の勢い, からし色. Brainstorm (seeds 危ない, 授業, 撮る, 百, 勉強, 病気, ご飯; field communication): 危なっかしい, 授業参観, 記念撮影, 百発百中, 危ぶむ, 猛勉強, 病み上がり, ご飯粒, 手話, 釘を刺す. The harvester added reciprocal cross-references in 6 existing entries.
-Self-check: gpt-6.1-sol reviewed 20 (14 new + 6 neighbours), clean. 9 kana links judged, 0 flagged.
