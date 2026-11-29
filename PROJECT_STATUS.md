@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-29 (20 new entries, first cycle of the 01:16 UTC run)
+
+34077–34096. Closure: ～にすぎない (seen in entry 00367). Brainstorm (fields color, communication, consumption; seeds コーヒー, おじさん, 汚い, 重い, お風呂, 背中, たぶん, あさって, 出かける, 最近): ブラウン, 浅黒い, どす黒い, 白黒をつける, 紅一点, 黄色い声, 歓談, 誤訳, 缶コーヒー, おじちゃん, 薄汚い, 口が重い, 長風呂, がぶ飲み, 背を向ける, 多分に (distinguished from たぶん "probably"), 翌々日, 出歩く, このところ. The harvester added reciprocal cross-references in 20 existing entries.
+Self-check: gpt-6.1-sol reviewed the 20 new entries, 5 flags, all applied (wrong furigana {出歩|であ}く → {出歩|である}く; どす黒い血 is a color, not "clotted"; 薄- in 薄汚い means "vaguely"; その次の日 is not "two days later"; a dropped "every morning"). 31 kana links judged, 0 flagged; 2 links removed by hand-decision (あったか～い in 缶コーヒー).
+
 ### 2026-11-28 (17 candidates queued, fourth cycle of the 07:12 UTC run)
 
 Candidates mode. Brainstorm, seeds 380–400 (眠い, おかしい, 怒る, おととい, お釣り, レジ, 最近, 最初, 皿, 砂糖, 島, 塩, 質問, 正しい, 助ける, 店員, 手伝う, 生まれる, 売る, 悪い): 330 proposals (124 mine, 111 from gpt-6.1-sol, 95 from gemini-3.8-flash), of which 166 were already entries and 11 were other spellings of entries (眠たい, 売上, 欠伸, 寝惚ける, ムカつく, 頭に来る …); 17 queued (目が冴える, 眠気覚まし, おかしな, お釣りが来る, レジ係, レジ打ち, このところ, 受け皿, 粉砂糖, 岩塩, 塩対応, 質問攻め, 助け舟, 生まれ故郷, 喧嘩を売る, 売り物, 売り込む), 5 rejected as free phrases or transparent compounds (塩を振る, 砂糖水, 質問票, お釣りを渡す, キャッシュレジスター). Closure: nothing new. Queue 111 → 128. Model spend $0.09.
@@ -68,8 +73,3 @@ Self-check: gpt-6.1-sol reviewed the 20 new entries, clean. 19 kana links judged
 
 34027–34040. Closure (from the notes of this run's first cycle): 加味, 破竹の勢い, 日の出の勢い, からし色. Brainstorm (seeds 危ない, 授業, 撮る, 百, 勉強, 病気, ご飯; field communication): 危なっかしい, 授業参観, 記念撮影, 百発百中, 危ぶむ, 猛勉強, 病み上がり, ご飯粒, 手話, 釘を刺す. The harvester added reciprocal cross-references in 6 existing entries.
 Self-check: gpt-6.1-sol reviewed 20 (14 new + 6 neighbours), clean. 9 kana links judged, 0 flagged.
-
-### 2026-11-27 (11 candidates queued, fifth cycle of the 10:44 UTC run)
-
-Candidates mode. Brainstorm, field creation (147 member entries): 110 proposals (45 mine, 50 each from gpt-6.1-sol and gemini-3.8-flash), of which 94 were already entries; 11 queued (合作, 遺作, プロデュース, プロトタイプ, リメイク, 生みの親, 縫い合わせる, 縫製, 匠, 練り直す, 習作), 5 rejected (ろくろ is a spelling of 轆轤; 著作者, 鍛造, 製図 too specialized; 手先が器用 a free phrase). Closure: nothing new (no unresolved noentry markers; four closure words were queued by this run's first cycle). Queue 144 → 155. Model spend $0.06.
-
