@@ -3592,3 +3592,9 @@ Progress 2026-11-29 (routine 2026-11-29_003), `kana-surface-kanji-base-links`: �
 分かる, 良い read in full (375 links); 43 retargeted to entries of their own (XというY → という, どういう, そういう,
 うちの of one's household → うち 27540, 〜うちに → うちに, 力いっぱい → 力一杯, にすぎない → the new entry 34077).
 6,008 links remain.
+
+Progress 2026-11-29 (routine 2026-11-29_011), `kana-surface-kanji-base-links`: 行く, 幾ら, 要る, 引く, 無くなる,
+無くす, 通り, 毎, 掴む, 折角 read in full and ten unambiguous bases (美味しい, ゴミ, 色々, …) checked by surface
+(531 links). 18 retargeted (うまくいく → 21787, 納得がいく → 22296, suffix どおり → 09884, ごとに → 30668);
+4 unlinked (いなくなった, and verb negative + なる as in 使われなくなった; 〜なくなる queued as a candidate).
+毎 lacks the sense 'together with' (皮ごと): curator line. 5,477 links remain.
