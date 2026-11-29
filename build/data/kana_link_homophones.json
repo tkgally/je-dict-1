@@ -6517,6 +6517,18 @@
     "date": "2026-09-08"
    }
   },
+  "ぐっとくる": {
+   "target": "09366_guttokuru",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "ぐっとくる as a whole is the idiom 'to be moved'; literal uses of ぐっと plus 来る are negligible.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
+   }
+  },
   "ぐつぐつ": {
    "target": "18531_gutsugutsu",
    "tier": "unique",
@@ -7438,6 +7450,20 @@
     "reviewed": 30,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "このところ": {
+   "target": "34096_konotokoro",
+   "tier": "verify",
+   "competitors": [
+    "この + 所 (this place / this part or point)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "rare",
+    "note": "Usually the adverb 'lately'; sometimes この + ところ literally means 'this spot' or 'this passage', as in このところをもう一度読んで.",
+    "model": "claude:opus",
+    "date": "2026-11-29"
    }
   },
   "こぼす": {

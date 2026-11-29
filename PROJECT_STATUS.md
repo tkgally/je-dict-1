@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-29 (15 new entries, seventh cycle of the 14:53 UTC run)
+
+34138–34152. Closure: 山吹 (with the 太田道灌 story), 琥珀, 自他ともに認める. Brainstorm (field cooking; seeds 場所, 選ぶ, 考える, 怖い, 売る, 助ける): 計量スプーン, オリーブオイル, トング, 焼き色 (vs 焼き目), 煮立てる (transitive partner of 煮立つ), 場所取り, 選び出す, 考え抜く, 怖いもの知らず, 売り物 (two senses), 助け舟, 喧嘩を売る.
+Self-check: gpt-6.1-sol reviewed the 15 plus one back-linked neighbour, clean. 6 kana links judged, 0 flagged. Newly linkable kana bases ぐっとくる (unique) and このところ (verify) screened.
+
 ### 2026-11-29 (20 new entries, third cycle of the 14:53 UTC run)
 
 34118–34137. Closure (words named in the run's earlier entries): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳. Brainstorm (field cooking and color; seeds 困る, 客, 選ぶ): 塩もみ, 塩コショウ, 湯がく (contrasted with 茹でる), ひと煮立ち, 目分量, うぐいす色, よりどりみどり, 困り事, 客足.
@@ -68,8 +73,3 @@ Self-check: gpt-6.1-sol reviewed the 15 plus two neighbours, 2 flags on 34099 �
 
 34097–34102, a short cycle at the end of the run. Brainstorm (seeds おじさん, おばさん, コーヒー, 教室; field consumption): おじさま, おばさま (a pair, each with a REGISTER list from the child's word up), ブラックコーヒー (WATCH OUT: Japanese "black" also means no sugar), インスタントコーヒー, 音楽室, 断食 (the reading じき).
 Self-check: gpt-6.1-sol reviewed the 6, clean. 13 kana links judged, 0 flagged; 1 link removed by my own decision (ハンガー in ハンガーストライキ had gone to the clothes-hanger entry).
-
-### 2026-11-29 (20 new entries, first cycle of the 01:16 UTC run)
-
-34077–34096. Closure: ～にすぎない (seen in entry 00367). Brainstorm (fields color, communication, consumption; seeds コーヒー, おじさん, 汚い, 重い, お風呂, 背中, たぶん, あさって, 出かける, 最近): ブラウン, 浅黒い, どす黒い, 白黒をつける, 紅一点, 黄色い声, 歓談, 誤訳, 缶コーヒー, おじちゃん, 薄汚い, 口が重い, 長風呂, がぶ飲み, 背を向ける, 多分に (distinguished from たぶん "probably"), 翌々日, 出歩く, このところ. The harvester added reciprocal cross-references in 20 existing entries.
-Self-check: gpt-6.1-sol reviewed the 20 new entries, 5 flags, all applied (wrong furigana {出歩|であ}く → {出歩|である}く; どす黒い血 is a color, not "clotted"; 薄- in 薄汚い means "vaguely"; その次の日 is not "two days later"; a dropped "every morning"). 31 kana links judged, 0 flagged; 2 links removed by hand-decision (あったか～い in 缶コーヒー).
