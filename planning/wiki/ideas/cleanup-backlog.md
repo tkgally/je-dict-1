@@ -3608,3 +3608,7 @@ Progress 2026-11-29 (routine 2026-11-29_021), `kana-surface-kanji-base-links`: �
 full, 655 links. 15 retargeted: ぐっときた → ぐっとくる; このところ, 結局のところ, お忙しいところ, いたるところ to their own
 entries; ところが / ところで named as conjunctions → 00406 / 01002. The rest kept (てくる is sense 2 of 来る; たち all plural;
 所 sense 3 covers 〜たところ). 4,436 links remain (3,521 ください→下さい), in bases of under 15 links each.
+
+Progress 2026-11-29 (routine 2026-11-29_025), `kana-surface-kanji-base-links`: the 45 largest remaining bases read in full
+(277 links). 6 unlinked: こく in reading notes had gone to コク 'richness'. 1 retargeted (とともに). Sense gaps for 当たる
+(〜にあたる) and 様 (おかげさま) sent to the curator. 4,159 links remain (3,521 ください→下さい).
