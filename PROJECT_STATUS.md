@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-29 (15 new entries, sixth cycle of the 12:38 UTC run)
+
+34103–34117. Closure (words named in this run's accuracy and polish fixes): 糧食, 退去強制, 他言無用, 再興, 〜なくなる (verb negative + なる, "no longer"; contrasted with 〜のをやめる and 〜ようになる). Brainstorm (field color; seeds コーヒー, 下げる, 触る; fields consumption, cooking): ネイビー, えんじ, 山吹色 (the period-drama bribe), 琥珀色, 薄紫, エスプレッソ, 飲ん兵衛, 溜飲を下げる (溜飲を晴らす is a common mistake), 触らぬ神に祟りなし, ピーラー. New kanji 琥 and 珀 added to the kanji index.
+Self-check: gpt-6.1-sol reviewed the 15 plus two neighbours, 2 flags on 34099 ブラックコーヒー, both applied (ブラック usually, not always, means no sugar; sweetened black cans exist). 1 kana link removed (すっとする is not とする).
+
 ### 2026-11-29 (6 new entries, eighth cycle of the 01:16 UTC run)
 
 34097–34102, a short cycle at the end of the run. Brainstorm (seeds おじさん, おばさん, コーヒー, 教室; field consumption): おじさま, おばさま (a pair, each with a REGISTER list from the child's word up), ブラックコーヒー (WATCH OUT: Japanese "black" also means no sugar), インスタントコーヒー, 音楽室, 断食 (the reading じき).
@@ -68,8 +73,3 @@ Candidates mode. Brainstorm, seeds 380–400 (眠い, おかしい, 怒る, お�
 
 34061–34076. Closure (queued from the previous new-entries cycle's notes): 悔し涙, 感涙, 日増しに, 触れ回る. Brainstorm (fields brand-name, color): ヤフー, サントリー, シーチキン, ホワイト, レッド, シルバー (with its "for the elderly" sense: シルバー人材センター, シルバーシート), カーキ, モノトーン (a false friend: not English "monotone"), 真っ黄色, 乳白色, 色むら, 色移り. The harvester added reciprocal cross-references in ツナ缶 and ベージュ.
 Self-check: gpt-6.1-sol reviewed 18 (16 new + 2 neighbours), 2 applied: 日増しに also describes a deepening decline; モノトーン's rare "monotonous" sense is now acknowledged. 8 kana links judged, 0 flagged.
-
-### 2026-11-28 (20 new entries, second cycle of the 01:16 UTC run)
-
-34041–34060. Closure (from cycle 1's notes on 知的財産): 知財, 意匠権. Brainstorm (seeds 背中, すぐ, 嬉しい, だんだん, 楽しい, 悲しい, 困る, 味, 場所, 出かける; fields color, cooking, communication): 背中を押す, すぐさま, 嬉し涙, 日に日に, お楽しみ, 悲しげ, 楽しげ, 困り果てる, 味をしめる, くすむ, 色分け, 火が通る, 火を通す (paired in prominent see-also), ひとつまみ, 粗熱, お出かけ, 置き場所, 言いふらす. The harvester added reciprocal cross-references in 14 existing entries. Candidates queued from the new notes: 悔し涙, 感涙, 日増しに, 触れ回る.
-Self-check: gpt-6.1-sol reviewed the 20 new entries, clean. 19 kana links judged, 1 removed (として in 意匠権 is quotative とする, "on the grounds that").
