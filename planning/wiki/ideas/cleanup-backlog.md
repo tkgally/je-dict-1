@@ -3587,3 +3587,8 @@ unlink or retarget elsewhere in the same entry (`superseded_removed`). 6,569 lin
 Progress 2026-11-28 (routine 2026-11-28_016), `kana-surface-kanji-base-links`: 欲しい, 程, 過ぎる read in full
 (186 links); 8 retargeted to entries of their own (後ほど → 後程, 山ほど, noun すぎ in 言いすぎ / 入れすぎ).
 にすぎない queued as a candidate. 6,383 links remain.
+
+Progress 2026-11-29 (routine 2026-11-29_003), `kana-surface-kanji-base-links`: 時, 後, 一杯, 内, 無し, 言う,
+分かる, 良い read in full (375 links); 43 retargeted to entries of their own (XというY → という, どういう, そういう,
+うちの of one's household → うち 27540, 〜うちに → うちに, 力いっぱい → 力一杯, にすぎない → the new entry 34077).
+6,008 links remain.
