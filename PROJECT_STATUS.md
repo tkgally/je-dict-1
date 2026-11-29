@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-29 (16 candidates queued, seventh cycle of the 12:38 UTC run)
+
+Candidates mode. Closure (words named in this run's new entries and fixes): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳, 山吹, 琥珀, 自他ともに認める. Brainstorm, field culture: 128 proposals (70 mine, 50 from gpt-6.1-sol, 50 from gemini-3.8-flash, overlapping), of which 121 were already entries; 2 queued (年越しそば, こけし), 5 rejected as other spellings or お- forms of entries (こたつ, おみくじ, 手ぬぐい, お焼香, お通夜). Queue 93 → 109. Model spend $0.07.
+
 ### 2026-11-29 (15 new entries, sixth cycle of the 12:38 UTC run)
 
 34103–34117. Closure (words named in this run's accuracy and polish fixes): 糧食, 退去強制, 他言無用, 再興, 〜なくなる (verb negative + なる, "no longer"; contrasted with 〜のをやめる and 〜ようになる). Brainstorm (field color; seeds コーヒー, 下げる, 触る; fields consumption, cooking): ネイビー, えんじ, 山吹色 (the period-drama bribe), 琥珀色, 薄紫, エスプレッソ, 飲ん兵衛, 溜飲を下げる (溜飲を晴らす is a common mistake), 触らぬ神に祟りなし, ピーラー. New kanji 琥 and 珀 added to the kanji index.
@@ -68,8 +72,3 @@ Self-check: gpt-6.1-sol reviewed the 20 new entries, 5 flags, all applied (wrong
 ### 2026-11-28 (17 candidates queued, fourth cycle of the 07:12 UTC run)
 
 Candidates mode. Brainstorm, seeds 380–400 (眠い, おかしい, 怒る, おととい, お釣り, レジ, 最近, 最初, 皿, 砂糖, 島, 塩, 質問, 正しい, 助ける, 店員, 手伝う, 生まれる, 売る, 悪い): 330 proposals (124 mine, 111 from gpt-6.1-sol, 95 from gemini-3.8-flash), of which 166 were already entries and 11 were other spellings of entries (眠たい, 売上, 欠伸, 寝惚ける, ムカつく, 頭に来る …); 17 queued (目が冴える, 眠気覚まし, おかしな, お釣りが来る, レジ係, レジ打ち, このところ, 受け皿, 粉砂糖, 岩塩, 塩対応, 質問攻め, 助け舟, 生まれ故郷, 喧嘩を売る, 売り物, 売り込む), 5 rejected as free phrases or transparent compounds (塩を振る, 砂糖水, 質問票, お釣りを渡す, キャッシュレジスター). Closure: nothing new. Queue 111 → 128. Model spend $0.09.
-
-### 2026-11-28 (16 new entries, third cycle of the 07:12 UTC run)
-
-34061–34076. Closure (queued from the previous new-entries cycle's notes): 悔し涙, 感涙, 日増しに, 触れ回る. Brainstorm (fields brand-name, color): ヤフー, サントリー, シーチキン, ホワイト, レッド, シルバー (with its "for the elderly" sense: シルバー人材センター, シルバーシート), カーキ, モノトーン (a false friend: not English "monotone"), 真っ黄色, 乳白色, 色むら, 色移り. The harvester added reciprocal cross-references in ツナ缶 and ベージュ.
-Self-check: gpt-6.1-sol reviewed 18 (16 new + 2 neighbours), 2 applied: 日増しに also describes a deepening decline; モノトーン's rare "monotonous" sense is now acknowledged. 8 kana links judged, 0 flagged.
