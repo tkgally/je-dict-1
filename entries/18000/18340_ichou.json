@@ -98,7 +98,7 @@
     {
       "sense_number": 1,
       "gloss": "transposition",
-      "explanation": "Shifting an entire piece of music or passage to a different key while preserving the intervals between notes. A fundamental concept in music theory and performance."
+      "explanation": "Shifting an entire piece of music or passage to a different key while preserving the intervals between notes."
     }
   ],
   "examples": [
@@ -133,8 +133,17 @@
       "notes": null
     }
   ],
-  "notes": "COMMON PATTERNS:\n- {移調|いちょう}⟦する→する：00392_suru⟧: to transpose\n- {移調|いちょう}⟦{楽器|がっき}→楽器：13159_gakki⟧: transposing instrument (e.g., clarinet, trumpet — instruments whose written notes differ from their sounding pitch)\n- {半音|はんおん}⟦{上|あ}げて→上げる：02443_ageru⟧{移調|いちょう}⟦する→する：00392_suru⟧: transpose up a half step\n- {半音|はんおん}⟦{下|さ}げて→下げる：00807_sageru⟧{移調|いちょう}⟦する→する：00392_suru⟧: transpose down a half step\n\nWATCH OUT:\nSeveral common words share the reading いちょう:\n- ⟦{胃腸|いちょう}→胃腸：15503_ichou⟧: stomach and intestines\n- ⟦{銀杏|いちょう}→銀杏：04379_ichou⟧: ginkgo tree\n\nREGISTER:\nTechnical. Used in music education, performance, and music theory discussions.",
+  "notes": "COMMON PATTERNS:\n- {移調|いちょう}⟦する→する：00392_suru⟧: to transpose\n- {移調|いちょう}⟦{楽器|がっき}→楽器：13159_gakki⟧: transposing instrument (e.g., clarinet, trumpet — instruments whose written notes differ from their sounding pitch)\n- {半音|はんおん}⟦{上|あ}げて→上げる：02443_ageru⟧{移調|いちょう}⟦する→する：00392_suru⟧: transpose up a half step\n- {半音|はんおん}⟦{下|さ}げて→下げる：00807_sageru⟧{移調|いちょう}⟦する→する：00392_suru⟧: transpose down a half step\n\nWATCH OUT:\nSeveral common words share the reading いちょう:\n- ⟦{胃腸|いちょう}→胃腸：15503_ichou⟧: stomach and intestines\n- ⟦{銀杏|いちょう}→銀杏：04379_ichou⟧: ginkgo tree\n\nSIMILAR WORDS:\n- ⟦{転調|てんちょう}→転調：07537_tenchou⟧: modulation, a change of key partway through a piece; {移調|いちょう} moves the whole piece or passage to another key",
   "schema_version": "2.0",
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "07537_tenchou",
+      "reading": "てんちょう",
+      "headword": "{転調|てんちょう}",
+      "label": "modulation, a change of key partway…"
+    }
+  ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
@@ -151,6 +160,6 @@
       "transitivity": "transitive"
     },
     "created": "2026-03-21T09:55:08Z",
-    "modified": "2026-10-13T13:40:12Z"
+    "modified": "2026-11-29T13:14:31Z"
   }
 }
