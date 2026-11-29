@@ -1,0 +1,773 @@
+{
+  "tag": "abstract",
+  "groups": [
+    {
+      "id": "harm-damage",
+      "ja": "{被害|ひがい}",
+      "en": "Harm, damage and risk",
+      "members": [
+        "02542_gai",
+        "02572_higai",
+        "02615_songai",
+        "06752_risuku"
+      ]
+    },
+    {
+      "id": "luck-fate",
+      "ja": "{運命|うんめい}",
+      "en": "Luck and fate",
+      "members": [
+        "02143_un",
+        "06879_unmei",
+        "07401_shukumei",
+        "07400_meguriawase",
+        "07460_innen",
+        "07461_sadame",
+        "07887_tenmei",
+        "25720_tenun",
+        "02182_en",
+        "25216_tentou"
+      ]
+    },
+    {
+      "id": "good-evil",
+      "ja": "{善悪|ぜんあく}",
+      "en": "Good, evil and ethics",
+      "members": [
+        "00465_zen",
+        "10459_aku",
+        "23014_toku",
+        "23044_jin",
+        "05098_rinri",
+        "05097_seigi",
+        "33828_rinriteki",
+        "15680_mukui",
+        "10154_batsu"
+      ]
+    },
+    {
+      "id": "order-sequence",
+      "ja": "{順番|じゅんばん}",
+      "en": "Order and sequence",
+      "members": [
+        "03283_junban",
+        "05460_junjo",
+        "03342_jun",
+        "02802_kousha",
+        "03312_zensha",
+        "07057_senchakujun",
+        "02171_retsu",
+        "33473_narabi"
+      ]
+    },
+    {
+      "id": "gist-outline",
+      "ja": "{要旨|ようし}",
+      "en": "Gist, themes and outline",
+      "members": [
+        "04087_youshi",
+        "05629_shushi",
+        "06747_gaiyou",
+        "25417_oowaku",
+        "14295_rinkaku",
+        "21553_zenbou",
+        "14416_juuten",
+        "10140_daizai",
+        "17684_teema"
+      ]
+    },
+    {
+      "id": "causes",
+      "ja": "{原因|げんいん}",
+      "en": "Causes and origins",
+      "members": [
+        "01400_genin",
+        "05581_youin",
+        "10309_kikkake",
+        "11533_genkyou",
+        "14263_kiin",
+        "19492_ingakankei",
+        "19932_kongen",
+        "24249_hasseigen",
+        "33017_soin",
+        "03661_youso",
+        "25603_ketteiyouso",
+        "13252_kimete",
+        "10110_itoguchi",
+        "14891_hottan",
+        "19970_hazumi",
+        "33255_tanwohassuru",
+        "01362_okage"
+      ]
+    },
+    {
+      "id": "results-effects",
+      "ja": "{結果|けっか}と{効果|こうか}",
+      "en": "Results and effects",
+      "members": [
+        "02486_kekka",
+        "02726_kouka",
+        "06745_seika",
+        "07311_nariyuki",
+        "01877_eikyou",
+        "14315_gyakukouka",
+        "19301_sokkou",
+        "19884_kikime",
+        "09991_matsuro",
+        "15091_ketsumatsu"
+      ]
+    },
+    {
+      "id": "driving-force",
+      "ja": "{原動力|げんどうりょく}",
+      "en": "Driving forces and strength",
+      "members": [
+        "20578_gendouryoku",
+        "15905_suishinryoku",
+        "24849_keninryoku",
+        "29212_kudouryoku",
+        "27173_topparyoku",
+        "25692_tsuyosa",
+        "01661_chikara",
+        "27925_yowasa"
+      ]
+    },
+    {
+      "id": "basics-essence",
+      "ja": "{基本|きほん}と{本質|ほんしつ}",
+      "en": "Basics and essence",
+      "members": [
+        "00226_kihon",
+        "03981_kiso",
+        "13107_konpon",
+        "04810_honshitsu",
+        "07799_konkan",
+        "13115_kontei",
+        "10170_honsei",
+        "13033_hontai",
+        "00220_kiban",
+        "08762_beesu",
+        "33863_kijiku"
+      ]
+    },
+    {
+      "id": "core-center",
+      "ja": "{中核|ちゅうかく}",
+      "en": "Core and center",
+      "members": [
+        "11369_chuukaku",
+        "11373_chuusuu",
+        "13105_kakushin",
+        "29474_koa",
+        "32998_shujiku",
+        "13127_kaku",
+        "19357_kaname",
+        "14304_jiku"
+      ]
+    },
+    {
+      "id": "situations",
+      "ja": "{状況|じょうきょう}",
+      "en": "Situations and circumstances",
+      "members": [
+        "01576_joukyou",
+        "01704_baai",
+        "02721_genjou",
+        "03272_jijou",
+        "03702_bamen",
+        "05777_kyokumen",
+        "10151_jitai",
+        "21291_senkyou",
+        "28348_haikei",
+        "15620_ikisatsu",
+        "05779_sokumen",
+        "16342_keisei",
+        "21955_shojijou",
+        "12097_kyouguu",
+        "18599_minoue"
+      ]
+    },
+    {
+      "id": "states",
+      "ja": "{様子|ようす}",
+      "en": "States and how things are",
+      "members": [
+        "03345_joutai",
+        "01521_yousu",
+        "21522_arisama",
+        "23979_youtai",
+        "24151_ariyou"
+      ]
+    },
+    {
+      "id": "reality-truth",
+      "ja": "{現実|げんじつ}と{事実|じじつ}",
+      "en": "Reality and truth",
+      "members": [
+        "02720_genjitsu",
+        "10567_jittai",
+        "02502_jissai",
+        "09808_kyokou",
+        "11706_riariti",
+        "03271_jijitsu",
+        "21510_kyojitsu",
+        "03333_shinri",
+        "00779_hontou",
+        "28344_jitsu",
+        "28884_shin",
+        "17770_jitsujou"
+      ]
+    },
+    {
+      "id": "goals-ideals",
+      "ja": "{目標|もくひょう}",
+      "en": "Goals and ideals",
+      "members": [
+        "03631_mokuhyou",
+        "03676_risou",
+        "32997_shugan",
+        "11445_shimei"
+      ]
+    },
+    {
+      "id": "methods",
+      "ja": "{方法|ほうほう}",
+      "en": "Methods and means",
+      "members": [
+        "03621_houhou",
+        "01603_shikata",
+        "03219_shudan",
+        "05452_tejun",
+        "12762_shuhou",
+        "16892_housaku",
+        "31699_sube",
+        "32393_houhouron",
+        "33320_tedate",
+        "02511_taisaku",
+        "19571_ryousaku",
+        "09673_sakusen",
+        "12748_senjutsu",
+        "25480_hisaku",
+        "14021_urawaza"
+      ]
+    },
+    {
+      "id": "consistency",
+      "ja": "{矛盾|むじゅん}",
+      "en": "Consistency, contradiction",
+      "members": [
+        "05215_mujun",
+        "05575_ikkansei",
+        "05805_seigousei",
+        "15246_fuicchi",
+        "23564_higouri",
+        "26019_aihan",
+        "29503_seigou",
+        "26288_renzokusei",
+        "05811_ronrisei",
+        "05808_gourisei",
+        "05806_datousei",
+        "29028_seitousei"
+      ]
+    },
+    {
+      "id": "balance-harmony",
+      "ja": "{調和|ちょうわ}とバランス",
+      "en": "Balance and harmony",
+      "members": [
+        "05216_chouwa",
+        "03870_baransu",
+        "04551_touitsu",
+        "05217_kinkou",
+        "09921_secchuu",
+        "20575_tsuriai",
+        "24230_kinsei",
+        "20572_juushin",
+        "14468_tsuriau",
+        "17494_kinkouwotamotsu",
+        "20181_chuuyou",
+        "21748_jizokusei"
+      ]
+    },
+    {
+      "id": "kinds",
+      "ja": "{種類|しゅるい}",
+      "en": "Kinds and categories",
+      "members": [
+        "01560_shurui",
+        "01534_taipu",
+        "01628_isshu",
+        "10819_kategorii",
+        "15607_shubetsu",
+        "24228_ruikei",
+        "33233_tagui",
+        "25303_hanchuu",
+        "15121_rui",
+        "03567_hani",
+        "03612_bunya",
+        "02146_kata",
+        "00211_keishiki",
+        "05455_youshiki"
+      ]
+    },
+    {
+      "id": "features",
+      "ja": "{特徴|とくちょう}",
+      "en": "Features and qualities",
+      "members": [
+        "03456_tokuchou",
+        "10200_mochiaji",
+        "12431_zokusei",
+        "13485_tokushoku",
+        "13517_tokusei",
+        "13546_tokushitsu",
+        "10201_ete",
+        "05796_juunansei",
+        "05799_tekiousei"
+      ]
+    },
+    {
+      "id": "relations",
+      "ja": "{関係|かんけい}",
+      "en": "Relations and connections",
+      "members": [
+        "01298_kankei",
+        "00177_kanren",
+        "09803_musubitsuki",
+        "24595_renkan",
+        "10380_tsunagari",
+        "13477_muen",
+        "14831_mukankei",
+        "25049_yosuga",
+        "03402_tagai",
+        "20867_kizoku",
+        "12752_shoyuu",
+        "20868_reizoku"
+      ]
+    },
+    {
+      "id": "hardship",
+      "ja": "{困難|こんなん}",
+      "en": "Hardship and predicaments",
+      "members": [
+        "20107_kukyou",
+        "01410_konnan",
+        "08684_kyuuchi",
+        "11143_pinchi",
+        "21228_nankyoku",
+        "22285_gyakkyou",
+        "14173_shiren",
+        "10554_setogiwa",
+        "09346_ikizumaru",
+        "19360_nankousuru"
+      ]
+    },
+    {
+      "id": "obstacles-limits",
+      "ja": "{制限|せいげん}",
+      "en": "Obstacles and limits",
+      "members": [
+        "03228_shougai",
+        "12934_shishou",
+        "25111_tsumazuki",
+        "17570_sashitsukae",
+        "02715_genkai",
+        "02033_kagiru",
+        "13231_kyokugen",
+        "24864_kyokugen",
+        "03375_seigen",
+        "11811_seiyaku",
+        "19733_kyoyouhani",
+        "03671_yoyuu",
+        "05635_yokusei"
+      ]
+    },
+    {
+      "id": "chances",
+      "ja": "{機会|きかい}",
+      "en": "Chances and opportunities",
+      "members": [
+        "03857_chansu",
+        "01302_kikai",
+        "12221_kouki",
+        "13212_kiun"
+      ]
+    },
+    {
+      "id": "possibility-need",
+      "ja": "{可能性|かのうせい}",
+      "en": "Possibility and necessity",
+      "members": [
+        "04818_kanousei",
+        "22412_shouraisei",
+        "32865_kousan",
+        "05533_hitsuzen",
+        "12691_hitsuzensei",
+        "04821_hitsuyousei",
+        "10000_you",
+        "00557_dekiru",
+        "28353_funou",
+        "05802_kinkyuusei"
+      ]
+    },
+    {
+      "id": "pros-cons",
+      "ja": "メリットとデメリット",
+      "en": "Pros and cons",
+      "members": [
+        "06848_meritto",
+        "06849_demeritto",
+        "08143_tokushitsu",
+        "11787_riten",
+        "23370_jitsuri",
+        "04091_rigai"
+      ]
+    },
+    {
+      "id": "frameworks",
+      "ja": "{枠組|わくぐ}み",
+      "en": "Frameworks and systems",
+      "members": [
+        "13117_wakugumi",
+        "13100_waku",
+        "21664_zushiki",
+        "23733_sotowaku",
+        "02730_kouzou",
+        "07168_shikumi",
+        "04141_keitou",
+        "04487_taikei"
+      ]
+    },
+    {
+      "id": "undecided",
+      "ja": "{未定|みてい}",
+      "en": "Undecided and unresolved",
+      "members": [
+        "14985_mitei",
+        "17292_mikaiketsu",
+        "22878_futei",
+        "24296_fukakutei",
+        "26251_horyuuchuu",
+        "25293_mishori",
+        "26252_kenanjikou",
+        "20355_michisuu",
+        "05626_zantei",
+        "20619_mondaiten",
+        "00797_mondai",
+        "24490_shomondai"
+      ]
+    },
+    {
+      "id": "realization",
+      "ja": "{実現|じつげん}",
+      "en": "Taking concrete form",
+      "members": [
+        "20775_gutaika",
+        "15226_gugenka",
+        "15635_gugen",
+        "21661_genjitsuka",
+        "23363_kesshouka",
+        "15602_ketsujitsu",
+        "02675_gutai",
+        "22942_gushou"
+      ]
+    },
+    {
+      "id": "differences",
+      "ja": "{違|ちが}い",
+      "en": "Differences and similarities",
+      "members": [
+        "03432_chigai",
+        "04043_soui",
+        "12411_sai",
+        "17928_souiten",
+        "03051_kyoutsuuten",
+        "02590_kyoutsuu",
+        "13026_fuhenteki",
+        "05706_shinkyuu",
+        "03382_tai",
+        "01502_futsuu"
+      ]
+    },
+    {
+      "id": "rules-principles",
+      "ja": "{法則|ほうそく}",
+      "en": "Rules and principles",
+      "members": [
+        "05143_housoku",
+        "00066_genri",
+        "11801_gensoku",
+        "15247_kisokusei",
+        "05456_pataan",
+        "03798_reigai",
+        "25314_hensoku",
+        "10212_atehamaru",
+        "10213_atehameru",
+        "14177_gaitou"
+      ]
+    },
+    {
+      "id": "omens-traces",
+      "ja": "{前兆|ぜんちょう}",
+      "en": "Omens, signs and traces",
+      "members": [
+        "09118_zenchou",
+        "09117_yochou",
+        "09119_zuichou",
+        "20365_kyouchou",
+        "10924_konseki",
+        "17133_keiseki",
+        "26012_atokata",
+        "06630_nagori"
+      ]
+    },
+    {
+      "id": "compromise",
+      "ja": "{妥協|だきょう}",
+      "en": "Compromise and acceptance",
+      "members": [
+        "09143_jouho",
+        "09144_oriai",
+        "09145_ayumiyori",
+        "19662_kuppuku",
+        "03237_shounin",
+        "22149_ukeire"
+      ]
+    },
+    {
+      "id": "appearances-face",
+      "ja": "{体裁|ていさい}",
+      "en": "Appearances and face",
+      "members": [
+        "09153_misekake",
+        "09151_gisou",
+        "09154_teisai",
+        "27457_uwabe",
+        "09155_menboku",
+        "09157_sekentei",
+        "09156_koken"
+      ]
+    },
+    {
+      "id": "grounds",
+      "ja": "{根拠|こんきょ}",
+      "en": "Grounds and basis",
+      "members": [
+        "10147_konkyo",
+        "12855_yuen",
+        "12866_yoridokoro",
+        "23070_ikyo",
+        "02315_motozuku",
+        "19684_junkyosuru"
+      ]
+    },
+    {
+      "id": "climax",
+      "ja": "{山場|やまば}",
+      "en": "Climax and peak",
+      "members": [
+        "10874_kuraimakkusu",
+        "11116_yamaba",
+        "19278_saikouchou",
+        "21500_kouchou",
+        "13844_zecchou"
+      ]
+    },
+    {
+      "id": "rise-fall",
+      "ja": "{浮沈|ふちん}",
+      "en": "Ups and downs",
+      "members": [
+        "08128_fuchin",
+        "08133_eiko",
+        "22107_ruten",
+        "07289_uyokyokusetsu"
+      ]
+    },
+    {
+      "id": "cycles",
+      "ja": "{悪循環|あくじゅんかん}",
+      "en": "Vicious and virtuous cycles",
+      "members": [
+        "12668_akujunkan",
+        "18089_funorensa",
+        "19936_doudoumeguri",
+        "30610_koujunkan"
+      ]
+    },
+    {
+      "id": "conditions",
+      "ja": "{条件|じょうけん}",
+      "en": "Conditions and requirements",
+      "members": [
+        "03285_jouken",
+        "13475_mujouken",
+        "16990_joukentsuki",
+        "27172_shojouken",
+        "14237_youken"
+      ]
+    },
+    {
+      "id": "life-views",
+      "ja": "{人生観|じんせいかん}",
+      "en": "Life, experience and views",
+      "members": [
+        "01179_keiken",
+        "11443_taiken",
+        "19825_nare",
+        "03355_jinsei",
+        "05565_seishi",
+        "21063_jinseikan",
+        "21811_shiseikan",
+        "29851_shizenkan",
+        "29852_uchuukan",
+        "06149_shinrabanshou",
+        "20516_banbutsu"
+      ]
+    },
+    {
+      "id": "trends",
+      "ja": "{傾向|けいこう}",
+      "en": "Trends and tendencies",
+      "members": [
+        "02695_keikou",
+        "12084_kichou",
+        "28979_suusei"
+      ]
+    },
+    {
+      "id": "standpoints",
+      "ja": "{立場|たちば}",
+      "en": "Standpoints and fairness",
+      "members": [
+        "03403_tachiba",
+        "20518_ichizuke",
+        "28981_kenchi",
+        "17158_kyakkansei",
+        "05577_kouheisei",
+        "25141_shukansei",
+        "05576_toumeisei"
+      ]
+    },
+    {
+      "id": "starting-stages",
+      "ja": "{出発点|しゅっぱつてん}",
+      "en": "Starting points and stages",
+      "members": [
+        "05816_shuppatsuten",
+        "09671_daiippo",
+        "11828_genten",
+        "08890_ippo",
+        "04515_dankai",
+        "02621_katei",
+        "11291_purosesu",
+        "04521_chuuto"
+      ]
+    },
+    {
+      "id": "coming-to-light",
+      "ja": "{露呈|ろてい}",
+      "en": "Coming to light",
+      "members": [
+        "09149_rotei",
+        "12962_akarumi",
+        "13835_hatsuro"
+      ]
+    },
+    {
+      "id": "cracks-distortion",
+      "ja": "{歪|ゆが}み",
+      "en": "Cracks and distortions",
+      "members": [
+        "09409_yugami",
+        "09411_kiretsu",
+        "25317_wankyoku",
+        "10042_sakeme"
+      ]
+    },
+    {
+      "id": "burdens",
+      "ja": "{負担|ふたん}",
+      "en": "Burdens and spillover",
+      "members": [
+        "09752_futan",
+        "14231_fuka",
+        "20190_katagawari",
+        "11432_daishou",
+        "07464_makizoe",
+        "10633_tobihi"
+      ]
+    },
+    {
+      "id": "cases-examples",
+      "ja": "{事例|じれい}",
+      "en": "Cases, examples, events",
+      "members": [
+        "11417_jirei",
+        "04217_jitsurei",
+        "28902_ichirei",
+        "03446_dekigoto",
+        "11635_jishou"
+      ]
+    },
+    {
+      "id": "parts-whole",
+      "ja": "{部分|ぶぶん}と{全体|ぜんたい}",
+      "en": "Parts and the whole",
+      "members": [
+        "03715_bubun",
+        "33166_sekushon",
+        "04383_zenpan",
+        "16986_sougou",
+        "01483_nakami",
+        "12295_haramu",
+        "20106_naihou",
+        "20312_naihousuru",
+        "18408_bekko",
+        "11566_kobetsu",
+        "11881_betto",
+        "05613_tandoku",
+        "06838_yohaku",
+        "15426_kuuhaku"
+      ]
+    },
+    {
+      "id": "unity",
+      "ja": "{団結|だんけつ}",
+      "en": "Unity and solidarity",
+      "members": [
+        "15725_danketsu",
+        "14425_rentai",
+        "28278_ichigan"
+      ]
+    },
+    {
+      "id": "on-purpose",
+      "ja": "{計画的|けいかくてき}",
+      "en": "On purpose or by chance",
+      "members": [
+        "21003_keikakuteki",
+        "21004_toppatsuteki",
+        "27175_soshikiteki",
+        "03791_wazato",
+        "29504_guuhatsu"
+      ]
+    },
+    {
+      "id": "overlap",
+      "ja": "{重複|ちょうふく}",
+      "en": "Overlap and duplication",
+      "members": [
+        "22806_choufuku",
+        "24002_jouchousei",
+        "24559_kasanari"
+      ]
+    }
+  ],
+  "leftover": [
+    "00291_monogoto",
+    "00774_en",
+    "01507_heiwa",
+    "03393_taishou"
+  ]
+}
