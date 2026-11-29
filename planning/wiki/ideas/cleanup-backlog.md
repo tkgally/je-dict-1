@@ -3598,3 +3598,8 @@ Progress 2026-11-29 (routine 2026-11-29_011), `kana-surface-kanji-base-links`: �
 (531 links). 18 retargeted (うまくいく → 21787, 納得がいく → 22296, suffix どおり → 09884, ごとに → 30668);
 4 unlinked (いなくなった, and verb negative + なる as in 使われなくなった; 〜なくなる queued as a candidate).
 毎 lacks the sense 'together with' (皮ごと): curator line. 5,477 links remain.
+
+Progress 2026-11-29 (routine 2026-11-29_016), `kana-surface-kanji-base-links`: 置く and 見る (176, all ておく / てみる,
+kept) and 24 smaller bases read in full (386 links). 24 retargeted: the particle や in AやB had gone to 〜屋 (8) → 10080;
+嘘をつく → 21763; わけではない → 33862 and わけがない → 33859; 〜のもとで → 下 32358; しばらくぶり → 〜ぶり.
+余り lacks 〜のあまり: curator line. 5,091 links remain.
