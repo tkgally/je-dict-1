@@ -3603,3 +3603,8 @@ Progress 2026-11-29 (routine 2026-11-29_016), `kana-surface-kanji-base-links`: �
 kept) and 24 smaller bases read in full (386 links). 24 retargeted: the particle や in AやB had gone to 〜屋 (8) → 10080;
 嘘をつく → 21763; わけではない → 33862 and わけがない → 33859; 〜のもとで → 下 32358; しばらくぶり → 〜ぶり.
 余り lacks 〜のあまり: curator line. 5,091 links remain.
+
+Progress 2026-11-29 (routine 2026-11-29_021), `kana-surface-kanji-base-links`: 来る (233), 達 (225) and 所 (197) read in
+full, 655 links. 15 retargeted: ぐっときた → ぐっとくる; このところ, 結局のところ, お忙しいところ, いたるところ to their own
+entries; ところが / ところで named as conjunctions → 00406 / 01002. The rest kept (てくる is sense 2 of 来る; たち all plural;
+所 sense 3 covers 〜たところ). 4,436 links remain (3,521 ください→下さい), in bases of under 15 links each.
