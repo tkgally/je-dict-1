@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-30 (38 candidates queued, eighth cycle of the 01:17 UTC run)
+
+Candidates mode. Closure (words named in this run's new entries): 焼き上げる, 棚田, 育ての親, 酔い覚まし, おじいちゃん子, 自他, 粉糖. Brainstorm, seeds 00909–00930 and 00931–00954 and field daily-life (nearly saturated: 2 of 114 proposals new): 五十歩百歩, あの手この手, 五十肩, ですが, 五十音順, 分秒を争う, お粗末さまでした, あの頃, あれ以来, きつね色, 手近, 近場, だからといって, 一分一秒, アルミホイル, ボディーソープ, 膝を打つ, 膝をつく, 膝を交える, 十三夜, 十二単, 今のうち, 今や, 一時間目, ダース, 平謝り, 小一時間, 一日がかり, 丸一日, いくらでも, いくつも. Queue 54 → 92.
+
 ### 2026-11-30 (20 new entries, fourth cycle of the 01:17 UTC run)
 
 34153–34172, all brainstorm (fields cooking and creation; seeds 祖母, 必要, 岩, 昨日, 場所, だんだん, 選ぶ, 考える, 客, 眠い, 砂糖, おかしい, お釣り, 皿, 売る): おばあちゃん子, 直火, 揉み込む, 焼き上がる, 必要経費, 一枚岩 (two senses), 昨日今日, 場所柄, 段々畑, 選りすぐる, 考えもの, 客商売, 生みの親 (two senses), 目が冴える, 粉砂糖, 眠気覚まし, おかしな, お釣りが来る, 受け皿 (two senses), 売り込む. New kanji 冴 (02886).
@@ -68,8 +72,3 @@ Self-check: gpt-6.1-sol reviewed the 20 plus 8 back-linked neighbours, 2 transla
 ### 2026-11-29 (16 candidates queued, seventh cycle of the 12:38 UTC run)
 
 Candidates mode. Closure (words named in this run's new entries and fixes): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳, 山吹, 琥珀, 自他ともに認める. Brainstorm, field culture: 128 proposals (70 mine, 50 from gpt-6.1-sol, 50 from gemini-3.8-flash, overlapping), of which 121 were already entries; 2 queued (年越しそば, こけし), 5 rejected as other spellings or お- forms of entries (こたつ, おみくじ, 手ぬぐい, お焼香, お通夜). Queue 93 → 109. Model spend $0.07.
-
-### 2026-11-29 (15 new entries, sixth cycle of the 12:38 UTC run)
-
-34103–34117. Closure (words named in this run's accuracy and polish fixes): 糧食, 退去強制, 他言無用, 再興, 〜なくなる (verb negative + なる, "no longer"; contrasted with 〜のをやめる and 〜ようになる). Brainstorm (field color; seeds コーヒー, 下げる, 触る; fields consumption, cooking): ネイビー, えんじ, 山吹色 (the period-drama bribe), 琥珀色, 薄紫, エスプレッソ, 飲ん兵衛, 溜飲を下げる (溜飲を晴らす is a common mistake), 触らぬ神に祟りなし, ピーラー. New kanji 琥 and 珀 added to the kanji index.
-Self-check: gpt-6.1-sol reviewed the 15 plus two neighbours, 2 flags on 34099 ブラックコーヒー, both applied (ブラック usually, not always, means no sugar; sweetened black cans exist). 1 kana link removed (すっとする is not とする).
