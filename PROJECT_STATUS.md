@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-11-30 (20 new entries, fourth cycle of the 01:17 UTC run)
+
+34153–34172, all brainstorm (fields cooking and creation; seeds 祖母, 必要, 岩, 昨日, 場所, だんだん, 選ぶ, 考える, 客, 眠い, 砂糖, おかしい, お釣り, 皿, 売る): おばあちゃん子, 直火, 揉み込む, 焼き上がる, 必要経費, 一枚岩 (two senses), 昨日今日, 場所柄, 段々畑, 選りすぐる, 考えもの, 客商売, 生みの親 (two senses), 目が冴える, 粉砂糖, 眠気覚まし, おかしな, お釣りが来る, 受け皿 (two senses), 売り込む. New kanji 冴 (02886).
+Self-check: gpt-6.1-sol reviewed the 20, clean. 31 kana links judged, 0 flagged.
+
 ### 2026-11-29 (15 new entries, seventh cycle of the 14:53 UTC run)
 
 34138–34152. Closure: 山吹 (with the 太田道灌 story), 琥珀, 自他ともに認める. Brainstorm (field cooking; seeds 場所, 選ぶ, 考える, 怖い, 売る, 助ける): 計量スプーン, オリーブオイル, トング, 焼き色 (vs 焼き目), 煮立てる (transitive partner of 煮立つ), 場所取り, 選び出す, 考え抜く, 怖いもの知らず, 売り物 (two senses), 助け舟, 喧嘩を売る.
@@ -68,8 +73,3 @@ Candidates mode. Closure (words named in this run's new entries and fixes): 出�
 
 34103–34117. Closure (words named in this run's accuracy and polish fixes): 糧食, 退去強制, 他言無用, 再興, 〜なくなる (verb negative + なる, "no longer"; contrasted with 〜のをやめる and 〜ようになる). Brainstorm (field color; seeds コーヒー, 下げる, 触る; fields consumption, cooking): ネイビー, えんじ, 山吹色 (the period-drama bribe), 琥珀色, 薄紫, エスプレッソ, 飲ん兵衛, 溜飲を下げる (溜飲を晴らす is a common mistake), 触らぬ神に祟りなし, ピーラー. New kanji 琥 and 珀 added to the kanji index.
 Self-check: gpt-6.1-sol reviewed the 15 plus two neighbours, 2 flags on 34099 ブラックコーヒー, both applied (ブラック usually, not always, means no sugar; sweetened black cans exist). 1 kana link removed (すっとする is not とする).
-
-### 2026-11-29 (6 new entries, eighth cycle of the 01:16 UTC run)
-
-34097–34102, a short cycle at the end of the run. Brainstorm (seeds おじさん, おばさん, コーヒー, 教室; field consumption): おじさま, おばさま (a pair, each with a REGISTER list from the child's word up), ブラックコーヒー (WATCH OUT: Japanese "black" also means no sugar), インスタントコーヒー, 音楽室, 断食 (the reading じき).
-Self-check: gpt-6.1-sol reviewed the 6, clean. 13 kana links judged, 0 flagged; 1 link removed by my own decision (ハンガー in ハンガーストライキ had gone to the clothes-hanger entry).
