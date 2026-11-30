@@ -3612,3 +3612,9 @@ entries; ところが / ところで named as conjunctions → 00406 / 01002. Th
 Progress 2026-11-29 (routine 2026-11-29_025), `kana-surface-kanji-base-links`: the 45 largest remaining bases read in full
 (277 links). 6 unlinked: こく in reading notes had gone to コク 'richness'. 1 retargeted (とともに). Sense gaps for 当たる
 (〜にあたる) and 様 (おかげさま) sent to the curator. 4,159 links remain (3,521 ください→下さい).
+
+Progress 2026-11-30 (routine 2026-11-30_005), `kana-surface-kanji-base-links`: the long tail read in full, all 562
+undecided links outside ください (352 bases). 508 kept, 26 retargeted (particles that had gone to kanji homographs: たら→鱈,
+よ→世, な→名, くらい→暗い, から→殻, ご→碁; にわたって, によると, しかける, 遭う, 付く, 捌く, 明ける, 期待はずれ), 28 unlinked
+(rendaku and on'yomi fragments in notes, 豚こつ→コツ, 金しゃち→シャチ, しょー→ショー, だに→ダニ, 鼻をかむ→噛む …).
+3,521 links remain, all ください→02899: one aggregated keep would close the item.
