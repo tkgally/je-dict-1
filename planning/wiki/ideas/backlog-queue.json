@@ -2255,12 +2255,12 @@
       "fix_type": "retarget lines in reviews/link_decisions.jsonl (new_base 続ける, new_target 01231_tsuzukeru), then review_links.py --apply-decisions; or a one-off script rewriting the link target, then check_link_baseform.py --gate",
       "verify": "detect returns 0; make gate",
       "priority": 12,
-      "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 429,
+      "batch_ready": false,
+      "status": "resolved",
+      "scope_estimate": 0,
       "scope_measured_at": "2026-12-01",
       "severity": "medium",
-      "notes": "Measured 2026-12-01: 429 links in 389 entries. Only 24 links point at 01231 続ける; 01231 is probably later than most of the linking entries. Find out why the resolver still picks 続く (same root cause as link-intransitive-pair-mislink) so the fix does not come back."
+      "notes": "Measured 2026-12-01: 429 links in 389 entries. Only 24 links point at 01231 続ける; 01231 is probably later than most of the linking entries. Find out why the resolver still picks 続く (same root cause as link-intransitive-pair-mislink) so the fix does not come back. 2026-12-01 (routine 2026-12-01_008): RESOLVED. 427 links in 387 entries retargeted to 01231 続ける (surfaces 続け + て/た/ら/ます…, 続ける); the 2 links on 続けば (雨が続けば, 永遠に続けばいい) are the conditional of 続く and stay. Auxiliary uses (走り続ける) also go to 01231, following the 置く/来る precedent; 02457 〜続ける exists but no link has ever used it. Root cause: legacy hand links; the current linker does not produce them (a test sentence leaves 続けた bare and links 続けば → 続く), so nothing regenerates. Linker gap noted: plain 続けた/続けて after を stay unlinked."
     },
     {
       "id": "link-nai-auxiliary",
