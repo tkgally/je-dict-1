@@ -160,6 +160,10 @@ def get_existing_entries() -> set:
                 # Clean headword of furigana notation
                 clean_headword = strip_furigana(headword)
                 existing.add((reading, clean_headword))
+                # A 〜-headed entry (〜ずに) also covers the candidate
+                # written without the tilde (ずに).
+                if '〜' in clean_headword or '〜' in reading:
+                    existing.add((reading.strip('〜～'), clean_headword.strip('〜～')))
         except json.JSONDecodeError as e:
             print(f"Warning: Invalid JSON in {entry_file}: {e}")
         except PermissionError:

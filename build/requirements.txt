@@ -9,3 +9,7 @@ jsonschema>=4.0.0,<5.0.0
 # mode (kanji words, katakana, and function words only) if these are absent.
 sudachipy>=0.6.8
 sudachidict_core>=20240000
+
+# HTTP client: build/audio_api.py and the model-calling scripts import it,
+# and build/tests/test_audio.py imports audio_api, so `make gate` needs it.
+requests>=2.28
