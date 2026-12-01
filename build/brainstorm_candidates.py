@@ -325,7 +325,7 @@ def cmd_filter(args):
                      or set(KANJI.findall(o["word"])) & set(KANJI.findall(it["word"])))]
         if alts:
             it["alt_spellings"] = alts
-    keep.sort(key=lambda x: (-len(x["by"]), -(x.get("usefulness") or 0), x["seed_id"], x["word"]))
+    keep.sort(key=lambda x: (-len(x["by"]), -(x.get("usefulness") or 0), x["seed_id"] or "", x["word"]))
     Path(args.out).write_text(json.dumps(keep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(counts, ensure_ascii=False))
     return 0

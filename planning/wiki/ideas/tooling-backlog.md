@@ -4638,6 +4638,48 @@ alone, so `make gate` fails in a fresh container (seen 2026-10-12) until `reques
 Either add `requests` to `build/requirements.txt` or install both files at run start (curator: the
 install line is in routine2.md). (The earlier pip/python3 mismatch was fixed by the curator on 2026-10-08.)
 
+## Updates 2026-12-01 (wiki harvest)
+
+Six new queue items, all described in `backlog-queue.json`: `link-tsuzukeru-to-tsuzuku` (429 links,
+batch-ready), `link-nai-auxiliary` (2,309 links, needs a convention ruling), `definition-explanation-bare-kanji`
+(803 entries, batch-ready), `notes-headerless-trailing-paragraph`, `notes-false-absolutes-early-verbs`
+(accuracy-review-driven), `tag-family-terms-politeness`. Seven items gained new cases (linker resolver
+gaps, harvest_crossrefs false resolutions, self-bullets measured at 1,695 entries).
+
+Fixed in this harvest: item 154 (`requests` added to `build/requirements.txt`); `validate.py --changed-only`
+now includes uncommitted and untracked entry files, so `make gate` before `git add` checks new entries
+(PR #4308 failed CI on that); `brainstorm_candidates.py` no longer crashes sorting a proposal whose
+`seed_id` is null; `manage_candidates.py sync` now clears a candidate whose entry has a 〜 headword
+(〜ずに). routine2.md §A step 4: reviewer noise is now judged by the share of decisions rejected, not
+the share of entries flagged (thirteen runs reported 25 to 40 percent flagged with 95 to 100 percent
+of flags applied). Already fixed before this harvest: `metrics_snapshot.py --mode explore-groups`;
+the selector skipping standing checks at scope 0 (2026-11-27).
+
+### 155. Audio run: billed-cost lookups are still awaited one by one
+`audio_pipeline.py` run waits on each pending `generation_cost` future with `f.result(timeout=180)`
+in turn (line ~512), the stall reported on 2026-10-15, 10-16 (three times) and 10-20. No stall has been
+reported since the runs shrank to 200 to 300 examples, but one overall deadline for the phase (falling
+back to the estimate) would close it. Related: `plan` sized runs from the per-example estimate and ran
+13 to 16 percent over budget (2026-10-19, 10-20).
+
+### 156. Audio digit readings and the sound change before counters
+Several observations (2026-10-20 to 11-08) held examples whose digit reading kept じゅう/ひゃく before a
+k/s/t/p counter (60% ろくじゅうぱーせんと, 100キロ ひゃくきろ). The generation prompt in
+`build/audio_digit_readings.py` now asks for the counter reading (にじゅっぷん); the readings written
+before that rule were not swept. A deterministic pass (じゅう→じゅっ, ひゃく→ひゃっ, いち→いっ before a
+p/k/s/t counter, old form kept in `alt`) over `audio/digit_readings.json` would clear the rest.
+
+### 157. review_links.py: ころ after a clause
+The link judge flags ころ after の or a clause (子どものころ) as "the noun 頃, not 03091 〜ころ" in nearly
+every self-check; 15 `keep` lines say 03091 covers it (2026-11-04). Widen 03091's gloss to "time (when)"
+so the judge stops flagging it. Similarly, `check_link_newcomers.py` reports every ぶり suffix link
+(久しぶり) after ブリ 32296 was created (2026-10-26); those need `keep` lines once.
+
+### 158. Hand-link a phrase after unlinking its part
+In 05254 塵紙 and two other entries the かむ of 鼻をかむ linked to 01205 噛む "bite" and was unlinked
+(2026-11-30). 20073 鼻をかむ exists, but the linker does not link the phrase, and a `retarget` line
+cannot be written once the link is gone. A later polish pass can hand-link 鼻をかむ there.
+
 ## Related pages
 
 - [Cleanup Backlog](cleanup-backlog.md) — patterns these tools would address

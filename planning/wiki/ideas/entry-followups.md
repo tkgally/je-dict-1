@@ -1961,6 +1961,148 @@ harvest run itself (routine_2026-10-12_014); the lines below are what is left.
 - **07663 ちょくちょく**: めったに has its に linked to the particle.
 - **09352 / 16740 ため口 / タメ口**: duplicate pair, in needs_curator.txt.
 
+## Harvested 2026-12-01
+
+The 137 `[entry]` lines from polishing/observations.md (2026-10-12 to 2026-11-30), in the order observed. Status checked on 2026-12-01: 12 fixed when observed, 33 no longer show the quoted furigana, 4 entries retired since, 88 still to check.
+
+- 2026-10-13 20732: audio checks heard まっぷたつ for {真|ま}っ{二|ふた}つ in 20732_mafutatsu_ex1–ex6 (all six examples, and probably the headword furigana); check the furigana ({二|ぷた}). **[retired since]**
+- 2026-10-13 20854: audio checks heard よくぶかい for {欲深|よくふか}い in 20854_yokufukai_ex1–ex4; check the reading (よくぶかい is the commoner reading; the entry is よくふかい throughout). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-13 20889: audio checks heard みつぼし for {三|み}つ{星|ほし} in 20889_yoyakukonnan_ex3; check the furigana ({星|ぼし}). (fixed in routine #006) **[fixed when observed]**
+- 2026-10-13 20902: audio checks heard すき for {好|す}み in 20902_hosome_ex2 (パスタは細めが好みです); the furigana should be {好|この}み. (fixed in routine #006) **[fixed when observed]**
+- 2026-10-13 21164: audio checks heard きます for {来|く}ます in 21164_omise_ex3 (よく来ます); the furigana should be {来|き}ます. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-13 21206: audio checks heard よくげつばらい for {翌月|よくげつ}{払|はら}い in 21206_yokugetsu_ex2; check the furigana ({払|ばら}い, rendaku).
+- 2026-10-13 21226: audio checks heard きゅうむ / いそがれ for {急|きゅう}がれている in 21226_koujouteki_ex3; the furigana should be {急|いそ}がれている. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-13 21470: audio checks heard りゅうこうして for {流行|りゅうこう}っている in 21470_autaa_ex2; the furigana should be {流行|はや}っている. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-13 21540: audio checks heard しんしへい for {新|しん}しい{紙幣|しへい} in 21540_zugara_ex3; the furigana should be {新|あたら}しい. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-13 01795: the 痛み entry's examples include 果物の傷みが早い and 床の傷みが激しい, which are 傷み (damage, spoilage), a different word; move or replace them once 傷み has an entry (candidate added).
+- 2026-10-13 21850: audio checks heard たてよこ for {縦横|じゅうおう} in 21850_juuou_ex1 (縦横十メートルの部屋); dimensions are read たてよこ, so this example belongs to a たてよこ sense, not じゅうおう; fix the furigana or replace the example.
+- 2026-10-13 21881: audio checks stumbled on {私事|しじ} in 21881_shiji_ex2 (私事ではございますが、この度結婚いたしました); this set phrase is normally read わたくしごと; check the reading.
+- 2026-10-13 16962: 日和 sense 2 "opportunism; fence-sitting" belongs to 日和見 (22684), which has its own entry; 日和 alone never means that. Remove sense 2 and its three examples, leaving a pointer to 日和見 in RELATED WORDS.
+- 2026-10-13 17241 / 14783: ひき肉 and 挽肉 are two entries for the same word (ground meat); a resolve-duplicates decision for the curator (retire one into the other).
+- 2026-10-14 22364: audio checks heard とりこしぐろう for 取り越し苦労 in 22364_torikosu_ex1; check the furigana (dictionaries give とりこしぐろう).
+- 2026-10-14 22019: audio checks heard ライバルがいしゃ for ライバル会社 in 22019_jussaku_ex3; check the furigana.
+- 2026-10-14 22395: examples 1 and 2 read 約束したなのに / 勉強したなのに, which is ungrammatical (したのに); all four checkers dropped the な. The entry's examples need rewriting.
+- 2026-10-14 22361: 浅まる is a rare word; checkers stumbled on 水位 (すいい) in 22361_asamaru_ex2; worth checking whether the example is natural. **[retired since]**
+- 2026-10-14 01101: 無くなる carries 'pass away' examples written 亡くなる (ex 4, 12, 13 and others); they belong to 02639 亡くなる. Move or replace them, leaving the WATCH OUT pointer.
+- 2026-10-14 22590: audio checks heard はなしかた for はなししかた in 22590_jirettai_ex1; check the furigana ({話|はなし}し{方|かた} should be {話|はな}し{方|かた}) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-14 22935: audio checks heard とまり for とままり in 22935_tomari_ex2 and ex3; check the furigana ({泊|とま}まり should be {泊|と}まり) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-14 22971: audio checks heard あたらしい for あらしい in 22971_soan_ex2; check the furigana ({新|あら}しい should be {新|あたら}しい) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-14 23069: audio checks heard あかるみ for あきるみ in 23069_akugyou_ex2; check the furigana ({明|あき}るみ should be {明|あか}るみ) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-14 23088: audio checks heard じゅってんぽ for じゅうてんぽ in 23088_tenanto_ex1; check the furigana on {十|じゅう}{店舗|てんぽ} **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-14 23182: audio checks heard あっかん for あくかん in 23182_akukan_ex3; check the entry's reading (悪感 is usually read あっかん)
+- 2026-10-14 03292: example 3 writes {一|ひと}りの青年; the usual spelling is {一人|ひとり}. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-15 23307: audio checks heard はんぷくよことび for はんぷくよことびび in 23307_hanpukuyokotobi_ex1–ex4; check the furigana ({反復横跳|はんぷくよことび}び should be {反復横跳|はんぷくよこと}び) — fixed in routine_2026-10-15_002 **[fixed when observed]**
+- 2026-10-15 23467: audio checks heard いっぱくぶん for いちはくぶん in 23467_hatsuon_ex3; check the furigana ({一拍分|いちはくぶん} should be {一拍分|いっぱくぶん}) — fixed in routine_2026-10-15_002 **[fixed when observed]**
+- 2026-10-15 23262: audio checks objected to すうひゃくぱつ in 23262_kakudantou_ex2; check the furigana ({百|ひゃく}{発|ぱつ} should read すうひゃっぱつ) — fixed in routine_2026-10-15_002 **[fixed when observed]**
+- 2026-10-15 24004: audio checks heard わかりやすい for ぶんかりやすい in 24004_daiyaguramu_ex1; check the furigana ({分|ぶん}かりやすい should be {分|わ}かりやすい) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-15 24323: audio checks heard さいこうび for さいごび in 24323_saigobi_ex1–ex3; the checkers are right: 最後尾 is read さいこうび. The entry's reading, furigana and romaji (saigobi) are wrong; the fix renames the entry (curator decision). **[retired since]**
+- 2026-10-16 24596: audio checks heard なんぼんも for なんほんも in 24596_tanmono_ex3; 何本 is なんぼん — check the furigana.
+- 2026-10-16 24742: audio checks heard いときりばさみ for いときりりばさみ in 24742_saihoudougu_ex3; the furigana seems to double the り — check it.
+- 2026-10-16 24812: audio checks heard かしおりの for かしおりりの in 24812_shinjou_ex3; the furigana seems to double the り — check it.
+- 2026-10-16 24455: audio checks heard じゅっかしょ for じゅうかしょ in 24455_shuin_ex3; じゅっかしょ is the usual reading — check the furigana.
+- 2026-10-16 24643: audio checks heard のうさくもつ for のうさくぶつ in 24643_choujuu_ex3; both exist but のうさくもつ is usual — check the furigana.
+- 2026-10-16 25195: audio checks heard かたしき for けいしき (型式) in 25195_keishiki_ex1 and ex2; for vehicle model designations かたしき is the usual reading — check the furigana and whether the entry should mention it.
+- 2026-10-16 25219: audio checks heard おすめす for ゆうし (雄雌) in 25219_yuushi_ex1 and ex2; 雄雌 is usually read おすめす (the Sino reading is normally 雌雄 しゆう) — check the headword reading.
+- 2026-10-17 11250: ルート lacks the math sense "square root" (ルート2, ルートを開く), which is very common; needs a third sense with three examples.
+- 2026-10-17 25498: audio checks heard さしおさえ for さしおささえ in 25498_shikkousuru_ex5; the furigana reads {押|おさ}さえ — should be {押|お}さえ. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-17 25422: audio checks heard だされた for でされた in 25422_touronkai_ex3; 意見が出された is read だされた — check the furigana {出|で}.
+- 2026-10-17 25684: audio checks heard とおして for とおじて in 25684_nakamaishiki_ex2; 通じて is read つうじて — the furigana {通|とお}じて is wrong. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-17 26299: audio checks heard とおして/つうじて for とおじて in 26299_bunryuu_ex3; 通じて is read つうじて — the furigana {通|とお}じて is wrong. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-17 26540: audio checks heard あきらか/あきらみ for あきるみ in 26540_yuchakukankei_ex2; 明るみに出る is あかるみ — the furigana {明|あき}るみ is wrong. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-17 25875: audio checks heard てっせい for てつせい in 25875_tetsusei_ex2; 鉄製 is normally てっせい — check the headword reading and furigana.
+- 2026-10-17 26419: audio checks heard ごしちちょう for ごしっちょう in 26419_goshicchou_ex1 and ex3; dictionaries give 五七調 as ごしちちょう — check the headword reading (curator: romaji change).
+- 2026-10-17 26508: audio checks heard がっしょう/がんしょう for ごうしょう in 26508_goushou_ex2 and ex3; the camera term 合焦 is read がっしょう — check the headword reading (curator: romaji change).
+- 2026-10-17 26649: audio checks heard こんはいいろ/こうはいいろ for のうはいいろ in 26649_nouhaiiro_ex1 and ex3; 濃灰色 is usually のうかいしょく — check the headword reading.
+- 2026-10-17 26578: audio checks heard みずばしら for すいちゅう in 26578_suichuu_ex1; both readings exist, みずばしら is the commoner one — check which the entry should lead with.
+- 2026-10-17 26352: audio checks heard よこめ for よこみ in 26352_yokomi_ex3; "glanced at the neighbour's answers" is 横目で, not 横見で — check the example.
+- 2026-10-17 26349: audio checks heard のうさくもつ for のうさくぶつ in 26349_gaichou_ex2; 農作物 is usually のうさくもつ — check the furigana.
+- 2026-10-18 03717 / 00110: 頬 has two entries, ほお (03717) and ほほ (00110), with overlapping notes; now cross-referenced as synonyms. Whether to merge is a curator call.
+- 2026-10-18 27033: audio checks heard じゅっ for じゅう in 27033_genshouritsu_ex2; 十パーセント is read じゅっ(じっ)パーセント — check the furigana on 十.
+- 2026-10-18 27104: audio checks heard がっこうがえり for がっこうかえり in 27104_geemusentaa_ex2; 学校帰り takes rendaku (がえり) — check the furigana on 帰り.
+- 2026-10-18 04369: in 04369_kaben_ex2 the TTS voice read 花弁 as はなびら although the furigana says かべん; the furigana is right (botanical sense), the example is held for a human.
+- 2026-10-18 01210 植える: sense 2 (to instill) is illustrated only by 植えつける, which has its own entry 19913; consider dropping the sense or using bare 植える examples.
+- 2026-10-18 27566: audio checks rejected 27566_mizuame_ex1; its furigana is {祭|まつり}り (reads まつりり) and should be {祭|まつ}り — fix the furigana. [done 2026-10-18 routine #012] **[fixed when observed]**
+- 2026-10-19 28470: audio checks heard いちわりびき for {一|いっ}{割|わり}{引|び}き in 28470_biki_ex3; check the furigana (一割引き is いちわりびき). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-19 28475: audio checks heard おねがいします in 28475_juunin_ex2; the markup {お願|ねが}い puts お inside the braces so the reading drops it; check the furigana (お{願|ねが}い). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-19 28659: audio checks heard くちょう for {口|くち}{調|ちょう} in 28659_mukatte_ex3; check the furigana ({口調|くちょう}). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-19 28889: audio checks heard ながおし for {長押|なが}し in 28889_nagaoshi_ex1–ex3; check the furigana ({長押|ながお}し), probably the headword too. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-19 28671: audio checks heard まぬけだ in 28671_manukeru_ex3 (…{自分|じぶん}でも{間抜|まぬ}けたと{思|おも}う); the sentence wants the noun 間抜けだ, so the example does not show the verb; rewrite it. **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-19 28618: audio checks heard しょうしかたいさく for {少子|しょうし}{対策|たいさく} in 28618_shoushi_ex3; the usual phrase is 少子化対策; consider rewording.
+- 2026-10-20 29215: audio checks heard じょうずな for {上手|じょうず}い in 29215_fashiriteeshon_ex3; 上手い reads うまい — check the furigana (or write 上手な) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29368: audio checks heard あきらかに for {明|あき}るみに in 29368_akutoku_ex3; 明るみ reads あかるみ — check the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29226: audio checks heard じゅっかい for {十|じゅう}{階建|かいだ}て in 29226_kaidate_ex2; usual readings are じっかい / じゅっかい — check the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29409: audio checks heard なん for {何|なに}ですか in 29409_hantaigo_ex1; なんですか is the natural reading — check the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29061: audio checks heard いっかい-like readings for {一街区|ひとがいく} in 29061_gaiku_ex2; the usual reading is いちがいく — check the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29840: audio checks heard ごじ for {誤|ご}り in 29840_yominaosu_ex3; 誤り reads あやまり — fix the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 29935: audio checks heard よばん for {四番|よんばん}{打者|だしゃ} in 29935_datenou_ex3; baseball usage is usually よばん — check the furigana
+- 2026-10-20 30049: audio checks heard おきゃくさま for {お客様|きゃくさま} in 30049_nyuukinzumi_ex2; the kana お sits inside the furigana brace — write お{客様|きゃくさま} **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 30392: audio checks heard にげる/にじめる for {辞|じ}める in 30392_tekizentoubou_ex6; 辞める reads やめる — fix the furigana **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-20 30009: audio checks heard よばん for {四番|よんばん} in 30009_yonban_ex5; 四番バッター is usually よばん — check the furigana (and the entry's reading)
+- 2026-10-20 30107: audio checks heard ろくてんに for {六|ろく}・{二|に} in 30107_kishouchou_ex3; the nakaguro stands for a decimal point — write it so the reading is fixed **[fixed when observed]**
+- 2026-10-21 30594: audio checks heard くしょうした for {苦笑|くしょう}いした in 30594_zuboshi_ex4; the word is 苦笑い (にがわらい), so the furigana should be {苦笑|にがわら}い — fixed in routine_2026-10-21_005 **[fixed when observed]**
+- 2026-10-21 31979: audio checks heard だじょうだいじん for {太政大臣|だいじょうだいじん} in 31979_tairanokiyomori_ex2; check the furigana (school texts use だじょうだいじん).
+- 2026-10-21 31165: audio checks heard ごかっけい for {五角形|ごかくけい} in 31165_gokakukei_ex1/ex2; check the furigana (ごかっけい is the common spoken reading).
+- 2026-10-22 32084: audio checks heard ておりりする for {手織|ており}りする in 32084_nishijinori_ex3; check the furigana (the り is doubled; should be {手織|てお}り). — fixed in routine_2026-10-22_007 **[fixed when observed]**
+- 2026-10-22 32139: audio checks heard ろくじゅっ for {六十|ろくじゅう}キロ in 32139_houtei_ex3; check the furigana (ろくじゅっキロ is the usual spoken form). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-23 01153 止む: ASPECT line is garbled ("ている indicates ongoing cessation is not applicable"; 止んでいる = has stopped), and SIMILAR WORDS lists 止む itself; SET EXPRESSION repeats 止むを得ない from COMMON PATTERNS.
+- 2026-10-23 00421: example 1 このシャツは綿100%です uses 綿 in the めん sense (fabric) in the entry for 綿 (わた, wadding); the audio checks disagree on the reading. Replace it with a わた example (布団の綿) or move it to a めん entry.
+- 2026-10-23 07560: example 3 IPA（アイピーエー） spells the reading out in parentheses, so a reading of the sentence says it twice; drop the parenthesis (the furigana-like gloss belongs in the English or a note).
+- 2026-10-23 01923 降ろす (core): sense 3 'to withdraw (money)' and its examples ex2, ex10, ex11, ex12, ex15 teach 降ろす for withdrawing money, which is written 下ろす (02029 already has that sense); the notes call 降ろす 'also seen'. Move the money sense to 02029 (examples rewritten with {下|お}ろす), drop it from 01923, and say in WRITING t…
+- 2026-10-24 07823: audio checks heard かく for {描|えが}く in 07823_sukeeru_ex6 (15 votes); 絵を描く is said えをかく. Same error as 12174_tenshi_ex1, fixed this run — check the other 描く examples. **[fixed when observed]**
+- 2026-10-24 06176: audio checks heard ほしてき for {保守的|ほしゅてき} in 06176_hoshuteki_ex3 (12 votes); likely a TTS slip, but worth a look at the furigana.
+- 2026-10-24 06297: audio checks heard はつねつ where the phonetic reading says わつねつ in 06297_hatsunetsu_ex3; the は of 発熱 is being treated as the particle は.
+- 2026-10-25 21887 先立って: ex4 now reads お{話|はな}した (おはなした, linked to 話す) after routine 2026-10-25_001 replaced {話|はなし}し with {話|はな}し; the original was お{話|はなし}した (お話した). Write お{話|はな}ししたい / お{話|はな}しした (お話しした) and relink; the audio checks heard おはなしした (14 votes). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-25 18068 尾: audio checks heard ごひゃっぴ(き) for ごひゃくび in 18068_bi_ex3 and っぴき in ex2 (fish counted with 尾); check whether the examples should read び or be rephrased with 匹.
+- 2026-10-26 30162 南極圏: explanation leads with "the latitude line at about 66.5 degrees south"; 北極圏 (23417) was corrected to mean the region (the line is 南極線/北極線). Apply the same fix.
+- 2026-10-26 23470 設定温度: examples 2–3 still present 28°C / 20°C as 設定温度 guidelines, while the notes now say the Cool Biz / Warm Biz figures are room temperatures.
+- 2026-10-26 23406–23434: 24 entries have notes over the 1,200 / 2,000-character ceiling (pre-existing); a trimming pass is due.
+- 2026-10-26 02176 息: senses 1 (breath) and 2 (breathing) are one meaning split in two; examples like 息が合う / 息を抜く sit under sense 2. A curator may want to merge them (not done; polish rules forbid restructuring senses).
+- 2026-10-26 24083 立方: audio checks heard いっかげつ for {一|いち}か{月|げつ} in 24083_rippou_ex3; check the furigana (いっかげつ is the standard reading). **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-10-26 23517 メーター: audio checks heard ひゃっきろ for 100キロ (read ひゃくきろ) in 23517_meetaa_ex3; check the digit reading in audio/digit_readings.json.
+- 2026-10-26 23664 正三角形: audio checks heard せいさんかっけい for せいさんかくけい in 23664_seisankakukei_ex2; both readings are in use, consider a PRONUNCIATION note.
+- 2026-10-26 24083 立方 ex3 一か月: fixed to いっかげつ (routine 2026-10-26_005); the observation above is resolved. **[fixed when observed]**
+- 2026-10-26 30066 拍 (はく) has only the musical-beat sense; the phonological sense (mora, as in 五拍) is missing.
+- 2026-10-26 13144 案ずる and 19881 案じる are two entries for one verb (ずる vs. じる dictionary form); now linked both ways in prominent_see_also. Consolidation is a curator-level call, not a pure spelling duplicate.
+- 2026-10-28 01920 否 (core) is headed 否 with the reading いや, and all its examples write the spoken interjection いや as 否 (否、待って). Modern usage writes the interjection in kana, and the kanji alone is normally read いな (か否か, 否めない). A polish cycle fixed the two misread examples (賛成か否か, 否と言えない) and added a WATCH OUT; the headword and… **[fixed when observed]**
+- 2026-10-28 02004 〜続ける (core) and 02457 ～続ける (core) are two entries for the same auxiliary (same reading and meaning; the headwords differ only in 〜 vs ～). They point at each other in prominent_see_also. A pure spelling duplicate by §E, but both are core-tier, so the merge was left for a dedicated cycle (resolve-duplicates ski…
+- 2026-10-29 32138 無双 is tagged noun + adjective-na, but every example uses 無双の; adjective-no may be the right POS tag.
+- 2026-10-29 02231 面 (つら) sense 2 "surface": examples 4 and 6 (板の面を削る) would normally be read めん; つら is real in carpentry (面一), but the examples need checking.
+- 2026-10-29 01877 影響: senses 1 (influence, effect) and 2 (impact) are one meaning split in two; merging is beyond a polish.
+- 2026-10-29 32034 在外: part_of_speech "noun" while tags include adjective-no.
+- 2026-10-29 29715 剥げる: TRANSITIVITY names 剥がす as its transitive pair; the usual pairs are 剥ぐ/剥げる and 剥がす/剥がれる. The wrong self-link (剥げ → 剥ぐ) in its ASPECT section was unlinked this cycle; the pair statement remains.
+- 2026-10-30 28715 捕る: example 2 uses 捕らえた, which is a different verb (捕らえる) from the headword.
+- 2026-10-30 02199 気 sense 3 (air, atmosphere): several examples (山の頂上は気が澄んでいて, この場所は気がいい) read unnaturally; most speakers would say 空気. The sense and its five examples need a rethink, not a polish pass.
+- 2026-10-31 11995 哀れむ and 16875 憐れむ look like a pure spelling duplicate (same reading, same 'to pity' sense; 11995 also has a literary sense 2). A polish run should compare them and retire one into the other per routine2.md §E.
+- 2026-11-02 00263 急に had a sense "quickly, hurriedly" with five examples that meant 急いで; the sense is now "sharply (of a change)" and the examples were replaced. Other old adverb entries may confuse 急に/急いで or すぐ/早く the same way.
+- 2026-11-02 32573 瑠璃: audio checks (all four) heard しちほう for {七宝|しっぽう} in 32573_ruri_ex2; in the Buddhist "seven treasures" sense しちほう is the usual reading (しっぽう is cloisonné). Check the furigana.
+- 2026-11-02 32606 二等辺三角形: audio checks heard さんかっけい for さんかくけい in ex1 and ex3 (same as 23664 正三角形); both readings are in use, consider a PRONUNCIATION note.
+- 2026-11-04 26062 抜け込む is glossed "to slip into; to sneak into", but 抜け込む is not a common verb (忍び込む, 潜り込む are the usual ones); check whether the entry should be retired or rewritten (curator). **[retired since]**
+- 2026-11-05 32770: audio checks heard かろやか for 軽やか (furigana かるやか) in 32770_kamoshika_ex3; check the furigana (軽やか is read かろやか).
+- 2026-11-05 24806 跳ね返し: after the curator dropped sense 2, sense 1's examples 批判を跳ね返しにする and 逆境からの跳ね返し read as unnatural; a polish pass should replace them.
+- 2026-11-06 05827 惣菜 and 16739 総菜 are two entries for the same word (そうざい, prepared side dish), differing only in spelling: a pure spelling duplicate for a systemic-fix or polish cycle to merge under §E (keep the commoner spelling, move the other under WRITING).
+- 2026-11-08 32996: audio checks heard ひゃくななじゅっセンチ for {百七十|ひゃくななじゅう}センチ in 32996_tanpatsu_ex3; check the furigana (ななじゅっ before a counter is the common spoken form).
+- 2026-11-08 24479 仔猫: the closure candidate 子猫 was dropped because this entry covers the word, but its own notes say 子猫 is the commoner spelling. The headword should probably be 子猫, with 仔猫 under WRITING (the ID 24479_koneko stays the same).
+- 33121: audio checks heard こうざんじ for 高山寺 (furigana こうさんじ) in 33121_choujuugiga_ex2; check the furigana — the Kyoto temple of the Chōjū-giga is usually read こうざんじ. (routine 2026-11-08 #023, audio)
+- 33240: audio checks heard はちじゅうはっかしょ for {八十八|はちじゅうはち}か{所|しょ} in 33240_kouboudaishi_ex3 (all four checkers); check the furigana: the furigana should give the っ (はっ) form, e.g. {八十八|はちじゅうはっ}か{所|しょ} or {八十八箇所|はちじゅうはっかしょ}. (2026-11-09 routine 021) **[the quoted form is no longer in the entry (fixed by a later cycle)]**
+- 2026-11-10 12642 幾多 is tagged pre-noun-adjectival, but it takes の (幾多の困難) and is a noun in most analyses (also adverbial: 幾多ある); the POS needs a decision. (routine 2026-11-10 #002)
+- 2026-11-10 13904 翻る sense 2 (判決が翻った, 態度が翻った): verdicts and decisions are usually 覆る, and reversing them is 翻す (前言を翻す); the intransitive 翻る for a reversed verdict is doubtful. The sense and its examples need checking. (routine 2026-11-10 #006)
+- 33322: audio checks heard せんぷ for {先負|せんぶ} in 33322_senbu_ex1 (TTS read せんぷ; all four checkers agreed); check the furigana. せんぷ is a recognized variant reading, so the notes may want to mention it. (routine 2026-11-11 08:15 run, audio cycle)
+- 2026-11-11 04582 老いる: sense 2 (to become worn, decline) examples 組織が老いてきている and 文化が老いて read unnaturally; one building example replaced this run; the sense may need rethinking (figurative 老いる is mostly of people's spirit or towns).
+- 2026-11-12 13147 格: sense 2 "standard, norm" now has one example (格に則って進める) after its 格に合わない example moved to sense 1; the sense itself is doubtful (格式/規格 territory) and needs a rewrite or merge.
+- 2026-11-14 03423 だって covers only 'but/because' and 'even'; sentence-final だって (だ + quotative って, 本当だって 'it's true, I tell you') has no sense or entry. Link in 03347 ex3 unlinked.
+- 2026-11-14 01300 ございます is tagged verb-godan / verb_class godan-su, but it is the ます form of ござる (an irregular godan-ru verb); the class tag and any conjugation table need a look.
+- 2026-11-14 Possible overlapping entries with the same spelling: 13040 号 (noun, suffix) and 04024 〜号 (suffix); 13041 和 (noun, prefix) and 00418 和〜 (prefix). Each pair is linked by prominent_see_also; a merge would be a curator decision (not a pure spelling duplicate).
+- 2026-11-15 13144 案ずる: pos verb-irregular (ずる verb) but metadata verb_class is "ichidan"; check which class the conjugation table and checker expect before changing (conjugation-check mode).
+- 2026-11-16 13199 歴代: pos lists pre-noun-adjectival, but 歴代 is a noun used with の or as a prefix (歴代最高), not a 連体詞; check whether the tag should go.
+- 2026-11-16 33625 合板: audio checks heard ごうばん for 合板 in 33625_gouhan_ex1 and ex3; the furigana ごうはん is the dictionary reading, but ごうばん is common in speech; consider naming it under WATCH OUT or PRONUNCIATION.
+- 2026-11-17 00770 勉強: metadata.tags.pos is [noun] only, though the notes and sense 2 (勉強する "to give a discount") use it as a suru verb; adding verb-suru needs transitivity and a conjugation table, so left for a polish pass that can add them.
+- 2026-11-19 11995 哀れむ / 16875 憐れむ: same reading あわれむ, same meaning "to pity"; a pure spelling duplicate (§E): keep the commoner spelling, merge, retire the other. Both now sit in emotion's "Sympathy and compassion" group.
+- 2026-11-19 07844 物悲しい (ものがなしい) / 18990 物悲しい (ものかなしい): two entries for one word under two readings; consider merging under ものがなしい with ものかなしい named as a variant reading (a reading change, so a curator call if it means retiring 18990).
+- 2026-11-22 explore-groups: 18855 流し (kitchen sink) carries the semantic tag movement; it belongs under daily-life/building. 00326 縫う is tagged movement (for 人ごみを縫う) but its main sense is sewing; check the tags.
+- 2026-11-27 explore-groups: 32795 甲 is tagged body-part but its gloss is "the first party (A)" (contract sense); if the entry also covers 甲 "back of the hand/shell", the gloss should say so, otherwise the tag is wrong. 06815 かぶれる (to get a rash; to be infatuated with) is tagged cognition; health fits sense 1 better. Both left…
+- 34144: audio checks heard にじゅっぷん for {二十分|にじっぷん} in 34144_yakiiro_ex3; both readings are standard, but にじゅっぷん is the commoner one; consider changing the furigana (2026-11-30 audio)
+- 34090: audio held 34090_nagaburo_ex1 (姉は長風呂だ。): all checkers heard an extra は/く in the TTS reading; furigana ながぶろ is right, a TTS failure (2026-11-30 audio)
+
 ## Related pages
 
 - [Cleanup Backlog](cleanup-backlog.md) — systemic patterns

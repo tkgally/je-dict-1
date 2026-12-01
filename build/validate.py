@@ -1503,6 +1503,18 @@ def validate_changed_only(project_root: Path) -> int:
         except Exception:
             changed_files = []
 
+    # Uncommitted and untracked entry files count as changed too, so that
+    # `make gate` run before `git add` sees brand-new entries (CI does).
+    for cmd in (['git', 'diff', '--name-only', 'HEAD', '--', 'entries/'],
+                ['git', 'ls-files', '--others', '--exclude-standard', '--', 'entries/']):
+        try:
+            result = subprocess.run(cmd, capture_output=True, text=True, cwd=project_root)
+            for f in result.stdout.strip().split('\n'):
+                if f.endswith('.json') and f not in changed_files:
+                    changed_files.append(f)
+        except Exception:
+            pass
+
     if not changed_files:
         print("No changed entry files found.")
         return 0

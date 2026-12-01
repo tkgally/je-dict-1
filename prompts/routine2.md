@@ -377,10 +377,12 @@ converging.
    `--show` would hide the other reviewer's issues there. `--show` hides
    reviews older than their entry (marked STALE: re-run those, never adjudicate
    them). Never apply blindly; open the entry. For `notes-fact`, check the claim against your own
-   knowledge and the rest of the entry. If more than 25 percent of entries
-   come back flagged by either reviewer, not counting `offvocab` flags (those are deterministic and
-   cluster in old tag batches), that is reviewer noise: log a `[tooling]`
-   observation with examples. Update `modified` on every entry you change.
+   knowledge and the rest of the entry. Judge reviewer noise by the share of
+   adjudicated flags you reject, not by the share of entries flagged: with two
+   reviewers 25 to 40 percent of entries come back flagged and nearly all flags
+   are real (thirteen accuracy-review runs, 2026-10-25 to 11-08, applied 95 to 100
+   percent). If more than 25 percent of your decisions are rejections, not counting
+   `offvocab` flags, log a `[tooling]` observation with examples. Update `modified` on every entry you change.
 5. **Ledger**:
    ```bash
    python3 - "$EST_COST" "<phase>" "<n_entries>" <<'PY'
