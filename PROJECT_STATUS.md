@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-01 (15 new entries, sixth cycle of the 01:16 UTC run)
+
+34173–34187. Closure (words used in recent entries): 焼き上げる, 棚田, 育ての親 (two senses: the parent who raised one; the person who built something up), 酔い覚まし, おじいちゃん子, 自他 (two senses: oneself and others; intransitive and transitive verbs), 粉糖. Brainstorm (seeds ですから, だから, 今, 幾ら, 幾つ, あの, ごめんなさい): ですが, だからといって, 今のうち, いくらでも, いくつも, 今や, あの頃, 平謝り.
+Self-check: gpt-6.1-sol reviewed the 15; 1 translation fixed (おじいちゃん子 ex1). 26 kana links judged, 0 flagged. Newly linkable kana bases screened: 2 unique, 2 verify.
+
 ### 2026-11-30 (38 candidates queued, eighth cycle of the 01:17 UTC run)
 
 Candidates mode. Closure (words named in this run's new entries): 焼き上げる, 棚田, 育ての親, 酔い覚まし, おじいちゃん子, 自他, 粉糖. Brainstorm, seeds 00909–00930 and 00931–00954 and field daily-life (nearly saturated: 2 of 114 proposals new): 五十歩百歩, あの手この手, 五十肩, ですが, 五十音順, 分秒を争う, お粗末さまでした, あの頃, あれ以来, きつね色, 手近, 近場, だからといって, 一分一秒, アルミホイル, ボディーソープ, 膝を打つ, 膝をつく, 膝を交える, 十三夜, 十二単, 今のうち, 今や, 一時間目, ダース, 平謝り, 小一時間, 一日がかり, 丸一日, いくらでも, いくつも. Queue 54 → 92.
@@ -69,6 +74,3 @@ Self-check: gpt-6.1-sol reviewed the 15 plus one back-linked neighbour, clean. 6
 34118–34137. Closure (words named in the run's earlier entries): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳. Brainstorm (field cooking and color; seeds 困る, 客, 選ぶ): 塩もみ, 塩コショウ, 湯がく (contrasted with 茹でる), ひと煮立ち, 目分量, うぐいす色, よりどりみどり, 困り事, 客足.
 Self-check: gpt-6.1-sol reviewed the 20 plus 8 back-linked neighbours, 2 translation flags, both applied. 19 kana links judged, 0 flagged.
 
-### 2026-11-29 (16 candidates queued, seventh cycle of the 12:38 UTC run)
-
-Candidates mode. Closure (words named in this run's new entries and fixes): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳, 山吹, 琥珀, 自他ともに認める. Brainstorm, field culture: 128 proposals (70 mine, 50 from gpt-6.1-sol, 50 from gemini-3.8-flash, overlapping), of which 121 were already entries; 2 queued (年越しそば, こけし), 5 rejected as other spellings or お- forms of entries (こたつ, おみくじ, 手ぬぐい, お焼香, お通夜). Queue 93 → 109. Model spend $0.07.

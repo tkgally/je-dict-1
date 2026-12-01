@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -12386,6 +12386,18 @@
     "date": "2026-09-08"
    }
   },
+  "ただただ": {
+   "target": "10385_tadatada",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "ただただ (also written 唯々) is always this emphatic adverb.",
+    "model": "claude:opus",
+    "date": "2026-12-01"
+   }
+  },
   "たち": {
    "target": "01551_tachi",
    "tier": "verify",
@@ -12723,6 +12735,21 @@
     "reviewed": 2,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "たら": {
+   "target": "32582_tara",
+   "tier": "verify",
+   "competitors": [
+    "(っ)たら (topic marker expressing exasperation, as in 母ったら)",
+    "鱈 (cod; usually written タラ)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "rare",
+    "note": "The conditional たら dominates, but the exasperated topic-marking (っ)たら and the fish name occasionally appear in kana.",
+    "model": "claude:opus",
+    "date": "2026-12-01"
    }
   },
   "たらこ": {
@@ -13873,6 +13900,18 @@
     "note": "Almost always means leaving a light, TV or AC on (or something worn), but it occasionally means leaving something soaking, which comes from the different verb 浸ける.",
     "model": "claude:opus",
     "date": "2026-11-09"
+   }
+  },
+  "つけまつげ": {
+   "target": "33024_tsukematsuge",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "This string only ever means false eyelashes.",
+    "model": "claude:opus",
+    "date": "2026-12-01"
    }
   },
   "つける": {
@@ -23507,6 +23546,20 @@
     "reviewed": 1,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "やれやれ": {
+   "target": "33110_yareyare",
+   "tier": "verify",
+   "competitors": [
+    "やれ、やれ (repeated imperative of やる: \"do it! go on!\")"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "rare",
+    "note": "The interjection dominates, but the doubled imperative of やる occasionally appears when someone is egging another person on.",
+    "model": "claude:opus",
+    "date": "2026-12-01"
    }
   },
   "やん": {
