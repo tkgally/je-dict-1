@@ -2331,3 +2331,13 @@ predicate would catch them).
 
 **RESOLVED 2026-11-27.** The measured family had shrunk to 9 shops by this date (the rest of the 19 sole-`building` 屋/店 headwords are not shops: 部屋, 小屋, 納屋, 平屋, 母屋, 家屋, 廃屋, 空き部屋, 風車小屋, 飼育小屋, left as they are). Tagged by the most common convention among shop entries, a content tag plus `building`: 店 and 専門店 `shopping`; 喫茶店, 居酒屋, 茶屋 `food`; 理髪店, 理容店 `daily-life` (as 散髪屋); お茶屋 `culture`; 遊女屋 `history`. 理髪店 also lost a wrong `colloquial` domain tag.
 
+
+
+## kana-surface-kanji-base-links (hand links from a kana surface to a kanji-headed entry)
+
+New queue item **`kana-surface-kanji-base-links`**: the neighbouring class of hand links from a
+kana surface to a kanji-headed entry (きて→来る, たち→達, しまう→仕舞う; 7,414 links, 3,596 of them
+ください→下さい). The linker never writes these, so they are all old semantic-pass links, never
+independently checked. Same review path, no tiering.
+
+**RESOLVED 2026-12-01.** Read in full base by base from 2026-11-28 to 2026-11-30 (3,893 links outside ください: about 270 retargeted to the entry that holds the sense, about 40 unlinked, the rest kept; see the item's notes in backlog-queue.json). The last 3,520 were ください → 02899 下さい, the polite-request word, which 02899 covers in both senses: settled as a convention (routine2.md §E) with one aggregated `keep` line in reviews/link_decisions.jsonl. One link whose surface had swallowed the て of the verb (04579 見直し⟦てください⟧) was corrected.
