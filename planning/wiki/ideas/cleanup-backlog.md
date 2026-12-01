@@ -3480,10 +3480,7 @@ occurrences, decisions go to the ledger, the linker skips `block` words and neve
 unlinked base, and CI (`check_link_homophones.py --gate`) holds the line. See the session log
 `polishing/sessions/interactive_2026-09-08_kana-links.md` for the measured error rates.
 
-New queue item **`kana-surface-kanji-base-links`**: the neighbouring class of hand links from a
-kana surface to a kanji-headed entry (きて→来る, たち→達, しまう→仕舞う; 7,414 links, 3,596 of them
-ください→下さい). The linker never writes these, so they are all old semantic-pass links, never
-independently checked. Same review path, no tiering.
+(`kana-surface-kanji-base-links` resolved 2026-12-01; its section is in cleanup-backlog-resolved.md.)
 
 ## Updates 2026-10-23 (assessment: audio nearly complete)
 
