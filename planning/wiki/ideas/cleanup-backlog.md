@@ -3149,6 +3149,8 @@ mechanical sweep once the ruling is made; normalising the 1,323 is not.
 `inline-word-links` skill (recorded as a recommendation in Tooling 133's prompt-guidance note),
 because the split will otherwise regenerate as fast as it is cleaned.
 
+**Status 2026-12-02.** Tom ruled on 2026-10-23 for the kana base `ください` (inline-word-links skill). The linker already emits it, so the remaining `→下さい` links are legacy, not regenerating. 784 links in 506 entries (00000–00999 and the cycle's other touched entries) swept to `→ください`; 2,964 remain in 2,518 files from 01000 upward.
+
 ### For the curator: a "location/space" semantic tag
 
 `VALID_SEMANTIC` has no tag for physical location or space. The 2026-08-17 polish run hit this

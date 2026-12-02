@@ -14,7 +14,7 @@
   "examples": [
     {
       "id": "00897_tenin_ex1",
-      "japanese": "{店員|てんいん}⟦に→に：00314_ni⟧⟦{聞|き}いて→聞く：00483_kiku⟧⟦ください→下さい：02899_kudasai⟧。",
+      "japanese": "{店員|てんいん}⟦に→に：00314_ni⟧⟦{聞|き}いて→聞く：00483_kiku⟧⟦ください→ください：02899_kudasai⟧。",
       "english": "Please ask the store clerk.",
       "notes": null,
       "has_audio": true,
@@ -102,11 +102,18 @@
       "reading": "ぎんこういん",
       "headword": "{銀行員|ぎんこういん}",
       "label": "bank employee"
+    },
+    {
+      "type": "related",
+      "target_id": "34204_rejigakari",
+      "reading": "れじがかり",
+      "headword": "レジ{係|がかり}",
+      "label": "cashier"
     }
   ],
   "metadata": {
     "created": "2026-01-07T12:26:25Z",
-    "modified": "2026-10-08T06:21:12Z",
+    "modified": "2026-12-02T02:57:23Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "basic",
     "tags": {
