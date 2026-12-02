@@ -50,6 +50,11 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-02 (20 new entries, third cycle of the 01:16 UTC run)
+
+34188–34207, all brainstorm (no closure or ezFurigana candidates queued; seeds 近く, 一日, 一時間, 半時間, 膝, あの, 五十, ごちそうさま, 茶色い, 店員, レジ, 塩, 質問, 生まれる; field culture): 近場, 丸一日, 小一時間, 一時間目, 膝をつく, 膝を打つ, あの手この手, 五十歩百歩, 五十音順, お粗末さまでした, きつね色, 手近, 年越しそば, 生まれ故郷, 質問攻め, 岩塩, レジ係, 一日がかり, 五十肩, 塩対応. Queue 77 → 57.
+Self-check: gpt-6.1-sol reviewed the 20 plus 7 neighbours that gained back-references; 1 tag fixed (五十肩 not body-part). 16 kana links judged, 0 flagged. ごちそうさまでした screened unique.
+
 ### 2026-12-01 (15 new entries, sixth cycle of the 01:16 UTC run)
 
 34173–34187. Closure (words used in recent entries): 焼き上げる, 棚田, 育ての親 (two senses: the parent who raised one; the person who built something up), 酔い覚まし, おじいちゃん子, 自他 (two senses: oneself and others; intransitive and transitive verbs), 粉糖. Brainstorm (seeds ですから, だから, 今, 幾ら, 幾つ, あの, ごめんなさい): ですが, だからといって, 今のうち, いくらでも, いくつも, 今や, あの頃, 平謝り.
@@ -68,9 +73,4 @@ Self-check: gpt-6.1-sol reviewed the 20, clean. 31 kana links judged, 0 flagged.
 
 34138–34152. Closure: 山吹 (with the 太田道灌 story), 琥珀, 自他ともに認める. Brainstorm (field cooking; seeds 場所, 選ぶ, 考える, 怖い, 売る, 助ける): 計量スプーン, オリーブオイル, トング, 焼き色 (vs 焼き目), 煮立てる (transitive partner of 煮立つ), 場所取り, 選び出す, 考え抜く, 怖いもの知らず, 売り物 (two senses), 助け舟, 喧嘩を売る.
 Self-check: gpt-6.1-sol reviewed the 15 plus one back-linked neighbour, clean. 6 kana links judged, 0 flagged. Newly linkable kana bases ぐっとくる (unique) and このところ (verify) screened.
-
-### 2026-11-29 (20 new entries, third cycle of the 14:53 UTC run)
-
-34118–34137. Closure (words named in the run's earlier entries): 出国命令, 藤色, 酒飲み, 君子危うきに近寄らず, 寝た子を起こす, 恨みを晴らす, カフェラテ, 夫婦別姓, 共通テスト, 右脳, 左脳. Brainstorm (field cooking and color; seeds 困る, 客, 選ぶ): 塩もみ, 塩コショウ, 湯がく (contrasted with 茹でる), ひと煮立ち, 目分量, うぐいす色, よりどりみどり, 困り事, 客足.
-Self-check: gpt-6.1-sol reviewed the 20 plus 8 back-linked neighbours, 2 translation flags, both applied. 19 kana links judged, 0 flagged.
 
