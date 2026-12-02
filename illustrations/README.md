@@ -14,6 +14,7 @@ illustrations/
   blender/<slug>.py  one 3D scene script per drawing
   svg-blender/       the drawings made by the Blender route
   baseline/          earlier hand-coded versions, kept unchanged for comparison
+  compare/           build_page.py and index.html: every drawing from every route on one page
   SOURCES.md         every reference photograph consulted, with its license
 ```
 
