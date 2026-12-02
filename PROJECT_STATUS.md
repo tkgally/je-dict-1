@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-02 (34 candidates queued, eighth cycle of the 01:16 UTC run)
+
+Candidates mode. No closure candidates (no unresolved no-entry markers) and no ezFurigana rows pending. Brainstorm, field direction (17 of 20 survivors added): 下向き, 南下, 反時計回り, Uターン, うつ伏せ, 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ, 上手 (かみて), 下手 (しもて), 北向き, 階上, 階下. Seeds 00955–00976 (17 of 22 added): 〜日間, また今度, またもや, またしても, またまた, またとない, 向こう見ず, 胸囲, 胸に刻む, みどりの日, 二千円札, 数ヶ月, ここだけの話, ここ一番, この度, この辺, ど真ん中. Queue 57 → 91.
+
 ### 2026-12-02 (20 new entries, third cycle of the 01:16 UTC run)
 
 34188–34207, all brainstorm (no closure or ezFurigana candidates queued; seeds 近く, 一日, 一時間, 半時間, 膝, あの, 五十, ごちそうさま, 茶色い, 店員, レジ, 塩, 質問, 生まれる; field culture): 近場, 丸一日, 小一時間, 一時間目, 膝をつく, 膝を打つ, あの手この手, 五十歩百歩, 五十音順, お粗末さまでした, きつね色, 手近, 年越しそば, 生まれ故郷, 質問攻め, 岩塩, レジ係, 一日がかり, 五十肩, 塩対応. Queue 77 → 57.
@@ -68,9 +72,4 @@ Candidates mode. Closure (words named in this run's new entries): 焼き上げ�
 
 34153–34172, all brainstorm (fields cooking and creation; seeds 祖母, 必要, 岩, 昨日, 場所, だんだん, 選ぶ, 考える, 客, 眠い, 砂糖, おかしい, お釣り, 皿, 売る): おばあちゃん子, 直火, 揉み込む, 焼き上がる, 必要経費, 一枚岩 (two senses), 昨日今日, 場所柄, 段々畑, 選りすぐる, 考えもの, 客商売, 生みの親 (two senses), 目が冴える, 粉砂糖, 眠気覚まし, おかしな, お釣りが来る, 受け皿 (two senses), 売り込む. New kanji 冴 (02886).
 Self-check: gpt-6.1-sol reviewed the 20, clean. 31 kana links judged, 0 flagged.
-
-### 2026-11-29 (15 new entries, seventh cycle of the 14:53 UTC run)
-
-34138–34152. Closure: 山吹 (with the 太田道灌 story), 琥珀, 自他ともに認める. Brainstorm (field cooking; seeds 場所, 選ぶ, 考える, 怖い, 売る, 助ける): 計量スプーン, オリーブオイル, トング, 焼き色 (vs 焼き目), 煮立てる (transitive partner of 煮立つ), 場所取り, 選び出す, 考え抜く, 怖いもの知らず, 売り物 (two senses), 助け舟, 喧嘩を売る.
-Self-check: gpt-6.1-sol reviewed the 15 plus one back-linked neighbour, clean. 6 kana links judged, 0 flagged. Newly linkable kana bases ぐっとくる (unique) and このところ (verify) screened.
 
