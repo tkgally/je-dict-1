@@ -52,7 +52,8 @@ into each file's own `<style>` block.
 | Component | What it draws |
 |---|---|
 | `smooth`, `poly`, `join`, `dense` | Curves through points, straight runs, mixed outlines |
-| `Drawing.revolve` | A round object from its side profile: outline, rim, mouth, bands, side shading (火鉢, the けん玉 handle) |
+| `Drawing.revolve` | A round object from its side profile: outline, rim, mouth, bands, side shading, and a clip for things standing inside it (火鉢, 急須, 提灯) |
+| `Drawing.prism` | A flat-topped block seen from above: near wall and top face (the board and teeth of 下駄) |
 | `Drawing.ball` | A sphere with a crescent of shading |
 | `Drawing.rod` | An outlined rod, strap or cord along any path (tongs, sandal thongs) |
 | `Proj` | Flat objects seen at an angle, from plan coordinates plus height (ぞうり) |

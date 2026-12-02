@@ -227,6 +227,34 @@ class Drawing:
         helper with methods for the rim opening, bands and side shading."""
         return Revolved(self, cx, profile, tilt, cls)
 
+    def prism(self, P, plan, z0, z1, cls="o", wall=None, corners=True, top=True):
+        """A flat-topped solid seen from above: the plan outline (model x, y points, convex)
+        raised from height z0 to z1 under projection P. Draws the near side wall and the top face.
+        wall = hatch kind for the wall; corners=True adds an edge line at each sharp corner.
+        Returns (clip id of the top face, top face points)."""
+        topf = [P(x, y, z1) for x, y in plan]
+        bot = [P(x, y, z0) for x, y in plan]
+        m = len(plan)
+        iL = min(range(m), key=lambda i: topf[i][0])
+        iR = max(range(m), key=lambda i: topf[i][0])
+        run = [(iL + k) % m for k in range((iR - iL) % m + 1)]
+        if sum(topf[i][1] for i in run) / len(run) < sum(q[1] for q in topf) / m:      # that was the far side
+            run = [(iL - k) % m for k in range((iL - iR) % m + 1)]
+        w = poly([topf[i] for i in run] + [bot[i] for i in run[::-1]], True)
+        self.path(w, cls)
+        if wall:
+            self.hatch(w, wall)
+        if corners:
+            for i in run[1:-1]:
+                a, b, c = plan[i - 1], plan[i], plan[(i + 1) % m]
+                v1, v2 = (b[0] - a[0], b[1] - a[1]), (c[0] - b[0], c[1] - b[1])
+                l1, l2 = math.hypot(*v1) or 1, math.hypot(*v2) or 1
+                if (v1[0] * v2[0] + v1[1] * v2[1]) / (l1 * l2) < 0.5:                    # a turn sharper than 60 degrees
+                    self.path(poly([topf[i], bot[i]]), "d")
+        if top:
+            self.path(poly(topf, True), cls)
+        return self.clip(poly(topf, True)), topf
+
     # -- labels (real fonts, never drawn letterforms)
     def label(self, x, y, text, anchor="start", ruby=None, size=None, cls="t"):
         """A text label. ruby = furigana set small above the text."""
@@ -342,6 +370,14 @@ class Revolved:
         d = ellipse(self.cx, y0, r, r * self.tilt)
         self.dr.path(d, cls)
         return self.dr.clip(d)
+
+    def inside(self, r=None, depth=0.0):
+        """Clip id for things standing in the vessel (charcoal, tongs, a ladle): they are hidden
+        by the near rim but free to rise above the far one."""
+        y0 = self.prof[0][0] + depth
+        r = r or self.prof[0][1]
+        return self.dr.clip(f"M0,0 H{self.dr.w} V{n(y0)} H{n(self.cx + r)} A{n(r)},{n(r * self.tilt)} 0 0 1 "
+                            f"{n(self.cx - r)},{n(y0)} H0 Z")
 
     def band(self, y, cls="d", dy=0.0):
         """A line running round the body at height y (the visible front half)."""

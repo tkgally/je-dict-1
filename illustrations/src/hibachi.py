@@ -19,7 +19,7 @@ def draw():
         d.path(ellipse(cx, 91, 59, 14), "i")
         d.hatch(ellipse(cx, 91, 59, 14), "st")
     # Things standing in the bowl: hidden by the near rim, free to rise above the far one.
-    inside = d.clip(f"M0,0 H240 V77.5 H{cx + 60} A60,16.2 0 0 1 {cx - 60},77.5 H0 Z")
+    inside = body.inside(60, depth=1.5)
     with d.g(clip=inside, comment="charcoal"):
         for pts in ([(88, 85), (86, 76), (93, 70), (104, 72), (107, 81), (100, 87)],
                     [(105, 83), (107, 72), (116, 66), (127, 69), (129, 80), (119, 87)],
