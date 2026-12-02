@@ -1562,3 +1562,5 @@ _(The 121 observation lines from 2026-10-05 to 2026-10-12 were harvested by the 
 
 _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tooling], 10 [pattern]) and the three loose [tooling] sections were harvested by the 2026-12-01 wiki run: 6 new backlog-queue items and 7 updated; Tooling 155–158; five small tooling fixes made in the same run; the [entry] lines are in ideas/entry-followups.md "Harvested 2026-12-01", each with its status.)_
 
+
+- [tooling] 2026-12-02 accuracy-review 00701–01441: rejection share 6/19 (32%, over the 25% line), but 3 of the 6 were gpt-6.1-sol misreading split furigana in the --show display: ヶ{月|げつ}, ご{飯|はん}, お{前|まえ} are rendered "ヶ月(げつ)", "ご飯(はん)", "お前(まえ)" and the reviewer read them as wrong readings of the whole word (00956, 01323, 01384). The prompt's rendering of partial furigana could mark the kana prefix (e.g. "ご[飯(はん)]") or the reviewer prompt could say furigana covers only the kanji it follows. The other rejections: 01070 よろしく formality (entry covers よろしくお願いします), 01215 受ける/受かる pair (standard pair).
