@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="daruma-title">
+  <title id="daruma-title">だるま (daruma doll)</title>
+  <defs>
+    <pattern id="daruma-hatch-light" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="daruma-hs" x1="0" y1="0" x2="0" y2="3.4" stroke-width="0.55"/></pattern>
+    <pattern id="daruma-hatch-dark" width="2.0" height="2.0" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="daruma-hs" x1="0" y1="0" x2="0" y2="2.0" stroke-width="0.65"/></pattern>
+    <clipPath id="daruma-clip1"><path d="M120,34 C130.67,34 142.33,35 152,40 C161.67,45 171.33,53.33 178,64 C184.67,74.67 189.33,90.33 192,104 C194.67,117.67 195.67,132.67 194,146 C192.33,159.33 188,173.67 182,184 C176,194.33 166.33,203 158,208 C149.67,213 140.33,213 132,214 C123.67,215 116.33,215 108,214 C99.67,213 90.33,213 82,208 C73.67,203 64,194.33 58,184 C52,173.67 47.67,159.33 46,146 C44.33,132.67 45.33,117.67 48,104 C50.67,90.33 55.33,74.67 62,64 C68.67,53.33 78.33,45 88,40 C97.67,35 109.33,34 120,34 Z"/></clipPath>
+  </defs>
+  <style>
+    .daruma-o{fill:#fff;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+    .daruma-l{fill:none;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+    .daruma-i{fill:#fff;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .daruma-d{fill:none;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .daruma-k{fill:#000;stroke:#000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round}
+    .daruma-hl{fill:url(#daruma-hatch-light);stroke:none}
+    .daruma-hd{fill:url(#daruma-hatch-dark);stroke:none}
+    .daruma-hs{stroke:#000;fill:none}
+  </style>
+  <path class="daruma-hl" d="M62,216 A70,6 0 1 0 202,216 A70,6 0 1 0 62,216 Z"/>
+  <path class="daruma-o" d="M120,34 C130.67,34 142.33,35 152,40 C161.67,45 171.33,53.33 178,64 C184.67,74.67 189.33,90.33 192,104 C194.67,117.67 195.67,132.67 194,146 C192.33,159.33 188,173.67 182,184 C176,194.33 166.33,203 158,208 C149.67,213 140.33,213 132,214 C123.67,215 116.33,215 108,214 C99.67,213 90.33,213 82,208 C73.67,203 64,194.33 58,184 C52,173.67 47.67,159.33 46,146 C44.33,132.67 45.33,117.67 48,104 C50.67,90.33 55.33,74.67 62,64 C68.67,53.33 78.33,45 88,40 C97.67,35 109.33,34 120,34 Z"/>
+  <!-- robe -->
+  <path class="daruma-hl" d="M0,0 H240 V240 H0 Z" clip-path="url(#daruma-clip1)"/>
+  <path class="daruma-hd" d="M176,56 C179.33,56 192.33,88.33 196,104 C199.67,119.67 200,135.67 198,150 C196,164.33 192,179 184,190 C176,201 152,216 150,216 C148,216 167,201 172,190 C177,179 179.33,164.33 180,150 C180.67,135.67 176.67,119.67 176,104 C175.33,88.33 172.67,56 176,56 Z" clip-path="url(#daruma-clip1)"/>
+  <!-- gold bands -->
+  <path class="daruma-i" d="M60.96,138.3 C61.1,141.94 60.55,152.86 61.78,160.14 C63.01,167.42 65.2,175.46 68.34,181.98 C71.48,188.5 78.59,196.39 80.64,199.27 L86.4,199.45 C84.65,196.76 78.58,189.39 75.9,183.3 C73.22,177.21 71.35,169.7 70.3,162.9 C69.25,156.1 69.72,145.9 69.6,142.5 L60.96,138.3 Z" clip-path="url(#daruma-clip1)"/>
+  <path class="daruma-i" d="M79.68,147.4 C79.77,150.52 79.4,159.88 80.24,166.12 C81.08,172.36 82.57,179.25 84.72,184.84 C86.87,190.43 91.72,197.19 93.12,199.66 L98.88,199.84 C97.78,197.56 93.97,191.32 92.28,186.16 C90.59,181 89.42,174.64 88.76,168.88 C88.1,163.12 88.39,154.48 88.32,151.6 L79.68,147.4 Z" clip-path="url(#daruma-clip1)"/>
+  <path class="daruma-i" d="M179.04,138.3 C178.9,141.94 179.45,152.86 178.22,160.14 C176.99,167.42 174.8,175.46 171.66,181.98 C168.52,188.5 161.41,196.39 159.36,199.27 L153.6,199.45 C155.35,196.76 161.42,189.39 164.1,183.3 C166.78,177.21 168.65,169.7 169.7,162.9 C170.75,156.1 170.28,145.9 170.4,142.5 L179.04,138.3 Z" clip-path="url(#daruma-clip1)"/>
+  <path class="daruma-i" d="M160.32,147.4 C160.23,150.52 160.6,159.88 159.76,166.12 C158.92,172.36 157.43,179.25 155.28,184.84 C153.13,190.43 148.28,197.19 146.88,199.66 L141.12,199.84 C142.22,197.56 146.03,191.32 147.72,186.16 C149.41,181 150.58,174.64 151.24,168.88 C151.9,163.12 151.61,154.48 151.68,151.6 L160.32,147.4 Z" clip-path="url(#daruma-clip1)"/>
+  <path class="daruma-d" d="M84,138 Q120,166 156,138"/>
+  <!-- face -->
+  <path class="daruma-o" d="M120,62 C128.67,62 138,56.67 146,58 C154,59.33 163,63.67 168,70 C173,76.33 176.33,87.33 176,96 C175.67,104.67 171.67,115.33 166,122 C160.33,128.67 149.67,133.33 142,136 C134.33,138.67 127.33,138 120,138 C112.67,138 105.67,138.67 98,136 C90.33,133.33 79.67,128.67 74,122 C68.33,115.33 64.33,104.67 64,96 C63.67,87.33 67,76.33 72,70 C77,63.67 86,59.33 94,58 C102,56.67 111.33,62 120,62 Z"/>
+  <path class="daruma-k" d="M112,84 C102,66 80,64 70,80 C80,73 98,74 112,84 Z"/>
+  <path class="daruma-d" d="M76,74 q-5,-6 -9,-3 M72,79 q-5,-3 -8,1"/>
+  <circle class="daruma-i" cx="93" cy="94" r="11.5"/>
+  <path class="daruma-k" d="M128,84 C138,66 160,64 170,80 C160,73 142,74 128,84 Z"/>
+  <path class="daruma-d" d="M164,74 q5,-6 9,-3 M168,79 q5,-3 8,1"/>
+  <circle class="daruma-i" cx="147" cy="94" r="11.5"/>
+  <circle class="daruma-k" cx="93" cy="94" r="5.2"/>
+  <path class="daruma-d" d="M114,102 Q120,96 126,102 M112,108 Q120,112 128,108"/>
+  <path class="daruma-k" d="M114,116 C102,110 86,112 76,122 C88,120 102,120 114,116 Z"/>
+  <path class="daruma-d" d="M90,122 q-6,4 -10,9 M98,123 q-5,5 -7,9"/>
+  <path class="daruma-k" d="M126,116 C138,110 154,112 164,122 C152,120 138,120 126,116 Z"/>
+  <path class="daruma-d" d="M150,122 q6,4 10,9 M142,123 q5,5 7,9"/>
+  <path class="daruma-l" d="M112,124 Q120,128 128,124"/>
+</svg>

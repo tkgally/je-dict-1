@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>三味線 (shamisen)</title>
+  <defs>
+    <pattern id="shamisen-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="3" stroke="#000" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <g fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(108,132) rotate(-14) scale(0.78)">
+      <!-- tuning pegs -->
+      <g fill="none">
+        <path d="M-6,-121 L-28,-123" stroke-width="5"/><path d="M-6,-121 L-28,-123" stroke="#fff" stroke-width="2.6"/>
+        <path d="M-6,-135 L-28,-137" stroke-width="5"/><path d="M-6,-135 L-28,-137" stroke="#fff" stroke-width="2.6"/>
+        <path d="M6,-128 L28,-130" stroke-width="5"/><path d="M6,-128 L28,-130" stroke="#fff" stroke-width="2.6"/>
+      </g>
+      <rect x="-33" y="-126" width="6" height="7" rx="1.5"/>
+      <rect x="-33" y="-140" width="6" height="7" rx="1.5"/>
+      <rect x="27" y="-133" width="6" height="7" rx="1.5"/>
+      <!-- head (tenjin) -->
+      <path d="M-5,-106 L-7,-142 Q-7,-156 0,-158 Q7,-156 7,-142 L5,-106 Z"/>
+      <path d="M-6,-146 Q0,-150 6,-146" fill="none" stroke-width="1"/>
+      <!-- neck (sao) -->
+      <path d="M-5,-106 L-5,42 L5,42 L5,-106 Z"/>
+      <path d="M2,-104 L2,40 L5,40 L5,-104 Z" fill="url(#shamisen-hatch)" stroke="none"/>
+      <line x1="-5.5" y1="-106" x2="5.5" y2="-106" stroke-width="2.2"/>
+      <!-- body (do) -->
+      <path d="M-34,40 Q-39,76 -34,112 Q0,117 34,112 Q39,76 34,40 Q0,35 -34,40 Z"/>
+      <path d="M-34,40 Q-39,76 -34,112 L-29,108 Q-33,76 -29,44 Z" fill="url(#shamisen-hatch)" stroke="none"/>
+      <path d="M34,40 Q39,76 34,112 L29,108 Q33,76 29,44 Z" fill="url(#shamisen-hatch)" stroke="none"/>
+      <path d="M-29,44 Q-33,76 -29,108 Q0,112 29,108 Q33,76 29,44 Q0,40 -29,44 Z" stroke-width="1.1"/>
+      <!-- plectrum guard patch on skin -->
+      <path d="M-12,44.6 A12,10 0 0 0 12,44.6" fill="none" stroke-width="1"/>
+      <!-- tail and cord -->
+      <rect x="-3" y="112" width="6" height="7" rx="1.5"/>
+      <path d="M-3,111 L-6,106 M3,111 L6,106" stroke-width="1"/>
+      <!-- bridge (koma) -->
+      <path d="M-11,97 L11,97 L9,91 L-9,91 Z" stroke-width="1.2"/>
+      <!-- strings -->
+      <g fill="none" stroke-width="0.6">
+        <path d="M-3,-106 L-7,91 M-7,97 L-5,106"/>
+        <path d="M0,-106 L0,91 M0,97 L0,106"/>
+        <path d="M3,-106 L7,91 M7,97 L5,106"/>
+      </g>
+    </g>
+    <!-- plectrum (bachi) -->
+    <g transform="translate(186,168) rotate(28)">
+      <path d="M-4,-48 L4,-48 L5,-10 Q22,0 23,16 L-23,16 Q-22,0 -5,-10 Z"/>
+      <path d="M5,-10 Q22,0 23,16 L17,16 Q15,2 3,-8 Z" fill="url(#shamisen-hatch)" stroke="none"/>
+      <path d="M-5,-10 Q0,-6 5,-10" fill="none" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

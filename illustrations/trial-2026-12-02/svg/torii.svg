@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="torii-title">
+  <title id="torii-title">鳥居 (torii, shrine gate)</title>
+  <defs>
+    <pattern id="torii-hatch-light" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="torii-hs" x1="0" y1="0" x2="0" y2="3.4" stroke-width="0.55"/></pattern>
+    <clipPath id="torii-clip1"><path d="M77,70 L65,70 L60.5,212 L74.5,212 Z"/></clipPath>
+    <clipPath id="torii-clip2"><path d="M163,70 L175,70 L179.5,212 L165.5,212 Z"/></clipPath>
+  </defs>
+  <style>
+    .torii-o{fill:#fff;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+    .torii-i{fill:#fff;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .torii-d{fill:none;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .torii-f{fill:none;stroke:#000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round}
+    .torii-hl{fill:url(#torii-hatch-light);stroke:none}
+    .torii-hs{stroke:#000;fill:none}
+  </style>
+  <path class="torii-d" d="M14,212.5 H226"/>
+  <path class="torii-hl" d="M60,213 H214 L226,221 H74 Z"/>
+  <!-- tie beam -->
+  <path class="torii-o" d="M40,98 H200 V110 H40 Z"/>
+  <path class="torii-hl" d="M40,106 H200 V110 H40 Z"/>
+  <!-- pillars -->
+  <path class="torii-o" d="M77,70 L65,70 L60.5,212 L74.5,212 Z"/>
+  <path class="torii-hl" d="M71.5,70 L77,70 L74.5,212 L68,212 Z" clip-path="url(#torii-clip1)"/>
+  <path class="torii-i" d="M78.5,95 L74,95 L74,98 L78.5,98 Z"/>
+  <path class="torii-i" d="M64.5,95 L60,95 L60,98 L64.5,98 Z"/>
+  <path class="torii-o" d="M78,212 Q78,203 74,203 H61 Q57,203 57,212 Z"/>
+  <path class="torii-o" d="M163,70 L175,70 L179.5,212 L165.5,212 Z"/>
+  <path class="torii-hl" d="M169.5,70 L175,70 L179.5,212 L173,212 Z" clip-path="url(#torii-clip2)"/>
+  <path class="torii-i" d="M161.5,95 L166,95 L166,98 L161.5,98 Z"/>
+  <path class="torii-i" d="M175.5,95 L180,95 L180,98 L175.5,98 Z"/>
+  <path class="torii-o" d="M162,212 Q162,203 166,203 H179 Q183,203 183,212 Z"/>
+  <!-- centre strut -->
+  <path class="torii-o" d="M113,70 H127 V98 H113 Z"/>
+  <path class="torii-f" d="M116,74 H124 V94 H116 Z"/>
+  <!-- lintels -->
+  <path class="torii-o" d="M30,62 C37.5,63.08 60,67.17 75,68.5 C90,69.83 105,70 120,70 C135,70 150,69.83 165,68.5 C180,67.17 202.5,63.08 210,62 L212,53 C204.17,54.08 180.33,58.17 165,59.5 C149.67,60.83 135,61 120,61 C105,61 90.33,60.83 75,59.5 C59.67,58.17 35.83,54.08 28,53 L30,62 Z"/>
+  <path class="torii-hl" d="M30,62 C37.5,63.08 60,67.17 75,68.5 C90,69.83 105,70 120,70 C135,70 150,69.83 165,68.5 C180,67.17 202.5,63.08 210,62 L212,53 C204.17,54.08 180.33,58.17 165,59.5 C149.67,60.83 135,61 120,61 C105,61 90.33,60.83 75,59.5 C59.67,58.17 35.83,54.08 28,53 L30,62 Z"/>
+  <path class="torii-o" d="M22,53 C30.33,54.08 55.67,58.17 72,59.5 C88.33,60.83 104,61 120,61 C136,61 151.67,60.83 168,59.5 C184.33,58.17 209.67,54.08 218,53 L224,38 C215,39.58 187.33,45.67 170,47.5 C152.67,49.33 136.67,49 120,49 C103.33,49 87.33,49.33 70,47.5 C52.67,45.67 25,39.58 16,38 L22,53 Z"/>
+  <path class="torii-f" d="M18,42.5 C26.67,44 53,49.75 70,51.5 C87,53.25 103.33,53 120,53 C136.67,53 153,53.25 170,51.5 C187,49.75 213.33,44 222,42.5"/>
+</svg>

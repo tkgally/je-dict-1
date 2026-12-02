@@ -1,0 +1,15 @@
+{
+  "_comment": "The one place the look of every kit drawing is defined. Change a value, run build.py, and the whole set is restyled.",
+  "canvas": {"square": [240, 240], "wide": [320, 160], "tall": [160, 320]},
+  "ink": "#000",
+  "paper": "#fff",
+  "weights": {"outline": 1.6, "inner": 1.0, "fine": 0.6},
+  "hatch": {
+    "light": {"gap": 3.4, "width": 0.55, "angle": 45},
+    "dark":  {"gap": 2.0, "width": 0.65, "angle": 45},
+    "cross": {"gap": 2.6, "width": 0.55, "angle": 45, "cross": true}
+  },
+  "stipple": {"gap": 4.2, "r": 0.5},
+  "label": {"font": "'Noto Sans JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,'IPAGothic',sans-serif", "size": 9, "ruby": 5.2, "reading": 7.5, "note": 7.2,
+            "outline": true, "outline_font": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", "outline_index": 0}
+}

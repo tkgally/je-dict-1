@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="manekineko-title">
+  <title id="manekineko-title">招き猫 (maneki-neko, beckoning cat)</title>
+  <defs>
+    <pattern id="manekineko-hatch-light" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="manekineko-hs" x1="0" y1="0" x2="0" y2="3.4" stroke-width="0.55"/></pattern>
+    <pattern id="manekineko-hatch-dark" width="2.0" height="2.0" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="manekineko-hs" x1="0" y1="0" x2="0" y2="2.0" stroke-width="0.65"/></pattern>
+    <pattern id="manekineko-hatch-cross" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="manekineko-hs" x1="0" y1="0" x2="0" y2="2.6" stroke-width="0.55"/><line class="manekineko-hs" x1="0" y1="0" x2="2.6" y2="0" stroke-width="0.55"/></pattern>
+    <clipPath id="manekineko-clip1"><path d="M90,126 C76.33,131 76.5,145 72,156 C67.5,167 63.33,182 63,192 C62.67,202 64.17,210.5 70,216 C75.83,221.5 85.33,223.5 98,225 C110.67,226.5 133.33,226.5 146,225 C158.67,223.5 168.17,221.5 174,216 C179.83,210.5 181.33,202 181,192 C180.67,182 176.5,167 172,156 C167.5,145 167.67,131 154,126 C140.33,121 103.67,121 90,126 Z"/></clipPath>
+    <clipPath id="manekineko-clip2"><path d="M94,150 C90.67,153.67 85.17,153.67 80,150 C74.83,146.33 67.67,136.33 63,128 C58.33,119.67 54.67,108.33 52,100 C49.33,91.67 47.33,84.33 47,78 C46.67,71.67 47.5,66 50,62 C52.5,58 57.83,54.5 62,54 C66.17,53.5 72.17,55.67 75,59 C77.83,62.33 77.83,67.83 79,74 C80.17,80.17 80.17,89.67 82,96 C83.83,102.33 87,106.67 90,112 C93,117.33 99.33,121.67 100,128 C100.67,134.33 97.33,146.33 94,150 Z"/></clipPath>
+    <clipPath id="manekineko-clip3"><path d="M124,47 C132.67,47 142.33,47.83 150,51 C157.67,54.17 165.17,59.17 170,66 C174.83,72.83 178.83,83.67 179,92 C179.17,100.33 175.67,109.67 171,116 C166.33,122.33 158.83,127 151,130 C143.17,133 133,134 124,134 C115,134 104.83,133 97,130 C89.17,127 81.67,122.33 77,116 C72.33,109.67 68.83,100.33 69,92 C69.17,83.67 73.17,72.83 78,66 C82.83,59.17 90.33,54.17 98,51 C105.67,47.83 115.33,47 124,47 Z"/></clipPath>
+  </defs>
+  <style>
+    .manekineko-o{fill:#fff;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-l{fill:none;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-i{fill:#fff;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-d{fill:none;stroke:#000;stroke-width:1.0;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-f{fill:none;stroke:#000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-k{fill:#000;stroke:#000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round}
+    .manekineko-w{fill:#fff;stroke:none}
+    .manekineko-hl{fill:url(#manekineko-hatch-light);stroke:none}
+    .manekineko-hd{fill:url(#manekineko-hatch-dark);stroke:none}
+    .manekineko-hx{fill:url(#manekineko-hatch-cross);stroke:none}
+    .manekineko-hs{stroke:#000;fill:none}
+  </style>
+  <path class="manekineko-hl" d="M66,225 A66,5.5 0 1 0 198,225 A66,5.5 0 1 0 66,225 Z"/>
+  <!-- body, hind legs and feet -->
+  <path class="manekineko-o" d="M90,126 C76.33,131 76.5,145 72,156 C67.5,167 63.33,182 63,192 C62.67,202 64.17,210.5 70,216 C75.83,221.5 85.33,223.5 98,225 C110.67,226.5 133.33,226.5 146,225 C158.67,223.5 168.17,221.5 174,216 C179.83,210.5 181.33,202 181,192 C180.67,182 176.5,167 172,156 C167.5,145 167.67,131 154,126 C140.33,121 103.67,121 90,126 Z"/>
+  <path class="manekineko-hx" d="M161,190 A15,21 0 1 0 191,190 A15,21 0 1 0 161,190 Z" clip-path="url(#manekineko-clip1)"/>
+  <path class="manekineko-f" d="M161,190 A15,21 0 1 0 191,190 A15,21 0 1 0 161,190 Z" clip-path="url(#manekineko-clip1)"/>
+  <path class="manekineko-hl" d="M170,150 C170.17,155.83 180,174.33 181,185 C182,195.67 181.17,207.17 176,214 C170.83,220.83 149,223 150,226 C151,229 175,238 182,232 C189,226 192.33,203.67 192,190 C191.67,176.33 183.67,156.67 180,150 C176.33,143.33 169.83,144.17 170,150 Z" clip-path="url(#manekineko-clip1)"/>
+  <path class="manekineko-d" d="M68,176 Q70,198 84,208 M176,176 Q174,198 160,208"/>
+  <path class="manekineko-o" d="M73,220 C70.83,217.33 74.17,211.5 77,209 C79.83,206.5 85.67,205 90,205 C94.33,205 100.17,206.5 103,209 C105.83,211.5 109.17,217.33 107,220 C104.83,222.67 95.67,225 90,225 C84.33,225 75.17,222.67 73,220 Z"/>
+  <path class="manekineko-d" d="M85,207 v7 M95,207 v7"/>
+  <path class="manekineko-o" d="M137,220 C134.83,217.33 138.17,211.5 141,209 C143.83,206.5 149.67,205 154,205 C158.33,205 164.17,206.5 167,209 C169.83,211.5 173.17,217.33 171,220 C168.83,222.67 159.67,225 154,225 C148.33,225 139.17,222.67 137,220 Z"/>
+  <path class="manekineko-d" d="M149,207 v7 M159,207 v7"/>
+  <!-- koban coin -->
+  <g transform="rotate(-7 122 184)">
+    <path class="manekineko-o" d="M103,184 A19,29 0 1 0 141,184 A19,29 0 1 0 103,184 Z"/>
+    <path class="manekineko-f" d="M106.5,184 A15.5,25.5 0 1 0 137.5,184 A15.5,25.5 0 1 0 106.5,184 Z"/>
+    <path class="manekineko-f" d="M115,164 h14 M112,168 h20 M110,172 h24 M109,176 h26 M109,192 h26 M110,196 h24 M112,200 h20 M115,204 h14"/>
+  </g>
+  <!-- lowered paw -->
+  <path class="manekineko-o" d="M152,134 C155.17,133.17 162.5,137 166,141 C169.5,145 172.33,152.17 173,158 C173.67,163.83 172.17,171 170,176 C167.83,181 163.83,186.17 160,188 C156.17,189.83 150.17,188.83 147,187 C143.83,185.17 141.17,181.17 141,177 C140.83,172.83 145,167.17 146,162 C147,156.83 146,150.67 147,146 C148,141.33 148.83,134.83 152,134 Z"/>
+  <path class="manekineko-d" d="M147,174 q-4,2 -2,7 M152,180 q-3,3 0,7"/>
+  <!-- raised paw -->
+  <path class="manekineko-o" d="M94,150 C90.67,153.67 85.17,153.67 80,150 C74.83,146.33 67.67,136.33 63,128 C58.33,119.67 54.67,108.33 52,100 C49.33,91.67 47.33,84.33 47,78 C46.67,71.67 47.5,66 50,62 C52.5,58 57.83,54.5 62,54 C66.17,53.5 72.17,55.67 75,59 C77.83,62.33 77.83,67.83 79,74 C80.17,80.17 80.17,89.67 82,96 C83.83,102.33 87,106.67 90,112 C93,117.33 99.33,121.67 100,128 C100.67,134.33 97.33,146.33 94,150 Z"/>
+  <path class="manekineko-hx" d="M51,112 A9,12 0 1 0 69,112 A9,12 0 1 0 51,112 Z" clip-path="url(#manekineko-clip2)"/>
+  <path class="manekineko-f" d="M51,112 A9,12 0 1 0 69,112 A9,12 0 1 0 51,112 Z" clip-path="url(#manekineko-clip2)"/>
+  <path class="manekineko-d" d="M48,80 Q62,86 79,78"/>
+  <path class="manekineko-d" d="M57,57 q-1,8 1,14 M66,55 q0,8 2,15"/>
+  <!-- collar -->
+  <path class="manekineko-o" d="M84,122 Q124,152 164,122 L167,133 Q124,164 81,133 Z"/>
+  <path class="manekineko-hd" d="M84,122 Q124,152 164,122 L167,133 Q124,164 81,133 Z"/>
+  <!-- ears and head -->
+  <path class="manekineko-o" d="M80,76 L82,33 L116,54 Z"/>
+  <path class="manekineko-hd" d="M86,66 L87,42 L105,55 Z"/>
+  <path class="manekineko-f" d="M86,66 L87,42 L105,55 Z"/>
+  <path class="manekineko-o" d="M168,76 L166,33 L132,54 Z"/>
+  <path class="manekineko-hd" d="M162,66 L161,42 L143,55 Z"/>
+  <path class="manekineko-f" d="M162,66 L161,42 L143,55 Z"/>
+  <path class="manekineko-o" d="M124,47 C132.67,47 142.33,47.83 150,51 C157.67,54.17 165.17,59.17 170,66 C174.83,72.83 178.83,83.67 179,92 C179.17,100.33 175.67,109.67 171,116 C166.33,122.33 158.83,127 151,130 C143.17,133 133,134 124,134 C115,134 104.83,133 97,130 C89.17,127 81.67,122.33 77,116 C72.33,109.67 68.83,100.33 69,92 C69.17,83.67 73.17,72.83 78,66 C82.83,59.17 90.33,54.17 98,51 C105.67,47.83 115.33,47 124,47 Z"/>
+  <path class="manekineko-hx" d="M140,44 C143,42.67 154,46.33 160,50 C166,53.67 174.33,61.67 176,66 C177.67,70.33 173.67,75.33 170,76 C166.33,76.67 158.67,73 154,70 C149.33,67 144.33,62.33 142,58 C139.67,53.67 137,45.33 140,44 Z" clip-path="url(#manekineko-clip3)"/>
+  <path class="manekineko-f" d="M140,44 C143,42.67 154,46.33 160,50 C166,53.67 174.33,61.67 176,66 C177.67,70.33 173.67,75.33 170,76 C166.33,76.67 158.67,73 154,70 C149.33,67 144.33,62.33 142,58 C139.67,53.67 137,45.33 140,44 Z" clip-path="url(#manekineko-clip3)"/>
+  <!-- face -->
+  <path class="manekineko-i" d="M89,92 Q102,75 115,91 Q103,100 89,92 Z"/>
+  <path class="manekineko-l" d="M89,92 Q102,75 115,91"/>
+  <path class="manekineko-k" d="M97.6,89 A4.4,6.4 0 1 0 106.4,89 A4.4,6.4 0 1 0 97.6,89 Z"/>
+  <circle class="manekineko-w" cx="100.5" cy="86.5" r="1.3"/>
+  <path class="manekineko-i" d="M133,92 Q146,75 159,91 Q147,100 133,92 Z"/>
+  <path class="manekineko-l" d="M133,92 Q146,75 159,91"/>
+  <path class="manekineko-k" d="M141.6,89 A4.4,6.4 0 1 0 150.4,89 A4.4,6.4 0 1 0 141.6,89 Z"/>
+  <circle class="manekineko-w" cx="144.5" cy="86.5" r="1.3"/>
+  <path class="manekineko-k" d="M120,102 L128,102 L124,107 Z"/>
+  <path class="manekineko-d" d="M124,107 V110 M115,113 Q120,118 124,110 Q128,118 133,113"/>
+  <path class="manekineko-f" d="M108,106 L80,100 M108,110 L78,110 M108,114 L81,120 M140,106 L168,100 M140,110 L170,110 M140,114 L167,120"/>
+  <!-- bell -->
+  <circle class="manekineko-o" cx="124" cy="151" r="9.5"/>
+  <path class="manekineko-d" d="M115,148.5 Q124,152.5 133,148.5"/>
+  <circle class="manekineko-k" cx="124" cy="155" r="1.7"/>
+  <path class="manekineko-d" d="M124,156 V160"/>
+</svg>
