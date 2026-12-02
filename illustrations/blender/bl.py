@@ -534,9 +534,12 @@ def lift(p, normal, eps):
 
 
 def save(d, slug, png=None):
-    here = os.path.dirname(os.path.abspath(__file__))
-    out = os.path.join(here, "..", "svg-blender", slug + ".svg")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
+    """Write the drawing to the svg/ folder beside the scene script's blender/ folder: a scene in
+    illustrations/blender/ writes illustrations/svg/<slug>.svg."""
+    scene_dir = os.path.dirname(os.path.abspath(sys.argv[0]))
+    out_dir = os.path.join(scene_dir, "..", "svg-blender" if os.path.isdir(os.path.join(scene_dir, "..", "svg-blender")) else "svg")
+    out = os.path.join(out_dir, slug + ".svg")
+    os.makedirs(out_dir, exist_ok=True)
     d.save(out)
     print("wrote", os.path.relpath(out))
     if png:

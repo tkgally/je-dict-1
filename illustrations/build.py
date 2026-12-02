@@ -2,6 +2,8 @@
 """Build every kit drawing: python3 illustrations/build.py [slug ...] [--png DIR]
 
 Runs each script in illustrations/src/ and writes illustrations/svg/<slug>.svg.
+With --dir NAME, works in illustrations/NAME/src and illustrations/NAME/svg instead
+(for example --dir trial-2026-12-02, the frozen first trial).
 With --png DIR, also renders each SVG to DIR/<slug>.png (480 px wide, white ground)
 with rsvg-convert, so the result can be looked at. PNGs are never committed."""
 import importlib.util, os, subprocess, sys
@@ -18,13 +20,19 @@ def main():
         png = args[i + 1]
         del args[i:i + 2]
         os.makedirs(png, exist_ok=True)
-    src = os.path.join(HERE, "src")
+    base = HERE
+    if "--dir" in args:
+        i = args.index("--dir")
+        base = os.path.join(HERE, args[i + 1])
+        del args[i:i + 2]
+    src = os.path.join(base, "src")
+    os.makedirs(os.path.join(base, "svg"), exist_ok=True)
     slugs = args or sorted(f[:-3] for f in os.listdir(src) if f.endswith(".py"))
     for slug in slugs:
         spec = importlib.util.spec_from_file_location(slug, os.path.join(src, slug + ".py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        out = mod.draw().save(os.path.join(HERE, "svg", slug + ".svg"))
+        out = mod.draw().save(os.path.join(base, "svg", slug + ".svg"))
         print("wrote", os.path.relpath(out))
         if png:
             subprocess.run(["rsvg-convert", "-w", "480", "-b", "white", out, "-o", os.path.join(png, slug + ".png")], check=True)

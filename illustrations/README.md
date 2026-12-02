@@ -1,91 +1,81 @@
-# Illustrations (experiment)
+# Illustrations
 
-A test of whether drawings made by code can illustrate dictionary entries: black-and-white line
-drawings in the manner of a paper dictionary. Nothing here is used by the site yet.
+Line drawings for dictionary entries, drawn entirely by code. Not yet used by the site.
+
+**Starting a session? Read `RESUME.md` first.**
 
 ```
 illustrations/
-  kit/style.json     the look of every drawing: line weights, hatch patterns, canvas sizes, label font
-  kit/kit.py         the drawing kit: shapes, hatching, rods, round objects, flat objects in perspective, labels
-  src/<slug>.py      one script per drawing
-  svg/<slug>.svg     the finished drawings (built; do not edit by hand)
-  build.py           builds every drawing, and renders PNGs to look at
-  blender/bl.py      the Blender route: model builders, line extraction, shading (see below)
-  blender/<slug>.py  one 3D scene script per drawing
-  svg-blender/       the drawings made by the Blender route
-  baseline/          earlier hand-coded versions, kept unchanged for comparison
-  compare/           build_page.py and index.html: every drawing from every route on one page
-  SOURCES.md         every reference photograph consulted, with its license
+  RESUME.md            the resume prompt: what to read and where things stand
+  ROADMAP.md           the stages Tom has laid out
+  WORKFLOW.md          how a drawing is made, the rules, the lessons learned
+  LOG.md               what happened in each session
+  label-decisions.md   Tom's rulings on how readings appear in diagrams
+  SOURCES.md           reference photographs consulted, with licenses
+  kit/style.json       the look of every drawing: line weights, hatches, canvas sizes, label font
+  kit/kit.py           the 2D kit: shapes, hatching, labels (used for diagrams, and by the Blender route for output)
+  blender/bl.py        the Blender route: model builders, line extraction, shading
+  blender/<slug>.py    one 3D scene script per object            -> svg/<slug>.svg
+  src/<slug>.py        one script per diagram                    -> svg/<slug>.svg
+  svg/                 finished drawings (built; never edited by hand)
+  build.py             builds the kit drawings in src/
+  trial-2026-12-02/    the first trial, frozen: drawings from both routes, baselines, comparison page
 ```
 
-## What gets a drawing
+`blender/` holds only `bl.py`, and `src/` and `svg/` do not exist yet: stage 1 starts from scratch.
 
-Only objects that exist in many variations, so that a typical, representative example is a fair
-picture of the word: a brazier, a sandal, a lucky-cat figurine. Not one particular thing with a
-specific shape that readers can check against the original (Tokyo Tower, the Shinkansen): any
-simplification there reads as a mistake. (Decided by Tom, 2026-12-02.)
+## Tools
 
-## Rules
+```bash
+apt-get install -y librsvg2-bin fonts-noto-cjk
+pip install bpy scikit-image fonttools cairosvg
+```
 
-- Everything is drawn by code. Never trace, vectorize or copy an image.
-- Reference photographs must be public domain or freely licensed. Read the license on the file's
-  own page and record it in `SOURCES.md`.
-- Each SVG is self-contained. Its ids and CSS classes carry the drawing's slug as a prefix
-  (`zori-hatch-light`, `zori-o`), so several drawings can sit on one page.
-- Labels are real text in a real font, never drawn letterforms. Exception (Tom, 2026-12-02): where
-  characters are an integral part of the object itself (福 on a だるま, the writing on a 招き猫's coin),
-  they may be drawn as part of the drawing.
-- Look at every drawing before showing it: build with `--png` and open the PNG.
-
-## Lessons so far
-
-- Anything standing in a vessel is hidden by the near rim (`Revolved.inside`).
-- Hatch only areas at least about 8 units wide; in narrow strips hatching looks like ruler ticks.
-- Where a tube meets a rounded body (a handle, a spout), the joint is a curve, not a straight line.
-- A round hole on a sphere seen off-centre is an ellipse squeezed toward the centre of the ball.
-- Check the angle of attached parts against the reference: the 急須 spout in the kit drawing leaves
-  the body at an unnatural angle (noted by Tom; to fix when that drawing is next revised).
+The cloud environment's setup script installs these.
 
 ## Build
 
 ```bash
-python3 illustrations/build.py                      # all drawings
-python3 illustrations/build.py zori --png /tmp/out  # one drawing, and a PNG to look at
+python3 illustrations/build.py <slug> --png /tmp/out          # a diagram in src/
+cd illustrations/blender && python3 <slug>.py /tmp/out        # an object; writes ../svg/<slug>.svg and a PNG
 ```
 
-Needs `rsvg-convert` (`apt-get install librsvg2-bin`) for the PNGs only.
-
-## The Blender route
+To rebuild something from the trial for reference:
 
 ```bash
-cd illustrations/blender && python3 zori.py /tmp/out     # writes ../svg-blender/zori.svg and a PNG
+python3 illustrations/build.py --dir trial-2026-12-02 ojioba
+cd illustrations/trial-2026-12-02/blender && PYTHONPATH=../../blender python3 kyusu.py /tmp/out
 ```
 
-Needs `pip install bpy scikit-image`. A scene script builds a simple 3D model in Python (turned
-shapes, tubes, blocks, balls) and paints details on its surfaces (lines, filled patches). Blender's
-Line Art finds the visible outlines and removes hidden lines. A small renderer in `bl.py` then
-works out which visible surfaces face away from the light, which are insides seen through an
-opening, and where the shadow falls, and turns those into hatched regions. The result is written
-through the same kit, so `style.json` governs these drawings too. Ids and classes are prefixed
-`<slug>-b-`, so a Blender drawing and a kit drawing of the same word can share a page.
+PNGs are for looking at only and are never committed.
 
 ## Style
 
 Three canvases: square 240 × 240, wide 320 × 160, tall 160 × 320. Three line weights (outline 1.6,
 inner 1.0, fine 0.6). Three hatches (light, dark, cross) and a stipple. Solid black only for small
-dark areas. To restyle the whole set, edit `kit/style.json` and rebuild: the kit stamps the style
-into each file's own `<style>` block.
+dark areas. To restyle everything, edit `kit/style.json` and rebuild: the style is stamped into
+each file's own `<style>` block, with every id and class prefixed by the file's slug.
+
+Label text is converted to outlines from Noto Sans CJK JP (SIL Open Font License), so it looks the
+same on every device. Each label keeps its words in an `aria-label` for screen readers.
 
 ## Kit components
 
 | Component | What it draws |
 |---|---|
 | `smooth`, `poly`, `join`, `dense` | Curves through points, straight runs, mixed outlines |
-| `Drawing.revolve` | A round object from its side profile: outline, rim, mouth, bands, side shading, and a clip for things standing inside it (火鉢, 急須, 提灯) |
-| `Drawing.prism` | A flat-topped block seen from above: near wall and top face (the board and teeth of 下駄) |
-| `Drawing.ball` | A sphere with a crescent of shading |
-| `Drawing.rod` | An outlined rod, strap or cord along any path (tongs, sandal thongs) |
-| `Proj` | Flat objects seen at an angle, from plan coordinates plus height (ぞうり) |
-| `xf` | Lay an object out upright in real units, then turn and scale it onto the canvas (三味線) |
+| `Drawing.term`, `Drawing.label`, `Drawing.leader` | A word with its kana reading, plain text, leader lines |
 | `Drawing.hatch`, `Drawing.clip` | Hatching inside any outline |
-| `Drawing.term`, `Drawing.label`, `Drawing.leader` | Diagram labels: a word with its kana reading, plain text, leader lines (the kinship and kimono diagrams) |
+| `Drawing.revolve`, `Drawing.ball`, `Drawing.rod`, `Drawing.prism`, `Proj` | 2D stand-ins for round objects, straps and blocks. Objects now go by the Blender route; these remain for simple shapes inside diagrams |
+
+## Blender components (`blender/bl.py`)
+
+| Component | What it builds |
+|---|---|
+| `Scene.lathe` | A turned shape from a profile of (radius, height) points |
+| `Scene.tube` | A tube along a path, of constant or varying radius; open or capped |
+| `Scene.prism`, `Scene.box` | Flat-sided solids from a plan outline |
+| `Scene.ball` | A ball or ellipsoid |
+| `Scene.lines`, `Scene.patch` | Loose lines and flat filled shapes in space |
+| `Scene.surf_lines`, `Scene.surf_patch` | Lines and filled shapes painted on a curved surface (`ellipsoid`, `plane` give the surface) |
+| `Scene.render` | Outlines, hatching and shadow for a chosen view, as a kit `Drawing` |

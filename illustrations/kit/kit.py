@@ -15,7 +15,7 @@ Classes (written here without the prefix):
   hl / hd / hx   light / dark / cross hatching         st  stipple (dots)
   t   label text                                       ld  leader line
 """
-import json, math, os
+import json, math, os, sys
 from contextlib import contextmanager
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -144,6 +144,49 @@ class Proj:
         return [self(*p) for p in pts3]
 
 
+# ---------------------------------------------------------------- text as outlines
+_FONT = {}
+
+
+def _font():
+    """The label font (style.json), loaded once. None if it or fontTools is missing."""
+    if "f" not in _FONT:
+        _FONT["f"] = None
+        L = STYLE["label"]
+        if L.get("outline"):
+            try:
+                from fontTools.ttLib import TTCollection, TTFont
+                path = L["outline_font"]
+                f = TTCollection(path).fonts[L.get("outline_index", 0)] if path.endswith(".ttc") else TTFont(path)
+                _FONT["f"] = (f.getGlyphSet(), f.getBestCmap(), f["head"].unitsPerEm)
+            except Exception as e:                                   # noqa: BLE001
+                print(f"kit: label font not available ({e}); labels stay as live text", file=sys.stderr)
+    return _FONT["f"]
+
+
+def text_width(text, size):
+    f = _font()
+    if not f:
+        return sum(size if ord(c) > 0x2E7F else size * 0.55 for c in text)
+    gs, cmap, upm = f
+    return sum(gs[cmap.get(ord(c), 0) and cmap[ord(c)] or ".notdef"].width for c in text) * size / upm
+
+
+def text_outline(text, x, y, size):
+    """The glyph outlines of text as one SVG path, baseline starting at (x, y). Text set this way
+    looks the same on every device, whatever fonts the reader has."""
+    from fontTools.pens.svgPathPen import SVGPathPen
+    from fontTools.pens.transformPen import TransformPen
+    gs, cmap, upm = _font()
+    k = size / upm
+    pen = SVGPathPen(gs, ntos=lambda v: n(v))
+    for c in text:
+        g = gs[cmap[ord(c)] if ord(c) in cmap else ".notdef"]
+        g.draw(TransformPen(pen, (k, 0, 0, -k, x, y)))
+        x += g.width * k
+    return pen.getCommands()
+
+
 # ---------------------------------------------------------------- the drawing
 class Drawing:
     def __init__(self, slug, title, canvas="square", desc=None):
@@ -257,10 +300,17 @@ class Drawing:
 
     # -- labels (real fonts, never drawn letterforms)
     def label(self, x, y, text, anchor="start", ruby=None, size=None, cls="t"):
-        """A text label. ruby = furigana set small above the text."""
+        """A text label; ruby = small reading set above it. With "outline" on in style.json the
+        text is converted to glyph outlines, so it does not depend on the reader's fonts; the
+        words stay available to screen readers through aria-label."""
         size = size or STYLE["label"]["size"]
         if ruby:
-            self.raw(f'<text class="{self.c("rb")}" x="{n(x)}" y="{n(y - size * 0.98)}" text-anchor="{anchor}">{ruby}</text>')
+            self.label(x, y - size * 0.98, ruby, anchor, size=STYLE["label"]["ruby"])
+        if _font():
+            w = text_width(text, size)
+            x0 = x - (w if anchor == "end" else w / 2 if anchor == "middle" else 0)
+            esc = text.replace("&", "&amp;").replace('"', "&quot;")
+            return self.raw(f'<path class="{self.c("tp")}" role="img" aria-label="{esc}" d="{text_outline(text, x0, y, size)}"/>')
         return self.raw(f'<text class="{self.c(cls)}" x="{n(x)}" y="{n(y)}" text-anchor="{anchor}"'
                         + (f' font-size="{n(size)}"' if size != STYLE["label"]["size"] else "") + f'>{text}</text>')
 
@@ -271,14 +321,14 @@ class Drawing:
         if below:
             self.label(x, y, word, anchor, size=size)
             return self.label(x, y + rs * 1.25, reading, anchor, size=rs)
-        w = size * len(word)
+        w, rw = text_width(word, size), text_width(reading, rs)
         if anchor == "start":
             self.label(x, y, word, "start", size=size)
             return self.label(x + w + 2.5, y, reading, "start", size=rs)
         if anchor == "end":
             self.label(x, y, reading, "end", size=rs)
-            return self.label(x - rs * len(reading) - 2.5, y, word, "end", size=size)
-        total = w + 2.5 + rs * len(reading)
+            return self.label(x - rw - 2.5, y, word, "end", size=size)
+        total = w + 2.5 + rw
         self.label(x - total / 2, y, word, "start", size=size)
         return self.label(x - total / 2 + w + 2.5, y, reading, "start", size=rs)
 
@@ -312,6 +362,7 @@ class Drawing:
             f".{p}-hs{{stroke:{ink};fill:none}}",
             f".{p}-t{{font-family:{S['label']['font']};font-size:{S['label']['size']}px;fill:{ink}}}",
             f".{p}-rb{{font-family:{S['label']['font']};font-size:{S['label']['ruby']}px;fill:{ink}}}",
+            f".{p}-tp{{fill:{ink};stroke:none}}",
             f".{p}-ld{{fill:none;stroke:{ink};stroke-width:{W['fine']}}}",
         ]
         return "\n    ".join(rules)

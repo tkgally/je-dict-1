@@ -1,0 +1,136 @@
+# Workflow: making an illustration
+
+Settled in the trial of 2 December 2026. Revise this file whenever Tom's feedback teaches something
+general. It must be plain enough for a different model to follow without this session's history.
+
+## Target style
+
+Black-and-white line drawings in the manner of traditional paper-dictionary illustrations: clean
+outlines, diagonal hatching for shading, solid black only for small dark areas. Output is SVG,
+shown on the site at roughly 200 to 300 px (diagrams may need more).
+
+## Rules (Tom's; do not bend them)
+
+1. **Everything is drawn by code.** Never trace, vectorize or copy any existing image, whether a
+   photograph, an old illustration or clip art.
+2. **References** may be consulted for shape, proportion and detail, but only images that are in
+   the public domain or freely licensed (Wikimedia Commons, or Wikipedia images under a free
+   license). Read the license on each image's own file page; some Wikipedia images are non-free
+   "fair use" files and must not be used. Record the URL, author and license of every reference in
+   `SOURCES.md`. Do not look at existing line drawings of the object as references.
+3. **Only typical objects.** Draw objects that exist in many variations, so that a representative
+   example is a fair picture (a brazier, a sandal, a teapot). Do not draw one particular thing with
+   a specific shape that readers can check against the original (Tokyo Tower, the Shinkansen).
+4. **Self-contained files.** Each SVG stands alone, and every id and class is prefixed with the
+   file's slug, so several can share a page.
+5. **Text.** Labels are real text from a real font, converted to outlines at build time so they do
+   not depend on the reader's fonts. Never hand-draw letterforms for labels. Exception: characters
+   that are an integral part of the object itself (福 on a だるま, 千万両 on a 招き猫's coin) may be
+   drawn as part of the drawing.
+6. **Look before showing.** Render every SVG to PNG, look at it, and revise before Tom sees it.
+7. **Image-model pictures** are a backup only. If a drawing still fails after a few rounds, tell
+   Tom; he may supply one as a rough composition guide. Never trace it.
+8. **Tom approves.** Nothing counts as finished until he has seen it.
+
+## Which route
+
+| Subject | Route | Tool |
+|---|---|---|
+| Objects and figurines | Blender (3D model, outlines found by Blender) | `blender/bl.py` |
+| Diagrams (relationships, named parts, positions) | Kit (2D) | `kit/kit.py` |
+
+A parts diagram of an object can combine them: a Blender drawing with kit labels on top.
+
+## Steps for an object (Blender route)
+
+1. **Choose the word.** It must be an existing headword, a physical thing a picture explains
+   better than words, and pass rule 3. Check `build/word_id_lookup.json` (`by_reading`).
+2. **Gather three or so reference photographs** from Wikimedia Commons, showing the object from
+   different sides. Read each license. Add the rows to `SOURCES.md`.
+3. **Decide what a learner needs to see**: the parts that define the object and distinguish it
+   from near neighbours (下駄 needs its two teeth; 急須 its side handle). Choose the view for that.
+4. **Write the scene script** `blender/<slug>.py`. Build the object from real proportions in
+   centimetres: `lathe` for turned shapes, `tube` for handles, straps and spouts, `prism` and `box`
+   for flat-sided parts, `ball` for rounded masses. Paint surface detail with `surf_lines` and
+   `surf_patch` (or `lines` and `patch` on flat faces). Leave tubes open-ended where the real
+   object is hollow, so the inside shows as dark.
+5. **Render** with `Scene.render(slug, title, az=…, el=…, ground=0.0)`. `az` is where the viewer
+   stands round the object and `el` how far above. Try two or three views and keep the one that
+   shows the defining parts best. Objects usually sit well at `el` 20 to 30; tall or front-facing
+   things at 8 to 12; flat things at 40 to 50.
+6. **Look at the PNG** at 480 px and again at about 260 px. Check against the list below.
+7. **Show Tom** a contact sheet and say which drawings you think are weak and why.
+
+## Steps for a diagram (kit route)
+
+1. Decide the one thing the diagram must make clear, and leave out everything else.
+2. Write `src/<slug>.py`: a `draw()` function that returns a `Drawing`. Use `term()` for a word
+   with its reading, `label()` for plain text, `leader()` for leader lines.
+3. Build with `python3 illustrations/build.py <slug> --png <dir>` and look at it at the size it
+   will be shown.
+4. Readings: follow `label-decisions.md`. Show Tom, and record his ruling there.
+
+## Checks before showing Tom
+
+- Does anything overlap in a way that could not happen in the real object?
+- Are attached parts (handles, spouts, straps) at a natural angle, and do they join in a curve
+  where the surface is curved?
+- Is every hatched area at least about 8 units wide? Narrow hatching looks like ruler ticks.
+- Is the ground shadow modest? Shorten it (`shadow_len`) or drop it (`ground=None`) if it runs off
+  the canvas or forms a long band.
+- Is solid black confined to small areas?
+- Does it read at 260 px, not only enlarged?
+- Would a learner who has never seen the object understand what it is and what its parts are?
+
+## Lessons learned (add to this list)
+
+From Tom's corrections in the trial:
+
+1. **Contents of a vessel sit behind its near rim.** In the kit drawing of 火鉢 the charcoal and
+   tongs were drawn in front of the rim, "which is not feasible". In 3D this cannot happen; in the
+   kit, use `Revolved.inside()`.
+2. **A hole on a ball is not a plain ellipse placed by eye.** Seen off-centre it is squeezed
+   toward the centre of the ball. Also keep other markings clear of it (a white streak crossed the
+   けん玉 hole).
+3. **Where a handle or spout meets a rounded body, the joint is a curve**, not a straight line
+   (急須 handle).
+4. **Attached parts must leave the body at a natural angle** (the kit 急須 spout did not). Check
+   against the references.
+5. **Specific landmarks and vehicles invite comparison with the real thing** and are out of scope
+   (rule 3).
+6. **Tom found the Blender drawings "much better"** than the kit drawings for objects. Depth,
+   overlap and joins come out right without being faked.
+
+From my own review during the trial:
+
+7. Accurate proportions make slender objects (三味線) look weak when drawn flat. A 3D view with
+   visible thickness fixes this.
+8. Hatching the whole of a coloured object (the red だるま) is acceptable when the colour contrast
+   is what makes the object recognisable; keep the hatch light.
+9. A figure built from plain balls and tubes looks inflated (the Blender 招き猫: hard seams where
+   limbs meet the body, ears as plain cones). Figurines are on the Blender route by Tom's decision,
+   so they need better modelling: blended joins, shaped ears and paws, more reference to real
+   figurines. This is the main unsolved problem going into stage 1.
+10. Faces drawn from simple geometric marks come out slightly comic (the Blender だるま). Study the
+    references' brushwork and proportions.
+11. Small painted characters (千万両 on the coin) are illegible at display size if drawn at true
+    scale. Enlarge them slightly or simplify.
+12. Lines from Blender are machine-even. Nothing has been done about this yet; if Tom wants more
+    life in the line, varying weight along a stroke is the place to start.
+13. Loose details in space, such as a hanging string or a wire handle, need their path planned as
+    carefully as the solid parts (the けん玉 string and 提灯 handle both came out odd).
+
+## Technical notes
+
+- Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing.
+- Line Art settings that gave clean, unbroken lines are in `Scene._lineart` in `bl.py`: tight
+  chaining threshold, no fuzzy intersections, three passes for three line weights. Use fine meshes
+  (96 or more segments round a turned shape).
+- Stroke points are read directly from the Grease Pencil data and projected with our own
+  orthographic camera. Blender's SVG exporter is not used.
+- Hatching and shadows come from a small z-buffer renderer in `bl.py`, not from Blender.
+- Painted details sit a hair above the surface (`Scene.eps`); raise it for a detail painted on top
+  of another.
+- Surfaces seen from behind (the inside of an open tube or cup) are hatched dark automatically.
+- `import bpy` must come before `mathutils` or `bmesh`; scene scripts import `Vector` and `Matrix`
+  from `bl`.

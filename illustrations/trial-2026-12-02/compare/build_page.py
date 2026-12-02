@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the comparison page: python3 illustrations/compare/build_page.py [--fragment FILE]
 
-Writes illustrations/compare/index.html, one self-contained page that shows every drawing from
+Writes compare/index.html in this trial folder, one self-contained page that shows every drawing from
 every route side by side. Each SVG is embedded as an <img> data URI, which is also how the site
 would most simply use them. --fragment also writes the page without its outer <html> wrapper."""
 import base64, html, os, sys
