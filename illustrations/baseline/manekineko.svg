@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>招き猫 (maneki-neko)</title>
+  <defs>
+    <pattern id="neko-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="3" stroke="#000" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="neko-head"><ellipse cx="120" cy="92" rx="52" ry="45"/></clipPath>
+    <clipPath id="neko-body"><path d="M70,215 C48,210 52,150 80,126 L160,126 C188,150 192,210 170,215 Z"/></clipPath>
+  </defs>
+  <g fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tail -->
+    <path d="M168,206 C196,208 204,182 190,170 C186,176 194,190 170,192 Z"/>
+    <!-- body -->
+    <path d="M70,215 C48,210 52,150 80,126 L160,126 C188,150 192,210 170,215 Z"/>
+    <path d="M150,150 C170,140 186,160 184,190 C176,200 160,190 156,175 Z" fill="url(#neko-hatch)" stroke="none" clip-path="url(#neko-body)"/>
+    <!-- front feet -->
+    <path d="M84,215 C80,200 98,196 108,204 C112,208 110,215 108,215 Z"/>
+    <path d="M90,208 l0,5 M98,206 l0,7" fill="none" stroke-width="1"/>
+    <!-- koban coin and holding paw -->
+    <ellipse cx="134" cy="182" rx="18" ry="26"/>
+    <ellipse cx="134" cy="182" rx="14" ry="22" stroke-width="1"/>
+    <path d="M122,170 h24 M121,176 h26 M121,182 h26 M121,188 h26 M122,194 h24" stroke-width="0.6"/>
+    <path d="M150,160 C164,158 170,172 164,186 C160,192 150,192 148,186 C146,178 146,168 150,160 Z"/>
+    <path d="M149,170 q-5,1 -4,5 M148,178 q-5,1 -3,5" fill="none" stroke-width="1"/>
+    <!-- ears -->
+    <path d="M76,72 L74,34 L106,54 Z"/>
+    <path d="M80,64 L79,42 L98,55" fill="none" stroke-width="1"/>
+    <path d="M164,72 L166,34 L134,54 Z"/>
+    <path d="M160,64 L161,42 L142,55" fill="none" stroke-width="1"/>
+    <!-- raised paw -->
+    <path d="M82,150 C62,140 44,112 42,82 C40,62 70,60 72,80 C72,100 82,118 96,132 Z"/>
+    <path d="M45,74 q4,-6 9,-4 M52,68 q5,-4 10,0 M60,68 q5,0 8,6" fill="none" stroke-width="1"/>
+    <!-- head -->
+    <ellipse cx="120" cy="92" rx="52" ry="45"/>
+    <path d="M140,52 C160,46 176,66 170,84 C160,82 146,74 140,52 Z" fill="url(#neko-hatch)" stroke-width="1" clip-path="url(#neko-head)"/>
+    <!-- face -->
+    <g fill="none">
+      <path d="M93,90 Q102,80 111,90"/>
+      <path d="M129,90 Q138,80 147,90"/>
+      <path d="M116,100 L124,100 L120,105 Z" fill="#000"/>
+      <path d="M112,108 Q116,113 120,106 Q124,113 128,108" stroke-width="1.2"/>
+      <path d="M106,103 L76,96 M106,107 L74,107 M106,111 L77,118" stroke-width="0.9"/>
+      <path d="M134,103 L164,96 M134,107 L166,107 M134,111 L163,118" stroke-width="0.9"/>
+    </g>
+    <!-- collar and bell -->
+    <path d="M80,122 Q120,146 160,122 L161,130 Q120,154 79,130 Z" fill="url(#neko-hatch)"/>
+    <circle cx="120" cy="147" r="10"/>
+    <path d="M110.5,144 Q120,148 129.5,144" fill="none" stroke-width="1"/>
+    <circle cx="120" cy="151" r="1.8" fill="#000"/>
+    <path d="M120,152 L120,157" stroke-width="1.2"/>
+  </g>
+</svg>

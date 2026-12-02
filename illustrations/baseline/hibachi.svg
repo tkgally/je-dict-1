@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>火鉢 (hibachi)</title>
+  <defs>
+    <pattern id="hibachi-hatch" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(60)">
+      <line x1="0" y1="0" x2="0" y2="3.5" stroke="#000" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hibachi-dots" width="5" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.45" fill="#000"/><circle cx="3.5" cy="3" r="0.45" fill="#000"/>
+    </pattern>
+    <clipPath id="hibachi-opening"><ellipse cx="120" cy="80" rx="70" ry="14"/></clipPath>
+  </defs>
+  <g fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M40,80 C30,120 36,170 62,192 A58,10 0 0 0 178,192 C204,170 210,120 200,80 Z"/>
+    <path d="M200,80 C210,120 204,170 178,192 L166,195 C182,170 186,120 178,84 Z" fill="url(#hibachi-hatch)" stroke="none"/>
+    <!-- bands and plum motif -->
+    <path d="M35.6,111 Q120,133 204.4,111" fill="none" stroke-width="1.1"/>
+    <path d="M48.8,175.7 Q120,192 191.2,175.7" fill="none" stroke-width="1.1"/>
+    <g stroke-width="1" transform="translate(112,150)">
+      <circle cx="0" cy="-8" r="5"/><circle cx="7.6" cy="-2.5" r="5"/><circle cx="4.7" cy="6.5" r="5"/>
+      <circle cx="-4.7" cy="6.5" r="5"/><circle cx="-7.6" cy="-2.5" r="5"/><circle cx="0" cy="0" r="3.2"/>
+      <circle cx="0" cy="0" r="0.8" fill="#000"/>
+    </g>
+    <path d="M128,156 C140,150 150,146 164,134 M150,145 C154,140 158,140 162,142" fill="none" stroke-width="1.1"/>
+    <circle cx="166" cy="131" r="3" stroke-width="1"/><circle cx="164" cy="143" r="2.5" stroke-width="1"/>
+    <!-- rim -->
+    <ellipse cx="120" cy="80" rx="80" ry="18"/>
+    <ellipse cx="120" cy="80" rx="70" ry="14"/>
+    <!-- ash -->
+    <g clip-path="url(#hibachi-opening)">
+      <path d="M40,87 A80,10 0 0 1 200,87 L200,110 L40,110 Z" fill="url(#hibachi-dots)" stroke="none"/>
+      <path d="M44,88 A76,10 0 0 1 196,88" fill="none" stroke-width="1"/>
+    </g>
+    <!-- charcoal -->
+    <g fill="#111" stroke-width="1.2">
+      <path d="M92,86 L90,76 L97,70 L108,72 L111,82 L104,88 Z"/>
+      <path d="M110,84 L112,72 L121,66 L132,69 L134,80 L124,87 Z"/>
+      <path d="M131,85 L134,75 L144,73 L152,79 L150,88 L139,89 Z"/>
+    </g>
+    <g stroke="#fff" stroke-width="0.8" fill="none">
+      <path d="M95,75 l4,4 l5,-1 M115,73 l5,4 l6,-2 M120,78 l3,4 M137,78 l5,3 l5,-1"/>
+    </g>
+    <!-- hibashi (fire tongs) -->
+    <g fill="none">
+      <path d="M150,82 L200,22" stroke-width="3.2"/>
+      <path d="M150,82 L200,22" stroke="#fff" stroke-width="1.2"/>
+      <path d="M158,84 L206,26" stroke-width="3.2"/>
+      <path d="M158,84 L206,26" stroke="#fff" stroke-width="1.2"/>
+      <ellipse cx="204" cy="21" rx="6" ry="4" transform="rotate(-50 204 21)" stroke-width="1.4"/>
+    </g>
+    <!-- foot shadow -->
+    <path d="M70,197 Q120,206 170,197" fill="none" stroke-width="1"/>
+  </g>
+</svg>

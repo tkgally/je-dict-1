@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" width="320" height="130">
+  <title>新幹線 (shinkansen)</title>
+  <defs>
+    <pattern id="shinkansen-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="3" stroke="#000" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="shinkansen-frame"><rect x="0" y="0" width="316" height="130"/></clipPath>
+  </defs>
+  <g fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#shinkansen-frame)">
+    <!-- ballast and rail -->
+    <path d="M0,114 L320,114" stroke-width="1.4"/>
+    <path d="M0,117 L320,117" stroke-width="0.8"/>
+    <rect x="0" y="117" width="320" height="6" fill="url(#shinkansen-hatch)" stroke="none"/>
+    <!-- wheels / bogies -->
+    <g stroke-width="1.2">
+      <circle cx="62" cy="107" r="7"/><circle cx="86" cy="107" r="7"/>
+      <circle cx="214" cy="107" r="7"/><circle cx="238" cy="107" r="7"/>
+      <circle cx="300" cy="107" r="7"/>
+    </g>
+    <rect x="40" y="98" width="222" height="7" fill="#000" stroke="none"/>
+    <rect x="270" y="98" width="60" height="7" fill="#000" stroke="none"/>
+    <!-- next car and gangway -->
+    <rect x="262" y="47" width="8" height="49"/>
+    <path d="M264.5,47 v49 M267.5,47 v49" stroke-width="0.6"/>
+    <path d="M270,40 L330,40 L330,100 L270,100 Z"/>
+    <path d="M270,46 L330,46" stroke-width="0.8"/>
+    <path d="M270,80 L330,80 L330,85 L270,85 Z" fill="#000" stroke="none"/>
+    <path d="M270,89 L330,89" stroke-width="1"/>
+    <g fill="#222" stroke="none">
+      <rect x="276" y="53" width="10" height="13" rx="2"/><rect x="292" y="53" width="10" height="13" rx="2"/>
+      <rect x="308" y="53" width="10" height="13" rx="2"/>
+    </g>
+    <!-- lead car body -->
+    <path d="M10,95 C12,87 28,83 46,79 C62,75 70,66 80,58 C92,48 104,42 124,40 L262,40 L262,100 L42,100 C26,100 12,99 10,95 Z"/>
+    <path d="M100,46 C108,46 112,46 124,46 L262,46" fill="none" stroke-width="0.8"/>
+    <!-- underbody shading -->
+    <path d="M12,96 C24,97 34,96 44,96 L262,96 L262,100 L42,100 C26,100 12,99 10,95 Z" fill="url(#shinkansen-hatch)" stroke="none"/>
+    <!-- livery stripes -->
+    <path d="M28,87 C56,82 84,80 110,80 L262,80 L262,85.5 L110,85.5 C84,85.5 56,87 30,91 Z" fill="#000" stroke="none"/>
+    <path d="M40,91.5 C70,89.5 90,89 110,89 L262,89" fill="none" stroke-width="1"/>
+    <!-- cab windshield -->
+    <path d="M80,60 C90,51 101,45 114,43 L116,53 C104,54 94,58 87,63 Z" fill="#111" stroke-width="1.2"/>
+    <path d="M90,56 C96,51 102,48 108,47" fill="none" stroke="#fff" stroke-width="0.9"/>
+    <!-- headlight -->
+    <path d="M20,86 C26,83 34,82 40,82 C36,85 28,87 22,88 Z" fill="#111" stroke-width="0.9"/>
+    <!-- nose panel line -->
+    <path d="M46,79 C54,82 60,90 62,100" fill="none" stroke-width="0.7"/>
+    <!-- crew door -->
+    <rect x="122" y="48" width="12" height="47" rx="1.5" stroke-width="1.1"/>
+    <rect x="124.5" y="52" width="7" height="12" rx="1.5" fill="#111" stroke="none"/>
+    <!-- passenger windows -->
+    <g fill="#222" stroke="none">
+      <rect x="146" y="53" width="10" height="13" rx="2"/><rect x="162" y="53" width="10" height="13" rx="2"/>
+      <rect x="178" y="53" width="10" height="13" rx="2"/><rect x="194" y="53" width="10" height="13" rx="2"/>
+      <rect x="210" y="53" width="10" height="13" rx="2"/><rect x="226" y="53" width="10" height="13" rx="2"/>
+    </g>
+    <rect x="244" y="48" width="12" height="47" rx="1.5" stroke-width="1.1"/>
+    <rect x="246.5" y="52" width="7" height="12" rx="1.5" fill="#111" stroke="none"/>
+  </g>
+</svg>

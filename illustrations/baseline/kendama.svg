@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>けん玉 (kendama)</title>
+  <defs>
+    <pattern id="kendama-hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="3" stroke="#000" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="kendama-ball"><circle cx="180" cy="176" r="31"/></clipPath>
+  </defs>
+  <g fill="#fff" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- string -->
+    <path d="M100,100 C104,140 130,170 150,150 C160,140 168,140 176,146" fill="none" stroke-width="1"/>
+    <!-- handle (ken) -->
+    <path d="M89,100 L90,150 Q92,170 89,188 L111,188 Q108,170 110,150 L111,100 Z"/>
+    <path d="M104,102 L104,150 Q105,170 104,188 L111,188 Q108,170 110,150 L111,102 Z" fill="url(#kendama-hatch)" stroke="none"/>
+    <path d="M96,120 Q99,140 97,165 M100,130 Q102,150 101,175" fill="none" stroke-width="0.6"/>
+    <!-- base cup (chuzara) -->
+    <path d="M89,186 Q84,198 78,208 L122,208 Q116,198 111,186 Z"/>
+    <path d="M111,186 Q116,198 122,208 L114,208 Q110,198 106,188 Z" fill="url(#kendama-hatch)" stroke="none"/>
+    <ellipse cx="100" cy="208" rx="22" ry="5"/>
+    <!-- spike (kensaki) -->
+    <path d="M93,82 L93,52 Q94,36 100,24 Q106,36 107,52 L107,82 Z"/>
+    <path d="M102,30 Q106,40 107,52 L107,82 L103,82 L103,52 Z" fill="url(#kendama-hatch)" stroke="none"/>
+    <!-- cross piece (sarado) -->
+    <path d="M58,80 L142,80 L142,100 L58,100 Z"/>
+    <path d="M58,95 L142,95 L142,100 L58,100 Z" fill="url(#kendama-hatch)" stroke="none"/>
+    <!-- big cup, left -->
+    <path d="M58,80 Q50,78 42,67 L42,113 Q50,102 58,100 Z"/>
+    <ellipse cx="42" cy="90" rx="7" ry="23"/>
+    <path d="M42,73 A5,17 0 0 0 42,107" fill="none" stroke-width="0.9"/>
+    <!-- small cup, right -->
+    <path d="M142,80 Q150,79 157,72 L157,108 Q150,101 142,100 Z"/>
+    <path d="M142,96 Q150,100 157,108 L157,100 Q150,96 142,93 Z" fill="url(#kendama-hatch)" stroke="none"/>
+    <ellipse cx="157" cy="90" rx="5.5" ry="18"/>
+    <!-- ball (tama) -->
+    <circle cx="180" cy="176" r="31"/>
+    <g clip-path="url(#kendama-ball)">
+      <path d="M150,200 A31,31 0 0 0 211,170 A34,34 0 0 1 150,200 Z" fill="url(#kendama-hatch)" stroke="none"/>
+      <path d="M140,190 Q175,165 222,186" fill="none" stroke-width="1"/>
+      <path d="M140,198 Q175,173 222,194" fill="none" stroke-width="1"/>
+    </g>
+    <ellipse cx="166" cy="160" rx="8" ry="6.5" transform="rotate(-30 166 160)" fill="#111"/>
+  </g>
+</svg>

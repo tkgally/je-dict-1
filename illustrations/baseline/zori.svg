@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>ぞうり (zori)</title>
+  <defs>
+    <path id="zori-sole" d="M0,-85 C22,-85 33,-70 33,-45 C33,-15 27,10 27,35 C27,65 22,85 0,85 C-22,85 -27,65 -27,35 C-27,10 -33,-15 -33,-45 C-33,-70 -22,-85 0,-85 Z"/>
+    <pattern id="zori-weave" width="6" height="3.2" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="1.6" x2="6" y2="1.6" stroke="#000" stroke-width="0.5"/>
+    </pattern>
+    <clipPath id="zori-inner"><use href="#zori-sole" transform="scale(0.86)"/></clipPath>
+    <g id="zori-one" stroke="#000" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#zori-sole" transform="translate(2.5,4)" fill="#000" stroke-width="1.6"/>
+      <use href="#zori-sole" fill="#fff" stroke-width="1.6"/>
+      <use href="#zori-sole" transform="scale(0.86)" fill="url(#zori-weave)" stroke-width="1"/>
+      <line x1="0" y1="-73" x2="0" y2="73" stroke-width="0.5" clip-path="url(#zori-inner)"/>
+      <!-- thong straps (hanao) -->
+      <g fill="none">
+        <path d="M0,-58 C-14,-40 -25,-18 -28,8" stroke-width="9"/>
+        <path d="M0,-58 C-14,-40 -25,-18 -28,8" stroke="#fff" stroke-width="6.4"/>
+        <path d="M0,-58 C-14,-40 -25,-18 -28,8" stroke-width="1" stroke-dasharray="2 3"/>
+        <path d="M0,-58 C14,-40 25,-18 28,8" stroke-width="9"/>
+        <path d="M0,-58 C14,-40 25,-18 28,8" stroke="#fff" stroke-width="6.4"/>
+        <path d="M0,-58 C14,-40 25,-18 28,8" stroke-width="1" stroke-dasharray="2 3"/>
+      </g>
+      <ellipse cx="0" cy="-60" rx="5.5" ry="6.5" fill="#fff" stroke-width="1.4"/>
+      <path d="M-2.5,-63 Q0,-58 2.5,-63" fill="none" stroke-width="0.9"/>
+    </g>
+  </defs>
+  <use href="#zori-one" transform="translate(76,122) rotate(-6)"/>
+  <use href="#zori-one" transform="translate(164,118) rotate(6)"/>
+</svg>
