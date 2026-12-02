@@ -6,21 +6,26 @@ from kit import Drawing, ellipse, smooth, poly, join
 def draw():
     d = Drawing("daruma", "だるま (daruma doll)")
     d.hatch(ellipse(132, 216, 70, 6), "l")
-    body = smooth([(120, 30), (154, 38), (180, 66), (192, 108), (190, 152), (172, 194), (140, 214), (100, 214),
-                   (68, 194), (50, 152), (48, 108), (60, 66), (86, 38)], closed=True)
+    # squat and bottom-heavy, so that it rights itself when pushed over
+    side = [(120, 34), (152, 40), (178, 64), (192, 104), (194, 146), (182, 184), (158, 208), (132, 214)]
+    body = smooth(side + [(240 - x, y) for x, y in side[-1:0:-1]], closed=True)
     d.path(body, "o")
     bc = d.clip(body)
-    # the red robe: hatched all over, leaving the face and the gold markings white
+    # the red robe: a light tone all over, deeper down the right side
     d.note("robe")
     d.hatch("M0,0 H240 V240 H0 Z", "l", clip=bc)
-    d.hatch(smooth([(176, 60), (194, 108), (192, 154), (172, 198), (136, 218), (176, 222), (206, 160), (204, 90)], closed=True), "l", clip=bc)
-    # gold stripes at the sides and on the belly
-    d.note("gold markings")
+    d.hatch(smooth([(176, 56), (196, 104), (198, 150), (184, 190), (150, 216), (172, 190), (180, 150), (176, 104)], closed=True), "d", clip=bc)
+    # gold bands that follow the curve of the body on each side of the belly
+    d.note("gold bands")
+    arc = ((192, 132), (191, 156), (183, 180), (168, 199))
+    def ring(s, k):
+        return [(120 + s * (x - 120) * k, 150 + (y - 150) * (0.5 + 0.5 * k) + (1 - k) * 26) for x, y in arc]
     for s in (-1, 1):
-        for x0, y0, x1, y1 in ((63, 150, 76, 196), (79, 158, 92, 205), (96, 162, 107, 210)):
-            xa, xb = 120 + s * (x0 - 120), 120 + s * (x1 - 120)
-            ym = (y0 + y1) / 2
-            d.path(f"M{xa},{y0} Q{xa + s * 9},{ym} {xb},{y1} Q{xa - s * 5},{ym} {xa},{y0} Z", "i", clip=bc)
+        for k0, k1 in ((0.82, 0.70), (0.56, 0.44)):
+            outer, inner = ring(s, k0), ring(s, k1)
+            d.path(join(("s", outer), ("p", [outer[-1], inner[-1]]), ("s", inner[::-1]), ("p", [inner[0], outer[0]])), "i", clip=bc)
+    # the robe's opening below the face
+    d.path("M84,138 Q120,166 156,138", "d")
     # face
     d.note("face")
     face = smooth([(120, 62), (146, 58), (168, 70), (176, 96), (166, 122), (142, 136), (120, 138), (98, 136),

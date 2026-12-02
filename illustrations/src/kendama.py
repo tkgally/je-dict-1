@@ -1,4 +1,5 @@
 """けん玉 (kendama): cup-and-ball toy. The handle (ken) with its spike and three cups, and the ball on its string."""
+import math
 from kit import Drawing, ellipse, smooth, poly, half_ellipse, join
 
 
@@ -45,7 +46,14 @@ def draw():
     d.ball(bx, by, r)
     bc = d.clip(ellipse(bx, by, r, r))
     for k in (0, 6):
-        d.path(smooth([(bx - r - 2, by + 6 + k), (bx - 14, by - 6 + k), (bx + 14, by - 6 + k), (bx + r + 2, by + 8 + k)]), "f", clip=bc)
-    d.path(ellipse(bx - 9, by + 14, 10.5, 8.5), "k", transform=f"rotate(-24 {bx - 9} {by + 14})")
-    d.path(f"M{bx - 16},{by + 17} q4,5 10,5", "wl")
+        d.path(smooth([(bx - r - 2, by - 12 + k), (bx - 14, by - 22 + k), (bx + 14, by - 22 + k), (bx + r + 2, by - 10 + k)]), "f", clip=bc)
+    # A round hole on a sphere, seen off-centre, is an ellipse squeezed along the line from the
+    # centre of the ball to the hole, by the cosine of how far round the ball it sits.
+    hx, hy, a = -14.0, 15.0, 10.5
+    rho = math.hypot(hx, hy)
+    squeeze = math.sqrt(1 - (rho / r) ** 2)
+    turn = math.degrees(math.atan2(hy, hx))
+    for scale, cls in ((1.16, "f"), (1.0, "k")):
+        d.path(ellipse(bx + hx, by + hy, a * scale * squeeze, a * scale), cls,
+               transform=f"rotate({turn:.1f} {bx + hx:.1f} {by + hy:.1f})")
     return d

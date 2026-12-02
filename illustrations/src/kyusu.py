@@ -30,11 +30,14 @@ def draw():
     d.circle(cx + 15, 86.5, 1.1, "k")
     # handle: a hollow tube pointing out to the right and a little toward us
     d.note("handle")
-    d.path(join(("s", [(cx + 50, 116), (cx + 68, 118), (cx + 88, 121), (cx + 104, 123)]),
+    # where the tube meets the rounded body the joint is a curve, not a straight line
+    joint = [(cx + 49, 141), (cx + 44.5, 135), (cx + 43.5, 127), (cx + 46, 119.5), (cx + 51, 115.5)]
+    d.path(join(("s", [(cx + 51, 115.5), (cx + 68, 118), (cx + 88, 121), (cx + 104, 123)]),
                 ("p", [(cx + 104, 123), (cx + 99, 152)]),
-                ("s", [(cx + 99, 152), (cx + 82, 146), (cx + 66, 141), (cx + 50, 140)])), "o")
-    d.hatch(join(("s", [(cx + 50, 133), (cx + 76, 138), (cx + 100, 145)]), ("p", [(cx + 100, 145), (cx + 99, 152)]),
-                 ("s", [(cx + 99, 152), (cx + 82, 146), (cx + 66, 141), (cx + 50, 140)])), "l")
+                ("s", [(cx + 99, 152), (cx + 82, 146), (cx + 66, 141.5), (cx + 49, 141)]),
+                ("s", joint)), "o")
+    d.hatch(join(("s", [(cx + 46, 134), (cx + 76, 138), (cx + 100, 145)]), ("p", [(cx + 100, 145), (cx + 99, 152)]),
+                 ("s", [(cx + 99, 152), (cx + 82, 146), (cx + 66, 141.5), (cx + 49, 141)])), "l")
     d.path(ellipse(cx + 101.5, 137.5, 6.4, 14.8), "o", transform=f"rotate(10 {cx + 101.5} 137.5)")
     d.path(ellipse(cx + 101.5, 137.5, 3.6, 11), "k", transform=f"rotate(10 {cx + 101.5} 137.5)")
     return d
