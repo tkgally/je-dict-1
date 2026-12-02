@@ -18,17 +18,18 @@ def draw():
         d.hatch(ellipse(cx, 77, 70, 22), "d")
         d.path(ellipse(cx, 91, 59, 14), "i")
         d.hatch(ellipse(cx, 91, 59, 14), "st")
-    # charcoal
-    d.note("charcoal")
-    for pts in ([(92, 90), (89, 80), (97, 74), (108, 76), (112, 86), (104, 92)],
-                [(110, 87), (112, 76), (121, 70), (133, 73), (135, 84), (124, 91)],
-                [(131, 91), (134, 81), (144, 78), (152, 84), (150, 93), (139, 95)]):
-        d.path(poly(pts, True), "k")
-    d.path("M93,80 l5,4 l6,-1 M115,77 l6,4 l7,-2 M121,82 l3,5 M137,84 l6,3 l5,-1", "wl")
-    # fire tongs (hibashi) standing in the ash
-    d.note("fire tongs")
-    d.rod("M150,90 L196,30", 3.6, "i")
-    d.rod("M158,92 L203,35", 3.6, "i")
-    d.circle(198.5, 27, 3.2, "i")
-    d.circle(205.5, 32, 3.2, "i")
+    # Things standing in the bowl: hidden by the near rim, free to rise above the far one.
+    inside = d.clip(f"M0,0 H240 V77.5 H{cx + 60} A60,16.2 0 0 1 {cx - 60},77.5 H0 Z")
+    with d.g(clip=inside, comment="charcoal"):
+        for pts in ([(88, 85), (86, 76), (93, 70), (104, 72), (107, 81), (100, 87)],
+                    [(105, 83), (107, 72), (116, 66), (127, 69), (129, 80), (119, 87)],
+                    [(124, 87), (126, 78), (135, 75), (143, 80), (141, 88), (132, 90)]):
+            d.path(poly(pts, True), "k")
+        d.path("M90,76 l5,4 l6,-1 M110,73 l6,4 l7,-2 M116,78 l3,5 M129,80 l6,3 l4,-1", "wl")
+    # fire tongs (hibashi) standing in the ash, leaning on the far rim
+    with d.g(clip=inside, comment="fire tongs"):
+        d.rod("M146,86 L192,26", 3.6, "i")
+        d.rod("M153,88 L199,31", 3.6, "i")
+        d.circle(194.5, 23, 3.2, "i")
+        d.circle(201.5, 28, 3.2, "i")
     return d

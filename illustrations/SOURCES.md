@@ -27,15 +27,8 @@ Checked 2026-12-02.
 | 招き猫 | [File:PD-Maneki_Neko.JPG](https://commons.wikimedia.org/wiki/File:PD-Maneki_Neko.JPG) | 竹麦魚 (Searobin) | Public domain | Pose, raised paw, spots |
 | 招き猫 | [File:Maneki-neko-ja.jpg](https://commons.wikimedia.org/wiki/File:Maneki-neko-ja.jpg) | Searobin | GFDL; CC BY-SA 3.0; CC BY-SA 2.1 JP | Proportion of head to body, feet |
 | 招き猫 | [File:Fortune_Cat,_Japan.jpg](https://commons.wikimedia.org/wiki/File:Fortune_Cat,_Japan.jpg) | Cloud Consciousness | CC BY-SA 4.0 | Coin held against the belly |
-| 東京タワー | [File:Tokyo_Tower_2023.jpg](https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg) | Akonnchiroll | CC BY-SA 4.0 | Silhouette, position of the decks, paint bands |
-| 東京タワー | [File:Tokyo_Tower_August_2014_003.JPG](https://commons.wikimedia.org/wiki/File:Tokyo_Tower_August_2014_003.JPG) | Piotrus | GFDL; CC BY-SA 3.0 | Splay of the legs, antenna |
-| 新幹線 | [File:Tōkaidō_Shinkansen_N700S_2020.10.2.jpg](https://commons.wikimedia.org/wiki/File:T%C5%8Dkaid%C5%8D_Shinkansen_N700S_2020.10.2.jpg) | 番記者 | CC BY-SA 4.0 | Side profile of the nose, livery |
-| 新幹線 | [File:Series-N700S-J2.jpg](https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg) | MaedaAkihiko | CC BY-SA 4.0 | Front three-quarter view: cab window, headlights |
-| 新幹線 | [File:Tokaido-Shinkansen_N700S_Kikugawa.jpg](https://commons.wikimedia.org/wiki/File:Tokaido-Shinkansen_N700S_Kikugawa.jpg) | MaedaAkihiko | CC0 | Whole train from the side, overhead line |
-| 新幹線 | [File:JRC_N700_series_Z28.jpg](https://commons.wikimedia.org/wiki/File:JRC_N700_series_Z28.jpg) | Mitsuki-2368 | GFDL; CC BY-SA 3.0 | Nose from the front, skirts |
 
-Dimensions that are facts rather than images (Tokyo Tower is 333 m tall with decks at about 150 m
-and 250 m; a shinkansen lead car is about 27 m long; a shamisen is about 97 cm long) come from
+Dimensions that are facts rather than images (a shamisen is about 97 cm long, for example) come from
 general knowledge and were checked against the photographs above.
 
 The photographs themselves are not kept in this repository.

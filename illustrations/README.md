@@ -14,6 +14,13 @@ illustrations/
   SOURCES.md         every reference photograph consulted, with its license
 ```
 
+## What gets a drawing
+
+Only objects that exist in many variations, so that a typical, representative example is a fair
+picture of the word: a brazier, a sandal, a lucky-cat figurine. Not one particular thing with a
+specific shape that readers can check against the original (Tokyo Tower, the Shinkansen): any
+simplification there reads as a mistake. (Decided by Tom, 2026-12-02.)
+
 ## Rules
 
 - Everything is drawn by code. Never trace, vectorize or copy an image.

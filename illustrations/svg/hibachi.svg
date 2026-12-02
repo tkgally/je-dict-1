@@ -6,6 +6,7 @@
     <pattern id="hibachi-stipple" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="1.05" cy="1.05" r="0.5" fill="#000"/><circle cx="3.1500000000000004" cy="3.1500000000000004" r="0.5" fill="#000"/></pattern>
     <clipPath id="hibachi-clip1"><path d="M46,76 C44.83,77.33 41.83,79 39,84 C36.17,89 31.17,97.33 29,106 C26.83,114.67 25.17,125.67 26,136 C26.83,146.33 30.67,159.33 34,168 C37.33,176.67 42.67,183 46,188 C49.33,193 52.67,196.33 54,198 A62,16.74 0 0 0 178,198 C179.33,196.33 182.67,193 186,188 C189.33,183 194.67,176.67 198,168 C201.33,159.33 205.17,146.33 206,136 C206.83,125.67 205.17,114.67 203,106 C200.83,97.33 195.83,89 193,84 C190.17,79 187.17,77.33 186,76 A70,18.9 0 0 0 46,76 Z"/></clipPath>
     <clipPath id="hibachi-clip2"><path d="M56,77.5 A60,16.2 0 1 0 176,77.5 A60,16.2 0 1 0 56,77.5 Z"/></clipPath>
+    <clipPath id="hibachi-clip3"><path d="M0,0 H240 V77.5 H176 A60,16.2 0 0 1 56,77.5 H0 Z"/></clipPath>
   </defs>
   <style>
     .hibachi-o{fill:#fff;stroke:#000;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
@@ -37,15 +38,19 @@
     <path class="hibachi-st" d="M57,91 A59,14 0 1 0 175,91 A59,14 0 1 0 57,91 Z"/>
   </g>
   <!-- charcoal -->
-  <path class="hibachi-k" d="M92,90 L89,80 L97,74 L108,76 L112,86 L104,92 Z"/>
-  <path class="hibachi-k" d="M110,87 L112,76 L121,70 L133,73 L135,84 L124,91 Z"/>
-  <path class="hibachi-k" d="M131,91 L134,81 L144,78 L152,84 L150,93 L139,95 Z"/>
-  <path class="hibachi-wl" d="M93,80 l5,4 l6,-1 M115,77 l6,4 l7,-2 M121,82 l3,5 M137,84 l6,3 l5,-1"/>
+  <g clip-path="url(#hibachi-clip3)">
+    <path class="hibachi-k" d="M88,85 L86,76 L93,70 L104,72 L107,81 L100,87 Z"/>
+    <path class="hibachi-k" d="M105,83 L107,72 L116,66 L127,69 L129,80 L119,87 Z"/>
+    <path class="hibachi-k" d="M124,87 L126,78 L135,75 L143,80 L141,88 L132,90 Z"/>
+    <path class="hibachi-wl" d="M90,76 l5,4 l6,-1 M110,73 l6,4 l7,-2 M116,78 l3,5 M129,80 l6,3 l4,-1"/>
+  </g>
   <!-- fire tongs -->
-  <path class="hibachi-rod" d="M150,90 L196,30" stroke-width="3.6" stroke-linecap="round"/>
-  <path class="hibachi-rodin" d="M150,90 L196,30" stroke-width="1.6" stroke-linecap="round"/>
-  <path class="hibachi-rod" d="M158,92 L203,35" stroke-width="3.6" stroke-linecap="round"/>
-  <path class="hibachi-rodin" d="M158,92 L203,35" stroke-width="1.6" stroke-linecap="round"/>
-  <circle class="hibachi-i" cx="198.5" cy="27" r="3.2"/>
-  <circle class="hibachi-i" cx="205.5" cy="32" r="3.2"/>
+  <g clip-path="url(#hibachi-clip3)">
+    <path class="hibachi-rod" d="M146,86 L192,26" stroke-width="3.6" stroke-linecap="round"/>
+    <path class="hibachi-rodin" d="M146,86 L192,26" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="hibachi-rod" d="M153,88 L199,31" stroke-width="3.6" stroke-linecap="round"/>
+    <path class="hibachi-rodin" d="M153,88 L199,31" stroke-width="1.6" stroke-linecap="round"/>
+    <circle class="hibachi-i" cx="194.5" cy="23" r="3.2"/>
+    <circle class="hibachi-i" cx="201.5" cy="28" r="3.2"/>
+  </g>
 </svg>
