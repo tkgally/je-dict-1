@@ -10,6 +10,9 @@ illustrations/
   src/<slug>.py      one script per drawing
   svg/<slug>.svg     the finished drawings (built; do not edit by hand)
   build.py           builds every drawing, and renders PNGs to look at
+  blender/bl.py      the Blender route: model builders, line extraction, shading (see below)
+  blender/<slug>.py  one 3D scene script per drawing
+  svg-blender/       the drawings made by the Blender route
   baseline/          earlier hand-coded versions, kept unchanged for comparison
   SOURCES.md         every reference photograph consulted, with its license
 ```
@@ -28,8 +31,19 @@ simplification there reads as a mistake. (Decided by Tom, 2026-12-02.)
   own page and record it in `SOURCES.md`.
 - Each SVG is self-contained. Its ids and CSS classes carry the drawing's slug as a prefix
   (`zori-hatch-light`, `zori-o`), so several drawings can sit on one page.
-- Labels are real text in a real font, never drawn letterforms.
+- Labels are real text in a real font, never drawn letterforms. Exception (Tom, 2026-12-02): where
+  characters are an integral part of the object itself (福 on a だるま, the writing on a 招き猫's coin),
+  they may be drawn as part of the drawing.
 - Look at every drawing before showing it: build with `--png` and open the PNG.
+
+## Lessons so far
+
+- Anything standing in a vessel is hidden by the near rim (`Revolved.inside`).
+- Hatch only areas at least about 8 units wide; in narrow strips hatching looks like ruler ticks.
+- Where a tube meets a rounded body (a handle, a spout), the joint is a curve, not a straight line.
+- A round hole on a sphere seen off-centre is an ellipse squeezed toward the centre of the ball.
+- Check the angle of attached parts against the reference: the 急須 spout in the kit drawing leaves
+  the body at an unnatural angle (noted by Tom; to fix when that drawing is next revised).
 
 ## Build
 
@@ -39,6 +53,20 @@ python3 illustrations/build.py zori --png /tmp/out  # one drawing, and a PNG to 
 ```
 
 Needs `rsvg-convert` (`apt-get install librsvg2-bin`) for the PNGs only.
+
+## The Blender route
+
+```bash
+cd illustrations/blender && python3 zori.py /tmp/out     # writes ../svg-blender/zori.svg and a PNG
+```
+
+Needs `pip install bpy scikit-image`. A scene script builds a simple 3D model in Python (turned
+shapes, tubes, blocks, balls) and paints details on its surfaces (lines, filled patches). Blender's
+Line Art finds the visible outlines and removes hidden lines. A small renderer in `bl.py` then
+works out which visible surfaces face away from the light, which are insides seen through an
+opening, and where the shadow falls, and turns those into hatched regions. The result is written
+through the same kit, so `style.json` governs these drawings too. Ids and classes are prefixed
+`<slug>-b-`, so a Blender drawing and a kit drawing of the same word can share a page.
 
 ## Style
 
