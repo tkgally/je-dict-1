@@ -87,4 +87,4 @@ into each file's own `<style>` block.
 | `Proj` | Flat objects seen at an angle, from plan coordinates plus height (ぞうり) |
 | `xf` | Lay an object out upright in real units, then turn and scale it onto the canvas (三味線) |
 | `Drawing.hatch`, `Drawing.clip` | Hatching inside any outline |
-| `Drawing.label`, `Drawing.leader` | Text labels with furigana, and leader lines (for diagrams) |
+| `Drawing.term`, `Drawing.label`, `Drawing.leader` | Diagram labels: a word with its kana reading, plain text, leader lines (the kinship and kimono diagrams) |

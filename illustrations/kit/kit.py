@@ -264,6 +264,24 @@ class Drawing:
         return self.raw(f'<text class="{self.c(cls)}" x="{n(x)}" y="{n(y)}" text-anchor="{anchor}"'
                         + (f' font-size="{n(size)}"' if size != STYLE["label"]["size"] else "") + f'>{text}</text>')
 
+    def term(self, x, y, word, reading, anchor="start", size=11, below=False):
+        """A Japanese label with its reading in kana, large enough to read at display size.
+        The reading follows the word on the same line, or sits under it with below=True."""
+        rs = STYLE["label"]["reading"]
+        if below:
+            self.label(x, y, word, anchor, size=size)
+            return self.label(x, y + rs * 1.25, reading, anchor, size=rs)
+        w = size * len(word)
+        if anchor == "start":
+            self.label(x, y, word, "start", size=size)
+            return self.label(x + w + 2.5, y, reading, "start", size=rs)
+        if anchor == "end":
+            self.label(x, y, reading, "end", size=rs)
+            return self.label(x - rs * len(reading) - 2.5, y, word, "end", size=size)
+        total = w + 2.5 + rs * len(reading)
+        self.label(x - total / 2, y, word, "start", size=size)
+        return self.label(x - total / 2 + w + 2.5, y, reading, "start", size=rs)
+
     def leader(self, x1, y1, x2, y2, dot=True):
         """A leader line from a label (x1,y1) to a point on the object (x2,y2)."""
         self.path(f"M{n(x1)},{n(y1)} L{n(x2)},{n(y2)}", "ld")
