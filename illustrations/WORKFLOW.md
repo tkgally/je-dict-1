@@ -46,20 +46,44 @@ A parts diagram of an object can combine them: a Blender drawing with kit labels
 1. **Choose the word.** It must be an existing headword, a physical thing a picture explains
    better than words, and pass rule 3. Check `build/word_id_lookup.json` (`by_reading`).
 2. **Gather three or so reference photographs** from Wikimedia Commons, showing the object from
-   different sides. Read each license. Add the rows to `SOURCES.md`.
+   different sides. `python3 illustrations/ref.py <dir outside the repo> --search "<word>"` lists
+   candidates; `ref.py <dir> "File:…" …` saves a copy to look at and prints each file's author and
+   licenses as a row for `SOURCES.md`. Open every photograph and look at it: a search result can
+   show the event and not the object (the first 餅つき photographs showed no mortar). List only
+   photographs you looked at and used.
 3. **Decide what a learner needs to see**: the parts that define the object and distinguish it
    from near neighbours (下駄 needs its two teeth; 急須 its side handle). Choose the view for that.
 4. **Write the scene script** `blender/<slug>.py`. Build the object from real proportions in
    centimetres: `lathe` for turned shapes, `tube` for handles, straps and spouts, `prism` and `box`
    for flat-sided parts, `ball` for rounded masses. Paint surface detail with `surf_lines` and
    `surf_patch` (or `lines` and `patch` on flat faces). Leave tubes open-ended where the real
-   object is hollow, so the inside shows as dark.
+   object is hollow, so the inside shows as dark. For a figurine or anything moulded in one piece,
+   build the parts and fuse them with `blend` (see "Figurines" below). Writing that belongs to the
+   object comes from the font: `glyphs()` with `surf_shapes`.
 5. **Render** with `Scene.render(slug, title, az=…, el=…, ground=0.0)`. `az` is where the viewer
    stands round the object and `el` how far above. Try two or three views and keep the one that
    shows the defining parts best. Objects usually sit well at `el` 20 to 30; tall or front-facing
    things at 8 to 12; flat things at 40 to 50.
 6. **Look at the PNG** at 480 px and again at about 260 px. Check against the list below.
 7. **Show Tom** a contact sheet and say which drawings you think are weak and why.
+
+## Figurines (Blender route)
+
+Worked out on 招き猫 in stage 1; it answers lesson 9.
+
+1. Build the figure from overlapping rounded parts (`ball`, `tube`, a squashed `lathe` for ears),
+   each a little larger than it looks, and collect them in a list.
+2. `cat = s.blend("cat", parts, voxel=0.13, smooth=14)` fuses them into one skin and rounds every
+   seam. On a figure about 17 units tall, voxel 0.13 and 14 rounds of smoothing gave joins like
+   moulded ceramic. More smoothing softens joins and also blunts ears and paws.
+3. Paint on the fused skin through `s.snap(cat, surf)`, where `surf` is a rough guide surface
+   (`ellipsoid(...)` round the head, or a small function that gives a point and an outward
+   direction). The paint lands on the real skin wherever blending moved it.
+4. Render with `crease=100`. With the default the soft seams throw short broken lines.
+5. Things worn or held (collar, bell, coin) stay separate solids added after the blend. Check that
+   no limb buries them: the cat's raised arm first hid half the collar.
+
+A fused figure takes about 25 seconds to render, against 5 for a turned object.
 
 ## Steps for a diagram (kit route)
 
@@ -120,9 +144,40 @@ From my own review during the trial:
 13. Loose details in space, such as a hanging string or a wire handle, need their path planned as
     carefully as the solid parts (the けん玉 string and 提灯 handle both came out odd).
 
+From stage 1, first set (3 December 2026), before Tom's review:
+
+14. **Painted marks are placed in centimetres, not degrees.** On a turned body a mark given in
+    degrees round the axis is squeezed or stretched as the radius changes (the first だるま had
+    tall oval eyes and a 福 half its proper width). Convert: degrees = centimetres ÷ radius at that
+    height (`cm()` in `daruma.py`).
+15. **A face painted on a doll follows the photographs' brushwork, shape for shape**, and leaves
+    out anything the photographs do not show. The comic look of the trial だるま came from an
+    invented U-shaped nose and a diamond mouth; real ones have blank round eyes ringed by the
+    eyebrow and beard strokes, and a small bar for a mouth.
+16. **Choose the view by what each part does to the outline.** A part pointing at the viewer
+    shrinks to a stub (the 急須 handle at az -33, the 三味線 pegs seen along their length); a
+    flat object seen face-on hides its other parts (the 独楽 seen from above showed no foot).
+    Turn the object until every defining part runs across the picture.
+17. **A thin shadow is worse than none.** The shadow of a rod, string or neck hatches as a row of
+    ticks. The renderer now drops strips of shadow narrower than about 6 units, and long thin
+    parts can be told to cast none (`style={"shadow": False}`).
+18. **Paint must sit clear of the surface in proportion to the scene.** A band 0.015 above a
+    surface vanished in places on a 10-unit object; 0.05 to 0.1 is safe. Scenes measured in
+    metres or with large numbers need `s.eps` raised to match.
+19. **A ring is a closed profile.** `lathe` closes a profile that ends where it began without a
+    seam; before this, the collar showed a dashed line along the seam.
+20. **Check which way a many-sided block faces before painting its faces.** A six-sided `lathe`
+    has a flat face toward -y already; turning it 30 degrees put a corner there and the window
+    patch disappeared into the stone.
+21. **Glass cannot be shown as transparent.** The 風鈴 is drawn as an opaque globe seen from a
+    little below, so the mouth and clapper show.
+
 ## Technical notes
 
-- Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing.
+- Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
+  (a fused figurine, about 25).
+- Light-hatch areas narrower than about 4 units and ground-shadow strips narrower than about 6 are
+  dropped by the renderer, so hatching never appears as ticks.
 - Line Art settings that gave clean, unbroken lines are in `Scene._lineart` in `bl.py`: tight
   chaining threshold, no fuzzy intersections, three passes for three line weights. Use fine meshes
   (96 or more segments round a turned shape).

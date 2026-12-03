@@ -50,3 +50,32 @@ reused.
 
 **Left undone.** Figurine modelling in Blender needs to improve (lesson 9 in `WORKFLOW.md`). The
 setup script changes are unproven until a fresh session starts on the environment.
+
+## 2026-12-03: stage 1, the first set (Fable; Tom has not yet reviewed)
+
+**Aim.** A new first set of illustrations made from scratch with the settled workflow, including
+the ten trial objects drawn anew.
+
+**What was done.**
+
+1. *Tools checked.* `rsvg-convert`, `bpy` 5.3, `skimage`, `fontTools` and the Noto CJK fonts were
+   all present in a fresh session, so the setup script works.
+2. *References.* Wrote `ref.py` to fetch Commons photographs and read their licenses, with waits
+   for the rate limit. Looked again at 27 of the trial's photographs and 15 new ones; all 42 are
+   in `SOURCES.md` with licenses read on this date.
+3. *Ten trial objects redrawn* by the Blender route with new scene scripts: 火鉢, 急須, 下駄, 草履,
+   提灯, けん玉, 三味線, 鳥居, だるま, 招き猫.
+4. *Five new objects:* 風鈴, 鏡餅, 独楽, 灯籠, 臼 with 杵.
+5. *Two diagrams redrawn* with the kit: the parts of a kimono; おじ and おば.
+6. *Tools extended* (`blender/bl.py`): `blend` and `snap` for figurines with soft joins;
+   `glyphs` and `surf_shapes` for writing on objects taken from the font (福, 千万両); seamless
+   rings and flat-sided blocks in `lathe`; thin hatching and thin shadows dropped by the renderer.
+7. *Contact sheet* of all 17 sent to Tom, with the weak ones named (listed in `RESUME.md`).
+
+**What changed from the trial.** 招き猫 is one moulded figure, not balls and tubes (lesson 9 is
+answered by the "Figurines" section of `WORKFLOW.md`). だるま's face follows the photographs. The
+急須 spout and handle leave the body at measured angles and widen into it. The けん玉 string and
+提灯 handle were planned as paths. Lessons 14 to 21 in `WORKFLOW.md` are from this session.
+
+**Left undone.** Tom's review. Line weight is still machine-even (lesson 12). Readings in the
+diagrams still use unreviewed starting sizes.

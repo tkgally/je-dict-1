@@ -90,20 +90,26 @@ class Scene:
         self.solids.append((ob, st))
         return ob
 
-    def lathe(self, name, profile, seg=96, M=None, style=None, smooth_profile=False):
+    def lathe(self, name, profile, seg=96, M=None, style=None, smooth_profile=False, flat=False):
         """Spin a profile of (radius, height) points round the z axis. A radius of 0 closes the
-        surface on the axis. Sharp corners in the profile become visible edge lines."""
+        surface on the axis. Sharp corners in the profile become visible edge lines. With a small
+        seg and flat=True the result is a many-sided block (seg=6: a hexagonal stone lantern)."""
         if smooth_profile:
             profile = catmull(profile, per=8)
         bm = bmesh.new()
         rings = []
+        profile = list(profile)
+        # a profile that ends where it began (a ring, such as a collar) is closed without a seam
+        loop = len(profile) > 3 and profile[0][0] > 1e-9 and math.dist(profile[0], profile[-1]) < 1e-9
+        if loop:
+            profile = profile[:-1]
         for r, z in profile:
             if r <= 1e-9:
                 rings.append([bm.verts.new((0, 0, z))])
             else:
                 rings.append([bm.verts.new((r * math.cos(2 * math.pi * i / seg), r * math.sin(2 * math.pi * i / seg), z))
                               for i in range(seg)])
-        for a, b in zip(rings, rings[1:]):
+        for a, b in zip(rings, rings[1:] + (rings[:1] if loop else [])):
             for i in range(seg):
                 j = (i + 1) % seg
                 if len(a) == 1 and len(b) == 1:
@@ -114,7 +120,7 @@ class Scene:
                     bm.faces.new((a[i], a[j], b[0]))
                 else:
                     bm.faces.new((a[i], a[j], b[j], b[i]))
-        return self._obj(name, bm, style, M)
+        return self._obj(name, bm, style, M, smooth=not flat)
 
     def tube(self, name, path, radius, seg=20, caps=True, style=None, M=None, squash=1.0):
         """A tube along a 3D path. radius is one number or one per path point. squash flattens
@@ -177,6 +183,56 @@ class Scene:
         self.solids = [(o, s) for o, s in self.solids if o is not b]
         bpy.data.objects.remove(b)
         return a
+
+    def blend(self, name, parts, voxel=0.12, smooth=8, style=None, keep_volume=True):
+        """Fuse several solids into one skin with soft joins, for figurines and anything moulded
+        or carved in one piece (a cat's limbs and body, a handle growing out of a pot). The parts
+        are merged on a fine grid (voxel = grid step in scene units; smaller is finer and slower)
+        and the result is relaxed `smooth` times, which rounds every seam into a fillet. More
+        smoothing gives softer joins and blunter detail. Parts keep nothing of their own style;
+        the fused solid takes `style`. Paint details on it afterwards through snap()."""
+        keep = [ob for ob, _ in self.solids if ob not in parts]
+        self.solids = [(o, s) for o, s in self.solids if o not in parts]
+        bpy.ops.object.select_all(action="DESELECT")
+        for ob in parts:
+            ob.select_set(True)
+        bpy.context.view_layer.objects.active = parts[0]
+        if len(parts) > 1:
+            bpy.ops.object.join()
+        ob = bpy.context.view_layer.objects.active
+        ob.name = name
+        bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+        m = ob.modifiers.new("remesh", "REMESH")
+        m.mode, m.voxel_size, m.adaptivity = "VOXEL", voxel, 0.0
+        bpy.ops.object.modifier_apply(modifier=m.name)
+        if smooth:
+            before = sum(p.area for p in ob.data.polygons)
+            m = ob.modifiers.new("smooth", "LAPLACIANSMOOTH")
+            m.iterations, m.lambda_factor, m.lambda_border = smooth, 1.0, 0.0
+            m.use_volume_preserve = keep_volume
+            bpy.ops.object.modifier_apply(modifier=m.name)
+        for p in ob.data.polygons:
+            p.use_smooth = True
+        st = {"fill": None, "shade": True, "inside": "d", "shadow": True}
+        st.update(style or {})
+        self.solids.append((ob, st))
+        return ob
+
+    def snap(self, ob, surf, reach=None):
+        """A surface map that lands on the real skin of `ob` (for example a blended figure):
+        surf gives a rough position and outward direction, as from ellipsoid(); the point is
+        dropped onto ob along that direction from outside."""
+        dg = bpy.context.evaluated_depsgraph_get()
+        inv = ob.matrix_world.inverted()
+        far = reach or max(ob.dimensions) * 0.6
+        def on(u, v):
+            p, nm = surf(u, v)
+            p, nm = Vector(p), Vector(nm).normalized()
+            hit, loc, normal, _ = ob.ray_cast(inv @ (p + nm * far), inv.to_3x3() @ (-nm), distance=far * 3, depsgraph=dg)
+            if not hit:
+                hit, loc, normal, _ = ob.closest_point_on_mesh(inv @ p, depsgraph=dg)
+            return ob.matrix_world @ loc, (ob.matrix_world.to_3x3() @ normal).normalized()
+        return on
 
     # ------------------------------------------------------------------ decals
     def lines(self, name, polylines, weight="d", M=None):
@@ -241,6 +297,35 @@ class Scene:
         ob = self._obj(name, bm, st, None, smooth=True)
         if edge:
             self.surf_lines(name + "_edge", surf, [list(outline) + [outline[0]]], edge, lift_by=e * 1.5)
+        return ob
+
+    def surf_shapes(self, name, surf, outlines, style=None, edge=None, lift_by=None, step=0.25):
+        """Filled shapes with holes, painted on a surface: outlines is a list of closed (u, v)
+        polylines in which inner loops are holes, as glyphs() gives for a character. `step` is
+        the longest stretch of outline, in (u, v) units, left unsplit, so the fill hugs a curved
+        surface. edge = line weight for the outlines (None for none)."""
+        e = lift_by if lift_by is not None else self.eps
+        bm = bmesh.new()
+        dense = []
+        for pl in outlines:
+            pts = list(pl[:-1]) if pl[0] == pl[-1] else list(pl)
+            out = []
+            for a, b in zip(pts, pts[1:] + pts[:1]):
+                k = max(1, int(math.dist(a, b) / step))
+                out.extend((a[0] + (b[0] - a[0]) * i / k, a[1] + (b[1] - a[1]) * i / k) for i in range(k))
+            dense.append(out)
+            vs = []
+            for u, v in out:
+                p, nm = surf(u, v)
+                vs.append(bm.verts.new(Vector(p) + Vector(nm).normalized() * e))
+            for a, b in zip(vs, vs[1:] + vs[:1]):
+                bm.edges.new((a, b))
+        bmesh.ops.triangle_fill(bm, use_beauty=True, use_dissolve=False, edges=bm.edges[:])
+        st = {"fill": "k", "shade": False, "shadow": False, "outline": False, "inside": None}
+        st.update(style or {})
+        ob = self._obj(name, bm, st, None, smooth=False)
+        if edge:
+            self.surf_lines(name + "_edge", surf, [pl + [pl[0]] for pl in dense], edge, lift_by=e * 1.5)
         return ob
 
     # ------------------------------------------------------------------ rendering
@@ -419,6 +504,8 @@ class Scene:
                 shadow[ys, xs] |= inside
             raster(T, px_sh)
             shadow &= idb < 0
+            # a thin strip of shadow (under a rod or a string) hatches as a row of ruler ticks: drop it
+            shadow = morphology.binary_opening(shadow, morphology.disk(int(3.2 * SS)))
 
         fill = np.array([{"k": 1, "hl": 2, "hd": 3, "hx": 4, "st": 5}.get(st["fill"], 0) for st in styles] + [0])[idb]
         shade_on = np.array([st["shade"] for st in styles] + [False])[idb]
@@ -454,7 +541,7 @@ class Scene:
                 d.path(" ".join(parts), kind, clip=frame, fill_rule="evenodd")
 
         d.note("shading")
-        regions(cls == 2, "hl")
+        regions(cls == 2, "hl", open_r=2.0)
         regions(cls == 3, "hd")
         regions(cls == 4, "hx")
         regions(cls == 5, "st", open_r=0)
@@ -526,6 +613,53 @@ def circle2d(cu, cv, ru, rv=None, k=28, turn=0.0):
     c, s = math.cos(math.radians(turn)), math.sin(math.radians(turn))
     return [(cu + ru * math.cos(2 * math.pi * i / k) * c - rv * math.sin(2 * math.pi * i / k) * s,
              cv + ru * math.cos(2 * math.pi * i / k) * s + rv * math.sin(2 * math.pi * i / k) * c) for i in range(k)]
+
+
+def glyphs(text, size, vertical=False, gap=0.08, steps=6):
+    """Outlines of characters from the label font, as closed 2D polylines (x right, y up), for
+    writing that is part of an object (福 on a だるま). Centred on the origin. vertical=True stacks
+    the characters top to bottom. Paint them with surf_lines, or on a flat face with lines()."""
+    from fontTools.pens.recordingPen import DecomposingRecordingPen
+    from kit import _font
+    gs, cmap, upm = _font()
+    k = size / upm
+    out = []
+    m = len(text)
+    for i, ch in enumerate(text):
+        pen = DecomposingRecordingPen(gs)
+        g = gs[cmap[ord(ch)]]
+        g.draw(pen)
+        step = size * (1 + gap)
+        ox, oy = ((0.0, (m - 1) / 2 * step - i * step) if vertical else ((i - (m - 1) / 2) * step, 0.0))
+        cur, start = None, None
+        def P(q):
+            return (ox + (q[0] - g.width / 2) * k, oy + (q[1] - upm * 0.38) * k)
+        for op, a in pen.value:
+            if op == "moveTo":
+                cur = [P(a[0])]
+                last = a[0]
+            elif op == "lineTo":
+                cur.append(P(a[0]))
+                last = a[0]
+            elif op in ("curveTo", "qCurveTo"):
+                pts = [last] + list(a)
+                if op == "qCurveTo" and len(pts) == 3:
+                    f = lambda u: tuple((1 - u) ** 2 * pts[0][j] + 2 * u * (1 - u) * pts[1][j] + u * u * pts[2][j] for j in (0, 1))
+                elif len(pts) == 4:
+                    f = lambda u: tuple((1 - u) ** 3 * pts[0][j] + 3 * u * (1 - u) ** 2 * pts[1][j] + 3 * u * u * (1 - u) * pts[2][j]
+                                        + u ** 3 * pts[3][j] for j in (0, 1))
+                else:
+                    f = None
+                if f:
+                    cur.extend(P(f(s / steps)) for s in range(1, steps + 1))
+                else:
+                    cur.extend(P(q) for q in a)
+                last = a[-1]
+            elif op in ("closePath", "endPath"):
+                if cur and len(cur) > 2:
+                    out.append(cur + [cur[0]])
+                cur = None
+    return out
 
 
 def lift(p, normal, eps):

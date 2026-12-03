@@ -10,5 +10,50 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 
 | Drawing | File on Wikimedia Commons | Author | License | Checked | Used for |
 |---|---|---|---|---|---|
+| 火鉢 | [File:Edo_Hibachi.JPG](https://commons.wikimedia.org/wiki/File:Edo_Hibachi.JPG) | DryPot | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2026-12-03 | Round porcelain brazier: rolled rim, full belly, foot |
+| 火鉢 | [File:Shigaraki_brazier_in_the_Meiji_and_Taisho_Era.jpg](https://commons.wikimedia.org/wiki/File:Shigaraki_brazier_in_the_Meiji_and_Taisho_Era.jpg) | Motokoka | CC BY-SA 4.0 | 2026-12-03 | Range of body shapes and rims; painted bands |
+| 火鉢 | [File:Charcoal_brazier,hibachi,katori-city,japan.jpg](https://commons.wikimedia.org/wiki/File:Charcoal_brazier,hibachi,katori-city,japan.jpg) | katorisi | GFDL; CC BY 3.0 | 2026-12-03 | A brazier in use in a room |
+| 急須 | [File:JapaneseTeapot.jpg](https://commons.wikimedia.org/wiki/File:JapaneseTeapot.jpg) | NekoJaNekoJa (assumed from the copyright claim; no author field) | GFDL; CC BY-SA 3.0; CC BY-SA 2.5 | 2026-12-03 | Body, lid and knob; where spout and handle leave the body |
+| 急須 | [File:Household-kyusu-feb5-2015.jpg](https://commons.wikimedia.org/wiki/File:Household-kyusu-feb5-2015.jpg) | Nesnad | CC BY 3.0 | 2026-12-03 | Hollow side handle widening to its end; vent hole in the lid |
+| 急須 | [File:Kyusu-tokyoarea-2017-5-6.jpg](https://commons.wikimedia.org/wiki/File:Kyusu-tokyoarea-2017-5-6.jpg) | Nesnad | GFDL; CC BY 4.0 | 2026-12-03 | Range of typical shapes |
+| 下駄 | [File:Geta_(wooden_clogs).jpg](https://commons.wikimedia.org/wiki/File:Geta_(wooden_clogs).jpg) | Hikaru Iwasaki (US National Archives) | Public domain; PDM | 2026-12-03 | Board, two teeth, thong and its three holes; the underside |
+| 下駄 | [File:2008-05-28_geta_at_Nishiki_Market.jpg](https://commons.wikimedia.org/wiki/File:2008-05-28_geta_at_Nishiki_Market.jpg) | sodai gomi | CC BY 2.0 | 2026-12-03 | Wood grain, padded cloth thongs |
+| 草履 | [File:Zori.jpg](https://commons.wikimedia.org/wiki/File:Zori.jpg) | Ken FUNAKOSHI from Yokohama, Japan | CC BY-SA 2.0 | 2026-12-03 | Woven sandals as a pair |
+| 草履 | [File:Zori_(16042894618).jpg](https://commons.wikimedia.org/wiki/File:Zori_(16042894618).jpg) | Moyan Brenn from Italy | CC BY 2.0 | 2026-12-03 | Outline of the sole, thickness, thong |
+| 草履 | [File:Tabi_et_zôri_de_femme.JPG](https://commons.wikimedia.org/wiki/File:Tabi_et_z%C3%B4ri_de_femme.JPG) | Clément Bucco-Lechat | CC BY-SA 3.0 | 2026-12-03 | Sandal on the foot: wedge of the sole |
+| 提灯 | [File:Chochin_20091027.jpg](https://commons.wikimedia.org/wiki/File:Chochin_20091027.jpg) | tutu | CC BY 4.0 | 2026-12-03 | Long barrel body, close ribs, black rings |
+| けん玉 | [File:Kendama.jpg](https://commons.wikimedia.org/wiki/File:Kendama.jpg) | Tomomarusan | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2026-12-03 | Parts and proportions; the hole in the ball; how the string lies |
+| けん玉 | [File:Kendama_frontal.JPG](https://commons.wikimedia.org/wiki/File:Kendama_frontal.JPG) | Gloria Populorum | Public domain | 2026-12-03 | Painted rings; size of ball against cups |
+| 三味線 | [File:Shamisen.jpg](https://commons.wikimedia.org/wiki/File:Shamisen.jpg) | Timothy Takemoto from Yamaguchi, Japan | CC BY 2.0 | 2026-12-03 | Overall proportions on a stand |
+| 三味線 | [File:Chuzao-Hosozao-shamisen.jpg](https://commons.wikimedia.org/wiki/File:Chuzao-Hosozao-shamisen.jpg) | Original uploader was Ryukei at zh.wikipedia | GFDL; CC BY-SA 3.0 | 2026-12-03 | Body, arm rest, pegs |
+| 三味線 | [File:Shamisen_MET_192825.jpg](https://commons.wikimedia.org/wiki/File:Shamisen_MET_192825.jpg) | Metropolitan Museum of Art (photograph); instrument by Takechi Matsukawa and the Wakamura workshop | CC0 | 2026-12-03 | Three-quarter view: thickness of the body, curve of the head |
+| 三味線 | [File:Tenjin_shamisen.jpg](https://commons.wikimedia.org/wiki/File:Tenjin_shamisen.jpg) | Yuu UKIBASHI | CC BY-SA 4.0 | 2026-12-03 | Peg box and pegs |
+| 三味線 | [File:Wooden_bachi.jpg](https://commons.wikimedia.org/wiki/File:Wooden_bachi.jpg) | Yuu UKIBASHI | CC BY-SA 4.0 | 2026-12-03 | Shape of the plectrum |
+| 鳥居 | [File:Stone_torii_and_approach_to_Seimei_Jinja,_Tsuruga,_June_2017.jpg](https://commons.wikimedia.org/wiki/File:Stone_torii_and_approach_to_Seimei_Jinja,_Tsuruga,_June_2017.jpg) | NevinThompson | CC BY-SA 4.0 | 2026-12-03 | Parts of a common shrine gate and their proportions |
+| 鳥居 | [File:Itsukushima_Gate.jpg](https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg) | JordyMeow | CC BY-SA 3.0 | 2026-12-03 | Upward curve of the top lintel only (the drawing is a generic gate, not this one) |
+| だるま | [File:Daruma.jpg](https://commons.wikimedia.org/wiki/File:Daruma.jpg) | Farah Eliane | GFDL; CC BY-SA 3.0 | 2026-12-03 | Body shape, face window, gold strokes |
+| だるま | [File:Daruma_doll,_cut_out,_01.jpg](https://commons.wikimedia.org/wiki/File:Daruma_doll,_cut_out,_01.jpg) | Crisco 1492 | CC BY-SA 4.0; Public domain | 2026-12-03 | Blank eyes, eyebrows and beard as brush strokes, 福 on the belly |
+| だるま | [File:Daruma_Dolls_Osaka.JPG](https://commons.wikimedia.org/wiki/File:Daruma_Dolls_Osaka.JPG) | EllieRH | CC BY-SA 4.0 | 2026-12-03 | Variation between dolls |
+| 招き猫 | [File:Maneki_Neko.jpg](https://commons.wikimedia.org/wiki/File:Maneki_Neko.jpg) | Manja | GFDL; CC BY-SA 3.0 | 2026-12-03 | Pose; raised paw; coin |
+| 招き猫 | [File:Maneki-neko-ja.jpg](https://commons.wikimedia.org/wiki/File:Maneki-neko-ja.jpg) | Searobin | GFDL; CC BY-SA 3.0; CC BY-SA 2.1 jp | 2026-12-03 | Head to body proportion; collar, bell and coin on the chest; feet |
+| 招き猫 | [File:PD-Maneki_Neko.JPG](https://commons.wikimedia.org/wiki/File:PD-Maneki_Neko.JPG) | 竹麦魚(Searobin) | Public domain | 2026-12-03 | Face, ears, calico patches |
+| 風鈴 | [File:萱野神社_風鈴アップ.jpg](https://commons.wikimedia.org/wiki/File:%E8%90%B1%E9%87%8E%E7%A5%9E%E7%A4%BE_%E9%A2%A8%E9%88%B4%E3%82%A2%E3%83%83%E3%83%97.jpg) | Sago350 | CC0 | 2026-12-03 | Glass globe, painted pattern, string |
+| 風鈴 | [File:Glass_windchime.JPG](https://commons.wikimedia.org/wiki/File:Glass_windchime.JPG) | 100yen | GFDL; CC BY-SA 3.0; CC BY-SA 2.5 | 2026-12-03 | Globe with open mouth and rim; clapper bead; cord |
+| 風鈴 | [File:千葉県佐倉市_さくらし_風鈴_Japan_Kodak_Colorplus_Nikon_Fm2_(163400821).jpeg](https://commons.wikimedia.org/wiki/File:%E5%8D%83%E8%91%89%E7%9C%8C%E4%BD%90%E5%80%89%E5%B8%82_%E3%81%95%E3%81%8F%E3%82%89%E3%81%97_%E9%A2%A8%E9%88%B4_Japan_Kodak_Colorplus_Nikon_Fm2_(163400821).jpeg) | Toomore Chiang | CC BY 3.0 | 2026-12-03 | Wind chimes hanging under eaves with their strips |
+| 灯籠 | [File:石灯籠_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E7%81%AF%E7%B1%A0_-_panoramio.jpg) | r18 INO (PACHIMO) | CC BY 3.0 | 2026-12-03 | Order of parts: base, post, platform, fire box, roof, finial |
+| 灯籠 | [File:櫟野寺_-_石灯籠.jpg](https://commons.wikimedia.org/wiki/File:%E6%AB%9F%E9%87%8E%E5%AF%BA_-_%E7%9F%B3%E7%81%AF%E7%B1%A0.jpg) | Cakoko23 | CC BY-SA 4.0 | 2026-12-03 | Six-sided fire box and roof |
+| 灯籠 | [File:灯籠.jpg](https://commons.wikimedia.org/wiki/File:%E7%81%AF%E7%B1%A0.jpg) | Ryuge66 | CC BY-SA 4.0 | 2026-12-03 | Variation (a rough natural-stone lantern) |
+| 灯籠 | [File:神明神社石灯籠.jpg](https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E6%98%8E%E7%A5%9E%E7%A4%BE%E7%9F%B3%E7%81%AF%E7%B1%A0.jpg) | IshizakiA | CC BY-SA 4.0 | 2026-12-03 | Platform and fire box seen close |
+| 鏡餅 | [File:Kagami-mochi.jpg](https://commons.wikimedia.org/wiki/File:Kagami-mochi.jpg) | Flickr.com user "tanakawho" | CC BY 2.0 | 2026-12-03 | Shape of the two cakes |
+| 鏡餅 | [File:Kagami_mochi_by_midorisyu.jpg](https://commons.wikimedia.org/wiki/File:Kagami_mochi_by_midorisyu.jpg) | midorisyu | CC BY 2.0 | 2026-12-03 | Stand, paper, orange with leaf |
+| 鏡餅 | [File:Kagami_mochi_by_tamakisono.jpg](https://commons.wikimedia.org/wiki/File:Kagami_mochi_by_tamakisono.jpg) | tamakisono | CC BY 2.0 | 2026-12-03 | Proportion of orange to cakes |
+| 独楽 | [File:The_whole_Ohyama-koma_sa(1).jpg](https://commons.wikimedia.org/wiki/File:The_whole_Ohyama-koma_sa(1).jpg) | Araisyohei | CC BY 4.0 | 2026-12-03 | Thick body, tapering foot, knob, painted rings; how a top lies at rest |
+| 独楽 | [File:Japanese_Top_teyorigoma.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Top_teyorigoma.jpg) | Keisotyo (assumed from the copyright claim; no author field) | GFDL; CC BY-SA 3.0 | 2026-12-03 | Range of shapes |
+| 臼・杵 | [File:Making_mochi_with_an_Usu_and_Kine.jpg](https://commons.wikimedia.org/wiki/File:Making_mochi_with_an_Usu_and_Kine.jpg) | Chris 73 | GFDL 1.3; CC BY-SA 3.0 | 2026-12-03 | Mortar and bowl; mallet in use |
+| 臼・杵 | [File:USNMRTC_Yokosuka_Mochi_Pounding_Event_(9502802).jpg](https://commons.wikimedia.org/wiki/File:USNMRTC_Yokosuka_Mochi_Pounding_Event_(9502802).jpg) | AI HAZAMA | Public domain; PDM | 2026-12-03 | Mallet: head and where the handle passes through it |
+| 臼・杵 | [File:Making_Rice_Cakes,_Japan_(1914_by_Elstner_Hilton).jpg](https://commons.wikimedia.org/wiki/File:Making_Rice_Cakes,_Japan_(1914_by_Elstner_Hilton).jpg) | A.Davey from Portland, Oregon, EE UU | CC BY 2.0 | 2026-12-03 | Proportion of mallet to mortar |
+
+Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
+from general knowledge and were checked against the photographs.
 
 The first trial's references are in `trial-2026-12-02/SOURCES.md`.
