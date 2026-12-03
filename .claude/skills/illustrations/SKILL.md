@@ -19,9 +19,11 @@ The points most easily got wrong:
 - **Only typical objects.** Nothing with one specific real shape (a landmark, a named vehicle).
 - **Objects and figurines go by the Blender route; diagrams by the kit.**
 - **Render every drawing to PNG and look at it** before showing it.
-- **Tom approves every illustration.** Show him a contact sheet, say which are weak, and wait.
+- **Tom reviews every illustration.** In a session with him: show a contact sheet, say which are weak,
+  and wait. In the Routine (`prompts/illustrations.md`): a drawing goes on the site as `published` only
+  after a blind check by a fresh agent, and Tom reviews it afterwards. Never set `approved` yourself.
   When he corrects something general, add it to the lessons in `WORKFLOW.md`.
 - **Record his rulings on diagram readings** in `illustrations/label-decisions.md`.
 - **A drawing reaches the site through `illustrations/catalog.json`** (`python3 build/illustrations.py`),
-  not through entry files, and only when its status is `approved`. Only Tom's word sets that status.
+  not through entry files, and only when its status is `published`, `approved` or `revise`.
 - At the end of a session, update "Where things stand" in `RESUME.md` and add to `LOG.md`.

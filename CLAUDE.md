@@ -47,7 +47,7 @@ reviews/            decisions.jsonl (adjudications), accuracy_flags.jsonl, scree
 candidate_words.json  Words queued for entry creation (closure, brainstorming, ezFurigana lookups; prompts/newcandidates.md)
 external/ezfurigana/  Lookup reports from ezFurigana (received/*.tsv) and the verdict ledger; build/ezfurigana_lookups.py
 illustrations/      Code-drawn illustrations and diagrams: svg/ (drawings), catalog.json (which entries show which
-                    drawing, and Tom's approval). Start at illustrations/RESUME.md
+                    drawing, and its status), queue.json (words waiting to be drawn). Start at illustrations/RESUME.md
 .claude/skills/     Detailed guidelines (entry-guidelines, verb-entry, vocabulary-notes, inline-word-links, …)
 .github/workflows/  validate.yml (PR gates + tests), pages.yml (site build + deploy)
 archive/            Retired prompts, plans, old session logs and sweep snapshots (nothing reads them; archive/README.md)
@@ -148,13 +148,15 @@ joined): polish 0.23,
 accuracy-review 0.21 (at most $10 of the $15 daily OpenRouter cap, plus a second review by
 Claude Opus on the subscription since 2026-10-25), systemic-fix 0.16,
 new-entries 0.14, explore-groups 0.12 (disabled since 2026-12-03 while the Explore page is on hold;
-its share goes to the other modes), audio 0.09 (only when
+its share goes to the other modes), illustrations 0.08 (since 2026-12-03: about two code-drawn
+illustrations a cycle; sleeps while 40 published drawings wait for Tom's review), audio 0.09 (only when
 at least 150 new or edited examples wait, or three days
 have passed with any waiting), candidates 0.05 (runs below 200 queued closure and brainstorm
 candidates, or while an ezFurigana report has rows without a verdict; closure, brainstorming,
 ezFurigana), wiki (trigger-only), conjugation-check (trigger-only, every three days:
 re-checks the conjugation tables). Mode prompts:
 `audio.md`, `comprehensive_polish.md`, `newentries.md`, `newcandidates.md`, `explore_groups.md`,
+`illustrations.md`,
 `planning/maintain-knowledge-base.md`; the accuracy-review, systemic-fix and conjugation-check
 playbooks are inside `routine2.md`.
 
@@ -261,13 +263,18 @@ once (both modify `candidate_words.json`). Advisory locks: `python3 build/entry_
 ## Illustrations
 
 Tom is adding code-drawn line illustrations to entries, in stages (`illustrations/ROADMAP.md`). Unlike
-entry text, every illustration is reviewed and approved by Tom. `illustrations/catalog.json` lists each
-drawing, the entries whose pages show it and its status; the site shows only `approved` ones
-(`build/illustrations.py`; `validate` is a CI gate). Entries carry no illustration field. The Lists page
+entry text, every illustration is reviewed by Tom. `illustrations/catalog.json` lists each drawing, the
+entries whose pages show it and its status (`build/illustrations.py`; `validate` is a CI gate). The site
+shows a drawing that is `published` (made by the Routine and passed a blind check by a fresh agent; Tom
+has not looked yet), `approved` (only Tom's word sets this) or `revise` (he asked for changes: the next
+illustration cycle redraws it first); `drafted` and `withdrawn` stay off. Entries carry no illustration
+field, and a diagram goes on the page of every word it labels. The Lists page
 links to `lists/illustrated.html`, which shows every illustrated entry with a thumbnail and is rebuilt
 from the catalog (grouped by topic once there are more than 60). Any session that touches illustrations
-starts at `illustrations/RESUME.md` and loads the `illustrations` skill. The scheduled Routine does not
-create illustrations yet.
+starts at `illustrations/RESUME.md` and loads the `illustrations` skill. Since 2026-12-03 the Routine's
+`illustrations` mode (`prompts/illustrations.md`) makes about two drawings a cycle from
+`illustrations/queue.json`. When Tom gives a verdict on a drawing, record it with
+`python3 build/illustrations.py status <slug> approved|revise|withdrawn --note "…"`.
 
 ## Skills
 

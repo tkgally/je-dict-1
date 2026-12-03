@@ -7,7 +7,7 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
 | 0 | Trial: test whether code-drawn illustrations can work, and by which route. | Done 2026-12-02 (`trial-2026-12-02/`) |
 | 1 | A new first set of illustrations, made from scratch with the settled workflow. Tom suggests changes; Claude makes them and writes the general ones into the workflow. | Done 2026-12-03 (17 illustrations, approved by Tom) |
 | 2 | After Tom approves the first set: prepare what is needed to put illustrations into real entries (schema, build, page layout, scripts). Tom and Claude check and approve the layout of entries that carry illustrations. | Done 2026-12-03 (layout approved by Tom) |
-| 3 | When that runs smoothly: add the creation and incorporation of illustrations to the project's regular workflow, so the scheduled Routine adds illustrations from time to time alongside polishing. | Not started |
+| 3 | When that runs smoothly: add the creation and incorporation of illustrations to the project's regular workflow, so the scheduled Routine adds illustrations from time to time alongside polishing. | Built 2026-12-03 (`prompts/illustrations.md`); running, to be judged by Tom on the first drawings it makes |
 | 4 | Once illustrations are being added automatically: build Tom an interface for reviewing and commenting on illustrations added in recent days or weeks. Claude revises as he directs. These review sessions are Tom's, held when he chooses, separate from the scheduled runs. | Not started |
 
 ## Standing arrangements
@@ -48,3 +48,24 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
   the entries by topic once there are more than 60.
 - **Tom checks on his phone.** Once drawings are being added he looks at them on an iPhone 15 and
   asks for changes where needed. He found the family tree readable enough there.
+
+## How stage 3 works (built 2026-12-03)
+
+- **A Routine mode.** `illustrations` has weight 0.08 in `pipeline/routine-config.json`: about one
+  cycle in eleven, each making about two drawings. Its prompt is `prompts/illustrations.md`.
+- **A queue.** `illustrations/queue.json` lists the words waiting to be drawn, seeded with 53
+  traditional objects. The mode restocks it when fewer than 10 wait, choosing from
+  `python3 build/illustrations.py suggest` by the rule that only typical objects get a drawing.
+- **Published before Tom sees it.** Tom cannot approve each drawing in advance once the Routine
+  makes them, so a new status, `published`, puts a drawing on the site when it has passed a blind
+  check: a fresh agent, shown only the picture, must name the object and find no confirmed fault.
+  A drawing that fails stays `drafted`, off the site.
+- **Tom's review afterwards.** He looks at published drawings on his iPhone 15 and says
+  `approved`, `revise` (with what to change) or `withdrawn`. A session records his verdict with
+  `python3 build/illustrations.py status <slug> …`. Drawings marked `revise` are redrawn first by
+  the next illustration cycle. Until stage 4 gives him an interface, each Routine pull request
+  lists its drawings, and `python3 build/illustrations.py list --status published` lists all
+  that wait for him.
+- **A brake.** The mode sleeps while 40 published drawings wait for his review (unless one is
+  marked `revise`), and when the drawing tools are not installed.
+

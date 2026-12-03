@@ -117,3 +117,13 @@ asked for a prominent "Entries with illustrations" link on the Lists page, leadi
 thumbnails that updates itself and is later grouped by category (built: `lists/illustrated.html`),
 and for the Explore page to be put on hold with its link removed from every page (done; see
 `CLAUDE.md`). Then: "move on to Stage 3."
+
+**Stage 3 built (same day).** A Routine mode, `illustrations` (weight 0.08; prompt
+`prompts/illustrations.md`), draws about two illustrations a cycle from a queue
+(`illustrations/queue.json`, seeded with 53 traditional objects). Because Tom now reviews after
+the fact, a status `published` was added: a drawing goes on the site when a fresh agent, shown
+only the picture, names the object and finds no confirmed fault. Only Tom's word sets `approved`;
+`revise` sends a drawing back to be redrawn first; `withdrawn` takes it off the site. The mode
+sleeps while 40 published drawings wait for him. Details: "How stage 3 works" in `ROADMAP.md`.
+The first Routine drawings are the real test of the written workflow, since a different model
+will be following it without Fable's memory of stage 1.

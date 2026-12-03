@@ -21,7 +21,7 @@
           "caption": {"type": "string", "description": "Optional line under the drawing. English; Japanese words with furigana as {漢字|かな}"},
           "width": {"type": "integer", "minimum": 120, "maximum": 640, "description": "Display width in CSS px. Omit for the default of the kind and canvas"},
           "placement": {"enum": ["side", "block"], "description": "side = beside the headword on wide screens; block = centred under the header. Omit for the default (object: side, diagram: block)"},
-          "status": {"enum": ["drafted", "approved", "revise"], "description": "Only approved drawings appear on the site. revise = Tom has asked for changes"},
+          "status": {"enum": ["drafted", "published", "approved", "revise", "withdrawn"], "description": "On the site: published (made by the Routine, independent check passed, Tom has not reviewed it), approved (Tom has), revise (Tom asked for changes). Off the site: drafted, withdrawn"},
           "history": {
             "type": "array",
             "minItems": 1,
@@ -31,7 +31,7 @@
               "additionalProperties": false,
               "properties": {
                 "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
-                "event": {"enum": ["drafted", "approved", "revise", "revised"]},
+                "event": {"enum": ["drafted", "published", "approved", "revise", "withdrawn"]},
                 "note": {"type": "string"}
               }
             }
