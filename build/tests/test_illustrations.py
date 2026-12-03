@@ -198,5 +198,41 @@ class ListPageTest(Sandbox):
         self.assertNotIn('explore.html', html_utils.generate_nav_header('../', explore_word='00001_x'))
 
 
+class RoutineTest(Sandbox):
+    def test_published_shows_on_the_site_but_needs_a_blind_check(self):
+        it = item(status='drafted')
+        data = {'illustrations': [it]}
+        ill.set_status(data, 'furin', 'published', when='2026-12-05')
+        self.assertTrue(any('blind check' in e for e in self.check(it)))
+        it['history'][-1]['note'] = 'blind check: identified as a wind chime; no faults'
+        self.assertEqual(self.check(it), [])
+        self.assertIn('09929_fuurin', ill.entry_map(data, self.svg_dir))
+        ill.set_status(data, 'furin', 'revise', note='Tom: strip too short')
+        self.assertIn('09929_fuurin', ill.entry_map(data, self.svg_dir))
+        ill.set_status(data, 'furin', 'withdrawn')
+        self.assertEqual(ill.entry_map(data, self.svg_dir), {})
+
+    def test_waiting_puts_redraws_first(self):
+        data = {'illustrations': [item(status='drafted'), item(slug='koma', status='drafted')]}
+        ill.set_status(data, 'koma', 'revise', note='thicker cord')
+        queue = {'items': [{'word': '扇子', 'entries': ['09929_fuurin'], 'kind': 'object', 'status': 'queued', 'added': '2026-12-03'},
+                           {'word': '傘', 'entries': ['09929_fuurin'], 'kind': 'object', 'status': 'done', 'added': '2026-12-03'}]}
+        w = ill.waiting(queue, data)
+        self.assertEqual([i['slug'] for i in w['revise']], ['koma'])
+        self.assertEqual([q['word'] for q in w['queued']], ['扇子'])
+
+    def test_queue_checks(self):
+        ok = {'word': '扇子', 'entries': ['09929_fuurin'], 'kind': 'object', 'status': 'queued', 'added': '2026-12-03'}
+        self.assertEqual(ill.validate_queue({'items': [ok]}, self.entries_dir), [])
+        bad = dict(ok, entries=['00001_none'], status='skipped')
+        errors = ill.validate_queue({'items': [ok, dict(ok), bad]}, self.entries_dir)
+        self.assertTrue(any('listed twice' in e for e in errors))
+        self.assertTrue(any('does not exist' in e for e in errors))
+        self.assertTrue(any('without a reason' in e for e in errors))
+
+    def test_the_real_queue_is_valid(self):
+        self.assertEqual(ill.validate_queue(), [])
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -222,13 +222,18 @@ python3 build/illustrations.py add furin --kind object --word 風鈴 \
     --alt "A glass wind chime shaped like a small bowl upside down, with a strip of paper hanging from its clapper." \
     --entries 09929_fuurin                               # recorded as drafted: not on the site yet
 python3 build/illustrations.py status furin revise --note "Tom: paper strip too short"   # he asked for changes
+python3 build/illustrations.py status furin published --note "blind check: identified as a wind chime; no faults"   # the Routine
 python3 build/illustrations.py status furin approved     # only after Tom has said so
 python3 build/illustrations.py list --status drafted     # what is waiting for him
 python3 build/illustrations.py validate                  # the CI gate
 ```
 
-- **Only Tom's word makes a drawing `approved`.** A new or redrawn illustration is `drafted`
-  until he has seen it. When an approved drawing is redrawn, set it back to `drafted`.
+- **Statuses.** `drafted`: not on the site. `published`: on the site after a blind check
+  (`prompts/illustrations.md`, step 5), waiting for Tom's review; the note must begin
+  `blind check:`. `approved`: Tom has said so, and **only his word sets it**. `revise`: he asked
+  for changes; it stays on the site and is redrawn first. `withdrawn`: he took it off.
+- **In a session with Tom**, show him the drawing and record his verdict; a drawing he has seen
+  and accepted goes straight from `drafted` to `approved`.
 - **`--alt`** is one English sentence that says what the picture shows, for readers who cannot
   see it. **`--caption`** is optional and is for a drawing that shows more than the page's own
   word (臼 and 杵 together; the parts of a kimono); write kanji as `{漢字|かな}`.

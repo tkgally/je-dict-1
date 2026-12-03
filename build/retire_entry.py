@@ -204,8 +204,9 @@ def update_references(old: str, new: str, *, drop_crossrefs: bool, dry_run: bool
     from explore_groups import replace_member
     report["files"].update(replace_member(old, new, dry_run=dry_run, groups_dir=ROOT / "explore" / "groups"))
     # the illustration catalog lists the entries each drawing appears on
-    from illustrations import replace_entry
+    from illustrations import replace_entry, replace_entry_in_queue
     report["files"].update(replace_entry(old, new, dry_run=dry_run, path=ROOT / "illustrations" / "catalog.json"))
+    report["files"].update(replace_entry_in_queue(old, new, dry_run=dry_run, path=ROOT / "illustrations" / "queue.json"))
     return report
 
 

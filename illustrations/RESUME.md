@@ -29,13 +29,24 @@ to make the drawings look natural.
   entries (`lists/illustrated.html`). Tom approved the layout and ruled that a diagram appears on
   the page of every word it labels. "What stage 2 settled" in `ROADMAP.md` describes the design;
   "Putting a drawing on entry pages" in `WORKFLOW.md` gives the commands.
-- **Current stage: 3**, which Tom asked for on 3 December 2026: make illustrations part of the
-  scheduled Routine.
+- **Current stage: 3, built and switched on.** Tom asked for it on 3 December 2026. The
+  Routine's `illustrations` mode (`prompts/illustrations.md`) makes about two drawings a cycle
+  from `illustrations/queue.json`; a drawing that passes a blind check goes on the site as
+  `published`, and Tom reviews it afterwards on his iPhone 15. "How stage 3 works" in
+  `ROADMAP.md` has the design. No Routine cycle had made a drawing yet when this was written.
+- **Next action in an interactive session:** ask Tom for his verdicts on the drawings listed by
+  `python3 build/illustrations.py list --status published`, and record each with
+  `python3 build/illustrations.py status <slug> approved|revise|withdrawn --note "<his words>"`.
+  Redraw the `revise` ones (or leave them to the Routine). If the Routine's first drawings are
+  poor, tighten `prompts/illustrations.md` and the lessons in `WORKFLOW.md`, or lower the mode's
+  weight in `pipeline/routine-config.json`. Do not start stage 4 (the review interface) until
+  Tom says so.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).
-- **Model:** this session was Fable's. Regular creation and revision later will be done by Opus,
-  so write everything down plainly enough for a different model to follow.
+- **Model:** stages 1 to 3 were built by Fable. The Routine's drawings are made by whichever model
+  runs the Routine (Opus, by Tom's plan), so write everything down plainly enough for a different
+  model to follow.
 - **Open points:** none blocking. The reading sizes used in the two diagrams are approved for
   those diagrams (`label-decisions.md`); principles for all diagrams are still to be drawn out.
 

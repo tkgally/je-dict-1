@@ -166,11 +166,14 @@ python3 build/check_no_binaries.py                     # CI gate: no audio files
 ## Illustrations (illustrations/; start at illustrations/RESUME.md)
 
 ```bash
-python3 build/illustrations.py validate             # CI gate: the catalog's drawings and entries exist, approvals are recorded
+python3 build/illustrations.py validate             # CI gate: the catalog's and the queue's drawings and entries exist; approvals and blind checks are recorded
 python3 build/illustrations.py list [--status drafted]   # Every drawing: status, kind, word, entries
 python3 build/illustrations.py show <slug>          # One catalog record in full
 python3 build/illustrations.py add <slug> --kind object --word 風鈴 --alt "…" --entries <id> [<id> …]   # New drawing, as drafted
-python3 build/illustrations.py status <slug> approved|drafted|revise [--note "…"]   # Tom's verdict, or a redraw
+python3 build/illustrations.py status <slug> drafted|published|approved|revise|withdrawn [--note "…"]   # A blind check passed (published), Tom's verdict, or a redraw
+python3 build/illustrations.py queue                # What the next illustration cycle works on: redraws first, then queued words
+python3 build/illustrations.py queue add 扇子 --entries 04039_sensu --kind object   # Queue a word (also: queue done <word> --slug <slug>, queue skip <word> --reason "…")
+python3 build/illustrations.py suggest --n 120      # Noun entries from concrete fields without a drawing: raw material for restocking the queue
 ```
 
 ## Explore page (explore.html; data in explore/, prompts/explore_groups.md)

@@ -53,6 +53,10 @@ def neutral_signals():
         "audio_backlog": 400,
         "days_since_audio": 0.5,
         "explore_ungrouped": 20000,
+        "illustration_tools": True,
+        "illustrations_revise": 0,
+        "illustrations_queued": 30,
+        "illustrations_unreviewed": 4,
     }
 
 
@@ -499,6 +503,42 @@ class TestExploreGroupsMode(unittest.TestCase):
                 self.assertIsNone(rn.explore_ungrouped([]))
             finally:
                 rn.EXPLORE_GROUPS = saved
+
+
+class TestIllustrationsMode(unittest.TestCase):
+    def test_runs_at_about_its_weight(self):
+        cfg = base_config()
+        mult, reasons = rn.compute_multipliers(neutral_signals(), cfg, remaining=5.0)
+        self.assertEqual(mult["illustrations"], 1.0)
+        self.assertTrue(any("30 words queued" in r for r in reasons["illustrations"]))
+        n = 2000
+        tally, _ = simulate(cfg, neutral_signals(), remaining=5.0, n=n)
+        self.assertAlmostEqual(tally["illustrations"] / n, 0.08 / 1.08, delta=0.03)
+
+    def test_sleeps_without_the_drawing_tools(self):
+        sig = neutral_signals()
+        sig["illustration_tools"] = False
+        mult, _ = rn.compute_multipliers(sig, base_config(), remaining=5.0)
+        self.assertEqual(mult["illustrations"], 0.0)
+
+    def test_pauses_while_too_many_wait_for_review_unless_a_redraw_is_asked(self):
+        sig = neutral_signals()
+        sig["illustrations_unreviewed"] = 40
+        mult, reasons = rn.compute_multipliers(sig, base_config(), remaining=5.0)
+        self.assertEqual(mult["illustrations"], 0.0)
+        self.assertTrue(any("wait for Tom" in r for r in reasons["illustrations"]))
+        sig["illustrations_revise"] = 1
+        mult, _ = rn.compute_multipliers(sig, base_config(), remaining=5.0)
+        self.assertEqual(mult["illustrations"], 1.0)
+
+    def test_params(self):
+        p = rn.build_params("illustrations", neutral_signals(), base_config(), 5.0)
+        self.assertEqual(p, {"redraw": 0, "queued": 30, "unreviewed": 4, "drawings": 2})
+
+    def test_signals_read_the_catalog_and_queue(self):
+        sig = rn.illustration_signals()
+        self.assertGreaterEqual(sig["illustrations_queued"], 0)
+        self.assertIn("illustration_tools", sig)
 
 
 if __name__ == "__main__":

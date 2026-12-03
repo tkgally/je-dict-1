@@ -6,7 +6,7 @@ debt-based weighted scheduler with bounded health nudges, then emits the choice
 as JSON on stdout for prompts/routine2.md to act on.
 
 Modes: polish, systemic-fix, accuracy-review, new-entries, candidates, wiki, audio,
-conjugation-check, explore-groups.
+conjugation-check, explore-groups, illustrations.
 `candidates` self-suppresses while the candidate queue is sufficiently stocked
 (counting closure and brainstorm candidates, not those from ezFurigana lookup
 reports) unless ezFurigana rows wait for a verdict;
@@ -26,7 +26,12 @@ conjugation_check_min_days_between_runs days have passed since the last one
 weight. `explore-groups` (curated groups for the Explore page,
 prompts/explore_groups.md) self-suppresses while fewer than
 explore_groups_min_ungrouped entries are in no curated group: it works through
-the dictionary once, then wakes only when new entries have piled up.
+the dictionary once, then wakes only when new entries have piled up (the mode
+is out of enabled_modes since 2026-12-03, while the Explore page is on hold).
+`illustrations` (code-drawn illustrations for entries, prompts/illustrations.md)
+self-suppresses when the drawing tools are not installed in this environment,
+and while illustrations_max_unreviewed or more drawings are on the site that
+Tom has not reviewed yet, so unreviewed work cannot pile up.
 
 Design: archive/enhancement/unified-routine-plan-2026-06-09.md §4 (updated by
 enhancement/assessment-2026-09-02.md).
@@ -72,13 +77,17 @@ REVIEWS_DIR = PROJECT_ROOT / "reviews"
 BACKLOG_QUEUE = PROJECT_ROOT / "planning" / "wiki" / "ideas" / "backlog-queue.json"
 AUDIO_CONFIG = PROJECT_ROOT / "audio" / "config.json"
 EXPLORE_GROUPS = PROJECT_ROOT / "explore" / "groups"
+ILLUSTRATION_CATALOG = PROJECT_ROOT / "illustrations" / "catalog.json"
+ILLUSTRATION_QUEUE = PROJECT_ROOT / "illustrations" / "queue.json"
 
 ALL_MODES = ["polish", "systemic-fix", "accuracy-review", "new-entries",
-             "candidates", "wiki", "audio", "conjugation-check", "explore-groups"]
+             "candidates", "wiki", "audio", "conjugation-check", "explore-groups",
+             "illustrations"]
 
 DEFAULT_CONFIG = {
     "enabled_modes": ["polish", "systemic-fix", "accuracy-review", "new-entries",
-                      "candidates", "wiki", "audio", "conjugation-check", "explore-groups"],
+                      "candidates", "wiki", "audio", "conjugation-check", "explore-groups",
+                      "illustrations"],
     "weights": {
         "polish": 0.23,
         "systemic-fix": 0.16,
@@ -89,6 +98,7 @@ DEFAULT_CONFIG = {
         "audio": 0.09,
         "conjugation-check": 0.0,
         "explore-groups": 0.12,
+        "illustrations": 0.08,
     },
     "floors": {"wiki": 0.15, "conjugation-check": 0.3},
     "nudges": {
@@ -103,12 +113,14 @@ DEFAULT_CONFIG = {
         "audio_max_days_between_runs": 3.0,
         "audio_high_backlog": 1500,
         "explore_groups_min_ungrouped": 300,
+        "illustrations_max_unreviewed": 40,
+        "illustrations_per_cycle": 2,
         "min_multiplier": 0.5,
         "max_multiplier": 2.0,
     },
     "anti_repeat_modes": ["new-entries", "accuracy-review", "systemic-fix",
                           "candidates", "wiki", "audio", "conjugation-check",
-                          "explore-groups"],
+                          "explore-groups", "illustrations"],
     "anti_repeat_override_multiplier": 1.8,
     "openrouter": {"daily_cap_usd": 15.0, "per_session_cap_usd": 5.0,
                    "accuracy_daily_cap_usd": 10.0, "brainstorm_cap_usd": 0.5,
@@ -256,6 +268,7 @@ def compute_signals():
 
     return {
         "explore_ungrouped": explore_ungrouped(entries),
+        **illustration_signals(),
         "audio_production_enabled": audio_enabled,
         "audio_backlog": audio_backlog() if audio_enabled else None,
         "candidate_count": candidate_count,
@@ -267,6 +280,31 @@ def compute_signals():
         "cross_model_review_next": parse_next(XMODEL_PROGRESS),
         "unharvested_observations": unharvested,
         "open_backlog_items": open_backlog,
+    }
+
+
+def illustration_tools_ok():
+    """True when this environment can draw: Blender as a Python module, the image
+    and font libraries, and rsvg-convert (illustrations/README.md)."""
+    import importlib.util
+    import shutil
+    try:
+        mods = all(importlib.util.find_spec(m) for m in ("bpy", "skimage", "fontTools"))
+    except (ImportError, ValueError):
+        mods = False
+    return bool(mods and shutil.which("rsvg-convert"))
+
+
+def illustration_signals():
+    """Drawings Tom wants redrawn, words queued for a drawing, drawings on the site
+    that he has not reviewed yet (illustrations/catalog.json, queue.json)."""
+    catalog = load_json(ILLUSTRATION_CATALOG, {}).get("illustrations", [])
+    queue = load_json(ILLUSTRATION_QUEUE, {}).get("items", [])
+    return {
+        "illustration_tools": illustration_tools_ok(),
+        "illustrations_revise": sum(1 for i in catalog if i.get("status") == "revise"),
+        "illustrations_queued": sum(1 for q in queue if q.get("status") == "queued"),
+        "illustrations_unreviewed": sum(1 for i in catalog if i.get("status") == "published"),
     }
 
 
@@ -516,6 +554,24 @@ def compute_multipliers(signals, config, remaining, acc_remaining=None):
     elif ung is not None:
         reasons["explore-groups"].append(f"{ung} entries not yet in a curated group")
 
+    # illustrations: needs the drawing tools; pauses while too many drawings wait
+    # for Tom's review, unless he has asked for a redraw
+    unrev = signals.get("illustrations_unreviewed") or 0
+    redraw = signals.get("illustrations_revise") or 0
+    imax = int(nz.get("illustrations_max_unreviewed", 40))
+    if signals.get("illustration_tools") is False:
+        mult["illustrations"] = 0.0
+        reasons["illustrations"].append("drawing tools not installed in this environment")
+    elif redraw:
+        reasons["illustrations"].append(f"{redraw} drawing(s) Tom asked to have redrawn")
+    elif unrev >= imax:
+        mult["illustrations"] = 0.0
+        reasons["illustrations"].append(
+            f"{unrev} drawings on the site wait for Tom's review (>= {imax})")
+    else:
+        reasons["illustrations"].append(
+            f"{signals.get('illustrations_queued') or 0} words queued, {unrev} drawings unreviewed")
+
     # systemic-fix: hard suppression when there is no open, batch-ready backlog
     if signals.get("open_backlog_items", 0) <= 0:
         mult["systemic-fix"] = 0.0
@@ -605,6 +661,11 @@ def build_params(choice, signals, config, remaining, acc_remaining=None):
         return {}
     if choice == "explore-groups":
         return {"ungrouped": signals.get("explore_ungrouped"), "approx_entries": 700}
+    if choice == "illustrations":
+        return {"redraw": signals.get("illustrations_revise") or 0,
+                "queued": signals.get("illustrations_queued") or 0,
+                "unreviewed": signals.get("illustrations_unreviewed") or 0,
+                "drawings": int(config["nudges"].get("illustrations_per_cycle", 2))}
     if choice == "conjugation-check":
         cap = float(config["openrouter"].get("conjugation_check_cap_usd", 1.0))
         return {"model_tables": 1000,
