@@ -1,6 +1,6 @@
 """だるま (daruma): a round papier-mâché doll of the monk Bodhidharma, weighted so that it rights
 itself when pushed over. Sold with blank eyes: one is painted in when a wish is made, the other
-when it comes true. Red body, white face, heavy black eyebrows and beard, 福 (good fortune) in gold
+when it comes true. Shown with the first eye painted. Red body, white face, heavy black eyebrows and beard, 福 (good fortune) in gold
 on the belly."""
 import math, sys
 from bl import Scene, Vector, catmull, save, rot, move, ellipsoid, circle2d, glyphs
@@ -39,6 +39,8 @@ def build():
     for sg in (-1, 1):
         # eye: large, round and blank
         s.surf_patch(f"eye{sg}", skin, cm(circle2d(sg * 2.55, 10.85, 1.5, 1.5, k=40)), {"fill": None}, rings=4, edge="d", lift_by=0.09)
+        if sg == 1:      # the doll's left eye, on our right: the one painted in when the wish is made
+            s.surf_patch("pupil", skin, cm(circle2d(sg * 2.55, 10.85, 0.9, 0.9, k=32)), rings=3, lift_by=0.12)
         # eyebrow: a heavy brush stroke from above the nose, over the eye and down its outer side
         up = catmull([(sg * 0.35, 12.3), (sg * 1.4, 13.2), (sg * 3.0, 13.6), (sg * 4.7, 13.0), (sg * 5.7, 11.6), (sg * 5.9, 10.4)], per=6)
         lo = catmull([(sg * 5.2, 10.6), (sg * 4.7, 11.9), (sg * 3.7, 12.7), (sg * 2.5, 12.9), (sg * 1.4, 12.6), (sg * 0.6, 11.9)], per=6)

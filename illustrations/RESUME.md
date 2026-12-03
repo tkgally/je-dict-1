@@ -22,22 +22,22 @@ to make the drawings look natural.
 
 ## Where things stand (update this section at the end of every session)
 
-- **Current stage: 1, first set made, waiting for Tom's review.** On 3 December 2026 Fable drew
-  15 objects and 2 diagrams from scratch (list in `README.md`; scripts in `blender/` and `src/`,
-  drawings in `svg/`) and sent Tom a contact sheet. Tom has not yet commented on any of them.
-- **Next action:** take Tom's corrections drawing by drawing. Fix each, and write each general
-  one into `WORKFLOW.md` (lessons 14 to 21 there are Fable's own, not yet confirmed by Tom).
-  To show him the set again, rebuild every drawing and make a contact sheet (PNG, sent to him,
-  never committed). Do not start stage 2 until he says the first set is approved.
-- **Weak points Fable reported to Tom with the sheet:** 独楽 (awkward pose, the foot reads as a
-  lobe); 招き猫 (much better than the trial, but the face and the size of the coin are a matter
-  of taste); だるま (both eyes left blank, as sold: Tom may prefer one painted in); けん玉 (the
-  string on the ground); 風鈴 (glass drawn opaque); 三味線 (strings barely visible at 260 px, and
-  the plectrum is stubbier than the photograph); 着物 diagram (flat, schematic garment).
+- **Current stage: 1, first set revised once, waiting for Tom's second look.** On 3 December 2026
+  Fable drew 15 objects and 2 diagrams from scratch (list in `README.md`; scripts in `blender/`
+  and `src/`, drawings in `svg/`). Tom reviewed them the same day and asked for six changes, all
+  made (lessons 22 to 28 in `WORKFLOW.md`): a separate pattern for ground shadows, on every
+  drawing; 招き猫's raised arm longer, its patch removed, the body rebalanced; one eye of the
+  だるま painted; a thicker, longer cord for the 独楽; the 杵 propped with its handle on the floor.
+  **He approved the two diagrams.** A revised contact sheet was sent to him.
+- **Next action:** take Tom's verdict on the revised objects. Fix what he names and write each
+  general point into `WORKFLOW.md`. Do not start stage 2 until he says the first set is approved.
+- **Points Fable still thinks weak, which Tom did not raise:** けん玉 (the string on the ground),
+  三味線 (strings barely visible at 260 px; plectrum stubbier than the photograph), 風鈴 (glass
+  drawn opaque), 独楽 (the cord lies flat and is seen edge-on).
 - **Model:** this session was Fable's. Regular creation and revision later will be done by Opus,
   so write everything down plainly enough for a different model to follow.
-- **Open points:** the readings in the two diagrams use the starting sizes in
-  `label-decisions.md`, which Tom has not yet ruled on. The trial's frozen directory is unchanged.
+- **Open points:** none blocking. The reading sizes used in the two diagrams are approved for
+  those diagrams (`label-decisions.md`); principles for all diagrams are still to be drawn out.
 
 ## Before working
 

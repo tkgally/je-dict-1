@@ -23,7 +23,7 @@ illustrations/
   trial-2026-12-02/    the first trial, frozen: drawings from both routes, baselines, comparison page
 ```
 
-The stage 1 first set (3 December 2026, awaiting Tom's review) is 15 objects in `blender/` and 2
+The stage 1 first set (3 December 2026, revised once after Tom's review; diagrams approved, objects awaiting his second look) is 15 objects in `blender/` and 2
 diagrams in `src/`, built into `svg/`:
 
 | Slug | Word | Entry |
@@ -78,7 +78,7 @@ differs slightly from the frozen SVG.
 ## Style
 
 Three canvases: square 240 × 240, wide 320 × 160, tall 160 × 320. Three line weights (outline 1.6,
-inner 1.0, fine 0.6). Three hatches (light, dark, cross) and a stipple. Solid black only for small
+inner 1.0, fine 0.6). Three hatches (light, dark, cross), a fine cross-hatch kept for shadows on the ground, and a stipple. Solid black only for small
 dark areas. To restyle everything, edit `kit/style.json` and rebuild: the style is stamped into
 each file's own `<style>` block, with every id and class prefixed by the file's slug.
 

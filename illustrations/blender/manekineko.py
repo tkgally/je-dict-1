@@ -26,20 +26,22 @@ def build():
     parts.append(s.tube("leg_dn", catmull([(1.7, -2.4, 8.2), (1.75, -3.3, 5.0), (1.7, -3.7, 1.6)], per=6), [1.5, 1.45, 1.4, 1.35, 1.3, 1.3,
                         1.3, 1.3, 1.3, 1.3, 1.3, 1.3, 1.3], seg=20))
     parts.append(s.ball("paw_dn", (1.7, -4.2, 0.95), 1.0, scale=(1.45, 1.7, 0.95), seg=24))
-    # the raised front leg (the cat's right, our left): up beside the head, paw bent forward
-    arm = catmull([(-3.4, 0.3, 7.4), (-5.3, -0.5, 9.0), (-6.3, -1.0, 11.3), (-6.4, -1.3, 13.6)], per=6)
-    parts.append(s.tube("leg_up", arm, [1.6 - 0.012 * i for i in range(len(arm))], seg=20))
-    PC, PR = (-6.4, -2.0, 14.5), (1.55, 1.75, 1.45)
-    parts.append(s.ball("paw_up", PC, 1.0, scale=PR, seg=24))
     cat = s.blend("cat", parts, voxel=0.13, smooth=14)
+    # the raised front leg (the cat's right, our left): a long foreleg from low on the chest up past the
+    # cheek, paw bent forward. Fused separately from the body, so its whole length is outlined against the torso.
+    arm = catmull([(-2.6, -1.6, 5.6), (-3.9, -2.3, 7.6), (-4.9, -2.3, 10.2), (-5.3, -2.0, 12.6), (-5.3, -1.9, 14.2)], per=6)
+    PC, PR = (-5.3, -2.7, 15.0), (1.4, 1.65, 1.35)
+    leg = s.blend("leg_up", [s.tube("leg_up_t", arm, [1.5 - 0.012 * i for i in range(len(arm))], seg=20),
+                             s.ball("paw_up", PC, 1.0, scale=PR, seg=24)], voxel=0.11, smooth=10)
     head = s.snap(cat, ellipsoid(HC, HR))
     body = s.snap(cat, ellipsoid(BC, BR))
     s.eps = 0.035
     # toes
-    for name, c, r, us, v0, v1 in (("paw_up", PC, PR, (-22, 22), -45, 30), ("paw_dn", (1.7, -4.2, 0.95), (1.45, 1.7, 0.95), (-24, 24), 5, 62),
-                                   ("hindL", (-3.5, -3.6, 1.0), (1.55, 2.2, 1.0), (-24, 24), 5, 62),
-                                   ("hindR", (3.5, -3.6, 1.0), (1.55, 2.2, 1.0), (-24, 24), 5, 62)):
-        sf = s.snap(cat, ellipsoid(c, r))
+    for name, ob, c, r, us, v0, v1 in (("paw_up", leg, PC, PR, (-22, 22), -45, 30),
+                                       ("paw_dn", cat, (1.7, -4.2, 0.95), (1.45, 1.7, 0.95), (-24, 24), 5, 62),
+                                       ("hindL", cat, (-3.5, -3.6, 1.0), (1.55, 2.2, 1.0), (-24, 24), 5, 62),
+                                       ("hindR", cat, (3.5, -3.6, 1.0), (1.55, 2.2, 1.0), (-24, 24), 5, 62)):
+        sf = s.snap(ob, ellipsoid(c, r))
         s.surf_lines("toes_" + name, sf, [[(u, v0 + (v1 - v0) * i / 8) for i in range(9)] for u in us], "d")
     # inside of the ears
     for sg in (-1, 1):
@@ -75,11 +77,9 @@ def build():
     s.surf_patch("spot_head", head, catmull([(18, 62), (40, 52), (58, 38), (52, 26), (36, 32), (20, 46)], per=5, closed=True),
                  {"fill": "hx"}, rings=5, edge="f")
     s.surf_patch("spot_body", body, circle2d(64, -14, 13, 20), {"fill": "hx"}, rings=5, edge="f")
-    arm_s = s.snap(cat, ellipsoid((-5.6, -1.3, 10.6), (1.6, 1.6, 2.4)))
-    s.surf_patch("spot_arm", arm_s, circle2d(-20, 0, 34, 30), {"fill": "hx"}, rings=4, edge="f")
     return s
 
 
 if __name__ == "__main__":
-    d = build().render("manekineko", "招き猫 (maneki-neko, beckoning cat)", az=-14, el=9, ground=0.0, shade_at=-0.3, shadow_len=0.15, crease=100)
+    d = build().render("manekineko", "招き猫 (maneki-neko, beckoning cat)", az=-8, el=9, ground=0.0, shade_at=-0.3, shadow_len=0.15, crease=100)
     save(d, "manekineko", png=sys.argv[1] if len(sys.argv) > 1 else None)

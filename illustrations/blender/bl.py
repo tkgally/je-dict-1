@@ -511,14 +511,14 @@ class Scene:
         shade_on = np.array([st["shade"] for st in styles] + [False])[idb]
         inside_kind = np.array([{"d": 3, "l": 2, "x": 4, None: 0, "k": 1}[st["inside"]] for st in styles] + [0])[idb]
         vis = idb >= 0
-        cls = np.zeros((Hp, Wp), dtype=np.int8)                 # 0 paper 1 black 2 light 3 dark 4 cross 5 stipple
+        cls = np.zeros((Hp, Wp), dtype=np.int8)                 # 0 paper 1 black 2 light 3 dark 4 cross 5 stipple 6 ground shadow
         cls[vis] = fill[vis]
         inner = vis & backb & (inside_kind > 0) & (cls != 1)
         cls[inner] = inside_kind[inner]
         dark_side = vis & shade_on & ~inner & (nlb < shade_at)
         cls[dark_side & (cls == 0)] = 2
         cls[dark_side & (fill == 2)] = 3
-        cls[shadow] = 2
+        cls[shadow] = 6                                         # the ground's own pattern, never the object's
 
         d = Drawing(slug, title, canvas=canvas)
         frame = d.clip(f"M0,0 H{W_} V{H_} H0 Z")
@@ -544,6 +544,7 @@ class Scene:
         regions(cls == 2, "hl", open_r=2.0)
         regions(cls == 3, "hd")
         regions(cls == 4, "hx")
+        regions(cls == 6, "hg", open_r=2.0)
         regions(cls == 5, "st", open_r=0)
         regions(cls == 1, "k", min_area=0.6, open_r=0)
 

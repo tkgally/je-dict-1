@@ -22,14 +22,16 @@ def build():
                        (r_out(z) + 0.05) * math.sin(math.radians(a + 1.2 * math.sin(z * 0.3 + j))), z) for z in
                       [z0 + (z1 - z0) * i / 10 for i in range(11)]])
     s.lines("grain", grain, "f")
-    # mallet: its head resting in the bowl, the handle standing up at an angle
-    ang = 35
-    M = rot("Z", 24) @ move(1.0, 0, 51.5) @ rot("Y", -ang)        # local x = along the head
+    # mallet: propped against the mortar. The head lies on the rim with one end down in the bowl,
+    # and the handle slopes down to the floor. Worked out in the upright plane through the axis:
+    # the head's axis rises at 40 degrees, the handle (at right angles to it) drops at 50.
+    ang = 40
+    M = rot("Z", -14) @ move(16.2, 0, 53.9) @ rot("Y", -ang)     # local x = along the head, local -z = down the handle
     s.lathe("head", [(0, -20), (4.9, -20), (5.5, -18.6), (5.8, 0), (5.5, 18.6), (4.9, 20), (0, 20)], seg=48, M=M @ rot("Y", 90))
-    s.tube("handle", [tuple(M @ Vector((7.0, 0, z))) for z in (-10.0, 0.0, 36.0, 70.0)], [1.9, 1.9, 1.8, 1.7], seg=20)
+    s.tube("handle", [tuple(M @ Vector((7.0, 0, z))) for z in (9.0, 0.0, -38.0, -74.0)], [1.7, 1.9, 1.9, 1.8], seg=20)
     return s
 
 
 if __name__ == "__main__":
-    d = build().render("usukine", "臼と杵 (usu and kine, mortar and mallet)", az=20, el=24, ground=0.0, shade_at=0.08, shadow_len=0.15)
+    d = build().render("usukine", "臼と杵 (usu and kine, mortar and mallet)", az=18, el=22, ground=0.0, shade_at=0.08, shadow_len=0.15)
     save(d, "usukine", png=sys.argv[1] if len(sys.argv) > 1 else None)

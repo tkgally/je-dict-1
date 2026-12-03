@@ -51,7 +51,7 @@ reused.
 **Left undone.** Figurine modelling in Blender needs to improve (lesson 9 in `WORKFLOW.md`). The
 setup script changes are unproven until a fresh session starts on the environment.
 
-## 2026-12-03: stage 1, the first set (Fable; Tom has not yet reviewed)
+## 2026-12-03: stage 1, the first set and Tom's first review (Fable, with Tom)
 
 **Aim.** A new first set of illustrations made from scratch with the settled workflow, including
 the ten trial objects drawn anew.
@@ -77,5 +77,13 @@ answered by the "Figurines" section of `WORKFLOW.md`). だるま's face follows 
 急須 spout and handle leave the body at measured angles and widen into it. The けん玉 string and
 提灯 handle were planned as paths. Lessons 14 to 21 in `WORKFLOW.md` are from this session.
 
-**Left undone.** Tom's review. Line weight is still machine-even (lesson 12). Readings in the
-diagrams still use unreviewed starting sizes.
+8. *Tom's review.* He approved both diagrams and the smaller readings. For the objects he asked
+   for: a ground shadow in a different pattern from the shading on the object (he saw the lines
+   run together on 火鉢 and 急須); a longer raised arm on 招き猫 with a longer line dividing it
+   from the torso, no patch on the arm, and less bulk on the viewer's left; one eye of the だるま
+   filled in; a thicker, longer cord for the 独楽; the 杵 repositioned with the end of its handle
+   on the floor.
+9. *Revisions.* All made. The ground shadow became a fine cross-hatch built into the renderer,
+   so it changed on every drawing. A revised contact sheet was sent. Lessons 22 to 28.
+
+**Left undone.** Tom's verdict on the revised set. Line weight is still machine-even (lesson 12).

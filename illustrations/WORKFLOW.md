@@ -125,6 +125,29 @@ From Tom's corrections in the trial:
 6. **Tom found the Blender drawings "much better"** than the kit drawings for objects. Depth,
    overlap and joins come out right without being faked.
 
+From Tom's corrections to the stage 1 first set (3 December 2026):
+
+22. **The shadow on the ground is a different pattern from the shading on the object.** With the
+    same diagonal hatch on both, the lines ran straight on from the dark side of the 火鉢 onto the
+    floor and the two merged. The ground shadow is now a fine cross-hatch at an angle to the
+    object's hatch (`ground` in `kit/style.json`, class `hg`); the renderer applies it to every
+    drawing, so a scene script cannot get this wrong.
+23. **A limb must read as a limb for its whole length.** The 招き猫's raised arm, fused into the
+    body, looked too short because only its upper part had an outline. It is now fused as a
+    separate piece that starts low on the chest, so a line divides it from the torso all the way
+    up. Fuse the body as one piece and a raised or free limb as another.
+24. **Check the balance of a figure's masses.** The same cat was too heavy on the viewer's left
+    (arm, haunch and a three-quarter view all on one side). Keep a raised limb close to the body
+    and turn the figure nearer to face-on.
+25. **Leave out markings that do not help.** The cross-hatched patch on the cat's arm was
+    unnecessary. One or two patches say "calico"; more is clutter.
+26. **Tools are shown resting naturally.** The 杵 stood with its handle in the air, which no one
+    would leave it doing. It is now propped on the 臼 with the end of its handle on the floor.
+    Before posing a second object, ask how a person would actually put it down.
+27. **Cords and strings need body.** The 独楽's cord as a single line was too thin and too short.
+    Draw a cord as a thin tube (two outlines) and give it enough length to be noticed.
+28. **だるま has one eye painted in.** Tom's choice over both eyes blank.
+
 From my own review during the trial:
 
 7. Accurate proportions make slender objects (三味線) look weak when drawn flat. A 3D view with
@@ -144,7 +167,7 @@ From my own review during the trial:
 13. Loose details in space, such as a hanging string or a wire handle, need their path planned as
     carefully as the solid parts (the けん玉 string and 提灯 handle both came out odd).
 
-From stage 1, first set (3 December 2026), before Tom's review:
+From my own work on the stage 1 first set (3 December 2026); Tom has seen the results and did not object:
 
 14. **Painted marks are placed in centimetres, not degrees.** On a turned body a mark given in
     degrees round the axis is squeezed or stretched as the radius changes (the first だるま had
