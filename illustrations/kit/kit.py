@@ -358,6 +358,7 @@ class Drawing:
             f".{p}-hl{{fill:url(#{p}-hatch-light);stroke:none}}",
             f".{p}-hd{{fill:url(#{p}-hatch-dark);stroke:none}}",
             f".{p}-hx{{fill:url(#{p}-hatch-cross);stroke:none}}",
+            f".{p}-hg{{fill:url(#{p}-hatch-ground);stroke:none}}",
             f".{p}-st{{fill:url(#{p}-stipple);stroke:none}}",
             f".{p}-hs{{stroke:{ink};fill:none}}",
             f".{p}-t{{font-family:{S['label']['font']};font-size:{S['label']['size']}px;fill:{ink}}}",
@@ -389,7 +390,7 @@ class Drawing:
         used = []
         for d in self._patterns():
             pid = d.split('id="')[1].split('"')[0]
-            cls = {"hatch-light": "hl", "hatch-dark": "hd", "hatch-cross": "hx", "stipple": "st"}[pid[len(self.slug) + 1:]]
+            cls = {"hatch-light": "hl", "hatch-dark": "hd", "hatch-cross": "hx", "hatch-ground": "hg", "stipple": "st"}[pid[len(self.slug) + 1:]]
             if f"{self.slug}-{cls}" in text:
                 used.append(d)
         style = "\n    ".join(r for r in self._style().split("\n    ")

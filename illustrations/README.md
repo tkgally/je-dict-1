@@ -12,6 +12,7 @@ illustrations/
   LOG.md               what happened in each session
   label-decisions.md   Tom's rulings on how readings appear in diagrams
   SOURCES.md           reference photographs consulted, with licenses
+  ref.py               finds reference photographs on Wikimedia Commons, reads their licenses, saves copies to look at
   kit/style.json       the look of every drawing: line weights, hatches, canvas sizes, label font
   kit/kit.py           the 2D kit: shapes, hatching, labels (used for diagrams, and by the Blender route for output)
   blender/bl.py        the Blender route: model builders, line extraction, shading
@@ -22,7 +23,28 @@ illustrations/
   trial-2026-12-02/    the first trial, frozen: drawings from both routes, baselines, comparison page
 ```
 
-`blender/` holds only `bl.py`, and `src/` and `svg/` do not exist yet: stage 1 starts from scratch.
+The stage 1 first set (3 December 2026, revised once after Tom's review; diagrams approved, objects awaiting his second look) is 15 objects in `blender/` and 2
+diagrams in `src/`, built into `svg/`:
+
+| Slug | Word | Entry |
+|---|---|---|
+| `hibachi` | 火鉢 | 06121_hibachi |
+| `kyusu` | 急須 | 04980_kyuusu |
+| `geta` | 下駄 | 03984_geta |
+| `zori` | 草履 | 04048_zouri |
+| `chochin` | 提灯 | 05800_chouchin |
+| `kendama` | けん玉 | 06523_kendama |
+| `shamisen` | 三味線 | 04464_shamisen |
+| `torii` | 鳥居 | 05956_torii |
+| `daruma` | だるま | 06539_daruma |
+| `manekineko` | 招き猫 | 06538_manekineko |
+| `furin` | 風鈴 | 09929_fuurin |
+| `kagamimochi` | 鏡餅 | 19469_kagamimochi |
+| `koma` | 独楽 | 10104_koma |
+| `toro` | 灯籠 | 13409_tourou |
+| `usukine` | 臼 and 杵 | 26038_usu, 26037_kine |
+| `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
+| `ojioba` (diagram) | おじ, おば | 00979_oji, 00978_oba |
 
 ## Tools
 
@@ -38,6 +60,8 @@ The cloud environment's setup script installs these.
 ```bash
 python3 illustrations/build.py <slug> --png /tmp/out          # a diagram in src/
 cd illustrations/blender && python3 <slug>.py /tmp/out        # an object; writes ../svg/<slug>.svg and a PNG
+python3 illustrations/ref.py /tmp/ref --search "風鈴"          # reference photographs: candidates on Commons
+python3 illustrations/ref.py /tmp/ref "File:Glass_windchime.JPG"   # save a copy, print author and licenses
 ```
 
 To rebuild something from the trial for reference:
@@ -47,12 +71,14 @@ python3 illustrations/build.py --dir trial-2026-12-02 ojioba
 cd illustrations/trial-2026-12-02/blender && PYTHONPATH=../../blender python3 kyusu.py /tmp/out
 ```
 
-PNGs are for looking at only and are never committed.
+PNGs are for looking at only and are never committed. The trial's Blender scenes run on the current
+`bl.py`, whose shading has changed since (thin hatching is dropped), so a rebuilt trial drawing
+differs slightly from the frozen SVG.
 
 ## Style
 
 Three canvases: square 240 × 240, wide 320 × 160, tall 160 × 320. Three line weights (outline 1.6,
-inner 1.0, fine 0.6). Three hatches (light, dark, cross) and a stipple. Solid black only for small
+inner 1.0, fine 0.6). Three hatches (light, dark, cross), a fine cross-hatch kept for shadows on the ground, and a stipple. Solid black only for small
 dark areas. To restyle everything, edit `kit/style.json` and rebuild: the style is stamped into
 each file's own `<style>` block, with every id and class prefixed by the file's slug.
 
@@ -72,10 +98,14 @@ same on every device. Each label keeps its words in an `aria-label` for screen r
 
 | Component | What it builds |
 |---|---|
-| `Scene.lathe` | A turned shape from a profile of (radius, height) points |
+| `Scene.lathe` | A turned shape from a profile of (radius, height) points. A profile that ends where it began makes a seamless ring; `seg=6, flat=True` makes a six-sided block |
 | `Scene.tube` | A tube along a path, of constant or varying radius; open or capped |
 | `Scene.prism`, `Scene.box` | Flat-sided solids from a plan outline |
 | `Scene.ball` | A ball or ellipsoid |
 | `Scene.lines`, `Scene.patch` | Loose lines and flat filled shapes in space |
 | `Scene.surf_lines`, `Scene.surf_patch` | Lines and filled shapes painted on a curved surface (`ellipsoid`, `plane` give the surface) |
+| `Scene.blend` | Several solids fused into one skin with soft joins, for figurines |
+| `Scene.snap` | A surface map that lands on the real skin of a fused figure, for painting on it |
+| `Scene.surf_shapes` | Filled shapes with holes painted on a surface (characters from `glyphs`) |
+| `glyphs` | Outlines of characters from the label font, for writing that is part of an object |
 | `Scene.render` | Outlines, hatching and shadow for a chosen view, as a kit `Drawing` |

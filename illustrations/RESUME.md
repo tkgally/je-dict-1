@@ -22,15 +22,22 @@ to make the drawings look natural.
 
 ## Where things stand (update this section at the end of every session)
 
-- **Current stage: 1, not yet started.** The trial is finished and frozen in
-  `illustrations/trial-2026-12-02/`. Its drawings will not be reused.
-- **Next action:** when Tom asks, make a new first set of illustrations from scratch with the
-  settled workflow, including 火鉢 and the other trial objects drawn anew. Show them to Tom. Apply
-  his corrections, and write each correction into `WORKFLOW.md` as a general lesson where it is one.
-- **Model:** the next illustration session is run by Fable. Later, regular creation and revision
-  will be done by Opus, so write everything down plainly enough for a different model to follow.
-- **Open points:** none blocking. Where and how large readings sit in diagrams is decided case by
-  case with Tom for now (`label-decisions.md`).
+- **Current stage: 1, first set revised once, waiting for Tom's second look.** On 3 December 2026
+  Fable drew 15 objects and 2 diagrams from scratch (list in `README.md`; scripts in `blender/`
+  and `src/`, drawings in `svg/`). Tom reviewed them the same day and asked for six changes, all
+  made (lessons 22 to 28 in `WORKFLOW.md`): a separate pattern for ground shadows, on every
+  drawing; 招き猫's raised arm longer, its patch removed, the body rebalanced; one eye of the
+  だるま painted; a thicker, longer cord for the 独楽; the 杵 propped with its handle on the floor.
+  **He approved the two diagrams.** A revised contact sheet was sent to him.
+- **Next action:** take Tom's verdict on the revised objects. Fix what he names and write each
+  general point into `WORKFLOW.md`. Do not start stage 2 until he says the first set is approved.
+- **Points Fable still thinks weak, which Tom did not raise:** けん玉 (the string on the ground),
+  三味線 (strings barely visible at 260 px; plectrum stubbier than the photograph), 風鈴 (glass
+  drawn opaque), 独楽 (the cord lies flat and is seen edge-on).
+- **Model:** this session was Fable's. Regular creation and revision later will be done by Opus,
+  so write everything down plainly enough for a different model to follow.
+- **Open points:** none blocking. The reading sizes used in the two diagrams are approved for
+  those diagrams (`label-decisions.md`); principles for all diagrams are still to be drawn out.
 
 ## Before working
 
@@ -38,8 +45,8 @@ to make the drawings look natural.
   `fc-list | grep -i "Noto Sans CJK JP"`. If any is missing, install it as `README.md` says and
   tell Tom the environment's setup script did not provide it.
 - Wikimedia's API refuses this cloud environment (HTTP 429). Ordinary Commons pages and image
-  downloads work. Find photographs through category and search pages, and read each license from
-  the file's own page.
+  downloads work but are rate-limited in bursts. Use `python3 illustrations/ref.py` (it waits and
+  retries); allow several minutes for a dozen photographs and run it in the background.
 - You can open PNG files and see them. Render every drawing and look at it before showing Tom.
 
 ## How to work with Tom on this
