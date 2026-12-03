@@ -46,7 +46,8 @@ reviews/            decisions.jsonl (adjudications), accuracy_flags.jsonl, scree
                     artifacts (gitignored).
 candidate_words.json  Words queued for entry creation (closure, brainstorming, ezFurigana lookups; prompts/newcandidates.md)
 external/ezfurigana/  Lookup reports from ezFurigana (received/*.tsv) and the verdict ledger; build/ezfurigana_lookups.py
-illustrations/      Code-drawn illustrations and diagrams (experimental, not yet on the site). Start at illustrations/RESUME.md
+illustrations/      Code-drawn illustrations and diagrams: svg/ (drawings), catalog.json (which entries show which
+                    drawing, and Tom's approval). Start at illustrations/RESUME.md
 .claude/skills/     Detailed guidelines (entry-guidelines, verb-entry, vocabulary-notes, inline-word-links, …)
 .github/workflows/  validate.yml (PR gates + tests), pages.yml (site build + deploy)
 archive/            Retired prompts, plans, old session logs and sweep snapshots (nothing reads them; archive/README.md)
@@ -108,7 +109,12 @@ on each listed entry's page; use the entry's own headword.
 
 ## Explore page
 
-`explore.html` (the Explore link in every header, since 2026-11-12; it replaced Browse, whose
+**On hold since 2026-12-03** (Tom was not satisfied with how it turned out and may return to it): no
+page links to Explore, the Routine's `explore-groups` mode is disabled (`enabled_modes` in
+`pipeline/routine-config.json`), and nothing here is to be updated for the time being. The page is still
+built at `explore.html`, and the files, scripts, data and the `validate` gate stay as they are.
+
+`explore.html` (linked from every header from 2026-11-12 to 2026-12-03; it replaced Browse, whose
 alphabetical listing is now reached from the Lists page) shows the dictionary as a 3D word cloud:
 *places*, each a sign with a dozen or so words around it, and lines between words that
 cross-reference each other. It has no dependencies (`build/templates/explore.js`, one canvas).
@@ -141,8 +147,8 @@ Modes and weights (`pipeline/routine-config.json`, reweighted 2026-11-12 when ex
 joined): polish 0.23,
 accuracy-review 0.21 (at most $10 of the $15 daily OpenRouter cap, plus a second review by
 Claude Opus on the subscription since 2026-10-25), systemic-fix 0.16,
-new-entries 0.14, explore-groups 0.12 (curated groups for the Explore page, about 700 entries a
-cycle; sleeps while fewer than 300 entries are outside a curated group), audio 0.09 (only when
+new-entries 0.14, explore-groups 0.12 (disabled since 2026-12-03 while the Explore page is on hold;
+its share goes to the other modes), audio 0.09 (only when
 at least 150 new or edited examples wait, or three days
 have passed with any waiting), candidates 0.05 (runs below 200 queued closure and brainstorm
 candidates, or while an ezFurigana report has rows without a verdict; closure, brainstorming,
@@ -255,7 +261,11 @@ once (both modify `candidate_words.json`). Advisory locks: `python3 build/entry_
 ## Illustrations
 
 Tom is adding code-drawn line illustrations to entries, in stages (`illustrations/ROADMAP.md`). Unlike
-entry text, every illustration is reviewed and approved by Tom. Any session that touches illustrations
+entry text, every illustration is reviewed and approved by Tom. `illustrations/catalog.json` lists each
+drawing, the entries whose pages show it and its status; the site shows only `approved` ones
+(`build/illustrations.py`; `validate` is a CI gate). Entries carry no illustration field. The Lists page
+links to `lists/illustrated.html`, which shows every illustrated entry with a thumbnail and is rebuilt
+from the catalog (grouped by topic once there are more than 60). Any session that touches illustrations
 starts at `illustrations/RESUME.md` and loads the `illustrations` skill. The scheduled Routine does not
 create illustrations yet.
 

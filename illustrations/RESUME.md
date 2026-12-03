@@ -22,18 +22,18 @@ to make the drawings look natural.
 
 ## Where things stand (update this section at the end of every session)
 
-- **Current stage: 1, first set revised once, waiting for Tom's second look.** On 3 December 2026
-  Fable drew 15 objects and 2 diagrams from scratch (list in `README.md`; scripts in `blender/`
-  and `src/`, drawings in `svg/`). Tom reviewed them the same day and asked for six changes, all
-  made (lessons 22 to 28 in `WORKFLOW.md`): a separate pattern for ground shadows, on every
-  drawing; 招き猫's raised arm longer, its patch removed, the body rebalanced; one eye of the
-  だるま painted; a thicker, longer cord for the 独楽; the 杵 propped with its handle on the floor.
-  **He approved the two diagrams.** A revised contact sheet was sent to him.
-- **Next action:** take Tom's verdict on the revised objects. Fix what he names and write each
-  general point into `WORKFLOW.md`. Do not start stage 2 until he says the first set is approved.
-- **Points Fable still thinks weak, which Tom did not raise:** けん玉 (the string on the ground),
-  三味線 (strings barely visible at 260 px; plectrum stubbier than the photograph), 風鈴 (glass
-  drawn opaque), 独楽 (the cord lies flat and is seen edge-on).
+- **Stage 1 is done.** On 3 December 2026 Tom approved the first set: 15 objects and 2 diagrams
+  (list in `README.md`; all 17 are `approved` in `catalog.json`).
+- **Stage 2 is done.** The same day Fable built the catalog (`illustrations/catalog.json`), its
+  tool and checks (`build/illustrations.py`), the figure on entry pages and the list of illustrated
+  entries (`lists/illustrated.html`). Tom approved the layout and ruled that a diagram appears on
+  the page of every word it labels. "What stage 2 settled" in `ROADMAP.md` describes the design;
+  "Putting a drawing on entry pages" in `WORKFLOW.md` gives the commands.
+- **Current stage: 3**, which Tom asked for on 3 December 2026: make illustrations part of the
+  scheduled Routine.
+- **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
+  on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
+  cord lies flat and is seen edge-on).
 - **Model:** this session was Fable's. Regular creation and revision later will be done by Opus,
   so write everything down plainly enough for a different model to follow.
 - **Open points:** none blocking. The reading sizes used in the two diagrams are approved for

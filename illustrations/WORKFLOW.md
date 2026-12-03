@@ -212,3 +212,30 @@ From my own work on the stage 1 first set (3 December 2026); Tom has seen the re
 - Surfaces seen from behind (the inside of an open tube or cup) are hatched dark automatically.
 - `import bpy` must come before `mathutils` or `bmesh`; scene scripts import `Vector` and `Matrix`
   from `bl`.
+
+## Putting a drawing on entry pages
+
+A drawing reaches the site through `illustrations/catalog.json`, never through the entry files.
+
+```bash
+python3 build/illustrations.py add furin --kind object --word 風鈴 \
+    --alt "A glass wind chime shaped like a small bowl upside down, with a strip of paper hanging from its clapper." \
+    --entries 09929_fuurin                               # recorded as drafted: not on the site yet
+python3 build/illustrations.py status furin revise --note "Tom: paper strip too short"   # he asked for changes
+python3 build/illustrations.py status furin approved     # only after Tom has said so
+python3 build/illustrations.py list --status drafted     # what is waiting for him
+python3 build/illustrations.py validate                  # the CI gate
+```
+
+- **Only Tom's word makes a drawing `approved`.** A new or redrawn illustration is `drafted`
+  until he has seen it. When an approved drawing is redrawn, set it back to `drafted`.
+- **`--alt`** is one English sentence that says what the picture shows, for readers who cannot
+  see it. **`--caption`** is optional and is for a drawing that shows more than the page's own
+  word (臼 and 杵 together; the parts of a kimono); write kanji as `{漢字|かな}`.
+- **Several entries** may share a drawing: list them all after `--entries`.
+- **Size and place** follow from the kind and the canvas (object: 240 px square or 160 × 320,
+  beside the headword; diagram: 360 px square or 480 px wide, under the header). `--width` and
+  `--placement side|block` override them when a drawing needs it.
+- **To see the page:** `python3 build/build_flat.py` builds the site into `docs/` (untracked; it
+  also rewrites `kanji/`, so run `git checkout -- kanji` afterwards), then open
+  `docs/entries/<range>/<id>.html` with Playwright and take a screenshot at 1100 px and at 390 px.

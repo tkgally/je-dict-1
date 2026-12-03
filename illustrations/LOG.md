@@ -87,3 +87,33 @@ answered by the "Figurines" section of `WORKFLOW.md`). だるま's face follows 
    so it changed on every drawing. A revised contact sheet was sent. Lessons 22 to 28.
 
 **Left undone.** Tom's verdict on the revised set. Line weight is still machine-even (lesson 12).
+
+## 2026-12-03 (later): Tom approves the first set; stage 2 built (Fable, with Tom)
+
+**Tom's verdict on the revised set:** "These new versions are fine. Please move on to Stage 2 of
+the roadmap." Stage 1 was merged.
+
+**What was done for stage 2.**
+
+1. *Catalog.* `illustrations/catalog.json` records each drawing: slug, kind, the word drawn, an
+   English description for readers who cannot see it, the entries whose pages show it, an optional
+   caption, status and a dated history. All 17 are recorded as approved.
+2. *Tool and checks.* `build/illustrations.py` (`validate`, `list`, `show`, `add`, `status`),
+   schema `build/illustration_schema.json`, tests `build/tests/test_illustrations.py`. `validate`
+   joined `make gate` and the PR checks.
+3. *Pages.* An approved drawing appears on each of its entries' pages; the build copies the SVG
+   to `docs/illustrations/`. Objects sit beside the headword, diagrams under the header.
+4. *Retiring entries.* `retire_entry.py` updates the catalog when an entry is retired or renamed.
+5. *Shown to Tom:* screenshots of 火鉢, 風鈴, 杵, 着物, 襟 and おじ at desktop width and five pages
+   at phone width, from a local build.
+
+**Left undone.** Tom's approval of the layout; his answers on the kimono diagram's pages and the
+family tree's size on a phone. The pull request stays open until then.
+
+**Tom's verdict on stage 2 (same day):** the layout is acceptable; the kimono diagram stays on the
+six parts' pages; the family tree goes on every labelled word's page too (祖父, 祖母, 父, 母, 私
+added); it is readable enough on a phone. He will check added drawings on his iPhone 15. He also
+asked for a prominent "Entries with illustrations" link on the Lists page, leading to a list with
+thumbnails that updates itself and is later grouped by category (built: `lists/illustrated.html`),
+and for the Explore page to be put on hold with its link removed from every page (done; see
+`CLAUDE.md`). Then: "move on to Stage 3."

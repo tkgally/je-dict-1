@@ -163,6 +163,16 @@ python3 build/audio_digit_readings.py status|generate|confirm|sample|approve   #
 python3 build/check_no_binaries.py                     # CI gate: no audio files in je-dict-1
 ```
 
+## Illustrations (illustrations/; start at illustrations/RESUME.md)
+
+```bash
+python3 build/illustrations.py validate             # CI gate: the catalog's drawings and entries exist, approvals are recorded
+python3 build/illustrations.py list [--status drafted]   # Every drawing: status, kind, word, entries
+python3 build/illustrations.py show <slug>          # One catalog record in full
+python3 build/illustrations.py add <slug> --kind object --word 風鈴 --alt "…" --entries <id> [<id> …]   # New drawing, as drafted
+python3 build/illustrations.py status <slug> approved|drafted|revise [--note "…"]   # Tom's verdict, or a redraw
+```
+
 ## Explore page (explore.html; data in explore/, prompts/explore_groups.md)
 
 ```bash

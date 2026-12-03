@@ -25,7 +25,6 @@ SITE_URL = "https://www.tkgje.jp"
 # Main pages to include (excluding curator/utility pages: random, pending, curator)
 MAIN_PAGES = [
     ("index.html", 1.0, "daily"),           # Homepage
-    ("explore.html", 0.9, "weekly"),        # Explore: the 3D word cloud
     ("browse.html", 0.7, "weekly"),         # All entries by kana row (linked from Lists)
     ("about.html", 0.9, "monthly"),         # About page
     ("kanji.html", 0.8, "weekly"),          # Kanji index
@@ -33,6 +32,7 @@ MAIN_PAGES = [
     ("lists/index.html", 0.8, "weekly"),    # Study lists
     ("lists/basic.html", 0.8, "weekly"),
     ("lists/core.html", 0.8, "weekly"),
+    ("lists/illustrated.html", 0.8, "weekly"),   # Entries with illustrations
     ("articles/index.html", 0.8, "weekly"), # Article index
 ]
 

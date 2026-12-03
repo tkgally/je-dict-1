@@ -22,4 +22,6 @@ The points most easily got wrong:
 - **Tom approves every illustration.** Show him a contact sheet, say which are weak, and wait.
   When he corrects something general, add it to the lessons in `WORKFLOW.md`.
 - **Record his rulings on diagram readings** in `illustrations/label-decisions.md`.
+- **A drawing reaches the site through `illustrations/catalog.json`** (`python3 build/illustrations.py`),
+  not through entry files, and only when its status is `approved`. Only Tom's word sets that status.
 - At the end of a session, update "Where things stand" in `RESUME.md` and add to `LOG.md`.

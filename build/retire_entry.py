@@ -203,6 +203,9 @@ def update_references(old: str, new: str, *, drop_crossrefs: bool, dry_run: bool
     # curated groups of the Explore page (explore/groups/*.json) list entry ids
     from explore_groups import replace_member
     report["files"].update(replace_member(old, new, dry_run=dry_run, groups_dir=ROOT / "explore" / "groups"))
+    # the illustration catalog lists the entries each drawing appears on
+    from illustrations import replace_entry
+    report["files"].update(replace_entry(old, new, dry_run=dry_run, path=ROOT / "illustrations" / "catalog.json"))
     return report
 
 

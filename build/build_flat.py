@@ -54,6 +54,7 @@ from datetime import datetime
 from path_utils import get_directory_range
 from audio_manifest import recording_url
 from explore_data import build_explore
+import illustrations as illustrations_mod
 from entry_renderer import (
     generate_entry_html,
     JST,
@@ -79,6 +80,7 @@ from page_generators import (
     generate_kanji_list_page,
     generate_list_page,
     generate_lists_index_page,
+    generate_illustrated_list_page,
     generate_tag_list_page,
     collect_semantic_tag_pages,
     build_recent_entries,
@@ -219,6 +221,14 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
     if articles:
         print(f"  Loaded {len(articles)} articles ({len(article_map)} entry links)")
 
+    # Illustrations: approved drawings by entry (illustrations/catalog.json)
+    illustration_map = illustrations_mod.entry_map()
+    illustration_mtime = max([os.path.getmtime(illustrations_mod.CATALOG)] +
+                             [os.path.getmtime(p) for p in illustrations_mod.SVG_DIR.glob('*.svg')]) \
+        if illustrations_mod.CATALOG.exists() else 0
+    if illustration_map:
+        print(f"  Loaded illustrations for {len(illustration_map)} entries")
+
     timings['1_load_entries'] = time.time() - phase_start
 
     if quick:
@@ -249,13 +259,16 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
             if output_path.exists():
                 source_mtime = os.path.getmtime(source_path)
                 html_mtime = os.path.getmtime(output_path)
-                if source_mtime <= html_mtime:
+                # ...or its illustration changed (catalog or drawing newer than the page)
+                stale_picture = entry['id'] in illustration_map and illustration_mtime > html_mtime
+                if source_mtime <= html_mtime and not stale_picture:
                     skipped += 1
                     continue
 
             # Regenerate this entry
             entry_html = generate_entry_html(entry, entries_dict, readings_to_entries,
-                                             article_map=article_map)
+                                             article_map=article_map,
+                                             illustration_map=illustration_map)
             output_dir.mkdir(parents=True, exist_ok=True)
             with open(output_path, 'w', encoding='utf-8') as f:
                 f.write(entry_html)
@@ -338,7 +351,8 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
         for entry in entries:
             dir_range = get_directory_range(entry['id'])
             entry_html = generate_entry_html(entry, entries_dict, readings_to_entries,
-                                             article_map=article_map)
+                                             article_map=article_map,
+                                             illustration_map=illustration_map)
             # Create directory structure: entries/{range}/
             output_dir = entries_output_dir / dir_range
             output_dir.mkdir(parents=True, exist_ok=True)
@@ -389,6 +403,8 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
         f.write(generate_explore_page())
     for asset in ('explore.css', 'explore.js'):
         shutil.copy2(templates_dir / asset, docs_dir / asset)
+    # Illustrations: the approved drawings, copied from illustrations/svg/
+    print(f"  Copied {illustrations_mod.copy_to_site(docs_dir)} illustrations to illustrations/")
     explore_result = build_explore(entries, docs_dir)
     print(f"  Generated explore.html and explore/ ({explore_result['places']} places, "
           f"{explore_result['groups']} curated groups, {explore_result['shards']} word files)")
@@ -415,8 +431,16 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
     for slug, info in tag_pages.items():
         with open(tags_dir / f'{slug}.html', 'w', encoding='utf-8') as f:
             f.write(generate_tag_list_page(slug, info['label'], info['entries']))
+    # Entries with illustrations: follows illustrations/catalog.json
+    illustrated_entries = [e for e in entries if illustration_map.get(e['id'])]
+    with open(lists_dir / 'illustrated.html', 'w', encoding='utf-8') as f:
+        f.write(generate_illustrated_list_page(entries, illustration_map,
+                                               {slug: info['label'] for slug, info in tag_pages.items()}))
+    thumbnails = list(dict.fromkeys(ill['slug'] for e in illustrated_entries
+                                    for ill in illustration_map[e['id']] if ill['kind'] == 'object'))[:5]
     with open(lists_dir / 'index.html', 'w', encoding='utf-8') as f:
-        f.write(generate_lists_index_page(tier_counts, tag_pages))
+        f.write(generate_lists_index_page(tier_counts, tag_pages,
+                                          {'entries': len(illustrated_entries), 'thumbnails': thumbnails}))
     print(f"  Generated lists/ (basic, core) and {len(tag_pages)} tags/ pages")
 
     # Recent page

@@ -40,6 +40,11 @@ jobs:
         # groups of the Explore page) list only real entries, in groups of a usable size.
         run: python3 build/explore_groups.py validate
 
+      - name: Validate illustrations
+        # illustrations/catalog.json: every drawing exists, every entry it is shown on
+        # exists, and nothing is marked approved without a recorded approval.
+        run: python3 build/illustrations.py validate
+
       - name: Ratchet checks on changed entries
         # Fails only for entries this PR touches: missing politeness/formality,
         # missing transitivity on godan/ichidan verbs, kana-only furigana braces.
