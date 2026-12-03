@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "illustrations/catalog.json",
+  "description": "Which drawing goes on which entry pages, and whether Tom has approved it. Read by build/illustrations.py.",
+  "type": "object",
+  "required": ["illustrations"],
+  "additionalProperties": false,
+  "properties": {
+    "illustrations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "kind", "word", "alt", "entries", "status", "history"],
+        "additionalProperties": false,
+        "properties": {
+          "slug": {"type": "string", "pattern": "^[a-z][a-z0-9]*$", "description": "File name of the drawing: illustrations/svg/<slug>.svg"},
+          "kind": {"enum": ["object", "diagram"], "description": "object = a drawing of a thing (Blender route); diagram = a labelled diagram (kit route)"},
+          "word": {"type": "string", "minLength": 1, "description": "The Japanese word or words drawn, for people reading the catalog"},
+          "alt": {"type": "string", "minLength": 10, "description": "English description for readers who cannot see the drawing"},
+          "entries": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[0-9]{5}_[a-z0-9]+$"}, "description": "Entry ids whose pages show the drawing"},
+          "caption": {"type": "string", "description": "Optional line under the drawing. English; Japanese words with furigana as {漢字|かな}"},
+          "width": {"type": "integer", "minimum": 120, "maximum": 640, "description": "Display width in CSS px. Omit for the default of the kind and canvas"},
+          "placement": {"enum": ["side", "block"], "description": "side = beside the headword on wide screens; block = centred under the header. Omit for the default (object: side, diagram: block)"},
+          "status": {"enum": ["drafted", "approved", "revise"], "description": "Only approved drawings appear on the site. revise = Tom has asked for changes"},
+          "history": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["date", "event"],
+              "additionalProperties": false,
+              "properties": {
+                "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+                "event": {"enum": ["drafted", "approved", "revise", "revised"]},
+                "note": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

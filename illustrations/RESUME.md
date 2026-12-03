@@ -22,18 +22,24 @@ to make the drawings look natural.
 
 ## Where things stand (update this section at the end of every session)
 
-- **Current stage: 1, first set revised once, waiting for Tom's second look.** On 3 December 2026
-  Fable drew 15 objects and 2 diagrams from scratch (list in `README.md`; scripts in `blender/`
-  and `src/`, drawings in `svg/`). Tom reviewed them the same day and asked for six changes, all
-  made (lessons 22 to 28 in `WORKFLOW.md`): a separate pattern for ground shadows, on every
-  drawing; 招き猫's raised arm longer, its patch removed, the body rebalanced; one eye of the
-  だるま painted; a thicker, longer cord for the 独楽; the 杵 propped with its handle on the floor.
-  **He approved the two diagrams.** A revised contact sheet was sent to him.
-- **Next action:** take Tom's verdict on the revised objects. Fix what he names and write each
-  general point into `WORKFLOW.md`. Do not start stage 2 until he says the first set is approved.
-- **Points Fable still thinks weak, which Tom did not raise:** けん玉 (the string on the ground),
-  三味線 (strings barely visible at 260 px; plectrum stubbier than the photograph), 風鈴 (glass
-  drawn opaque), 独楽 (the cord lies flat and is seen edge-on).
+- **Stage 1 is done.** On 3 December 2026 Tom approved the first set: 15 objects and 2 diagrams
+  (list in `README.md`; all 17 are `approved` in `catalog.json`).
+- **Current stage: 2, built, waiting for Tom's approval of the page layout.** The same day Fable
+  added the catalog (`illustrations/catalog.json`), its tool and checks (`build/illustrations.py`),
+  the figure on entry pages (`build/entry_renderer.py`, `build/templates/styles.css`) and the copy
+  step in the site build. "What stage 2 settled" in `ROADMAP.md` describes the design;
+  "Putting a drawing on entry pages" in `WORKFLOW.md` gives the commands. Screenshots of seven
+  illustrated pages at desktop and phone width were sent to Tom. **The pull request for this work
+  is left open on purpose: merging it puts the 17 drawings on the live site, and that waits for
+  Tom's approval of the layout.**
+- **Next action:** take Tom's verdict on the layout and on the two questions put to him: whether
+  the kimono diagram should appear on the six parts' pages (襟, 袖, 袖口, 袂, 帯, 裾) as well as on
+  着物 (the catalog lists all seven now), and whether the おじ・おば diagram is readable enough on a
+  phone (its labels are small at 345 px; a tap opens it full size). Change what he names, show him
+  again, and merge when he approves. Do not start stage 3 until he says so.
+- **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
+  on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
+  cord lies flat and is seen edge-on).
 - **Model:** this session was Fable's. Regular creation and revision later will be done by Opus,
   so write everything down plainly enough for a different model to follow.
 - **Open points:** none blocking. The reading sizes used in the two diagrams are approved for

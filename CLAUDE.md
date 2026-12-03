@@ -46,7 +46,8 @@ reviews/            decisions.jsonl (adjudications), accuracy_flags.jsonl, scree
                     artifacts (gitignored).
 candidate_words.json  Words queued for entry creation (closure, brainstorming, ezFurigana lookups; prompts/newcandidates.md)
 external/ezfurigana/  Lookup reports from ezFurigana (received/*.tsv) and the verdict ledger; build/ezfurigana_lookups.py
-illustrations/      Code-drawn illustrations and diagrams (experimental, not yet on the site). Start at illustrations/RESUME.md
+illustrations/      Code-drawn illustrations and diagrams: svg/ (drawings), catalog.json (which entries show which
+                    drawing, and Tom's approval). Start at illustrations/RESUME.md
 .claude/skills/     Detailed guidelines (entry-guidelines, verb-entry, vocabulary-notes, inline-word-links, …)
 .github/workflows/  validate.yml (PR gates + tests), pages.yml (site build + deploy)
 archive/            Retired prompts, plans, old session logs and sweep snapshots (nothing reads them; archive/README.md)
@@ -255,7 +256,9 @@ once (both modify `candidate_words.json`). Advisory locks: `python3 build/entry_
 ## Illustrations
 
 Tom is adding code-drawn line illustrations to entries, in stages (`illustrations/ROADMAP.md`). Unlike
-entry text, every illustration is reviewed and approved by Tom. Any session that touches illustrations
+entry text, every illustration is reviewed and approved by Tom. `illustrations/catalog.json` lists each
+drawing, the entries whose pages show it and its status; the site shows only `approved` ones
+(`build/illustrations.py`; `validate` is a CI gate). Entries carry no illustration field. Any session that touches illustrations
 starts at `illustrations/RESUME.md` and loads the `illustrations` skill. The scheduled Routine does not
 create illustrations yet.
 

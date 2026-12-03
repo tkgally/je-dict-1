@@ -1,6 +1,8 @@
 # Illustrations
 
-Line drawings for dictionary entries, drawn entirely by code. Not yet used by the site.
+Line drawings for dictionary entries, drawn entirely by code. The site shows the ones marked
+`approved` in `catalog.json` on their entries' pages (stage 2, built 3 December 2026; the layout is
+waiting for Tom's approval).
 
 **Starting a session? Read `RESUME.md` first.**
 
@@ -12,6 +14,7 @@ illustrations/
   LOG.md               what happened in each session
   label-decisions.md   Tom's rulings on how readings appear in diagrams
   SOURCES.md           reference photographs consulted, with licenses
+  catalog.json         every drawing: the entries whose pages show it, its status, its history (tool: build/illustrations.py)
   ref.py               finds reference photographs on Wikimedia Commons, reads their licenses, saves copies to look at
   kit/style.json       the look of every drawing: line weights, hatches, canvas sizes, label font
   kit/kit.py           the 2D kit: shapes, hatching, labels (used for diagrams, and by the Blender route for output)
@@ -23,7 +26,7 @@ illustrations/
   trial-2026-12-02/    the first trial, frozen: drawings from both routes, baselines, comparison page
 ```
 
-The stage 1 first set (3 December 2026, revised once after Tom's review; diagrams approved, objects awaiting his second look) is 15 objects in `blender/` and 2
+The stage 1 first set (3 December 2026, revised once after Tom's review, then approved by him) is 15 objects in `blender/` and 2
 diagrams in `src/`, built into `svg/`:
 
 | Slug | Word | Entry |

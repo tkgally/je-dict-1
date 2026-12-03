@@ -17,6 +17,7 @@ from path_utils import get_directory_range
 from japanese_utils import FURIGANA_PATTERN, strip_furigana, is_kanji
 from constants import get_cross_ref_label
 from audio_manifest import recording_url
+from illustrations import figure_html as _illustration_figure
 from html_utils import (
     process_furigana as _process_furigana_base,
     generate_nav_header,
@@ -403,12 +404,16 @@ def render_examples(examples_list, entries_dict: dict, relative_path: str = '../
 
 
 def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: dict,
-                        relative_path: str = '../../', article_map: dict = None) -> str:
+                        relative_path: str = '../../', article_map: dict = None,
+                        illustration_map: dict = None) -> str:
     """Generate HTML content for a single entry page.
 
     Args:
         article_map: Optional dict mapping entry_id to list of articles that reference it.
                      Each article is {"article_id": str, "title": str}.
+        illustration_map: Optional dict mapping entry_id to its approved illustrations
+                     (illustrations.entry_map()). A `side` illustration sits beside the
+                     headword; a `block` one is centred under the entry header.
     """
     entry_id = entry['id']
     headword = entry['headword']
@@ -429,14 +434,30 @@ def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: di
     ]
 
     # Entry header with kanji links in headword
-    html_parts.append(f'''
-        <div class="entry-header">
+    illustrations = (illustration_map or {}).get(entry_id, [])
+    side_figures = ''.join(_illustration_figure(ill, relative_path, process_furigana)
+                           for ill in illustrations if ill['placement'] == 'side')
+    block_figures = ''.join(_illustration_figure(ill, relative_path, process_furigana)
+                            for ill in illustrations if ill['placement'] != 'side')
+    header_main = f'''
             <h1 class="entry-headword" lang="ja">{process_headword_with_kanji_links(headword, relative_path)}</h1>
             <div class="entry-reading" lang="ja">{html.escape(reading)}</div>
             <div class="entry-pos">{html.escape(entry.get('part_of_speech', ''))}</div>
             <div class="entry-gloss">{html.escape(entry.get('gloss', ''))}</div>
             {generate_tag_badges(entry, relative_path)}
+    '''
+    if side_figures:
+        # The headword block and the drawing share a row on wide screens (styles.css)
+        html_parts.append(f'''
+        <div class="entry-header">
+            <div class="entry-header-row">
+            <div class="entry-header-main">{header_main}</div>
+            {side_figures}
+            </div>
     ''')
+    else:
+        html_parts.append(f'''
+        <div class="entry-header">{header_main}''')
 
     # Prominent see-also (high-visibility cross-references shown inside entry-header, above the border)
     prominent_refs = entry.get('prominent_see_also', [])
@@ -482,6 +503,9 @@ def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: di
         html_parts.append(generate_conjugation_html(conjugation))
 
     html_parts.append('</div>')  # Close entry-header
+
+    if block_figures:
+        html_parts.append(block_figures)
 
     # Definitions and Examples
     definitions = entry.get('definitions', [])
