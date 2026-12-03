@@ -109,3 +109,11 @@ the roadmap." Stage 1 was merged.
 
 **Left undone.** Tom's approval of the layout; his answers on the kimono diagram's pages and the
 family tree's size on a phone. The pull request stays open until then.
+
+**Tom's verdict on stage 2 (same day):** the layout is acceptable; the kimono diagram stays on the
+six parts' pages; the family tree goes on every labelled word's page too (祖父, 祖母, 父, 母, 私
+added); it is readable enough on a phone. He will check added drawings on his iPhone 15. He also
+asked for a prominent "Entries with illustrations" link on the Lists page, leading to a list with
+thumbnails that updates itself and is later grouped by category (built: `lists/illustrated.html`),
+and for the Explore page to be put on hold with its link removed from every page (done; see
+`CLAUDE.md`). Then: "move on to Stage 3."

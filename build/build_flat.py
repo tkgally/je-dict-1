@@ -80,6 +80,7 @@ from page_generators import (
     generate_kanji_list_page,
     generate_list_page,
     generate_lists_index_page,
+    generate_illustrated_list_page,
     generate_tag_list_page,
     collect_semantic_tag_pages,
     build_recent_entries,
@@ -430,8 +431,16 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
     for slug, info in tag_pages.items():
         with open(tags_dir / f'{slug}.html', 'w', encoding='utf-8') as f:
             f.write(generate_tag_list_page(slug, info['label'], info['entries']))
+    # Entries with illustrations: follows illustrations/catalog.json
+    illustrated_entries = [e for e in entries if illustration_map.get(e['id'])]
+    with open(lists_dir / 'illustrated.html', 'w', encoding='utf-8') as f:
+        f.write(generate_illustrated_list_page(entries, illustration_map,
+                                               {slug: info['label'] for slug, info in tag_pages.items()}))
+    thumbnails = list(dict.fromkeys(ill['slug'] for e in illustrated_entries
+                                    for ill in illustration_map[e['id']] if ill['kind'] == 'object'))[:5]
     with open(lists_dir / 'index.html', 'w', encoding='utf-8') as f:
-        f.write(generate_lists_index_page(tier_counts, tag_pages))
+        f.write(generate_lists_index_page(tier_counts, tag_pages,
+                                          {'entries': len(illustrated_entries), 'thumbnails': thumbnails}))
     print(f"  Generated lists/ (basic, core) and {len(tag_pages)} tags/ pages")
 
     # Recent page

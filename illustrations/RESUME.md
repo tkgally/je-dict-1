@@ -24,19 +24,13 @@ to make the drawings look natural.
 
 - **Stage 1 is done.** On 3 December 2026 Tom approved the first set: 15 objects and 2 diagrams
   (list in `README.md`; all 17 are `approved` in `catalog.json`).
-- **Current stage: 2, built, waiting for Tom's approval of the page layout.** The same day Fable
-  added the catalog (`illustrations/catalog.json`), its tool and checks (`build/illustrations.py`),
-  the figure on entry pages (`build/entry_renderer.py`, `build/templates/styles.css`) and the copy
-  step in the site build. "What stage 2 settled" in `ROADMAP.md` describes the design;
-  "Putting a drawing on entry pages" in `WORKFLOW.md` gives the commands. Screenshots of seven
-  illustrated pages at desktop and phone width were sent to Tom. **The pull request for this work
-  is left open on purpose: merging it puts the 17 drawings on the live site, and that waits for
-  Tom's approval of the layout.**
-- **Next action:** take Tom's verdict on the layout and on the two questions put to him: whether
-  the kimono diagram should appear on the six parts' pages (襟, 袖, 袖口, 袂, 帯, 裾) as well as on
-  着物 (the catalog lists all seven now), and whether the おじ・おば diagram is readable enough on a
-  phone (its labels are small at 345 px; a tap opens it full size). Change what he names, show him
-  again, and merge when he approves. Do not start stage 3 until he says so.
+- **Stage 2 is done.** The same day Fable built the catalog (`illustrations/catalog.json`), its
+  tool and checks (`build/illustrations.py`), the figure on entry pages and the list of illustrated
+  entries (`lists/illustrated.html`). Tom approved the layout and ruled that a diagram appears on
+  the page of every word it labels. "What stage 2 settled" in `ROADMAP.md` describes the design;
+  "Putting a drawing on entry pages" in `WORKFLOW.md` gives the commands.
+- **Current stage: 3**, which Tom asked for on 3 December 2026: make illustrations part of the
+  scheduled Routine.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).

@@ -6,7 +6,7 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
 |---|---|---|
 | 0 | Trial: test whether code-drawn illustrations can work, and by which route. | Done 2026-12-02 (`trial-2026-12-02/`) |
 | 1 | A new first set of illustrations, made from scratch with the settled workflow. Tom suggests changes; Claude makes them and writes the general ones into the workflow. | Done 2026-12-03 (17 illustrations, approved by Tom) |
-| 2 | After Tom approves the first set: prepare what is needed to put illustrations into real entries (schema, build, page layout, scripts). Tom and Claude check and approve the layout of entries that carry illustrations. | In progress: built 2026-12-03, layout waiting for Tom's approval |
+| 2 | After Tom approves the first set: prepare what is needed to put illustrations into real entries (schema, build, page layout, scripts). Tom and Claude check and approve the layout of entries that carry illustrations. | Done 2026-12-03 (layout approved by Tom) |
 | 3 | When that runs smoothly: add the creation and incorporation of illustrations to the project's regular workflow, so the scheduled Routine adds illustrations from time to time alongside polishing. | Not started |
 | 4 | Once illustrations are being added automatically: build Tom an interface for reviewing and commenting on illustrations added in recent days or weeks. Claude revises as he directs. These review sessions are Tom's, held when he chooses, separate from the scheduled runs. | Not started |
 
@@ -24,7 +24,7 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
   is Opus's.
 - **Trial drawings are not reused.** Everything in stage 1 is drawn anew.
 
-## What stage 2 settled (2026-12-03; the layout still needs Tom's approval)
+## What stage 2 settled (2026-12-03; layout approved by Tom the same day)
 
 - **How an entry gets its illustration.** Entries carry no illustration field. One record,
   `illustrations/catalog.json`, lists each drawing with the entries whose pages show it, so one
@@ -41,3 +41,10 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
   all the same, so a dark theme added later cannot make the lines vanish.
 - **Checks.** `python3 build/illustrations.py validate` is a CI gate. `retire_entry.py` keeps the
   catalog pointing at live entries.
+- **A diagram goes on the page of every word it labels** (Tom, 2026-12-03): the kimono diagram on
+  着物 and its six parts; the family tree on おじ, おば, 祖父, 祖母, 父, 母 and 私.
+- **A list of illustrated entries.** `lists/illustrated.html`, linked prominently from the Lists
+  page, shows every illustrated entry with a thumbnail. It is built from the catalog, and groups
+  the entries by topic once there are more than 60.
+- **Tom checks on his phone.** Once drawings are being added he looks at them on an iPhone 15 and
+  asks for changes where needed. He found the family tree readable enough there.

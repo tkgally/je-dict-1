@@ -159,5 +159,44 @@ class CatalogEditsTest(Sandbox):
         self.assertEqual(ill.replace_entry('00001_x', '00002_y', path=path), [])
 
 
+class ListPageTest(Sandbox):
+    def entries(self, n):
+        out = []
+        for i in range(n):
+            eid = f'{i + 1:05d}_w{i}'
+            out.append({'id': eid, 'headword': f'w{i}', 'reading': f'か{i:03d}', 'gloss': 'thing',
+                        'metadata': {'tags': {'semantic': ['food' if i % 2 else 'tool']}}})
+        return out
+
+    def page(self, n, **kw):
+        import page_generators as pg
+        entries = self.entries(n + 1)
+        m = ill.entry_map({'illustrations': [item(entries=[e['id'] for e in entries[:n]])]}, self.svg_dir)
+        return pg.generate_illustrated_list_page(entries, m, {'food': 'food', 'tool': 'tool'}, **kw)
+
+    def test_lists_only_illustrated_entries_with_thumbnails(self):
+        page = self.page(3)
+        self.assertEqual(page.count('class="illustrated-card"'), 3)
+        self.assertIn('src="../illustrations/furin.svg"', page)
+        self.assertNotIn('00004_w3', page)
+        self.assertNotIn('id="topic-', page)
+
+    def test_groups_by_topic_past_the_threshold(self):
+        page = self.page(6, group_threshold=5)
+        self.assertIn('id="topic-food"', page)
+        self.assertIn('id="topic-tool"', page)
+        self.assertEqual(page.count('class="illustrated-card"'), 6)
+
+    def test_lists_index_features_the_link(self):
+        import page_generators as pg
+        page = pg.generate_lists_index_page({}, {}, {'entries': 30, 'thumbnails': ['furin']})
+        self.assertIn('href="illustrated.html"', page)
+        self.assertNotIn('illustrated.html', pg.generate_lists_index_page({}, {}))
+
+    def test_no_page_links_to_explore_while_it_is_on_hold(self):
+        import html_utils
+        self.assertNotIn('explore.html', html_utils.generate_nav_header('../', explore_word='00001_x'))
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -1,8 +1,8 @@
 # Illustrations
 
 Line drawings for dictionary entries, drawn entirely by code. The site shows the ones marked
-`approved` in `catalog.json` on their entries' pages (stage 2, built 3 December 2026; the layout is
-waiting for Tom's approval).
+`approved` in `catalog.json` on their entries' pages and on the "Entries with illustrations" list
+(stage 2, 3 December 2026; layout approved by Tom).
 
 **Starting a session? Read `RESUME.md` first.**
 
@@ -47,7 +47,7 @@ diagrams in `src/`, built into `svg/`:
 | `toro` | 灯籠 | 13409_tourou |
 | `usukine` | 臼 and 杵 | 26038_usu, 26037_kine |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
-| `ojioba` (diagram) | おじ, おば | 00979_oji, 00978_oba |
+| `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
 
 ## Tools
 
