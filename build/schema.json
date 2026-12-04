@@ -28,7 +28,7 @@
     "alternate_forms": {
       "type": "array",
       "minItems": 1,
-      "description": "Other ways this word is written or pronounced in real texts, beyond the headword: other kanji (身体 for 体), a kanji spelling of a kana headword (可成 for かなり), old or itaiji forms (智慧 for 知恵), contracted or variant forms (ばっかり for ばかり, ゆく for 行く), another reading of the same spelling (明日 read あす). Search keys, not shown on the page: the search form finds the entry from any of them (build/search_index_builder.py). Spellings the search form derives by itself are not listed: kana for kanji (ため息 for 溜息), okurigana written longer or shorter (取扱い for 取り扱い), katakana for hiragana, 御 for お/ご, ずる for じる, old kanji shapes. Maintained with build/alternate_forms.py.",
+      "description": "Other ways this word is written or pronounced in real texts, beyond the headword: other kanji (身体 for 体), a kanji spelling of a kana headword (綺麗 for きれい), a common mixed-kana or okurigana spelling (子ども for 子供, 行なう for 行う), contracted or variant forms (ばっかり for ばかり, ゆく for 行く), another reading of the same spelling (明日 read あす). The entry page shows them in its \"Also written\" line unless a form is marked search_only, and the search form finds the entry from any of them (build/search_index_builder.py). Not listed: the plain kana reading and old kanji shapes. Maintained with build/alternate_forms.py.",
       "items": {
         "type": "object",
         "required": ["form"],
@@ -38,6 +38,10 @@
             "type": "string",
             "pattern": "^[^{}|⟦⟧\\s]+$",
             "description": "The spelling as it appears in running text, without furigana markup"
+          },
+          "search_only": {
+            "type": "boolean",
+            "description": "True for a spelling the search form should find but the entry page should not show: rare, obsolete or nonstandard (迚も for とても)"
           },
           "reading": {
             "type": "string",

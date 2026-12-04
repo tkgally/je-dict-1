@@ -1,25 +1,34 @@
 #!/usr/bin/env python3
 """Maintain the `alternate_forms` field of entries: the other ways a word is written.
 
-Japanese words are written in more than one way in real texts, and a reader
-types what the text shows. The search form (build/templates/search.js) reaches
-an entry from a spelling in two ways:
+Japanese words are written in more than one way in real texts. An entry lists
+the other spellings and forms of its word here, and they do two jobs:
 
-  1. By rule, with no data: kana in place of kanji (ため息, けん制 for 溜息, 牽制),
-     okurigana written longer or shorter (取扱い, 行なう, 入口), katakana for
-     hiragana (ウサギ), 御 for お/ご, ずる for じる, 々 written out, old kanji
-     shapes (龍 for 竜; build/data/kanji_shape_variants.json), a trailing particle
-     (わずかに).
-  2. From this field, for what no rule can know: other kanji (身体 for 体, 捜す
-     for 探す), a kanji spelling of a kana headword (可成 for かなり, 綺麗 for
-     きれい), variant forms (ばっかり for ばかり, ゆく for 行く), another reading
-     of the same spelling (明日 read あす).
+  * The entry page shows them in an "Also written" line under the reading
+    (build/entry_renderer.py), unless a form is marked `search_only`.
+  * The search form (build/templates/search.js) finds the entry from any of
+    them. It also finds many spellings by rule, with no data: kana in place of
+    kanji (ため息 for 溜息), okurigana written longer or shorter (取扱い, 行なう),
+    katakana for hiragana, 御 for お/ご, old kanji shapes (龍 for 竜), a trailing
+    particle.
+
+List what a reader really meets: other kanji (身体 for 体, 捜す for 探す), a kanji
+spelling of a kana headword (綺麗 for きれい), a common mixed or okurigana
+spelling even though the search rule finds it (子ども for 子供, 行なう for 行う),
+variant forms (ばっかり for ばかり, ゆく for 行く), another reading of the same
+spelling (明日 read あす). Mark `search_only` what should be found but not
+taught: rare, obsolete or nonstandard spellings (迚も for とても, 営養 for 栄養).
+Do not list the plain kana reading or an old kanji shape (both are found by
+rule, and the page already shows the reading).
 
     python3 build/alternate_forms.py add 02390_karada 身体            # reading = the entry's
     python3 build/alternate_forms.py add 00119_iku ゆく --reading ゆく   # a form read differently
-    python3 build/alternate_forms.py add-batch forms.json   # [{"entry_id", "form", "reading"?}, ...]
+    python3 build/alternate_forms.py add 00593 迚も --search-only       # found, not shown
+    python3 build/alternate_forms.py hide 00593 迚も | show 00593 迚も   # change the mark
+    python3 build/alternate_forms.py add-batch forms.json   # [{"entry_id", "form", "reading"?, "search_only"?}, ...]
     python3 build/alternate_forms.py remove 02390_karada 身体
     python3 build/alternate_forms.py list [--ids 02390,00119]
+    python3 build/alternate_forms.py sweep next [--n 300] | record --through <id> --added <n> | status
     python3 build/alternate_forms.py check     # every form is valid and collides with no headword (CI gate)
     python3 build/alternate_forms.py stats
 
@@ -39,6 +48,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ENTRIES = ROOT / "entries"
 FIELD = "alternate_forms"
+SWEEP = ROOT / "polishing" / "tasks" / "alternate-forms" / "progress.json"
 HIRAGANA = re.compile(r"^[ぁ-んーゝゞ]+$")
 BAD_FORM = re.compile(r"[{}|⟦⟧\s]")
 FURIGANA = re.compile(r"\{([^|{}]+)\|([^}]+)\}")
@@ -119,13 +129,32 @@ def problem(entry, form, reading=None):
     return None
 
 
-def set_forms(entry, forms):
-    """Put the field right after `reading`, sorted, or drop it when empty."""
+def hidden_of(entry):
+    """{(form, reading)} of the forms marked search_only (found by search, not shown)."""
+    return {(a["form"], a.get("reading") or entry["reading"])
+            for a in entry.get(FIELD, []) if a.get("search_only")}
+
+
+def shown_forms(entry):
+    """[(form, reading)] of the forms the entry page shows in its "also written" line."""
+    hidden = hidden_of(entry)
+    return [k for k in forms_of(entry) if k not in hidden]
+
+
+def set_forms(entry, forms, hidden=None):
+    """Put the field right after `reading`, sorted, or drop it when empty.
+
+    `hidden` is the set of (form, reading) to mark search_only; by default the
+    marks the entry already carries are kept.
+    """
+    hidden = hidden_of(entry) if hidden is None else hidden
     items = []
     for form, reading in sorted(set(forms)):
         item = {"form": form}
         if reading and reading != entry["reading"]:
             item["reading"] = reading
+        if (form, reading or entry["reading"]) in hidden:
+            item["search_only"] = True
         items.append(item)
     out = {}
     for k, v in entry.items():
@@ -138,8 +167,13 @@ def set_forms(entry, forms):
     entry.update(out)
 
 
-def add_form(entry, form, reading=None, headwords=None):
-    """Add one form to an entry dict in place. Returns (added, reason)."""
+def add_form(entry, form, reading=None, headwords=None, search_only=None):
+    """Add one form to an entry dict in place. Returns (added, reason).
+
+    search_only True or False also sets the mark on a form already listed
+    (that counts as a change); None leaves a listed form's mark alone and adds
+    a new form as shown.
+    """
     form = unicodedata.normalize("NFC", form.strip())
     reading = (reading or "").strip() or None
     if reading == entry["reading"]:
@@ -153,9 +187,15 @@ def add_form(entry, form, reading=None, headwords=None):
         if other:
             return False, f"is the headword of {other[0]} with the same reading"
     current = forms_of(entry)
+    hidden = hidden_of(entry)
     if key in current:
-        return False, "already listed"
-    set_forms(entry, current + [key])
+        if search_only is None or (key in hidden) == bool(search_only):
+            return False, "already listed"
+    if search_only:
+        hidden.add(key)
+    elif search_only is False:
+        hidden.discard(key)
+    set_forms(entry, current + [key], hidden)
     return True, ""
 
 
@@ -168,7 +208,7 @@ def headword_map(entries):
 
 
 def add_many(items, entries=None, write=True):
-    """items: [{"entry_id", "form", "reading"?}]. Returns (added, skipped) lists."""
+    """items: [{"entry_id", "form", "reading"?, "search_only"?}]. Returns (added, skipped) lists."""
     entries = entries or load_all()
     heads = headword_map(entries)
     added, skipped, touched = [], [], set()
@@ -180,7 +220,8 @@ def add_many(items, entries=None, write=True):
                 skipped.append((eid, it.get("form", ""), "no such entry"))
                 continue
             eid = hits[0]
-        ok, why = add_form(entries[eid][1], it.get("form", ""), it.get("reading"), heads)
+        ok, why = add_form(entries[eid][1], it.get("form", ""), it.get("reading"), heads,
+                           it.get("search_only"))
         if ok:
             added.append((eid, it["form"]))
             touched.add(eid)
@@ -216,6 +257,86 @@ def check(entries=None):
     return out
 
 
+# ---------------------------------------------------------------- the sweep
+# Every entry is read once for the ways its word is written (the polish mode's
+# second job, prompts/comprehensive_polish.md "Spellings sweep"). The cursor is
+# the next entry number; entries created after the sweep passed their number
+# got their spellings when they were written (prompts/newentries.md).
+
+def load_sweep():
+    if SWEEP.exists():
+        return json.loads(SWEEP.read_text(encoding="utf-8"))
+    return {"next": 0, "entries_read": 0, "forms_added": 0, "cycles": 0, "finished": None}
+
+
+def sweep_block(entries, start, n):
+    """The next n entries at or after number `start`, as rows for the reader."""
+    rows = []
+    for eid in sorted(entries):
+        if int(eid[:5]) < start:
+            continue
+        e = entries[eid][1]
+        hidden = hidden_of(e)
+        rows.append({
+            "id": eid, "headword": plain(e["headword"]), "reading": e["reading"],
+            "pos": e.get("part_of_speech", ""), "gloss": e.get("gloss", ""),
+            "listed": [f if r == e["reading"] else f"{f}({r})" for f, r in forms_of(e)
+                       if (f, r) not in hidden],
+            "search_only": [f if r == e["reading"] else f"{f}({r})" for f, r in sorted(hidden)],
+        })
+        if len(rows) >= n:
+            break
+    return rows
+
+
+def cmd_sweep(args):
+    state = load_sweep()
+    entries = load_all()
+    last = max(int(i[:5]) for i in entries)
+    if args.action == "status":
+        left = sum(1 for i in entries if int(i[:5]) >= state["next"])
+        print(json.dumps({**state, "entries_left": left, "entries": len(entries)}, ensure_ascii=False))
+        return 0
+    if args.action == "next":
+        rows = sweep_block(entries, state["next"], args.n)
+        if not rows:
+            print("sweep complete: every entry has been read for its spellings")
+            return 0
+        if args.json:
+            print(json.dumps(rows, ensure_ascii=False, indent=1))
+            return 0
+        for r in rows:
+            extra = ""
+            if r["listed"]:
+                extra += "  [listed: " + ", ".join(r["listed"]) + "]"
+            if r["search_only"]:
+                extra += "  [search only: " + ", ".join(r["search_only"]) + "]"
+            print(f'{r["id"][:5]}\t{r["headword"]}\t{r["reading"]}\t{r["pos"]}\t{r["gloss"]}{extra}')
+        print(f'# {len(rows)} entries, {rows[0]["id"][:5]} to {rows[-1]["id"][:5]}; '
+              f'record with: sweep record --through {rows[-1]["id"][:5]} --added <n>')
+        return 0
+    if args.action == "record":
+        if args.through is None:
+            raise SystemExit("sweep record needs --through <last entry number read>")
+        through = int(str(args.through)[:5])
+        if through < state["next"]:
+            raise SystemExit(f"--through {through:05d} is before the cursor ({state['next']:05d})")
+        read = sum(1 for i in entries if state["next"] <= int(i[:5]) <= through)
+        state["next"] = through + 1
+        state["entries_read"] += read
+        state["forms_added"] += args.added
+        state["cycles"] += 1
+        if through >= last and not state.get("finished"):
+            import datetime
+            state["finished"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+        SWEEP.parent.mkdir(parents=True, exist_ok=True)
+        SWEEP.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        left = sum(1 for i in entries if int(i[:5]) >= state["next"])
+        print(f"spellings sweep: read {read} entries through {through:05d}, {args.added} forms added; "
+              f"{left} of {len(entries)} entries left")
+        return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -223,6 +344,8 @@ def main():
     p.add_argument("entry_id")
     p.add_argument("form")
     p.add_argument("--reading")
+    p.add_argument("--search-only", action="store_true",
+                   help="found by the search form but not shown on the entry page")
     p = sub.add_parser("add-batch")
     p.add_argument("file")
     p.add_argument("--dry-run", action="store_true")
@@ -231,12 +354,26 @@ def main():
     p.add_argument("form")
     p = sub.add_parser("list")
     p.add_argument("--ids")
+    for name in ("hide", "show"):
+        p = sub.add_parser(name, help="mark a listed form search-only, or shown on the page again")
+        p.add_argument("entry_id")
+        p.add_argument("form")
+    p = sub.add_parser("sweep", help="the one-time read of every entry for its spellings")
+    p.add_argument("action", choices=["next", "record", "status"])
+    p.add_argument("--n", type=int, default=300)
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--through")
+    p.add_argument("--added", type=int, default=0)
     sub.add_parser("check")
     sub.add_parser("stats")
     args = ap.parse_args()
 
+    if args.cmd == "sweep":
+        return cmd_sweep(args)
+
     if args.cmd in ("add", "add-batch"):
-        items = ([{"entry_id": args.entry_id, "form": args.form, "reading": args.reading}]
+        items = ([{"entry_id": args.entry_id, "form": args.form, "reading": args.reading,
+                   "search_only": True if args.search_only else None}]
                  if args.cmd == "add" else json.loads(Path(args.file).read_text(encoding="utf-8")))
         added, skipped = add_many(items, write=not getattr(args, "dry_run", False))
         for eid, form in added:
@@ -258,11 +395,27 @@ def main():
         write_entry(path, e)
         print(f"removed {args.form} from {hits[0]}")
         return 0
+    if args.cmd in ("hide", "show"):
+        hits = [i for i in entries if i == args.entry_id or i[:5] == args.entry_id[:5]]
+        if len(hits) != 1:
+            raise SystemExit(f"no such entry: {args.entry_id}")
+        path, e = entries[hits[0]]
+        keys = [k for k in forms_of(e) if k[0] == args.form]
+        if not keys:
+            raise SystemExit(f"{hits[0]} does not list {args.form}")
+        hidden = hidden_of(e)
+        hidden = hidden | set(keys) if args.cmd == "hide" else hidden - set(keys)
+        set_forms(e, forms_of(e), hidden)
+        write_entry(path, e)
+        print(f"{args.form} on {hits[0]}: {'search only' if args.cmd == 'hide' else 'shown'}")
+        return 0
     if args.cmd == "list":
         want = {i.strip()[:5] for i in args.ids.split(",")} if args.ids else None
         for eid, (_p, e) in entries.items():
             if e.get(FIELD) and (not want or eid[:5] in want):
-                forms = ", ".join(f if r == e["reading"] else f"{f} ({r})" for f, r in forms_of(e))
+                hidden = hidden_of(e)
+                forms = ", ".join((f if r == e["reading"] else f"{f} ({r})")
+                                  + (" [search only]" if (f, r) in hidden else "") for f, r in forms_of(e))
                 print(f"{eid}  {plain(e['headword'])}: {forms}")
         return 0
     if args.cmd == "check":
@@ -277,7 +430,9 @@ def main():
         n = sum(len(e.get(FIELD, [])) for _p, e in entries.values())
         print(json.dumps({"entries": len(entries),
                           "entries_with_alternate_forms": sum(1 for _p, e in entries.values() if e.get(FIELD)),
-                          "alternate_forms": n}))
+                          "alternate_forms": n,
+                          "shown_on_page": sum(len(shown_forms(e)) for _p, e in entries.values()),
+                          "sweep": load_sweep()}, ensure_ascii=False))
         return 0
 
 

@@ -96,14 +96,18 @@ curated idioms and proper nouns) come last.
 `as <surface>` (入管 queued for 入管法, にわたる for にわたって), make sure the entry shows that
 form in an example or a collocation, so that the word the learner met appears on the page.
 
-**List the other spellings.** For every new entry, ask how else the word is written in real
-texts and add what the search form cannot work out by itself to `alternate_forms`
-(`python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>]`): other kanji (身体 for
-体), a kanji spelling of a kana headword (可成 for かなり), old or variant forms (智慧 for 知恵,
-ばっかり for ばかり), another reading (ゆく for 行く). Not needed: kana for kanji, okurigana
-variants, katakana, 御 for お/ご, old kanji shapes; the search derives those. When the candidate
-note says `as <surface>` and that surface is a spelling of the headword, it goes here. Test with
-`python3 build/search_probe.py --expect <form>=<id>`.
+**List the other spellings.** The entry page shows an "Also written" line from the entry's
+`alternate_forms`, and the search form finds the word from them. For every new entry, ask how
+else the word is written in the texts a learner reads, and add those forms
+(`python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>] [--search-only]`): other
+kanji in real use (身体 for 体), the kanji spelling of a kana headword (綺麗 for きれい), a kana,
+mixed or okurigana spelling that is common in print (子ども for 子供, 行なう for 行う), variant forms
+(ばっかり for ばかり), another reading of the same word (ゆく for 行く). Mark `--search-only` a rare,
+obsolete or nonstandard spelling (迚も for とても): it is found but not shown. Leave out the plain
+kana reading, katakana for a hiragana word, old kanji shapes, and any different word. Many
+entries need nothing. When the candidate note says `as <surface>` and that surface is a spelling
+of the headword, it goes here. The full rules are in `prompts/comprehensive_polish.md`
+("Spellings sweep").
 
 **Connect brainstorm entries to their seed.** When the note names an existing entry
 (`brainstorm: antonym of 00204 数`), the new entry gets a cross-reference to it with the right

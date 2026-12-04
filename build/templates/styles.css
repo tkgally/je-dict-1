@@ -389,6 +389,23 @@ main {
     margin-top: var(--spacing-sm);
 }
 
+/* Other spellings and forms of the word (the entry's alternate_forms) */
+.entry-also-written {
+    font-family: var(--font-jp);
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-sm);
+}
+
+.entry-also-written .also-label {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+}
+
+.entry-also-written .also-sep {
+    margin: 0 0.35em;
+}
+
 .entry-pos {
     font-size: 0.9rem;
     color: var(--color-text-secondary);

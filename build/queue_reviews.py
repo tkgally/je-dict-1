@@ -6,8 +6,8 @@ review; the accuracy-review mode removes the ranges it reviews (routine2.md §A)
 Entries are queued here, by `make index`, from the branch's own changes: every
 entry file that differs from the merge base with origin/main (committed or not).
 An entry whose only change is its examples' has_audio flags or its alternate_forms
-(search keys kept by build/alternate_forms.py, not shown on the page) is not
-queued, since its text did not change. Deleted entries are not queued.
+(other spellings of the word, kept by build/alternate_forms.py and checked by
+its own gate) is not queued, since its text did not change. Deleted entries are not queued.
 
     python3 build/queue_reviews.py            # append and report
     python3 build/queue_reviews.py --dry-run  # report only
