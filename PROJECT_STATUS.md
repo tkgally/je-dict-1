@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-04 (12 new entries, sixth cycle of the 00:15 UTC run)
+
+34208–34219, all brainstorm from the color field (no closure or ezFurigana candidates queued): アイボリー, エメラルドグリーン, セピア, ワインレッド, 同系色, 色見本, 色覚, 赤紫, 青み, イエロー, パープル, 迷彩. Self-check: gpt-6.1-sol on the 12 plus one back-referenced neighbour; 2 flags applied (ワインレッド tagged clothing; 迷彩 can be figurative too). 6 kana links judged, 0 flagged. おかしな screened unique.
+
 ### 2026-12-02 (34 candidates queued, eighth cycle of the 01:16 UTC run)
 
 Candidates mode. No closure candidates (no unresolved no-entry markers) and no ezFurigana rows pending. Brainstorm, field direction (17 of 20 survivors added): 下向き, 南下, 反時計回り, Uターン, うつ伏せ, 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ, 上手 (かみて), 下手 (しもて), 北向き, 階上, 階下. Seeds 00955–00976 (17 of 22 added): 〜日間, また今度, またもや, またしても, またまた, またとない, 向こう見ず, 胸囲, 胸に刻む, みどりの日, 二千円札, 数ヶ月, ここだけの話, ここ一番, この度, この辺, ど真ん中. Queue 57 → 91.
@@ -67,9 +71,3 @@ Self-check: gpt-6.1-sol reviewed the 15; 1 translation fixed (おじいちゃん
 ### 2026-11-30 (38 candidates queued, eighth cycle of the 01:17 UTC run)
 
 Candidates mode. Closure (words named in this run's new entries): 焼き上げる, 棚田, 育ての親, 酔い覚まし, おじいちゃん子, 自他, 粉糖. Brainstorm, seeds 00909–00930 and 00931–00954 and field daily-life (nearly saturated: 2 of 114 proposals new): 五十歩百歩, あの手この手, 五十肩, ですが, 五十音順, 分秒を争う, お粗末さまでした, あの頃, あれ以来, きつね色, 手近, 近場, だからといって, 一分一秒, アルミホイル, ボディーソープ, 膝を打つ, 膝をつく, 膝を交える, 十三夜, 十二単, 今のうち, 今や, 一時間目, ダース, 平謝り, 小一時間, 一日がかり, 丸一日, いくらでも, いくつも. Queue 54 → 92.
-
-### 2026-11-30 (20 new entries, fourth cycle of the 01:17 UTC run)
-
-34153–34172, all brainstorm (fields cooking and creation; seeds 祖母, 必要, 岩, 昨日, 場所, だんだん, 選ぶ, 考える, 客, 眠い, 砂糖, おかしい, お釣り, 皿, 売る): おばあちゃん子, 直火, 揉み込む, 焼き上がる, 必要経費, 一枚岩 (two senses), 昨日今日, 場所柄, 段々畑, 選りすぐる, 考えもの, 客商売, 生みの親 (two senses), 目が冴える, 粉砂糖, 眠気覚まし, おかしな, お釣りが来る, 受け皿 (two senses), 売り込む. New kanji 冴 (02886).
-Self-check: gpt-6.1-sol reviewed the 20, clean. 31 kana links judged, 0 flagged.
-
