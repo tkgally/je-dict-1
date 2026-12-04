@@ -5,13 +5,15 @@ reviews/queue.txt lists the entry files changed since their last cross-model
 review; the accuracy-review mode removes the ranges it reviews (routine2.md §A).
 Entries are queued here, by `make index`, from the branch's own changes: every
 entry file that differs from the merge base with origin/main (committed or not).
-An entry whose only change is its examples' has_audio flags is not queued, since
-its text did not change. Deleted entries are not queued.
+An entry whose only change is its examples' has_audio flags or its alternate_forms
+(search keys kept by build/alternate_forms.py, not shown on the page) is not
+queued, since its text did not change. Deleted entries are not queued.
 
     python3 build/queue_reviews.py            # append and report
     python3 build/queue_reviews.py --dry-run  # report only
 """
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -32,12 +34,33 @@ def text_changed(diff: str) -> bool:
                for line in diff.splitlines())
 
 
+def _reviewed_content(text: str):
+    """The entry without the fields a review does not read."""
+    entry = json.loads(text)
+    entry.pop("alternate_forms", None)
+    for ex in entry.get("examples") or []:
+        if isinstance(ex, dict):
+            ex.pop("has_audio", None)
+    return entry
+
+
+def content_changed(base: str, path: str) -> bool:
+    """True unless the file differs from its base version only in alternate_forms
+    and has_audio flags."""
+    old = git("show", f"{base}:{path}")
+    try:
+        new = (ROOT / path).read_text(encoding="utf-8")
+        return old is None or _reviewed_content(old) != _reviewed_content(new)
+    except (OSError, ValueError):
+        return True
+
+
 def changed_entries(base: str) -> list[str]:
     names = git("diff", "--name-only", "--diff-filter=d", base, "--", "entries/") or ""
     new = git("ls-files", "--others", "--exclude-standard", "entries/") or ""
     out = [f for f in new.split() if f.endswith(".json")]
     for f in names.split():
-        if f.endswith(".json") and text_changed(git("diff", base, "--", f) or ""):
+        if f.endswith(".json") and text_changed(git("diff", base, "--", f) or "") and content_changed(base, f):
             out.append(f)
     return sorted(set(out))
 

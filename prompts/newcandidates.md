@@ -47,7 +47,9 @@ spelling it found, the `lookups` count, and the entries sharing its surface (`sa
 reading (`same_reading`). Give every row one verdict:
 
 - **variant**: another spelling or reading of an existing entry (身体 for 体, 何処 for どこ,
-  明日 read あす). Most "another kanji spelling" and "kana form only" rows are this, but check:
+  明日 read あす). `record` makes every variant findable in the search form: it tests the
+  spelling with the real search script and, where the search does not reach the entry, adds it
+  to the entry's `alternate_forms`. Give `entry_id`, and commit the entries it changes. Most "another kanji spelling" and "kana form only" rows are this, but check:
   a kana-only match can be a different word (宋 is not そう; 生(せい) "life" is not せい
   "fault"), and "another reading" rows are often real homographs (生物 なまもの, 人気 ひとけ,
   下 もと, 工場 こうば), which are candidates.
@@ -69,6 +71,21 @@ Add the survivors with `manage_candidates.py add-batch`, then record every verdi
 ```bash
 python3 build/ezfurigana_lookups.py record /tmp/ez_verdicts.json
 ```
+
+**Alternate-spelling rows.** A report may also list spellings that ezFurigana matched to an
+existing entry (`surface`, `reading`, `entry_id`, `entry_headword`, `relation`). They are never
+candidates. `python3 build/ezfurigana_lookups.py spellings > /tmp/sp.json` serves the ones
+without a verdict, each with its entry and `reached` (does the search form already find the
+entry from it). Check that the spelling really is that entry's word (為る is する, not なる) and
+record `variant` with the `entry_id`, or `rejected`. Afterwards
+`python3 build/search_probe.py --ledger` must report every spelling reached. If a whole class
+of spellings is missed, that is a missing rule in `build/templates/search.js`, not hundreds of
+`alternate_forms`: note it in `polishing/observations.md` for a systemic-fix cycle.
+
+**Gaps.** When the rows you add show that a whole kind of word is missing (not one word but a
+class: affix entries, mimetic adverbs, one-kanji する verbs), record it once as a gap seed, so
+that later brainstorm runs look for the rest of the class:
+`python3 build/brainstorm_candidates.py add-gap <id> "<what is missing>" --examples 語,語,語 --source "ezFurigana <date>"`.
 
 `/tmp/ez_verdicts.json` is `[{"surface", "reading", "verdict", "reason", "entry_id"?, "word"?, "word_reading"?}]`
 (`entry_id` for exists and variant). A row the add-batch skipped as a duplicate is `queued`.
@@ -93,9 +110,12 @@ Notes for this stream say `seen in entry NNNNN`.
 
 ## Stream 2: brainstorming (the rest)
 
-The tool serves one batch per run and alternates two lenses: **seeds** (the next 20 headwords
-in tier order, basic first) and **field** (one semantic field with the words the dictionary
-already has in it, proper-name fields included).
+The tool serves one batch per run and rotates three lenses: **seeds** (the next 20 headwords
+in tier order, basic first), **field** (one semantic field with the words the dictionary
+already has in it, proper-name fields included) and **gaps** (one kind of word the dictionary
+was found to lack as a class, with the example words that showed it, mostly from ezFurigana
+reports: `polishing/tasks/brainstorm/gap_seeds.json`, listed by `brainstorm_candidates.py gaps`;
+each gap is served a set number of rounds and the lens is skipped when none is open).
 
 ```bash
 python3 build/brainstorm_candidates.py next > /tmp/bs_batch.json
@@ -107,7 +127,9 @@ python3 build/brainstorm_candidates.py next > /tmp/bs_batch.json
    compounds, set phrases and idioms built on it; formal, casual, honorific and humble
    counterparts; culturally important proper names closely tied to it (places, people, works,
    events, organizations with cultural weight; see the find-candidates skill). For a field
-   batch, read the member list and name the common words a learner would miss first. Write
+   batch, read the member list and name the common words a learner would miss first. For a
+   gaps batch, read the description and the examples and name more words of exactly that kind
+   (relation `gap:<id>`), the most common first. Write
    them to `/tmp/bs_own.json` as
    `[{"word": "…", "reading": "…", "gloss": "…", "relation": "antonym", "seed_id": "00006_aru", "by": "self"}]`.
 2. **Independent models** (skip if the budget is under $0.05):

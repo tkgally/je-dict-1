@@ -96,6 +96,15 @@ curated idioms and proper nouns) come last.
 `as <surface>` (入管 queued for 入管法, にわたる for にわたって), make sure the entry shows that
 form in an example or a collocation, so that the word the learner met appears on the page.
 
+**List the other spellings.** For every new entry, ask how else the word is written in real
+texts and add what the search form cannot work out by itself to `alternate_forms`
+(`python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>]`): other kanji (身体 for
+体), a kanji spelling of a kana headword (可成 for かなり), old or variant forms (智慧 for 知恵,
+ばっかり for ばかり), another reading (ゆく for 行く). Not needed: kana for kanji, okurigana
+variants, katakana, 御 for お/ご, old kanji shapes; the search derives those. When the candidate
+note says `as <surface>` and that surface is a spelling of the headword, it goes here. Test with
+`python3 build/search_probe.py --expect <form>=<id>`.
+
 **Connect brainstorm entries to their seed.** When the note names an existing entry
 (`brainstorm: antonym of 00204 数`), the new entry gets a cross-reference to it with the right
 type (antonym → `contrast`, synonym → `related` or `contrast` with the difference in the label,

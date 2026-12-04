@@ -22,6 +22,20 @@ stream 3).
     python3 build/ezfurigana_lookups.py stats
     python3 build/ezfurigana_lookups.py variants > /tmp/variants.tsv   # surface → existing entry
     python3 build/ezfurigana_lookups.py queue --n 40    # queued ezFurigana candidates, most looked-up first
+    python3 build/ezfurigana_lookups.py spellings       # alternate-spelling rows still to vet
+    python3 build/ezfurigana_lookups.py variants --store   # make every accepted variant findable by search
+
+A second kind of file lists spellings ezFurigana matched to an existing entry
+(surface, reading, entry_id, entry_headword, relation). Those rows are never
+candidates. `spellings` serves the ones without a verdict, each marked with
+whether the search form already finds its entry from that spelling; each gets
+the verdict `variant` (it is this entry's word) or `rejected`.
+
+Whenever a `variant` verdict is recorded, for either kind of row, the spelling
+is made findable: if the search form does not already reach the entry from it
+(build/search_probe.py), it is added to the entry's `alternate_forms`
+(build/alternate_forms.py). A reading that differs from the entry's (明日 read
+あす) is stored the same way.
 
 `pending` reads every file in received/, keeps for each (surface, reading)
 the row with the latest last_seen_utc, and drops rows already decided in
@@ -82,29 +96,68 @@ def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+SPELLING_COLUMNS = ["surface", "reading", "entry_id", "entry_headword", "relation"]
+SPELLING_CATEGORY = "alternate spelling"
+
+
 def read_tsv(path):
+    """Rows of one received file, in the layout of the first report.
+
+    Three layouts have arrived so far, told apart by their header:
+      - the first report: COLUMNS above;
+      - a missing-words list (2026-12): surface, reading, count, first_seen_utc,
+        last_seen_utc. `count` is the lookups, and every row is "not in TKGJE";
+      - an alternate-spellings list (2026-12): SPELLING_COLUMNS. These rows name an
+        existing entry, so they are not candidates: each gets kind "spelling" and
+        is worked by the `spellings` command, never served by `pending`.
+    """
     with open(path, encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
-    if rows and set(COLUMNS) - set(rows[0]):
-        raise ValueError(f"{path}: missing columns {sorted(set(COLUMNS) - set(rows[0]))}")
+    if not rows:
+        return []
+    header = set(rows[0])
+    if not set(SPELLING_COLUMNS) - header:
+        kind = "spelling"
+    elif not {"surface", "reading"} - header and header & {"lookups", "count"}:
+        kind = "lookup"
+    else:
+        raise ValueError(f"{path}: unknown layout; columns {sorted(header)}")
     for r in rows:
-        r["surface"] = r["surface"].strip()
-        r["reading"] = r["reading"].strip()
+        r["kind"] = kind
+        r["surface"] = (r["surface"] or "").strip()
+        r["reading"] = (r["reading"] or "").strip()
+        if kind == "spelling":
+            r["category"] = SPELLING_CATEGORY
+            r["entry_id"] = (r["entry_id"] or "").strip()
+        else:
+            r["category"] = (r.get("category") or "").strip() or CATEGORIES["not-in"]
+            r.setdefault("tkgje_existing_spelling", "")
         try:
-            r["lookups"] = int(r.get("lookups") or 0)
+            r["lookups"] = int(r.get("lookups") or r.get("count") or 0)
         except ValueError:
             r["lookups"] = 0
     return [r for r in rows if r["surface"]]
 
 
-def received_rows(received=RECEIVED):
-    """Every received row, one per (surface, reading): the most recently seen."""
+def received_rows(received=RECEIVED, kind="lookup"):
+    """Every received row of one kind, one per (surface, reading): the most recently seen.
+
+    kind "lookup": words the dictionary could not serve (the candidate stream).
+    kind "spelling": spellings ezFurigana matched to an existing entry.
+    kind None: both (a lookup row wins a shared key).
+    """
     best = {}
     for path in sorted(received.glob("*.tsv")):
         for r in read_tsv(path):
+            if kind and r["kind"] != kind:
+                continue
             k = (r["surface"], r["reading"])
             r["file"] = path.name
-            if k not in best or (r.get("last_seen_utc") or "") >= (best[k].get("last_seen_utc") or ""):
+            old = best.get(k)
+            if old and old["kind"] == "lookup" and r["kind"] == "spelling":
+                continue
+            if (not old or old["kind"] != r["kind"]
+                    or (r.get("last_seen_utc") or "") >= (old.get("last_seen_utc") or "")):
                 best[k] = r
     return best
 
@@ -139,6 +192,15 @@ def cmd_ingest(args):
 
 
 # --------------------------------------------------------------------------- pending
+def alternate_form_keys():
+    """{(form, reading)} of every entry's alternate_forms."""
+    import alternate_forms as af
+    out = set()
+    for _p, e in af.load_all().values():
+        out.update(af.forms_of(e))
+    return out
+
+
 def pending(include_decided=False, category=None, received=RECEIVED, ledger=LEDGER):
     entries = load_entries()
     exact, by_word, by_reading = set(), {}, {}
@@ -147,6 +209,7 @@ def pending(include_decided=False, category=None, received=RECEIVED, ledger=LEDG
             exact.add((w, e["reading"]))
             by_word.setdefault(w, []).append(e)
         by_reading.setdefault(e["reading"], []).append(e)
+    exact |= alternate_form_keys()      # a spelling an entry already lists is served
     cands = {(plain(c.get("word", "")), c.get("reading", "")): c.get("id")
              for c in load_json(bc.CANDIDATES, {}).get("candidates", [])}
     decided = load_ledger(ledger)
@@ -192,10 +255,77 @@ def cmd_pending(args):
 
 
 def pending_count():
-    """Rows still waiting for a verdict (for pipeline/routine_next.py)."""
+    """Rows still waiting for a verdict (for pipeline/routine_next.py): lookups and
+    alternate spellings together."""
     if not RECEIVED.exists() or not any(RECEIVED.glob("*.tsv")):
         return 0
-    return len(pending()[0])
+    return len(pending()[0]) + len(pending_spellings(probe=False))
+
+
+# --------------------------------------------------------------------------- spellings
+def pending_spellings(probe=True, received=RECEIVED, ledger=LEDGER):
+    """Alternate-spelling rows without a verdict, each with its entry's headword
+    and gloss and, when Node is there to run the search form, whether the search
+    already reaches the entry from this spelling (`reached`)."""
+    decided = load_ledger(ledger)
+    by_id = {e["id"][:5]: e for e in load_entries()}
+    out = []
+    for (s, r), row in received_rows(received, kind="spelling").items():
+        if (s, r) in decided:
+            continue
+        e = by_id.get(row["entry_id"][:5])
+        out.append({"surface": s, "reading": r, "entry_id": e["id"] if e else row["entry_id"],
+                    "entry": f'{e["headword"]}({e["reading"]}): {e.get("gloss", "")}' if e else "NO SUCH ENTRY",
+                    "relation": row.get("relation", "")})
+    if probe and out:
+        import search_probe
+        if search_probe.available():
+            results = search_probe.run([{"query": x["surface"], "expect": x["entry_id"]} for x in out])
+            for x, res in zip(out, results):
+                x["reached"] = search_probe.reached(res)
+    return out
+
+
+def cmd_spellings(args):
+    out = pending_spellings()
+    print(json.dumps(out[:args.n or None], ensure_ascii=False, indent=1))
+    print(json.dumps({"pending_spellings": len(out),
+                      "already_reached": sum(1 for x in out if x.get("reached"))}), file=sys.stderr)
+    return 0
+
+
+def store_variants(pairs):
+    """Make each accepted spelling findable. pairs: [(surface, reading, entry_id)].
+
+    A spelling the search form already reaches (by rule, or because it is the
+    headword) needs nothing; the rest go into the entry's alternate_forms. A
+    reading that differs from the entry's is tested and stored too. Without
+    Node nothing can be tested, so every spelling is offered to
+    alternate_forms.add_many, which itself skips a headword or a plain reading.
+    """
+    import alternate_forms as af
+    import search_probe
+    entries = af.load_all()
+    by_num = {i[:5]: i for i in entries}
+    todo = []
+    for s, r, eid in pairs:
+        eid = by_num.get((eid or "")[:5])
+        if eid:
+            e = entries[eid][1]
+            todo.append({"entry_id": eid, "form": s, "reading": r if r and r != e["reading"] else None})
+    items = todo
+    if todo and search_probe.available():
+        probes = []
+        for t in todo:
+            probes.append({"query": t["form"], "expect": t["entry_id"]})
+            probes.append({"query": t["reading"] or t["form"], "expect": t["entry_id"]})
+        res = search_probe.run(probes, [e for _p, e in entries.values()])
+        items = [t for i, t in enumerate(todo)
+                 if not (search_probe.reached(res[2 * i]) and search_probe.reached(res[2 * i + 1]))]
+    added, skipped = af.add_many(items, entries)
+    return {"variants": len(todo), "already_found_by_search": len(todo) - len(items),
+            "added_to_alternate_forms": len(added),
+            "not_added": [f"{eid} {form}: {why}" for eid, form, why in skipped]}
 
 
 # --------------------------------------------------------------------------- record
@@ -204,8 +334,8 @@ def cmd_record(args):
     return 0
 
 
-def record(verdicts, received=RECEIVED, ledger=LEDGER):
-    rows = received_rows(received)
+def record(verdicts, received=RECEIVED, ledger=LEDGER, store=True):
+    rows = received_rows(received, kind=None)
     bad = [v for v in verdicts if v.get("verdict") not in VERDICTS or not v.get("surface")]
     if bad:
         raise SystemExit(f"bad verdicts (need surface and one of {sorted(VERDICTS)}): {bad[:3]}")
@@ -225,11 +355,15 @@ def record(verdicts, received=RECEIVED, ledger=LEDGER):
     for v in verdicts:
         tally[v["verdict"]] = tally.get(v["verdict"], 0) + 1
     print(f"recorded {len(verdicts)} verdicts: {json.dumps(tally)}")
+    variants = [(v["surface"], v.get("reading", ""), v["entry_id"]) for v in verdicts
+                if v["verdict"] == "variant" and v.get("entry_id")]
+    if store and variants:
+        print("spellings made findable: " + json.dumps(store_variants(variants), ensure_ascii=False))
 
 
 # --------------------------------------------------------------------------- stats / variants
 def cmd_stats(args):
-    rows = received_rows()
+    rows = received_rows(kind=None)
     led = load_ledger()
     by_cat = {}
     for k, r in rows.items():
@@ -244,6 +378,11 @@ def cmd_stats(args):
 
 
 def cmd_variants(args):
+    if args.store:
+        pairs = [(s, r, v["entry_id"]) for (s, r), v in load_ledger().items()
+                 if v.get("verdict") == "variant" and v.get("entry_id")]
+        print(json.dumps(store_variants(pairs), ensure_ascii=False, indent=1))
+        return 0
     print("surface\treading\tentry_id\tverdict")
     for (s, r), v in sorted(load_ledger().items(), key=lambda kv: kv[0][1]):
         if v.get("verdict") in ("variant", "exists") and v.get("entry_id"):
@@ -280,7 +419,12 @@ def main():
     p = sub.add_parser("stats", help="rows and verdicts by category")
     p.set_defaults(fn=cmd_stats)
     p = sub.add_parser("variants", help="TSV of rows decided as a form of an existing entry")
+    p.add_argument("--store", action="store_true",
+                   help="instead: add every accepted variant the search form cannot find to its entry's alternate_forms")
     p.set_defaults(fn=cmd_variants)
+    p = sub.add_parser("spellings", help="alternate-spelling rows still to vet (writes nothing)")
+    p.add_argument("--n", type=int, default=0)
+    p.set_defaults(fn=cmd_spellings)
     p = sub.add_parser("queue", help="queued ezFurigana candidates, most looked-up first")
     p.add_argument("--n", type=int, default=40)
     p.set_defaults(fn=cmd_queue)
