@@ -195,6 +195,14 @@ From my own work on the stage 1 first set (3 December 2026); Tom has seen the re
 21. **Glass cannot be shown as transparent.** The 風鈴 is drawn as an opaque globe seen from a
     little below, so the mouth and clapper show.
 
+From the first Routine cycle (4 December 2026):
+
+29. **A plain turned cup reads as a drinking glass.** Two blind checks named the first 湯呑み a
+    tumbler (コップ). Smooth even walls, a clean rim and light side hatching all say "glass". A
+    ceramic cup needs cues that glass never has: a visibly thick, slightly uneven rim, a bare
+    clay foot ring seen from a little below, throwing ridges, a painted motif. A wavy glaze line
+    alone reads as a water level.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

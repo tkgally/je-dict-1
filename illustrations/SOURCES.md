@@ -52,6 +52,9 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 臼・杵 | [File:Making_mochi_with_an_Usu_and_Kine.jpg](https://commons.wikimedia.org/wiki/File:Making_mochi_with_an_Usu_and_Kine.jpg) | Chris 73 | GFDL 1.3; CC BY-SA 3.0 | 2026-12-03 | Mortar and bowl; mallet in use |
 | 臼・杵 | [File:USNMRTC_Yokosuka_Mochi_Pounding_Event_(9502802).jpg](https://commons.wikimedia.org/wiki/File:USNMRTC_Yokosuka_Mochi_Pounding_Event_(9502802).jpg) | AI HAZAMA | Public domain; PDM | 2026-12-03 | Mallet: head and where the handle passes through it |
 | 臼・杵 | [File:Making_Rice_Cakes,_Japan_(1914_by_Elstner_Hilton).jpg](https://commons.wikimedia.org/wiki/File:Making_Rice_Cakes,_Japan_(1914_by_Elstner_Hilton).jpg) | A.Davey from Portland, Oregon, EE UU | CC BY 2.0 | 2026-12-03 | Proportion of mallet to mortar |
+| 湯呑み | [File:Yunomi_M3002.jpg](https://commons.wikimedia.org/wiki/File:Yunomi_M3002.jpg) | No machine-readable author (Fg2 assumed) | Public domain | 2026-12-04 | shape and proportion |
+| 湯呑み | [File:Yunomi_ash.jpg](https://commons.wikimedia.org/wiki/File:Yunomi_ash.jpg) | Phil Rogers | CC BY-SA 3.0; GFDL | 2026-12-04 | foot ring, glaze edge |
+| 湯呑み | [File:Stoneware_yunomi_-_DPLA_-_ac55c5e418950887dc6be98eddde3525.jpg](https://commons.wikimedia.org/wiki/File:Stoneware_yunomi_-_DPLA_-_ac55c5e418950887dc6be98eddde3525.jpg) | ? | Public domain | 2026-12-04 | shape |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.

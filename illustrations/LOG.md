@@ -127,3 +127,13 @@ only the picture, names the object and finds no confirmed fault. Only Tom's word
 sleeps while 40 published drawings wait for him. Details: "How stage 3 works" in `ROADMAP.md`.
 The first Routine drawings are the real test of the written workflow, since a different model
 will be following it without Fable's memory of stage 1.
+
+## 2026-12-04 — first Routine illustrations cycle (00:15 UTC run, cycle 8)
+
+Drew one word, 湯呑み (04480), as `yunomi` (Blender, a turned cup with tea inside); three Commons
+photographs consulted (SOURCES.md). **Not published: left `drafted`.** Two blind checks by fresh
+agents both named it a drinking glass (コップ/グラス). The first render had a painted band that read
+as a lid seam; it was replaced by tea inside, then by a wavy glaze edge above the foot, which the
+second agent read as a water line. A plain turned cylinder does not read as ceramic (lesson 29).
+Only one drawing was attempted because the cycle started late in the run. 扇子 and 団扇 remain at
+the top of the queue; 湯呑み stays queued for a redraw.
