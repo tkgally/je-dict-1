@@ -105,7 +105,7 @@
   "examples": [
     {
       "id": "19026_genshousuru_ex1",
-      "japanese": "⟦{人口|じんこう}→人口：01618_jinkou⟧⟦が→が：00051_ga⟧⟦{減少|げんしょう}→減少：02719_genshou⟧して⟦いる→いる：00495_iru⟧。",
+      "japanese": "⟦{人口|じんこう}→人口：01618_jinkou⟧⟦が→が：00051_ga⟧⟦{減少|げんしょう}→減少：02719_genshou⟧⟦して→する：00392_suru⟧⟦いる→いる：00495_iru⟧。",
       "english": "The population is declining.",
       "notes": null,
       "has_audio": true,
@@ -115,7 +115,7 @@
     },
     {
       "id": "19026_genshousuru_ex2",
-      "japanese": "⟦{売上|うりあげ}→売上：04102_uriage⟧⟦が→が：00051_ga⟧⟦{大幅|おおはば}→大幅：12170_oohaba⟧⟦に→に：00314_ni⟧⟦{減少|げんしょう}→減少：02719_genshou⟧した。",
+      "japanese": "⟦{売上|うりあげ}→売上：04102_uriage⟧⟦が→が：00051_ga⟧⟦{大幅|おおはば}→大幅：12170_oohaba⟧⟦に→に：00314_ni⟧⟦{減少|げんしょう}→減少：02719_genshou⟧⟦した→する：00392_suru⟧。",
       "english": "Sales decreased significantly.",
       "notes": null,
       "has_audio": true,
@@ -134,7 +134,7 @@
       ]
     }
   ],
-  "notes": "USAGE:\nA formal word commonly found in news, reports, and academic writing. The opposite is ⟦{増加|ぞうか}→増加：03329_zouka⟧⟦する→する：00392_suru⟧ (to increase). The noun form ⟦{減少|げんしょう}→減少：02719_genshou⟧ is also frequently used on its own.\n\nCOMMON COLLOCATIONS:\n- ⟦{人口|じんこう}{減少|げんしょう}→人口減少：24385_jinkougenshou⟧: population decline\n- ⟦{減少|げんしょう}→減少：02719_genshou⟧⟦{傾向|けいこう}→傾向：02695_keikou⟧: declining trend\n- ⟦{大幅|おおはば}→大幅：12170_oohaba⟧⟦に→に：00314_ni⟧{減少|げんしょう}する: to decrease significantly\n- ⟦{減少|げんしょう}→減少：02719_genshou⟧⟦を→を：00422_wo⟧⟦{食|く}い{止|と}める→食い止める：06384_kuitomeru⟧: to halt a decline",
+  "notes": "USAGE:\nA formal word commonly found in news, reports, and academic writing. The opposite is ⟦{増加|ぞうか}→増加：03329_zouka⟧⟦する→する：00392_suru⟧ (to increase). The noun form ⟦{減少|げんしょう}→減少：02719_genshou⟧ is also frequently used on its own.\n\nSIMILAR WORDS:\n- ⟦{減|へ}る→減る：01985_heru⟧ is the everyday verb for the same idea; {減少|げんしょう}する is its formal counterpart, used mainly of numbers and amounts measured over time (⟦{体重|たいじゅう}→体重：03395_taijuu⟧⟦が→が：00051_ga⟧⟦{減|へ}った→減る：01985_heru⟧, not usually ⟦{体重|たいじゅう}→体重：03395_taijuu⟧⟦が→が：00051_ga⟧{減少|げんしょう}した in conversation).\n\nCOMMON COLLOCATIONS:\n- ⟦{人口|じんこう}{減少|げんしょう}→人口減少：24385_jinkougenshou⟧: population decline\n- ⟦{減少|げんしょう}→減少：02719_genshou⟧⟦{傾向|けいこう}→傾向：02695_keikou⟧: declining trend\n- ⟦{大幅|おおはば}→大幅：12170_oohaba⟧⟦に→に：00314_ni⟧{減少|げんしょう}する: to decrease significantly\n- ⟦{減少|げんしょう}→減少：02719_genshou⟧⟦を→を：00422_wo⟧⟦{食|く}い{止|と}める→食い止める：06384_kuitomeru⟧: to halt a decline",
   "cross_references": [
     {
       "type": "contrast",
@@ -149,11 +149,18 @@
       "reading": "しゅくしょうする",
       "headword": "{縮小|しゅくしょう}する",
       "label": "to reduce"
+    },
+    {
+      "type": "contrast",
+      "target_id": "01985_heru",
+      "reading": "へる",
+      "headword": "{減|へ}る",
+      "label": "is the everyday verb for the same idea"
     }
   ],
   "metadata": {
     "created": "2026-03-24T01:02:35Z",
-    "modified": "2026-09-19T16:20:14Z",
+    "modified": "2026-12-04T01:19:13Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {

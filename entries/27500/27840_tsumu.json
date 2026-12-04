@@ -44,7 +44,7 @@
       "notes": null
     }
   ],
-  "notes": "A shogi/chess term for checkmate, now widely used as casual slang for a hopeless situation with no remaining options. The slang sense is very common online and in conversation among younger speakers.\n\nCOMMON COLLOCATIONS:\n- ⟦{王|おう}→王：19353_ou⟧⟦が→が：00051_ga⟧{詰|つ}む: the king is checkmated\n- ⟦もう→もう：00602_mou⟧{詰|つ}んだ: it's hopeless now\n- ⟦{人生|じんせい}→人生：03355_jinsei⟧{詰|つ}んだ: my life is over (hyperbolic slang)\n\nSIMILAR WORDS:\n- ⟦{摘|つ}む→摘む：02472_tsumu⟧: to pluck; to pick — unrelated homophone\n- ⟦{積|つ}む→積む：02294_tsumu⟧: to pile up; to load — unrelated homophone",
+  "notes": "A shogi/chess term for checkmate, now widely used as casual slang for a hopeless situation with no remaining options. The slang sense is very common online and in conversation among younger speakers.\n\nCOMMON COLLOCATIONS:\n- ⟦{王|おう}→王：19353_ou⟧⟦が→が：00051_ga⟧{詰|つ}む: the king is checkmated\n- ⟦もう→もう：00602_mou⟧{詰|つ}んだ: it's hopeless now\n- ⟦{人生|じんせい}→人生：03355_jinsei⟧{詰|つ}んだ: my life is over (hyperbolic slang)\n\nSIMILAR WORDS:\n- ⟦{詰|つ}める→詰める：02078_tsumeru⟧: the transitive side in shogi; the player who attacks ⟦{詰|つ}める→詰める：02078_tsumeru⟧ the king (⟦{王|おう}→王：19353_ou⟧⟦を→を：00422_wo⟧⟦{詰|つ}める→詰める：02078_tsumeru⟧), and the king {詰|つ}む.\n- ⟦{詰|つ}まる→詰まる：02079_tsumaru⟧: to be blocked or packed tight; ⟦{話|はなし}→話：01496_hanashi⟧⟦に→に：00314_ni⟧⟦{詰|つ}まる→詰まる：02079_tsumaru⟧ is being stuck for words, not a hopeless situation.\n\nWATCH OUT:\n⟦{摘|つ}む→摘む：02472_tsumu⟧ (to pluck) and ⟦{積|つ}む→積む：02294_tsumu⟧ (to pile up) are unrelated homophones. In shogi, {詰|つ}む and {詰|つ}み (checkmate) are neutral technical terms; only the extended 'it's hopeless' use is casual slang.",
   "schema_version": "2.0",
   "cross_references": [
     {
@@ -60,6 +60,13 @@
       "reading": "つむ",
       "headword": "{積|つ}む",
       "label": "to pile up"
+    },
+    {
+      "type": "contrast",
+      "target_id": "02079_tsumaru",
+      "reading": "つまる",
+      "headword": "{詰|つ}まる",
+      "label": "to be blocked or packed tight"
     }
   ],
   "metadata": {
@@ -68,7 +75,7 @@
       "pos": [
         "verb-godan"
       ],
-      "formality": "informal",
+      "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "leisure"
@@ -78,7 +85,7 @@
       "verb_class": "godan-mu"
     },
     "created": "2026-05-21T03:11:38Z",
-    "modified": "2026-09-02T04:02:31Z"
+    "modified": "2026-12-04T01:19:13Z"
   },
   "conjugation": {
     "type": "godan",
