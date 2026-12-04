@@ -19,6 +19,7 @@ gate:
 	python3 build/validate_articles.py
 	python3 build/explore_groups.py validate
 	python3 build/illustrations.py validate
+	python3 build/alternate_forms.py check
 	git fetch -q origin main
 	python3 build/validate.py --changed-only --ratchet
 	python3 build/validate_tags.py --check-no-new-unknown

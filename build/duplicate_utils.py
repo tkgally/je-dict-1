@@ -30,7 +30,8 @@ def check_for_duplicate(
     """
     Check if a word already exists in entries or candidates.
 
-    A word is considered a duplicate ONLY if both headword AND reading match.
+    A word is considered a duplicate ONLY if both headword AND reading match,
+    or if an entry lists it, with that reading, among its alternate_forms.
     Homophones (same reading, different headword) are NOT duplicates.
     Homographs (same headword, different reading) are NOT duplicates.
 
@@ -45,7 +46,8 @@ def check_for_duplicate(
         Dict with:
             - is_duplicate: bool (True only for exact matches)
             - found_in: 'entries' | 'candidates' | None
-            - match_type: 'exact' | None
+            - match_type: 'exact' | 'alternate_form' (the word is listed as another
+              spelling of an entry, with this reading) | None
             - details: str with match information
             - homophones: list of entries with same reading (informational)
             - homographs: list of entries with same headword (informational)
@@ -74,6 +76,18 @@ def check_for_duplicate(
                 'found_in': 'entries',
                 'match_type': 'exact',
                 'details': f"Exact match: {entry['id']} ({entry_headword} / {entry_reading})",
+                'homophones': [],
+                'homographs': []
+            }
+
+        # A spelling the entry lists among its alternate_forms, with the same reading,
+        # is the same word written another way (身体 for 体): a duplicate.
+        if [clean_word, reading] in (entry.get('alternate_forms') or []):
+            return {
+                'is_duplicate': True,
+                'found_in': 'entries',
+                'match_type': 'alternate_form',
+                'details': f"Listed as another spelling of {entry['id']} ({entry_headword} / {entry_reading})",
                 'homophones': [],
                 'homographs': []
             }

@@ -57,7 +57,13 @@ def extract_entry_info(entry_path: Path, project_root: Path) -> dict:
     # Check if any example contains inline word links (⟦ delimiter)
     has_inline_links = any('⟦' in ex.get('japanese', '') for ex in examples)
 
-    return {
+    # Other spellings of the word, as [form, reading] pairs (only when the entry has any):
+    # read by duplicate_utils.check_for_duplicate so that a listed spelling is not
+    # queued again as a new word
+    alternate_forms = [[a['form'], a.get('reading') or reading]
+                       for a in data.get('alternate_forms') or [] if a.get('form')]
+
+    record = {
         'id': entry_id,
         'headword': headword_clean,
         'reading': reading,
@@ -71,6 +77,9 @@ def extract_entry_info(entry_path: Path, project_root: Path) -> dict:
         'example_count': example_count,
         'has_inline_links': has_inline_links
     }
+    if alternate_forms:
+        record['alternate_forms'] = alternate_forms
+    return record
 
 
 def update_entries_index():

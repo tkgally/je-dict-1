@@ -64,6 +64,11 @@ Read the whole entry first. Then, in this order:
   `build/validate_tags.py` (never leave a sole `general` when a concrete tag
   fits), `formality`, `politeness`, `transitivity` on every verb,
   `verb_class`. Never invent a tag.
+- The word can be found from the other ways it is written: other kanji, a
+  kanji spelling of a kana headword, variant forms and readings that the notes
+  or your own knowledge name (身体 for 体, 可成 for かなり, ゆく for 行く) are in
+  `alternate_forms` (`python3 build/alternate_forms.py add <id> <form>`). Kana
+  for kanji, okurigana variants and old kanji shapes need no listing.
 - Cross-references and `prominent_see_also` point at the right entries with
   the right type (`cross-reference-entry` skill). Transitivity pairs and
   N/Nする pairs go in `prominent_see_also`, both directions.

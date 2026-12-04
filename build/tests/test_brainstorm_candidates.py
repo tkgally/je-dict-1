@@ -17,13 +17,14 @@ class BrainstormTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
         self.saved = {k: getattr(bc, k) for k in
-                      ("ENTRIES_INDEX", "CANDIDATES", "RETIRED", "TASK_DIR", "STATE", "LEDGER")}
+                      ("ENTRIES_INDEX", "CANDIDATES", "RETIRED", "TASK_DIR", "STATE", "LEDGER", "GAP_SEEDS")}
         bc.ENTRIES_INDEX = root / "entries_index.json"
         bc.CANDIDATES = root / "candidate_words.json"
         bc.RETIRED = root / "retired.json"
         bc.TASK_DIR = root / "brainstorm"
         bc.STATE = bc.TASK_DIR / "state.json"
         bc.LEDGER = bc.TASK_DIR / "ledger.jsonl"
+        bc.GAP_SEEDS = bc.TASK_DIR / "gap_seeds.json"
         bc.ENTRIES_INDEX.write_text(json.dumps({"entries": [
             {"id": "00001_tori", "headword": "{鳥|とり}", "reading": "とり", "gloss": "bird",
              "vocabulary_tier": "basic"},
@@ -86,6 +87,32 @@ class BrainstormTest(unittest.TestCase):
         self.assertEqual((st["seed_cursor"], st["next_lens"]), (20, "field"))
         f = self.proposals([{"word": "鶉", "reading": "うずら", "by": "m1"}])
         self.assertEqual(self.run_filter(f), [])
+
+    def test_gap_seeds_take_their_turn_after_the_field_lens(self):
+        import contextlib
+        import io
+        bc.cmd_add_gap(SimpleNamespace(id="affixes", description="productive suffixes as entries",
+                                       examples="〜庁,〜産、〜祭", source="ezFurigana 2026-12", rounds=1))
+        self.assertEqual(bc.load_gaps()["gaps"][0]["examples"], ["〜庁", "〜産", "〜祭"])
+        field = self.proposals({"lens": "field", "field": "food", "cursor_start": 0, "cursor_end": 1}, "f.json")
+        bc.cmd_record(SimpleNamespace(batch=field, verdicts=None))
+        self.assertEqual(bc.load_state()["next_lens"], "gaps")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            bc.cmd_next(SimpleNamespace(lens=None, n=20))
+        batch = json.loads(out.getvalue())
+        self.assertEqual((batch["lens"], batch["gap"]), ("gaps", "affixes"))
+        prompt = bc.prompt_for(batch, 6)
+        self.assertIn("productive suffixes as entries", prompt)
+        self.assertIn('"gap:affixes"', prompt)
+        verdicts = self.proposals([{"word": "〜街", "reading": "がい", "verdict": "added"}], "gv.json")
+        bc.cmd_record(SimpleNamespace(batch=self.proposals(batch, "g.json"), verdicts=verdicts))
+        gap = bc.load_gaps()["gaps"][0]
+        self.assertEqual((gap["rounds_left"], gap["rounds"][0]["added"]), (0, 1))
+        self.assertEqual(bc.load_state()["next_lens"], "seeds")
+        # with no gap open, the field lens hands back to seeds
+        bc.cmd_record(SimpleNamespace(batch=field, verdicts=None))
+        self.assertEqual(bc.load_state()["next_lens"], "seeds")
 
     def test_prompts_name_the_rules(self):
         seeds = {"lens": "seeds", "seeds": [{"id": "00001_tori", "headword": "鳥", "reading": "とり",
