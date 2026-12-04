@@ -11,7 +11,12 @@ python3 build/search_probe.py --expect 身体=00784          # Exit 1 unless the
 python3 build/search_probe.py --tsv spellings.tsv          # A TSV with surface and entry_id columns: which rows are not reached
 python3 build/search_probe.py --ledger                     # Every spelling ezFurigana matched to an entry (all must be reached)
 python3 build/alternate_forms.py add 00784_karada 身体      # List another spelling on an entry (--reading for a form read differently)
-python3 build/alternate_forms.py add-batch forms.json      # [{"entry_id", "form", "reading"?}]
+python3 build/alternate_forms.py add 00593 迚も --search-only   # A rare spelling: found by search, not shown in "Also written"
+python3 build/alternate_forms.py hide 00593 迚も            # Mark a listed form search-only (show reverses it)
+python3 build/alternate_forms.py add-batch forms.json      # [{"entry_id", "form", "reading"?, "search_only"?}]
+python3 build/alternate_forms.py sweep next --n 300        # Next block of entries to read for their spellings (polish mode)
+python3 build/alternate_forms.py sweep record --through 00300 --added 41   # Advance the sweep
+python3 build/alternate_forms.py sweep status
 python3 build/alternate_forms.py remove 00784_karada 身体
 python3 build/alternate_forms.py list --ids 00784,00119    # Entries and their listed forms
 python3 build/alternate_forms.py check                     # CI gate: every form is valid and is no other entry's headword

@@ -403,6 +403,41 @@ def render_examples(examples_list, entries_dict: dict, relative_path: str = '../
     return ''.join(parts)
 
 
+def also_written_html(entry: dict) -> str:
+    """The "Also written" line under the reading: the entry's alternate_forms that are
+    not marked search_only (build/alternate_forms.py). Three kinds, in this order:
+    other spellings with the entry's reading ("Also written: 身体"), other readings
+    of the headword itself ("Also read: あす"), and variant forms with a reading of
+    their own ("Also: ゆく", "Also: 合わす (あわす)"). Plain text, no furigana: the
+    reading is the one printed just above unless given in brackets.
+    """
+    reading = entry.get('reading', '')
+    head = strip_furigana(entry.get('headword', ''))
+    written, read, variant = [], [], []
+    shown = [(alt.get('form', ''), alt.get('reading') or reading)
+             for alt in entry.get('alternate_forms') or []
+             if alt.get('form') and not alt.get('search_only')]
+    # a kana form that only spells out the reading of a kanji form beside it says nothing new
+    spelled = {r for f, r in shown if f != r}
+    for form, alt_reading in shown:
+        if form == alt_reading and form in spelled:
+            continue
+        if alt_reading == reading:
+            written.append(html.escape(form))
+        elif form == head:
+            read.append(html.escape(alt_reading))
+        elif re.fullmatch(r'[ぁ-んァ-ヶー]+', form):
+            variant.append(html.escape(form))
+        else:
+            variant.append(f'{html.escape(form)} ({html.escape(alt_reading)})')
+    parts = [f'<span class="also-label" lang="en">{label}:</span> ' + '、'.join(items)
+             for label, items in (('Also written', written), ('Also read', read), ('Also', variant))
+             if items]
+    if not parts:
+        return ''
+    return '<div class="entry-also-written" lang="ja">' + ' <span class="also-sep">·</span> '.join(parts) + '</div>'
+
+
 def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: dict,
                         relative_path: str = '../../', article_map: dict = None,
                         illustration_map: dict = None) -> str:
@@ -442,6 +477,7 @@ def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: di
     header_main = f'''
             <h1 class="entry-headword" lang="ja">{process_headword_with_kanji_links(headword, relative_path)}</h1>
             <div class="entry-reading" lang="ja">{html.escape(reading)}</div>
+            {also_written_html(entry)}
             <div class="entry-pos">{html.escape(entry.get('part_of_speech', ''))}</div>
             <div class="entry-gloss">{html.escape(entry.get('gloss', ''))}</div>
             {generate_tag_badges(entry, relative_path)}

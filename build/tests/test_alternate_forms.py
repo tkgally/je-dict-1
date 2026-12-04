@@ -137,5 +137,65 @@ class ReadersTest(unittest.TestCase):
                             queue_reviews._reviewed_content(json.dumps(new, ensure_ascii=False)))
 
 
+class ShownAndSearchOnlyTest(unittest.TestCase):
+    def test_search_only_mark_is_kept_set_and_cleared(self):
+        e = entry("00593_totemo", "とても", "とても")
+        self.assertEqual(af.add_form(e, "迚も", search_only=True), (True, ""))
+        af.add_form(e, "とっても", "とっても")
+        self.assertEqual(e["alternate_forms"], [{"form": "とっても", "reading": "とっても"},
+                                                {"form": "迚も", "search_only": True}])
+        self.assertEqual(af.shown_forms(e), [("とっても", "とっても")])
+        self.assertEqual(af.add_form(e, "迚も")[1], "already listed")          # None leaves the mark
+        self.assertEqual(af.add_form(e, "迚も", search_only=False), (True, ""))
+        self.assertEqual(af.hidden_of(e), set())
+
+    def test_entry_page_line(self):
+        from entry_renderer import also_written_html
+        e = entry("00501_ashita", "{明日|あした}", "あした", alternate_forms=[
+            {"form": "明日", "reading": "あす"}, {"form": "明くる日", "search_only": True}])
+        line = also_written_html(e)
+        self.assertIn("Also read:</span> あす", line)
+        self.assertNotIn("明くる日", line)
+        e = entry("00784_karada", "{体|からだ}", "からだ", alternate_forms=[{"form": "身体"}, {"form": "躰"}])
+        self.assertIn("Also written:</span> 身体、躰", also_written_html(e))
+        e = entry("01872_awaseru", "{合|あ}わせる", "あわせる", alternate_forms=[
+            {"form": "合わす", "reading": "あわす"}, {"form": "あわす", "reading": "あわす"}])
+        self.assertIn("Also:</span> 合わす (あわす)<", also_written_html(e))
+        self.assertEqual(also_written_html(entry("1_a", "あ", "あ")), "")
+        self.assertEqual(also_written_html(entry("1_a", "あ", "あ", alternate_forms=[
+            {"form": "亜", "search_only": True}])), "")
+
+    def test_search_index_keeps_search_only_forms(self):
+        e = entry("00593_totemo", "とても", "とても", alternate_forms=[{"form": "迚も", "search_only": True}])
+        index = build_search_data([e])[0] if isinstance(build_search_data([e]), tuple) else build_search_data([e])
+        self.assertIn("迚も", json.dumps(index, ensure_ascii=False))
+
+
+class SweepTest(unittest.TestCase):
+    def test_blocks_follow_the_cursor_and_record_advances_it(self):
+        import contextlib
+        import io
+        from types import SimpleNamespace
+        with tempfile.TemporaryDirectory() as tmp:
+            saved = (af.SWEEP, af.load_all)
+            af.SWEEP = Path(tmp) / "alternate-forms" / "progress.json"
+            ents = {f"{n:05d}_x": (None, entry(f"{n:05d}_x", "{体|からだ}", "からだ")) for n in (1, 2, 5, 9)}
+            af.load_all = lambda: ents
+            try:
+                self.assertEqual([r["id"] for r in af.sweep_block(ents, 2, 2)], ["00002_x", "00005_x"])
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    af.cmd_sweep(SimpleNamespace(action="record", through="00005", added=3, n=300, json=False))
+                st = af.load_sweep()
+                self.assertEqual((st["next"], st["entries_read"], st["forms_added"], st["finished"]),
+                                 (6, 3, 3, None))
+                with contextlib.redirect_stdout(out):
+                    af.cmd_sweep(SimpleNamespace(action="record", through="00009", added=0, n=300, json=False))
+                    af.cmd_sweep(SimpleNamespace(action="next", through=None, added=0, n=300, json=False))
+                self.assertTrue(af.load_sweep()["finished"])
+                self.assertIn("sweep complete", out.getvalue())
+            finally:
+                af.SWEEP, af.load_all = saved
+
 if __name__ == "__main__":
     unittest.main()

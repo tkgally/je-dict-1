@@ -85,10 +85,10 @@ archive/            Retired prompts, plans, old session logs and sweep snapshots
   `build/harvest_crossrefs.py`.** Never write `noentry` markers; add the missing word as a
   candidate with `manage_candidates.py add "語" "ご" "gloss; seen in entry NNNNN"`.
 - Notes ceiling: 1,200 characters single-sense, 2,000 multi-sense. Trim before adding.
-- **A word must be findable from every way it is written in real texts** (see "Search and
-  alternate spellings" below). When you create or polish an entry, list in `alternate_forms` the
-  spellings and variant forms the search form cannot work out by itself, with
-  `python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>]`.
+- **An entry lists the other ways its word is written in real texts** (see "Search and
+  alternate spellings" below): `alternate_forms`, shown on the page as "Also written" and used
+  by the search form. When you create or polish an entry, add them with
+  `python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>] [--search-only]`.
 
 ## Search and alternate spellings
 
@@ -103,17 +103,31 @@ the text shows, so since 2026-12-04 the search reaches an entry from other spell
   ずる for じる, katakana and small-kana variants (ウィルス, コンピュータ, ねぇ), conjugated forms in
   such spellings (行なった), and as a last resort a leading お/ご or a trailing particle
   (お通夜, わずかに).
-- **From the entry's `alternate_forms`** (schema: a list of `{"form", "reading"?}`), for what no
-  rule can know: other kanji (身体 for 体, 捜す for 探す, 智慧 for 知恵), a kanji spelling of a kana
-  headword (可成 for かなり, 綺麗 for きれい), variant forms (ばっかり for ばかり), another reading
-  (ゆく for 行く, 明日 read あす). These are search keys, plain text without furigana, not shown on
-  the page. Do not list what a rule already covers.
+- **From the entry's `alternate_forms`** (schema: a list of `{"form", "reading"?, "search_only"?}`),
+  for what no rule can know: other kanji (身体 for 体, 捜す for 探す, 智慧 for 知恵), a kanji spelling
+  of a kana headword (可成 for かなり, 綺麗 for きれい), variant forms (ばっかり for ばかり), another
+  reading (ゆく for 行く, 明日 read あす).
+
+**The entry page shows these forms** in an "Also written" line under the reading
+(`also_written_html` in `build/entry_renderer.py`; since 2026-12-04, at Tom's request), as plain
+text without furigana. So the field holds what a learner should know about how the word is
+written, including a kana, mixed or okurigana spelling that is common in print even though a
+search rule finds it (子ども for 子供, 行なう for 行う). A form marked `"search_only": true` is found
+but not shown: rare, obsolete or nonstandard spellings (迚も for とても, 営養 for 栄養). Never listed:
+the plain kana reading, old kanji shapes, a different word.
+
+**The spellings sweep.** Most entries have never been read for their spellings. Every polish
+cycle of the Routine reads a block of 300 entries for this, in ID order
+(`python3 build/alternate_forms.py sweep next|record|status`, cursor in
+`polishing/tasks/alternate-forms/progress.json`, rules in `prompts/comprehensive_polish.md`),
+until every entry has been read once; new entries get their spellings when they are written.
 
 ```bash
 python3 build/search_probe.py 身体 取扱い けん制       # what the real search form finds (runs search.js under Node)
 python3 build/search_probe.py --expect 身体=00784     # exit 1 unless that entry is in the top three
 python3 build/search_probe.py --ledger                # every spelling ezFurigana matched to an entry: all must be reached
-python3 build/alternate_forms.py add 00784_karada 身体
+python3 build/alternate_forms.py add 00784_karada 身体           # shown on the page; --search-only for a rare form
+python3 build/alternate_forms.py sweep status                    # how far the spellings sweep has got
 python3 build/alternate_forms.py check                # CI gate: no form repeats its headword or names another entry's headword
 ```
 
@@ -185,7 +199,8 @@ pre-flight rescue and sweep. Each cycle: `python3 pipeline/routine_next.py` pick
 mode's prompt → mechanical pass on changed entries → independent-model self-check → metrics
 snapshot → `make index` → commit → PR → CI → squash-merge → the branch restarts from `main`.
 Modes and weights (`pipeline/routine-config.json`, reweighted 2026-11-12 when explore-groups
-joined): polish 0.23,
+joined): polish 0.23 (each polish cycle also reads 300 entries for their other spellings, until that
+sweep has covered the dictionary),
 accuracy-review 0.21 (at most $10 of the $15 daily OpenRouter cap, plus a second review by
 Claude Opus on the subscription since 2026-10-25), systemic-fix 0.16,
 new-entries 0.14, explore-groups 0.12 (disabled since 2026-12-03 while the Explore page is on hold;

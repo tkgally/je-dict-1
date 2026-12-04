@@ -46,6 +46,60 @@ priority cursor past the last priority entry you read):
 python3 pipeline/priority_lane.py record --priority <ids read from the priority lane> --frontier <ids read from the frontier>
 ```
 
+## Spellings sweep (every polish cycle, until it has covered the dictionary)
+
+Since 2026-12-04 every entry page shows an "Also written" line: the other
+spellings and forms of the word, from the entry's `alternate_forms`, which are
+also what lets the search form find the word from them. Most entries have never
+been read for this. So each polish cycle, besides its 25–40 entries, reads one
+block of entries for their spellings only, in ID order, until every entry has
+been read once (about 34,000 entries at 300 a cycle: a few months at most).
+
+```bash
+python3 build/alternate_forms.py sweep next --n 300   # id, headword, reading, part of speech, gloss, forms already listed
+# write the forms you decide on to a JSON file: [{"entry_id": "00784", "form": "身体"}, {"entry_id": "00593", "form": "迚も", "search_only": true}, {"entry_id": "00119", "form": "ゆく", "reading": "ゆく"}]
+python3 build/alternate_forms.py add-batch <file>     # refuses a headword, a plain reading, another entry's headword
+python3 build/alternate_forms.py sweep record --through <last id read> --added <n>
+python3 build/alternate_forms.py sweep status         # how far it has got
+```
+
+Do it first in the cycle, before the entry-by-entry work, and from the listing
+alone (do not open the entry files; open one only when the gloss leaves the
+word in doubt). When `sweep next` says the sweep is complete, this section no
+longer applies and only the checklist item remains. For each word ask: how is
+this word written in the texts a learner reads? Most entries need nothing
+(a katakana loanword, a kanji compound with one spelling). Otherwise:
+
+- **List, shown on the page** (the default): another kanji in real use (身体 for
+  体, 捜す for 探す, 逢う for 会う, 想い for 思い); the kanji spelling of a headword
+  we give in kana (綺麗 for きれい, 沢山 for たくさん, 出来る for できる); the kana or
+  mixed spelling of a headword we give in kanji when that spelling is common
+  in print, not merely possible (子ども for 子供, ため息 for 溜息, ひと休み for 一休み);
+  an okurigana variant in real use (行なう for 行う, 受付 for 受け付け, 取扱い for
+  取り扱い); a variant form (ばっかり for ばかり, やっぱ for やっぱり); another reading
+  of the word, with `"reading"` (ゆく for 行く, 明日 read あす: the same word, not a
+  different word that shares the spelling).
+- **List as `"search_only": true`** (found by the search form, not shown): a
+  spelling a reader may meet but a learner should not be taught as current:
+  rare, obsolete or nonstandard (迚も for とても, 屹度 for きっと, 其れ for それ, 営養
+  for 栄養, 附録 for 付録).
+- **Leave out**: the plain kana reading (the page shows it, and the search
+  finds it); katakana for a hiragana or kanji word; old kanji shapes (驛, 國);
+  a spelling you would have to guess at; a different word (a near-synonym with
+  the same reading that differs in meaning, such as 夏期 beside 夏季, belongs in
+  SIMILAR WORDS or its own entry); anything that is another entry's headword
+  (`add-batch` refuses it: if the two entries are one word, note it as an
+  `[entry]` observation for consolidation).
+- A form already listed that is wrong, or shown when it should be search-only:
+  `python3 build/alternate_forms.py remove <id> <form>` or `hide <id> <form>`
+  (`show` to reverse).
+
+List only what you are sure of from your own knowledge of written Japanese;
+never copy a list of variants from another dictionary. These changes do not
+touch `metadata.modified`, are not sent to accuracy review, and need no
+mechanical pass; `make gate` checks them. In the session log, give the range
+read, the number of forms added, and four or five of the more interesting ones.
+
 ## Per-entry checklist
 
 Read the whole entry first. Then, in this order:
@@ -64,11 +118,9 @@ Read the whole entry first. Then, in this order:
   `build/validate_tags.py` (never leave a sole `general` when a concrete tag
   fits), `formality`, `politeness`, `transitivity` on every verb,
   `verb_class`. Never invent a tag.
-- The word can be found from the other ways it is written: other kanji, a
-  kanji spelling of a kana headword, variant forms and readings that the notes
-  or your own knowledge name (身体 for 体, 可成 for かなり, ゆく for 行く) are in
-  `alternate_forms` (`python3 build/alternate_forms.py add <id> <form>`). Kana
-  for kanji, okurigana variants and old kanji shapes need no listing.
+- The entry lists the other ways its word is written (`alternate_forms`; the
+  page shows them as "Also written"): see "Spellings sweep" below for what to
+  list, what to mark search-only and what to leave out.
 - Cross-references and `prominent_see_also` point at the right entries with
   the right type (`cross-reference-entry` skill). Transitivity pairs and
   N/Nする pairs go in `prominent_see_also`, both directions.
@@ -124,7 +176,8 @@ Then `python3 build/validate.py --id <id>`.
 
 1. Mechanical pass on the changed IDs: `normalize_notes.py`, `auto_link.py`,
    `harvest_crossrefs.py` with `--ids … --apply`, then `validate.py --id` for each.
-2. Update both cursors (`priority_lane.py record`, and `next:` in `progress.txt`).
+2. Update both cursors (`priority_lane.py record`, and `next:` in `progress.txt`),
+   and the spellings sweep's (`alternate_forms.py sweep record`).
 3. Session log `polishing/sessions/comprehensive_{YYYY-MM-DD}_{NNN}.md`: range,
    one bullet per entry (what was wrong, what was added, what was cut),
    candidates added, observations, next cursor values.
