@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -2897,6 +2897,18 @@
     "reviewed": 22,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "おかしな": {
+   "target": "34169_okashina",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "おかしな is practically always the pre-noun adjectival meaning 'strange/funny'; parses such as お菓子+な are negligible.",
+    "model": "claude:opus",
+    "date": "2026-12-04"
    }
   },
   "おかず": {
