@@ -45,7 +45,8 @@ reviews/            decisions.jsonl (adjudications), accuracy_flags.jsonl, scree
                     queue.txt (appended by `make index`), needs_curator.txt. Per-entry review files are local
                     artifacts (gitignored).
 candidate_words.json  Words queued for entry creation (closure, brainstorming, ezFurigana lookups; prompts/newcandidates.md)
-external/ezfurigana/  Lookup reports from ezFurigana (received/*.tsv) and the verdict ledger; build/ezfurigana_lookups.py
+external/ezfurigana/  Reports from ezFurigana (received/*.tsv: words not found, and spellings that did not
+                    reach their entry) and the verdict ledger; build/ezfurigana_lookups.py
 illustrations/      Code-drawn illustrations and diagrams: svg/ (drawings), catalog.json (which entries show which
                     drawing, and its status), queue.json (words waiting to be drawn). Start at illustrations/RESUME.md
 .claude/skills/     Detailed guidelines (entry-guidelines, verb-entry, vocabulary-notes, inline-word-links, …)
@@ -84,6 +85,46 @@ archive/            Retired prompts, plans, old session logs and sweep snapshots
   `build/harvest_crossrefs.py`.** Never write `noentry` markers; add the missing word as a
   candidate with `manage_candidates.py add "語" "ご" "gloss; seen in entry NNNNN"`.
 - Notes ceiling: 1,200 characters single-sense, 2,000 multi-sense. Trim before adding.
+- **A word must be findable from every way it is written in real texts** (see "Search and
+  alternate spellings" below). When you create or polish an entry, list in `alternate_forms` the
+  spellings and variant forms the search form cannot work out by itself, with
+  `python3 build/alternate_forms.py add <id> <form> [--reading <hiragana>]`.
+
+## Search and alternate spellings
+
+The home-page search (`build/templates/search.js`, index from `build/search_index_builder.py`)
+finds an entry from its headword, its reading (hiragana, katakana or romaji), its English gloss
+and its conjugated forms. A Japanese word is also written in other ways, and a reader types what
+the text shows, so since 2026-12-04 the search reaches an entry from other spellings in two ways:
+
+- **By rule, with no data** (in `search.js`): kana in place of kanji (ため息, けん制 → 溜息, 牽制),
+  okurigana written longer or shorter (取扱い, 行なう, 入口 → 取り扱い, 行う, 入り口), old kanji
+  shapes (驛, 龍 → 駅, 竜; `build/data/kanji_shape_variants.json`), 々 written out, 御 for お/ご,
+  ずる for じる, katakana and small-kana variants (ウィルス, コンピュータ, ねぇ), conjugated forms in
+  such spellings (行なった), and as a last resort a leading お/ご or a trailing particle
+  (お通夜, わずかに).
+- **From the entry's `alternate_forms`** (schema: a list of `{"form", "reading"?}`), for what no
+  rule can know: other kanji (身体 for 体, 捜す for 探す, 智慧 for 知恵), a kanji spelling of a kana
+  headword (可成 for かなり, 綺麗 for きれい), variant forms (ばっかり for ばかり), another reading
+  (ゆく for 行く, 明日 read あす). These are search keys, plain text without furigana, not shown on
+  the page. Do not list what a rule already covers.
+
+```bash
+python3 build/search_probe.py 身体 取扱い けん制       # what the real search form finds (runs search.js under Node)
+python3 build/search_probe.py --expect 身体=00784     # exit 1 unless that entry is in the top three
+python3 build/search_probe.py --ledger                # every spelling ezFurigana matched to an entry: all must be reached
+python3 build/alternate_forms.py add 00784_karada 身体
+python3 build/alternate_forms.py check                # CI gate: no form repeats its headword or names another entry's headword
+```
+
+A form that is another entry's headword with the same reading is refused: that is a duplicate
+entry, a question for `consolidate-entries`. A change to `alternate_forms` alone leaves
+`metadata.modified` as it is and does not queue the entry for accuracy review. The duplicate
+check (`manage_candidates.py`, `check_duplicate.py`) treats a listed spelling as the word itself,
+so 身体(からだ) is not queued as a new word. After changing `search.js`, run
+`python3 -m unittest build.tests.test_search` (it runs the script under Node) and
+`search_probe.py --ledger`. A spelling that still finds nothing is a defect: add the form, or the
+rule if a whole class is missing.
 
 ## Articles
 
@@ -152,7 +193,8 @@ its share goes to the other modes), illustrations 0.08 (since 2026-12-03: about 
 illustrations a cycle; sleeps while 40 published drawings wait for Tom's review), audio 0.09 (only when
 at least 150 new or edited examples wait, or three days
 have passed with any waiting), candidates 0.05 (runs below 200 queued closure and brainstorm
-candidates, or while an ezFurigana report has rows without a verdict; closure, brainstorming,
+candidates, or while an ezFurigana report has rows without a verdict; closure, brainstorming
+from headwords, semantic fields and recorded gaps (`polishing/tasks/brainstorm/gap_seeds.json`),
 ezFurigana), wiki (trigger-only), conjugation-check (trigger-only, every three days:
 re-checks the conjugation tables). Mode prompts:
 `audio.md`, `comprehensive_polish.md`, `newentries.md`, `newcandidates.md`, `explore_groups.md`,

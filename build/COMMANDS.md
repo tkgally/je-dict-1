@@ -3,6 +3,21 @@
 Every maintained script, grouped by job. CLAUDE.md holds only the essentials;
 this file is the reference. Run everything from the repository root.
 
+## Search and alternate spellings
+
+```bash
+python3 build/search_probe.py 身体 取扱い けん制            # What the real search form finds for each query (search.js under Node)
+python3 build/search_probe.py --expect 身体=00784          # Exit 1 unless the entry is in the top three results
+python3 build/search_probe.py --tsv spellings.tsv          # A TSV with surface and entry_id columns: which rows are not reached
+python3 build/search_probe.py --ledger                     # Every spelling ezFurigana matched to an entry (all must be reached)
+python3 build/alternate_forms.py add 00784_karada 身体      # List another spelling on an entry (--reading for a form read differently)
+python3 build/alternate_forms.py add-batch forms.json      # [{"entry_id", "form", "reading"?}]
+python3 build/alternate_forms.py remove 00784_karada 身体
+python3 build/alternate_forms.py list --ids 00784,00119    # Entries and their listed forms
+python3 build/alternate_forms.py check                     # CI gate: every form is valid and is no other entry's headword
+python3 -m unittest build.tests.test_search                # The search rules, on a made-up dictionary (needs Node)
+```
+
 ## Validation, indexes, site
 
 ```bash
@@ -104,13 +119,17 @@ python3 build/manage_candidates.py add-batch proposed.json      # Many, duplicat
 python3 build/manage_candidates.py remove C00123
 python3 build/manage_candidates.py sync                         # Drop candidates that now exist
 python3 build/manage_candidates.py stats
-python3 build/brainstorm_candidates.py next > b.json         # Brainstorm batch: 20 seed headwords or one semantic field
+python3 build/brainstorm_candidates.py next > b.json         # Brainstorm batch: 20 seed headwords, one semantic field, or one recorded gap
+python3 build/brainstorm_candidates.py gaps                   # Kinds of word the dictionary lacks (gap seeds) and their rounds left
+python3 build/brainstorm_candidates.py add-gap ID "what is missing" --examples 語,語 --rounds 3   # Record a new gap to brainstorm from
 python3 build/brainstorm_candidates.py ask b.json --out m.json --budget 0.40   # Proposals from two independent models
 python3 build/brainstorm_candidates.py filter own.json m.json --out new.json  # Merge, drop existing/rejected, flag variants
 python3 build/brainstorm_candidates.py record b.json verdicts.json            # Log verdicts, advance the lens cursor
 python3 build/ezfurigana_lookups.py ingest report.tsv        # File an ezFurigana lookup report under external/ezfurigana/received/
 python3 build/ezfurigana_lookups.py pending --n 150 > ez.json   # Report rows still to vet (drops entries, candidates, decided rows)
-python3 build/ezfurigana_lookups.py record verdicts.json      # Log a verdict for every vetted row
+python3 build/ezfurigana_lookups.py record verdicts.json      # Log a verdict for every vetted row; a `variant` is also made findable by search
+python3 build/ezfurigana_lookups.py spellings                 # Alternate-spelling rows still to vet (each: does search already reach the entry?)
+python3 build/ezfurigana_lookups.py variants --store          # Add every accepted variant that search cannot find to its entry's alternate_forms
 python3 build/ezfurigana_lookups.py stats                     # Rows and verdicts by category
 python3 build/ezfurigana_lookups.py queue --n 40              # Queued ezFurigana candidates, most looked-up first
 python3 build/ezfurigana_lookups.py variants                  # Report rows that are forms of existing entries (TSV)

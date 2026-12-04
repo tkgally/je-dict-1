@@ -30,8 +30,12 @@ class EzfuriganaTest(unittest.TestCase):
         self.received = root / "received"
         self.received.mkdir()
         self.ledger = root / "ledger.jsonl"
+        # the real entries' alternate_forms are not part of these fixtures
+        self.saved_keys = ez.alternate_form_keys
+        ez.alternate_form_keys = lambda: set()
 
     def tearDown(self):
+        ez.alternate_form_keys = self.saved_keys
         bc.ENTRIES_INDEX, bc.CANDIDATES = self.saved
         self.tmp.cleanup()
 
@@ -52,7 +56,7 @@ class EzfuriganaTest(unittest.TestCase):
         self.assertEqual(counts["entry_now"], 1)
         self.assertEqual(counts["candidate_now"], 1)
         ez.record([{"surface": "陽", "reading": "ひ", "verdict": "variant", "entry_id": "02249_hi"}],
-                  received=self.received, ledger=self.ledger)
+                  received=self.received, ledger=self.ledger, store=False)
         out, counts = ez.pending(received=self.received, ledger=self.ledger)
         self.assertEqual([x["surface"] for x in out], ["幽閉"])
         self.assertEqual(counts["decided_before"], 1)
@@ -66,6 +70,48 @@ class EzfuriganaTest(unittest.TestCase):
             ("幽閉", "ゆうへい", "not in TKGJE", "", 9, "2026-06-01T00:00:00Z", "2026-11-20T00:00:00Z")])
         out, _ = ez.pending(received=self.received, ledger=self.ledger)
         self.assertEqual(out[0]["lookups"], 9)
+
+    def test_a_spelling_an_entry_lists_is_served(self):
+        self.write("2026-10-26_a.tsv", [
+            ("陽", "ひ", "not in TKGJE", "", 3, "2026-06-01T00:00:00Z", "2026-06-02T00:00:00Z")])
+        ez.alternate_form_keys = lambda: {("陽", "ひ")}
+        out, counts = ez.pending(received=self.received, ledger=self.ledger)
+        self.assertEqual(out, [])
+        self.assertEqual(counts["entry_now"], 1)
+
+    def test_missing_words_layout_counts_as_not_in(self):
+        """The 2026-12 list: surface, reading, count, first_seen_utc, last_seen_utc."""
+        (self.received / "missing.tsv").write_text(
+            "surface\treading\tcount\tfirst_seen_utc\tlast_seen_utc\n"
+            "成す\tなす\t6\t2026-11-06T14:17:37Z\t2026-11-30T01:32:42Z\n"
+            "膳\tぜん\t0\t\t\n", encoding="utf-8")
+        out, _ = ez.pending(received=self.received, ledger=self.ledger)
+        self.assertEqual([(x["surface"], x["lookups"], x["category"]) for x in out],
+                         [("成す", 6, "not in TKGJE"), ("膳", 0, "not in TKGJE")])
+
+    def test_alternate_spelling_rows_are_not_candidates(self):
+        """surface, reading, entry_id, entry_headword, relation: a spelling of an existing entry."""
+        (self.received / "spellings.tsv").write_text(
+            "surface\treading\tentry_id\tentry_headword\trelation\n"
+            "陽\tひ\t02249_hi\t日\tother spelling or reading\n"
+            "讀む\tよむ\t00426_yomu\t読む\tother spelling or reading\n", encoding="utf-8")
+        out, counts = ez.pending(received=self.received, ledger=self.ledger)
+        self.assertEqual((out, counts["rows"]), ([], 0))
+        rows = ez.pending_spellings(probe=False, received=self.received, ledger=self.ledger)
+        self.assertEqual([(x["surface"], x["entry_id"]) for x in rows],
+                         [("陽", "02249_hi"), ("讀む", "00426_yomu")])
+        self.assertTrue(rows[0]["entry"].startswith("日(ひ)"))
+        ez.record([{"surface": "陽", "reading": "ひ", "verdict": "variant", "entry_id": "02249_hi"}],
+                  received=self.received, ledger=self.ledger, store=False)
+        rows = ez.pending_spellings(probe=False, received=self.received, ledger=self.ledger)
+        self.assertEqual([x["surface"] for x in rows], ["讀む"])
+        line = json.loads(self.ledger.read_text(encoding="utf-8"))
+        self.assertEqual(line["category"], "alternate spelling")
+
+    def test_unknown_layout_is_an_error(self):
+        (self.received / "odd.tsv").write_text("word\tyomi\nx\ty\n", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            ez.pending(received=self.received, ledger=self.ledger)
 
     def test_bad_verdict_refused(self):
         with self.assertRaises(SystemExit):

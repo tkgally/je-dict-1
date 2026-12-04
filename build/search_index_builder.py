@@ -9,8 +9,15 @@ search-index.js  (loaded by index.html and curator.html)
         japanese: {"食べる": 396, "たべる": [396, ...], ...},   # headwords + readings
         romaji:   {"taberu": 396, ...},                          # Hepburn of the reading
         english:  {"eat": [396, ...], ...},                      # gloss words (lower-case)
-        forms:    {"食べた": 396, "たべた": 396, ...}             # conjugated forms (see INDEXED_FORMS)
+        forms:    {"食べた": 396, "たべた": 396, ...},            # conjugated forms (see INDEXED_FORMS)
+        variants: {"身体": 2390, "可成": 1211, "ゆく": 119, ...},  # other spellings: the entries'
+                                                                  # alternate_forms, a headword without its 〜,
+                                                                  # a headword with old kanji shapes modernized
+        shapes:   {"龍": "竜", "驛": "駅", ...}                    # build/data/kanji_shape_variants.json
     }
+    Spellings that follow from the headword by rule (kana for kanji, okurigana
+    written longer or shorter, 御 for お/ご, ...) are not indexed: search.js
+    matches them against the furigana of the headword when the query is typed.
     Every value is one numeric entry id, or a list of them when several entries
     share a key. Numeric ids are the 5-digit prefix of the entry id (unique).
 
@@ -63,6 +70,17 @@ INDEXED_FORMS = [
 # so that "to eat" and "eat" behave the same. Keep in sync with search.js.
 ENGLISH_STOPWORDS = {'to', 'a', 'an', 'the', 'of', 'or', 'and', 'in', 'on', 'be', 'for', 'with', 'by', 'at'}
 
+SHAPES_PATH = Path(__file__).parent / 'data' / 'kanji_shape_variants.json'
+
+
+def load_kanji_shapes() -> dict:
+    """Old kanji shape -> the shape headwords use (build/data/kanji_shape_variants.json)."""
+    try:
+        return json.loads(SHAPES_PATH.read_text(encoding='utf-8')).get('shapes', {})
+    except FileNotFoundError:
+        return {}
+
+
 TIER_LETTER = {'basic': 'b', 'core': 'c', 'general': 'g'}
 
 _WORD_SPLIT = re.compile(r'[\s,;/]+')
@@ -102,7 +120,9 @@ def _compact(index: dict) -> dict:
 
 def build_search_data(entries: list) -> tuple:
     """Return (index, entries_data, tags_data) — see the module docstring."""
-    index = {'japanese': {}, 'romaji': {}, 'english': {}, 'forms': {}}
+    index = {'japanese': {}, 'romaji': {}, 'english': {}, 'forms': {}, 'variants': {}}
+    shapes = load_kanji_shapes()
+    modernize = str.maketrans(shapes)
     entries_data = {}
     tags_data = {}
 
@@ -139,8 +159,24 @@ def build_search_data(entries: list) -> tuple:
         _add(index['japanese'], headword_clean, num)
         _add(index['japanese'], reading, num)
 
-        # Romaji of the reading
+        # Other spellings: the headword without its 〜 (ばかり for 〜ばかり), the headword
+        # with old kanji shapes modernized, and the entry's alternate_forms with their
+        # readings. A key that is this entry's own headword or reading is left out.
+        own = {headword_clean, reading}
+        others = [headword_clean.replace('〜', '').replace('～', ''), headword_clean.translate(modernize)]
+        for alt in entry.get('alternate_forms') or []:
+            others.append(alt.get('form', ''))
+            others.append(alt.get('form', '').translate(modernize))
+            others.append(alt.get('reading', ''))
+        for key in others:
+            if key and key not in own:
+                _add(index['variants'], key, num)
+
+        # Romaji of the reading (and of an alternate form read differently: yuku for 行く)
         _add(index['romaji'], hiragana_to_romaji(reading), num)
+        for alt in entry.get('alternate_forms') or []:
+            if alt.get('reading'):
+                _add(index['romaji'], hiragana_to_romaji(alt['reading']), num)
 
         # English gloss words (main gloss + per-sense glosses)
         glosses = [gloss] + [d['gloss'] for d in entry.get('definitions', []) if d.get('gloss')]
@@ -162,6 +198,7 @@ def build_search_data(entries: list) -> tuple:
                         _add(index['forms'], variant, num)
 
     index = {name: _compact(table) for name, table in index.items()}
+    index['shapes'] = shapes
     return index, entries_data, tags_data
 
 

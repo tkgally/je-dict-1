@@ -9,7 +9,8 @@ from their own knowledge of Japanese: never from an existing dictionary or
 word list (Tom's rule). Every proposal is checked against the dictionary here
 and then vetted by hand against the find-candidates gates before it is added.
 
-Two lenses, alternating run by run:
+Three lenses, taking turns run by run (seeds, field, gaps, seeds, …; gaps is
+skipped when no gap is open):
 
   seeds   the next ~20 headwords in tier order (basic, core, general; by ID).
           For each: synonyms, antonyms, words of the same kind, broader and
@@ -17,6 +18,13 @@ Two lenses, alternating run by run:
           register counterparts, closely tied proper names.
   field   one semantic field (food, weather, place-name, …) with the words the
           dictionary already has in it: the common words still missing.
+  gaps    one kind of word the dictionary has been found to lack as a class
+          (polishing/tasks/brainstorm/gap_seeds.json): a description and the
+          example words that showed the gap, mostly words that learners looked
+          up and did not find (ezFurigana reports). The models propose more
+          words of the same kind. Each gap is served `rounds_left` times, and a
+          session that finds a new class of missing words adds it there with
+          `add-gap`.
 
     python3 build/brainstorm_candidates.py next > /tmp/bs_batch.json           # the next batch (writes nothing)
     python3 build/brainstorm_candidates.py ask /tmp/bs_batch.json --out /tmp/bs_models.json --budget 0.40
@@ -27,6 +35,9 @@ Two lenses, alternating run by run:
 seed_id, usefulness}), drops what already exists as an entry, a candidate or a
 retired id, drops what an earlier run rejected, and flags a probable variant
 spelling of an existing entry (same reading, sharing a kanji or kana-only).
+    python3 build/brainstorm_candidates.py gaps                                  # the gap seeds and their rounds left
+    python3 build/brainstorm_candidates.py add-gap <id> "<what is missing>" --examples 語,語,語 [--source …] [--rounds 3]
+
 `record` appends the verdicts ([{word, reading, verdict: added|rejected,
 reason}]) to polishing/tasks/brainstorm/ledger.jsonl and advances the lens's
 cursor past the batch, so a cycle that never records serves the same batch
@@ -47,6 +58,8 @@ CANDIDATES = ROOT / "candidate_words.json"
 RETIRED = ROOT / "build" / "data" / "retired_entries.json"
 TASK_DIR = ROOT / "polishing" / "tasks" / "brainstorm"
 STATE = TASK_DIR / "state.json"
+GAP_SEEDS = TASK_DIR / "gap_seeds.json"
+LENS_ORDER = ["seeds", "field", "gaps"]
 LEDGER = TASK_DIR / "ledger.jsonl"
 SPEND_LEDGER = ROOT / "pipeline" / "openrouter-ledger.json"
 
@@ -105,8 +118,23 @@ def load_state():
     st = load_json(STATE, {})
     st.setdefault("seed_cursor", 0)
     st.setdefault("field_cursor", 0)
+    st.setdefault("gap_cursor", 0)
     st.setdefault("next_lens", "seeds")
     return st
+
+
+def load_gaps():
+    return load_json(GAP_SEEDS, {"gaps": []})
+
+
+def open_gaps(data=None):
+    return [g for g in (data or load_gaps()).get("gaps", []) if g.get("rounds_left", 0) > 0]
+
+
+def lens_after(lens):
+    """The lens of the next run; gaps only while one is open."""
+    nxt = LENS_ORDER[(LENS_ORDER.index(lens) + 1) % len(LENS_ORDER)]
+    return nxt if nxt != "gaps" or open_gaps() else "seeds"
 
 
 def field_list():
@@ -122,8 +150,19 @@ def seed_order(entries):
 def cmd_next(args):
     st = load_state()
     lens = args.lens or st["next_lens"]
+    if lens == "gaps" and not open_gaps():
+        lens = "seeds"
     entries = load_entries()
-    if lens == "seeds":
+    if lens == "gaps":
+        gaps = open_gaps()
+        gap = gaps[st["gap_cursor"] % len(gaps)]
+        have = {e["headword"] for e in entries} | {c.get("word") for c in load_json(CANDIDATES, {}).get("candidates", [])}
+        batch = {"lens": "gaps", "gap": gap["id"], "description": gap["description"],
+                 "examples": gap.get("examples", []),
+                 "examples_still_missing": [w for w in gap.get("examples", []) if w not in have],
+                 "rounds_left": gap["rounds_left"], "cursor_start": st["gap_cursor"],
+                 "cursor_end": st["gap_cursor"] + 1}
+    elif lens == "seeds":
         order = seed_order(entries)
         start = st["seed_cursor"] % len(order)
         seeds = order[start:start + args.n]
@@ -173,6 +212,17 @@ def prompt_for(batch, per_seed):
             "headword; fewer is better than weak ones. Set relation to one of: synonym, antonym, "
             "same-category, broader, narrower, compound, set-phrase, idiom, register, proper-name; "
             "set seed_id to the headword's ID.\n\nHeadwords:\n" + "\n".join(lines) + "\n\n" + RULES)
+    if batch["lens"] == "gaps":
+        return (
+            "You are helping build a Japanese-English learner's dictionary of about 34,000 entries. "
+            "Learners looked up the words below in real texts and the dictionary did not have them. "
+            "They point to a whole kind of word the dictionary is thin in:\n\n"
+            f'{batch["description"]}\n\nExamples of the kind: {"、".join(batch["examples"])}\n\n'
+            "List up to 50 more words or set phrases of this same kind that a learner's dictionary "
+            "should contain: the ones a learner reading news, fiction, essays and everyday writing "
+            "would meet first. Do not repeat the examples. Many of your ideas will already be in the "
+            f'dictionary; that is fine. Set relation to "gap:{batch["gap"]}" and seed_id to "".\n\n'
+            + RULES)
     shown = "、".join(batch["members"])
     more = batch["members_total"] - len(batch["members"])
     return (
@@ -337,7 +387,7 @@ def cmd_record(args):
     verdicts = load_json(args.verdicts, []) if args.verdicts else []
     TASK_DIR.mkdir(parents=True, exist_ok=True)
     ts = now()
-    lens_tag = batch["lens"] if batch["lens"] == "seeds" else f'field:{batch["field"]}'
+    lens_tag = {"seeds": "seeds", "gaps": f'gap:{batch.get("gap")}'}.get(batch["lens"]) or f'field:{batch["field"]}'
     with open(LEDGER, "a", encoding="utf-8") as f:
         for v in verdicts:
             f.write(json.dumps({"ts": ts, "word": plain(v.get("word", "")), "reading": v.get("reading", ""),
@@ -346,10 +396,18 @@ def cmd_record(args):
     st = load_state()
     if batch["lens"] == "seeds":
         st["seed_cursor"] = batch["cursor_end"]
-        st["next_lens"] = "field"
+    elif batch["lens"] == "gaps":
+        st["gap_cursor"] = batch["cursor_end"]
+        data = load_gaps()
+        for g in data.get("gaps", []):
+            if g["id"] == batch.get("gap"):
+                g["rounds_left"] = max(0, g.get("rounds_left", 0) - 1)
+                g.setdefault("rounds", []).append(
+                    {"ts": ts, "added": sum(1 for v in verdicts if v.get("verdict") == "added")})
+        GAP_SEEDS.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     else:
         st["field_cursor"] = batch["cursor_end"]
-        st["next_lens"] = "seeds"
+    st["next_lens"] = lens_after(batch["lens"])
     st["updated"] = ts
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     added = sum(1 for v in verdicts if v.get("verdict") == "added")
@@ -357,11 +415,34 @@ def cmd_record(args):
     return 0
 
 
+# --------------------------------------------------------------------------- gaps
+def cmd_gaps(args):
+    for g in load_gaps().get("gaps", []):
+        done = sum(r.get("added", 0) for r in g.get("rounds", []))
+        print(f'{g["id"]}  rounds left {g.get("rounds_left", 0)}, {done} added so far: {g["description"]}')
+        print(f'    e.g. {"、".join(g.get("examples", [])[:12])}')
+    return 0
+
+
+def cmd_add_gap(args):
+    data = load_gaps()
+    if any(g["id"] == args.id for g in data.get("gaps", [])):
+        raise SystemExit(f"gap {args.id} exists; edit {GAP_SEEDS.relative_to(ROOT)} to change it")
+    data.setdefault("gaps", []).append({
+        "id": args.id, "description": args.description,
+        "examples": [w.strip() for w in re.split(r"[,、]", args.examples) if w.strip()],
+        "source": args.source, "added": now(), "rounds_left": args.rounds})
+    TASK_DIR.mkdir(parents=True, exist_ok=True)
+    GAP_SEEDS.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"added gap {args.id} ({args.rounds} rounds)")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("next", help="print the next batch (writes nothing)")
-    p.add_argument("--lens", choices=["seeds", "field"])
+    p.add_argument("--lens", choices=LENS_ORDER)
     p.add_argument("--n", type=int, default=SEED_BATCH)
     p.set_defaults(fn=cmd_next)
     p = sub.add_parser("ask", help="ask independent models for proposals")
@@ -376,6 +457,15 @@ def main():
     p.add_argument("files", nargs="+")
     p.add_argument("--out", required=True)
     p.set_defaults(fn=cmd_filter)
+    p = sub.add_parser("gaps", help="list the gap seeds")
+    p.set_defaults(fn=cmd_gaps)
+    p = sub.add_parser("add-gap", help="add a kind of word the dictionary lacks, to brainstorm from")
+    p.add_argument("id")
+    p.add_argument("description")
+    p.add_argument("--examples", required=True, help="comma-separated example words")
+    p.add_argument("--source", default="")
+    p.add_argument("--rounds", type=int, default=3)
+    p.set_defaults(fn=cmd_add_gap)
     p = sub.add_parser("record", help="log verdicts and advance the cursor")
     p.add_argument("batch")
     p.add_argument("verdicts", nargs="?")

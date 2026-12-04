@@ -45,6 +45,12 @@ jobs:
         # exists, and nothing is marked approved without a recorded approval.
         run: python3 build/illustrations.py validate
 
+      - name: Validate alternate spellings
+        # Entries' alternate_forms (search keys for other spellings of the word): none
+        # repeats its own headword or reading, none is another entry's headword with
+        # the same reading.
+        run: python3 build/alternate_forms.py check
+
       - name: Ratchet checks on changed entries
         # Fails only for entries this PR touches: missing politeness/formality,
         # missing transitivity on godan/ichidan verbs, kana-only furigana braces.

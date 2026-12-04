@@ -50,6 +50,14 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-04 (the search form now finds words from their other spellings; ezFurigana's December lists processed)
+
+**Search.** The home-page search knew each entry only by its headword, its reading and its conjugated forms, so a word typed in any other spelling found nothing: of the 666 spellings in ezFurigana's alternate-spellings list, the old search reached 41. It now reaches 663 (the other three were judged not to be spellings of the entry named), in two ways. Rules in the search script, needing no data, handle kana written for kanji (ため息, けん制), okurigana written longer or shorter (取扱い, 行なう, 入口), old kanji shapes (驛, 龍), 々 written out, 御 for お/ご, ずる for じる, katakana and small-kana variants, conjugated forms in such spellings (行なった), and as a last resort a leading お/ご or a trailing particle. What no rule can know (身体 for 体, 捜す for 探す, 可成 for かなり, 綺麗 for きれい, ばっかり for ばかり, ゆく for 行く) is a new field on the entry, `alternate_forms`: 598 spellings on 566 entries so far. They are search keys only and are not shown on the entry page. A result reached this way says so ("ため息: another spelling of 溜息"). Maintenance: `build/search_probe.py` runs the real search script and reports what a spelling finds; a unit test and a CI check guard it; recording an ezFurigana spelling as a variant now stores it on the entry automatically; the new-entry and polishing prompts ask for the spellings of each word; the duplicate check treats a listed spelling as the word itself. Ordinary searches are unchanged (500 sample queries: 498 identical results, 2 improved).
+
+**Missing words.** Of the 1,021 words on the December missing-words list, 41 were already entries or queued. Of the other 980: 381 queued as candidates (460 now wait), 141 recorded as spellings of existing entries and made findable, 53 already entries under another form, 3 already queued under another spelling, 402 rejected (names, conjugated forms, fragments of longer words, rare or specialized terms).
+
+**Gaps.** The list showed ten kinds of word the dictionary covers thinly (productive affixes such as 〜庁 and 〜産, one-kanji する verbs, mimetic adverbs, compound verbs, nouns from verb stems, written kango, phrases built on bound words, abstract katakana words, connective patterns, clipped names). They are recorded in `polishing/tasks/brainstorm/gap_seeds.json`, and the candidate brainstorming now takes one gap in turn after its headword and semantic-field rounds.
+
 ### 2026-12-04 (12 new entries, sixth cycle of the 00:15 UTC run)
 
 34208–34219, all brainstorm from the color field (no closure or ezFurigana candidates queued): アイボリー, エメラルドグリーン, セピア, ワインレッド, 同系色, 色見本, 色覚, 赤紫, 青み, イエロー, パープル, 迷彩. Self-check: gpt-6.1-sol on the 12 plus one back-referenced neighbour; 2 flags applied (ワインレッド tagged clothing; 迷彩 can be figurative too). 6 kana links judged, 0 flagged. おかしな screened unique.
