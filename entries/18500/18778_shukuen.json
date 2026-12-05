@@ -44,8 +44,24 @@
       "notes": null
     }
   ],
-  "notes": "Common collocations: {祝宴|しゅくえん}⟦を→を：00422_wo⟧⟦{開|ひら}く→開く：01979_hiraku⟧ (to hold a banquet), {祝宴|しゅくえん}⟦を→を：00422_wo⟧⟦{催|もよお}す→催す：11517_moyoosu⟧ (to host a banquet), {祝宴|しゅくえん}⟦に→に：00314_ni⟧⟦{招|まね}かれる→招く：02425_maneku⟧ (to be invited to a banquet). A formal, literary word; everyday speech more commonly uses ⟦お{祝|いわ}い→お祝い：01339_oiwai⟧⟦の→の：09472_no⟧⟦{会|かい}→会：27493_kai⟧ or ⟦パーティー→パーティー：02946_paatii⟧. Related: ⟦{宴会|えんかい}→宴会：04104_enkai⟧ (banquet — more general, not necessarily celebratory), ⟦{披露宴|ひろうえん}→披露宴：05636_hirouen⟧ (wedding reception — specifically for weddings), {饗宴|きょうえん} (feast — literary).",
+  "notes": "COMMON COLLOCATIONS:\n- {祝宴|しゅくえん}⟦を→を：00422_wo⟧⟦{開|ひら}く→開く：01979_hiraku⟧: to hold a banquet\n- {祝宴|しゅくえん}⟦を→を：00422_wo⟧⟦{催|もよお}す→催す：11517_moyoosu⟧: to host a banquet\n- {祝宴|しゅくえん}⟦に→に：00314_ni⟧⟦{招|まね}かれる→招く：02425_maneku⟧: to be invited to a banquet\n\nUSAGE:\nA formal, written word; everyday speech uses ⟦お{祝|いわ}い→お祝い：01339_oiwai⟧⟦の→の：09472_no⟧⟦{会|かい}→会：27493_kai⟧ or ⟦パーティー→パーティー：02946_paatii⟧.\n\nSIMILAR WORDS:\n- ⟦{宴会|えんかい}→宴会：04104_enkai⟧: banquet, dinner party, not necessarily a celebration\n- ⟦{披露宴|ひろうえん}→披露宴：05636_hirouen⟧: wedding reception\n- {饗宴|きょうえん}: feast (literary)",
   "schema_version": "2.0",
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "04104_enkai",
+      "reading": "えんかい",
+      "headword": "{宴会|えんかい}",
+      "label": "banquet, dinner party, not necessarily…"
+    },
+    {
+      "type": "contrast",
+      "target_id": "05636_hirouen",
+      "reading": "ひろうえん",
+      "headword": "{披露宴|ひろうえん}",
+      "label": "wedding reception"
+    }
+  ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
@@ -62,6 +78,6 @@
       ]
     },
     "created": "2026-03-23T03:37:57Z",
-    "modified": "2026-09-02T04:01:53Z"
+    "modified": "2026-12-05T03:01:52Z"
   }
 }
