@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-05 (11 new entries: closure, brainstorm and ezFurigana words)
+
+The Routine added 11 entries (34220–34230): させていただく and さておき (words the dictionary already used without defining), 天板, 合作, 遺作 and リメイク (words missing from the cooking and creation fields), and 微減, 終身, 賞味, 棟 and 仇 (words ezFurigana users looked up and did not find). 成す, also looked up, is the same word as the existing 為す entry and is now listed there as another spelling. The dictionary has 33,975 entries.
+
 ### 2026-12-04 (entry pages show an "Also written" line; a sweep to fill it in joins every polishing cycle)
 
 At Tom's request, the other spellings and forms of a word are now shown on its entry page, under the reading: "Also written: 身体" on 体, "Also read: あす" on 明日, "Also: ゆく" on 行く, "Also written: 併せる · Also: 合わす (あわす)" on 合わせる. They are the same data the search form uses (the entry's `alternate_forms`), given as plain text. A form can be marked search-only: the search finds it, but the page does not teach it. Of the 596 forms stored so far, 456 are shown and 140 are search-only: rare, obsolete or nonstandard spellings such as 迚も, 屹度, 其れ, 営養, 附録. Two wrong ones were removed (滔々 on とうとう "finally", 溜め on ため). The guidance changed with this: the field now also takes a kana, mixed or okurigana spelling that is common in print (子ども, 行なう), since the page should show it even though the search finds it by rule.
@@ -72,16 +76,3 @@ Most of the 34,000 entries have never been read for their spellings. Every polis
 
 Candidates mode. No closure candidates (no unresolved no-entry markers) and no ezFurigana rows pending. Brainstorm, field direction (17 of 20 survivors added): 下向き, 南下, 反時計回り, Uターン, うつ伏せ, 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ, 上手 (かみて), 下手 (しもて), 北向き, 階上, 階下. Seeds 00955–00976 (17 of 22 added): 〜日間, また今度, またもや, またしても, またまた, またとない, 向こう見ず, 胸囲, 胸に刻む, みどりの日, 二千円札, 数ヶ月, ここだけの話, ここ一番, この度, この辺, ど真ん中. Queue 57 → 91.
 
-### 2026-12-02 (20 new entries, third cycle of the 01:16 UTC run)
-
-34188–34207, all brainstorm (no closure or ezFurigana candidates queued; seeds 近く, 一日, 一時間, 半時間, 膝, あの, 五十, ごちそうさま, 茶色い, 店員, レジ, 塩, 質問, 生まれる; field culture): 近場, 丸一日, 小一時間, 一時間目, 膝をつく, 膝を打つ, あの手この手, 五十歩百歩, 五十音順, お粗末さまでした, きつね色, 手近, 年越しそば, 生まれ故郷, 質問攻め, 岩塩, レジ係, 一日がかり, 五十肩, 塩対応. Queue 77 → 57.
-Self-check: gpt-6.1-sol reviewed the 20 plus 7 neighbours that gained back-references; 1 tag fixed (五十肩 not body-part). 16 kana links judged, 0 flagged. ごちそうさまでした screened unique.
-
-### 2026-12-01 (15 new entries, sixth cycle of the 01:16 UTC run)
-
-34173–34187. Closure (words used in recent entries): 焼き上げる, 棚田, 育ての親 (two senses: the parent who raised one; the person who built something up), 酔い覚まし, おじいちゃん子, 自他 (two senses: oneself and others; intransitive and transitive verbs), 粉糖. Brainstorm (seeds ですから, だから, 今, 幾ら, 幾つ, あの, ごめんなさい): ですが, だからといって, 今のうち, いくらでも, いくつも, 今や, あの頃, 平謝り.
-Self-check: gpt-6.1-sol reviewed the 15; 1 translation fixed (おじいちゃん子 ex1). 26 kana links judged, 0 flagged. Newly linkable kana bases screened: 2 unique, 2 verify.
-
-### 2026-11-30 (38 candidates queued, eighth cycle of the 01:17 UTC run)
-
-Candidates mode. Closure (words named in this run's new entries): 焼き上げる, 棚田, 育ての親, 酔い覚まし, おじいちゃん子, 自他, 粉糖. Brainstorm, seeds 00909–00930 and 00931–00954 and field daily-life (nearly saturated: 2 of 114 proposals new): 五十歩百歩, あの手この手, 五十肩, ですが, 五十音順, 分秒を争う, お粗末さまでした, あの頃, あれ以来, きつね色, 手近, 近場, だからといって, 一分一秒, アルミホイル, ボディーソープ, 膝を打つ, 膝をつく, 膝を交える, 十三夜, 十二単, 今のうち, 今や, 一時間目, ダース, 平謝り, 小一時間, 一日がかり, 丸一日, いくらでも, いくつも. Queue 54 → 92.
