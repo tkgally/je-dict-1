@@ -146,3 +146,15 @@ topic now counts drawings, not entries. On entry pages a click on a drawing no l
 it lifts the drawing above the entry and enlarges it over about one second to the entry's width, and a
 click anywhere (or Escape) shrinks it back. A drawing taller than the window allows is enlarged only
 as far as fits (風鈴, for example, on a desktop screen).
+
+## 2026-12-05 — Routine illustrations cycle (12:15 UTC run, cycle 4)
+
+Drew 団扇 (04544) as `uchiwa` (Blender): a flat paper face built as a thin plate, the ribs as lines
+fanning from the top of the handle (bare below the paper, faint across it), a curved bamboo bow on
+each side, and a flat split-bamboo handle; seen nearly face-on with no ground. Three Commons
+photographs (SOURCES.md). First blind check: identified as an uchiwa, but the ribs on the paper
+stopped well short of the rim and read as rays; they now run to just inside the rim. Second blind
+check (new agent): identified as an uchiwa; its remarks were on the band of bare ribs below the
+paper, which is how real uchiwa look in all three photographs. **Published.** Possibly weak: the
+handle is a plain stick with no node or split shown. 扇子 was not drawn: the Commons search for it
+returned only uchiwa pictures, and the cycle ended with one drawing; it stays at the top of the queue.

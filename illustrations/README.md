@@ -46,6 +46,7 @@ diagrams in `src/`, built into `svg/`:
 | `koma` | 独楽 | 10104_koma |
 | `toro` | 灯籠 | 13409_tourou |
 | `usukine` | 臼 and 杵 | 26038_usu, 26037_kine |
+| `uchiwa` | 団扇 | 04544_uchiwa (published by the Routine, 2026-12-05) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
 
