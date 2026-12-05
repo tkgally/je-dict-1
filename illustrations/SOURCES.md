@@ -55,6 +55,9 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 湯呑み | [File:Yunomi_M3002.jpg](https://commons.wikimedia.org/wiki/File:Yunomi_M3002.jpg) | No machine-readable author (Fg2 assumed) | Public domain | 2026-12-04 | shape and proportion |
 | 湯呑み | [File:Yunomi_ash.jpg](https://commons.wikimedia.org/wiki/File:Yunomi_ash.jpg) | Phil Rogers | CC BY-SA 3.0; GFDL | 2026-12-04 | foot ring, glaze edge |
 | 湯呑み | [File:Stoneware_yunomi_-_DPLA_-_ac55c5e418950887dc6be98eddde3525.jpg](https://commons.wikimedia.org/wiki/File:Stoneware_yunomi_-_DPLA_-_ac55c5e418950887dc6be98eddde3525.jpg) | ? | Public domain | 2026-12-04 | shape |
+| 団扇 | [File:Uchiwa.jpg](https://commons.wikimedia.org/wiki/File:Uchiwa.jpg) | Haragayato | GFDL; CC BY-SA 3.0 | 2026-12-05 | face shape, bare ribs below the paper, bow, handle |
+| 団扇 | [File:Gifu_uchiwa.jpg](https://commons.wikimedia.org/wiki/File:Gifu_uchiwa.jpg) | Opqr | CC BY-SA 4.0 | 2026-12-05 | ribs running to the rim; range of face shapes |
+| 団扇 | [File:Uchiwa_(6115956796).jpg](https://commons.wikimedia.org/wiki/File:Uchiwa_(6115956796).jpg) | niconico0 | CC BY 2.0 | 2026-12-05 | ribs fanning from the handle, arched lower edge of the paper |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.
