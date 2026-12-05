@@ -3151,7 +3151,7 @@ because the split will otherwise regenerate as fast as it is cleaned.
 
 **Status 2026-12-02.** Tom ruled on 2026-10-23 for the kana base `ください` (inline-word-links skill). The linker already emits it, so the remaining `→下さい` links are legacy, not regenerating. 784 links in 506 entries (00000–00999 and the cycle's other touched entries) swept to `→ください`; 2,964 remain in 2,518 files from 01000 upward.
 
-**Status 2026-12-05.** 01000–05999 swept: 905 links in 683 entries. 2,059 remain from 06000 upward. 06000–06999 swept the same day (124 links, 107 entries); 1,912 remain from 07000 upward.
+**Status 2026-12-05.** 01000–05999 swept: 905 links in 683 entries. 2,059 remain from 06000 upward. 06000–06999 swept the same day (124 links, 107 entries); 1,912 remain from 07000 upward. 07000–08999 swept the same day (158 links, 143 entries); 1,777 remain from 09000 upward.
 
 ### For the curator: a "location/space" semantic tag
 
