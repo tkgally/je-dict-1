@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-05 (17 new entries: closure, brainstorm and ezFurigana words)
+
+The Routine added 17 entries (34231–34247): 微増, 絶筆, 棟上げ, 別棟 and 捻じ曲げる (words the dictionary already used without defining), ベーキングパウダー, プロトタイプ, 縫い合わせる, 匠, 練り直す and アルミホイル (brainstormed from the cooking, creation and daily-life fields), and 冷然, 前出, カモノハシ, 言説, 光速 and 半減 (looked up on ezFurigana and not found). The independent self-check found nothing to fix.
+
 ### 2026-12-05 (19 candidates queued from the economics field)
 
 A candidates cycle brainstormed the economics field (308 entries already in it) with two independent models: 97 proposals, 72 already entries, 19 of the other 25 queued (国内総生産, 貿易摩擦, 景気後退, 為替相場, 財政赤字, 購買力, 独占禁止法, 上振れ / 下振れ, 値崩れ, …); 6 rejected as transparent compounds or specialist terms. No words marked as missing inside entries remain to be queued.
@@ -71,8 +75,4 @@ Most of the 34,000 entries have never been read for their spellings. Every polis
 **Missing words.** Of the 1,021 words on the December missing-words list, 41 were already entries or queued. Of the other 980: 381 queued as candidates (460 now wait), 141 recorded as spellings of existing entries and made findable, 53 already entries under another form, 3 already queued under another spelling, 402 rejected (names, conjugated forms, fragments of longer words, rare or specialized terms).
 
 **Gaps.** The list showed ten kinds of word the dictionary covers thinly (productive affixes such as 〜庁 and 〜産, one-kanji する verbs, mimetic adverbs, compound verbs, nouns from verb stems, written kango, phrases built on bound words, abstract katakana words, connective patterns, clipped names). They are recorded in `polishing/tasks/brainstorm/gap_seeds.json`, and the candidate brainstorming now takes one gap in turn after its headword and semantic-field rounds.
-
-### 2026-12-04 (12 new entries, sixth cycle of the 00:15 UTC run)
-
-34208–34219, all brainstorm from the color field (no closure or ezFurigana candidates queued): アイボリー, エメラルドグリーン, セピア, ワインレッド, 同系色, 色見本, 色覚, 赤紫, 青み, イエロー, パープル, 迷彩. Self-check: gpt-6.1-sol on the 12 plus one back-referenced neighbour; 2 flags applied (ワインレッド tagged clothing; 迷彩 can be figurative too). 6 kana links judged, 0 flagged. おかしな screened unique.
 
