@@ -137,3 +137,12 @@ as a lid seam; it was replaced by tea inside, then by a wavy glaze edge above th
 second agent read as a water line. A plain turned cylinder does not read as ceramic (lesson 29).
 Only one drawing was attempted because the cycle started late in the run. 扇子 and 団扇 remain at
 the top of the queue; 湯呑み stays queued for a redraw.
+
+## 2026-12-05 — list page and enlarging on click (interactive, at Tom's request)
+
+`lists/illustrated.html` now shows each drawing once, on the left, with links to all the entries that
+carry it on the right: headword (readings as furigana) and gloss, no separate reading line. Grouping by
+topic now counts drawings, not entries. On entry pages a click on a drawing no longer opens the SVG;
+it lifts the drawing above the entry and enlarges it over about one second to the entry's width, and a
+click anywhere (or Escape) shrinks it back. A drawing taller than the window allows is enlarged only
+as far as fits (風鈴, for example, on a desktop screen).

@@ -179,10 +179,101 @@ def figure_html(ill: dict, relative_path: str = '../../', furigana=None) -> str:
         caption = f'<figcaption>{text}</figcaption>'
     return (f'<figure class="entry-illustration entry-illustration-{ill["placement"]} '
             f'entry-illustration-{ill["kind"]}" style="--illustration-width: {ill["width"]}px">'
-            f'<a href="{src}" title="Open the illustration at full size">'
+            f'<a href="{src}" title="Enlarge the illustration">'
             f'<img src="{src}" alt="{html.escape(ill["alt"], quote=True)}" '
             f'width="{ill["width"]}" height="{ill["height"]}" loading="lazy"></a>'
             f'{caption}</figure>')
+
+
+def zoom_script() -> str:
+    """Script for entry pages that carry an illustration: a click on the drawing lifts it
+    above the entry and enlarges it, in about a second, until it is as wide as the entry
+    (less, if the window is too short to show it whole); a click anywhere, or Escape,
+    shrinks it back into place. Without the script the link opens the drawing itself."""
+    return """<script>
+(function() {
+    var links = document.querySelectorAll('.entry-illustration a');
+    if (!links.length) return;
+    var MS = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 200 : 1000;
+    var EASE = 'cubic-bezier(0.4, 0, 0.2, 1)';
+    var current = null;
+
+    function bigRect(img) {
+        var art = document.querySelector('.entry-display') || document.body;
+        var a = art.getBoundingClientRect();
+        var r = img.getBoundingClientRect();
+        var ratio = r.height / r.width;
+        var vw = document.documentElement.clientWidth, vh = window.innerHeight;
+        var w = Math.min(a.width, vw - 16, (vh - 32) / ratio);
+        var left = Math.max(8, Math.min(a.left + (a.width - w) / 2, vw - 8 - w));
+        return {left: left, top: (vh - w * ratio) / 2, width: w, height: w * ratio};
+    }
+
+    function shrunk(img, big) {
+        var r = img.getBoundingClientRect();
+        return 'translate(' + (r.left - big.left) + 'px,' + (r.top - big.top) + 'px) scale(' + (r.width / big.width) + ')';
+    }
+
+    function open(link) {
+        var img = link.querySelector('img');
+        var big = bigRect(img);
+        var veil = document.createElement('div');
+        veil.className = 'illustration-zoom-veil';
+        veil.style.transition = 'opacity ' + MS + 'ms ' + EASE;
+        var copy = document.createElement('img');
+        copy.src = img.currentSrc || img.src;
+        copy.alt = img.alt;
+        copy.className = 'illustration-zoom';
+        copy.style.left = big.left + 'px';
+        copy.style.top = big.top + 'px';
+        copy.style.width = big.width + 'px';
+        copy.style.height = big.height + 'px';
+        copy.style.transform = shrunk(img, big);
+        document.body.appendChild(veil);
+        document.body.appendChild(copy);
+        img.style.visibility = 'hidden';
+        copy.getBoundingClientRect();  // start from the small size
+        copy.style.transition = 'transform ' + MS + 'ms ' + EASE + ', box-shadow ' + MS + 'ms ' + EASE;
+        copy.style.transform = 'none';
+        copy.classList.add('illustration-zoom-open');
+        veil.style.opacity = '1';
+        current = {img: img, big: big, veil: veil, copy: copy, link: link};
+        document.addEventListener('click', close, true);
+        document.addEventListener('keydown', onKey);
+    }
+
+    function close(ev) {
+        if (!current) return;
+        if (ev && ev.type === 'click') { ev.preventDefault(); ev.stopPropagation(); }
+        var z = current;
+        current = null;
+        document.removeEventListener('click', close, true);
+        document.removeEventListener('keydown', onKey);
+        z.copy.style.transform = shrunk(z.img, z.big);
+        z.copy.classList.remove('illustration-zoom-open');
+        z.veil.style.opacity = '0';
+        setTimeout(function() {
+            z.img.style.visibility = '';
+            z.copy.remove();
+            z.veil.remove();
+        }, MS);
+        if (ev && ev.type === 'keydown') z.link.focus();
+    }
+
+    function onKey(ev) {
+        if (ev.key === 'Escape') close(ev);
+    }
+
+    Array.prototype.forEach.call(links, function(link) {
+        link.addEventListener('click', function(ev) {
+            if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+            ev.preventDefault();
+            if (!current) open(link);
+        });
+    });
+    window.addEventListener('resize', function() { if (current) close(); });
+})();
+</script>"""
 
 
 def copy_to_site(docs_dir: Path, data: dict = None, svg_dir: Path = None) -> int:
