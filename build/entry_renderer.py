@@ -17,7 +17,7 @@ from path_utils import get_directory_range
 from japanese_utils import FURIGANA_PATTERN, strip_furigana, is_kanji
 from constants import get_cross_ref_label
 from audio_manifest import recording_url
-from illustrations import figure_html as _illustration_figure
+from illustrations import figure_html as _illustration_figure, zoom_script as _illustration_zoom_script
 from html_utils import (
     process_furigana as _process_furigana_base,
     generate_nav_header,
@@ -767,6 +767,8 @@ def generate_entry_html(entry: dict, entries_dict: dict, readings_to_entries: di
     html_parts.append(generate_examples_script())
     html_parts.append(generate_wordlinks_script())
     html_parts.append(generate_tts_script())
+    if illustrations:
+        html_parts.append(_illustration_zoom_script())
     html_parts.append(generate_goatcounter_script())
     html_parts.append('</body>')
     html_parts.append('</html>')

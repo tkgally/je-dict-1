@@ -35,8 +35,10 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
   history. Only `approved` drawings appear on the site. Stage 4's review interface will read this.
 - **Place and size on the page.** An object sits to the right of the headword on a wide screen
   (240 px square, 160 × 320 tall) and under the headword block on a phone. A diagram is a centred
-  block between the header and the definitions (360 px square, 480 px wide). A click opens the
-  drawing alone at full size.
+  block between the header and the definitions (360 px square, 480 px wide). A click lifts the
+  drawing above the entry and enlarges it, over about a second, to the entry's width (narrower if
+  the window is too short to show it whole); a click anywhere shrinks it back (Tom, 2026-12-05;
+  `zoom_script` in `build/illustrations.py`).
 - **Ground.** The site has no dark mode today. The figure sets a white ground behind the drawing
   all the same, so a dark theme added later cannot make the lines vanish.
 - **Checks.** `python3 build/illustrations.py validate` is a CI gate. `retire_entry.py` keeps the
@@ -44,8 +46,9 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
 - **A diagram goes on the page of every word it labels** (Tom, 2026-12-03): the kimono diagram on
   着物 and its six parts; the family tree on おじ, おば, 祖父, 祖母, 父, 母 and 私.
 - **A list of illustrated entries.** `lists/illustrated.html`, linked prominently from the Lists
-  page, shows every illustrated entry with a thumbnail. It is built from the catalog, and groups
-  the entries by topic once there are more than 60.
+  page, shows each drawing once, on the left, with links to every entry that carries it on the
+  right (headword with furigana and gloss; Tom, 2026-12-05). It is built from the catalog, and
+  groups the drawings by topic once there are more than 60.
 - **Tom checks on his phone.** Once drawings are being added he looks at them on an iPhone 15 and
   asks for changes where needed. He found the family tree readable enough there.
 

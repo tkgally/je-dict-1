@@ -326,8 +326,9 @@ shows a drawing that is `published` (made by the Routine and passed a blind chec
 has not looked yet), `approved` (only Tom's word sets this) or `revise` (he asked for changes: the next
 illustration cycle redraws it first); `drafted` and `withdrawn` stay off. Entries carry no illustration
 field, and a diagram goes on the page of every word it labels. The Lists page
-links to `lists/illustrated.html`, which shows every illustrated entry with a thumbnail and is rebuilt
-from the catalog (grouped by topic once there are more than 60). Any session that touches illustrations
+links to `lists/illustrated.html`, which shows each drawing once beside links to the entries that carry
+it and is rebuilt from the catalog (grouped by topic once there are more than 60 drawings). A click on a
+drawing on an entry page enlarges it over the entry to the entry's width; a click anywhere shrinks it. Any session that touches illustrations
 starts at `illustrations/RESUME.md` and loads the `illustrations` skill. Since 2026-12-03 the Routine's
 `illustrations` mode (`prompts/illustrations.md`) makes about two drawings a cycle from
 `illustrations/queue.json`. When Tom gives a verdict on a drawing, record it with

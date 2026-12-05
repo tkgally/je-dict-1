@@ -174,18 +174,31 @@ class ListPageTest(Sandbox):
         m = ill.entry_map({'illustrations': [item(entries=[e['id'] for e in entries[:n]])]}, self.svg_dir)
         return pg.generate_illustrated_list_page(entries, m, {'food': 'food', 'tool': 'tool'}, **kw)
 
-    def test_lists_only_illustrated_entries_with_thumbnails(self):
+    def test_each_drawing_once_beside_its_entries(self):
         page = self.page(3)
-        self.assertEqual(page.count('class="illustrated-card"'), 3)
+        self.assertEqual(page.count('class="illustrated-row"'), 1)
+        self.assertEqual(page.count('src="../illustrations/furin.svg"'), 1)
+        self.assertEqual(page.count('<li><a href="../entries/'), 3)
+        self.assertNotIn('browse-reading', page)
         self.assertIn('src="../illustrations/furin.svg"', page)
         self.assertNotIn('00004_w3', page)
         self.assertNotIn('id="topic-', page)
 
     def test_groups_by_topic_past_the_threshold(self):
-        page = self.page(6, group_threshold=5)
+        import page_generators as pg
+        entries = self.entries(3)
+        data = {'illustrations': [item(slug='furin', entries=[entries[0]['id']]),
+                                  item(slug='furin2', entries=[entries[1]['id'], entries[2]['id']])]}
+        (self.svg_dir / 'furin2.svg').write_text((self.svg_dir / 'furin.svg').read_text())
+        m = ill.entry_map(data, self.svg_dir)
+        page = pg.generate_illustrated_list_page(entries, m, {'food': 'food', 'tool': 'tool'}, group_threshold=1)
         self.assertIn('id="topic-food"', page)
         self.assertIn('id="topic-tool"', page)
-        self.assertEqual(page.count('class="illustrated-card"'), 6)
+        self.assertEqual(page.count('class="illustrated-row"'), 2)
+        self.assertEqual(page.count('<li><a href="../entries/'), 3)
+
+    def test_zoom_script(self):
+        self.assertIn('illustration-zoom', ill.zoom_script())
 
     def test_lists_index_features_the_link(self):
         import page_generators as pg

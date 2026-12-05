@@ -481,6 +481,37 @@ main {
     }
 }
 
+/* A clicked illustration lifts above the entry and grows to its width
+   (illustrations.zoom_script); a click anywhere shrinks it back. */
+.illustration-zoom-veil {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: rgba(250, 250, 250, 0.85);
+    opacity: 0;
+    cursor: zoom-out;
+}
+
+.illustration-zoom {
+    position: fixed;
+    z-index: 1001;
+    margin: 0;
+    transform-origin: 0 0;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    cursor: zoom-out;
+    will-change: transform;
+}
+
+.illustration-zoom-open {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+}
+
+.entry-illustration a {
+    cursor: zoom-in;
+}
+
 /* Conjugation Table */
 .conjugation-details {
     margin-top: var(--spacing-md);
@@ -2265,48 +2296,72 @@ a.badge-semantic:focus {
     background-color: #fff;
 }
 
-.illustrated-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--spacing-md);
-    padding: var(--spacing-md) 0;
+.illustrated-list {
+    padding: var(--spacing-sm) 0;
 }
 
-.illustrated-card {
+/* One drawing, once, on the left; links to the entries that carry it on the right */
+.illustrated-row {
     display: flex;
-    align-items: center;
-    gap: var(--spacing-md);
-    padding: var(--spacing-sm) var(--spacing-md);
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    text-decoration: none;
-    color: inherit;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-border);
 }
 
-.illustrated-card:hover,
-.illustrated-card:focus {
-    border-color: var(--color-accent);
-}
-
-.illustrated-card img {
+.illustrated-row img {
     flex: 0 0 auto;
-    width: 96px;
-    height: 96px;
+    width: 120px;
+    height: 120px;
     object-fit: contain;
     background-color: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
 }
 
-.illustrated-text {
+.illustrated-entries {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1 1 auto;
+    min-width: 0;
     display: flex;
     flex-direction: column;
-    min-width: 0;
+    gap: 0.15rem;
 }
 
-.illustrated-text .browse-headword {
+.illustrated-entries a {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    column-gap: var(--spacing-md);
+    text-decoration: none;
+    color: inherit;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+}
+
+.illustrated-entries a:hover,
+.illustrated-entries a:focus {
+    background-color: var(--color-surface);
+    box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+
+.illustrated-entries .browse-headword {
     font-family: var(--font-jp);
     font-size: 1.3rem;
-    line-height: 1.9;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    .illustrated-row {
+        gap: var(--spacing-md);
+    }
+
+    .illustrated-row img {
+        width: 88px;
+        height: 88px;
+    }
 }
 
 @media (max-width: 600px) {

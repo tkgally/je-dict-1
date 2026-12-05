@@ -1329,59 +1329,70 @@ def generate_tag_list_page(slug: str, label: str, entries: list) -> str:
     return '\n'.join(html_parts)
 
 
-# Above this many illustrated entries, lists/illustrated.html groups them by topic
-# (each entry under its first semantic tag) instead of showing one run in kana order.
+# Above this many drawings, lists/illustrated.html groups them by topic (each drawing
+# under the first semantic tag of its first entry) instead of one run in kana order.
 ILLUSTRATED_GROUP_THRESHOLD = 60
 
 
-def _illustrated_card_html(entry: dict, ill: dict, relative_path: str) -> str:
-    """One illustrated entry: a thumbnail of the drawing beside headword, reading and gloss."""
-    dir_range = get_directory_range(entry['id'])
+def _illustrated_row_html(ill: dict, group: list, relative_path: str) -> str:
+    """One drawing, shown once, beside links to every entry whose page carries it.
+    Each link is the headword (readings as furigana) and the gloss."""
+    links = []
+    for entry in group:
+        dir_range = get_directory_range(entry['id'])
+        links.append(
+            f'<li><a href="{relative_path}entries/{dir_range}/{entry["id"]}.html">'
+            f'<span class="browse-headword" lang="ja">{process_furigana(entry["headword"])}</span>'
+            f'<span class="browse-gloss">{html.escape(entry.get("gloss", ""))}</span></a></li>')
     return (
-        f'<a href="{relative_path}entries/{dir_range}/{entry["id"]}.html" class="illustrated-card">'
-        f'<img src="{relative_path}illustrations/{ill["slug"]}.svg" alt="" width="96" height="96" loading="lazy">'
-        f'<span class="illustrated-text">'
-        f'<span class="browse-headword" lang="ja">{process_furigana(entry["headword"])}</span>'
-        f'<span class="browse-reading" lang="ja">{html.escape(entry["reading"])}</span>'
-        f'<span class="browse-gloss">{html.escape(entry.get("gloss", ""))}</span>'
-        f'</span></a>'
+        '<div class="illustrated-row">'
+        f'<img src="{relative_path}illustrations/{ill["slug"]}.svg" alt="{html.escape(ill.get("alt", ""), quote=True)}" '
+        'width="120" height="120" loading="lazy">'
+        f'<ul class="illustrated-entries">{"".join(links)}</ul>'
+        '</div>'
     )
 
 
 def generate_illustrated_list_page(entries: list, illustration_map: dict, tag_labels: dict = None,
                                    group_threshold: int = ILLUSTRATED_GROUP_THRESHOLD) -> str:
-    """Generate lists/illustrated.html: every entry whose page carries an illustration,
-    each with a thumbnail. Built from illustrations/catalog.json, so it follows every
-    drawing added. In kana order; past `group_threshold` entries, grouped by topic."""
+    """Generate lists/illustrated.html: each illustration once, with links to every entry
+    whose page carries it. Built from illustrations/catalog.json, so it follows every
+    drawing added. In kana order of each drawing's first entry; past `group_threshold`
+    drawings, grouped by topic."""
     relative_path = '../'
     shown = sorted((e for e in entries if illustration_map.get(e['id'])), key=lambda e: e['reading'])
-    drawings = len({ill['slug'] for e in shown for ill in illustration_map[e['id']]})
+    # slug -> (illustration, [entries in kana order]); dict order = kana order of first entry
+    drawings = {}
+    for e in shown:
+        for ill in illustration_map[e['id']]:
+            drawings.setdefault(ill['slug'], (ill, []))[1].append(e)
     tag_labels = tag_labels or {}
     html_parts = [
         generate_html_head('Entries with illustrations', relative_path,
-                           f'{len(shown)} dictionary entries that carry a line drawing or a labelled diagram'),
+                           f'{len(drawings)} line drawings and labelled diagrams, with the dictionary entries that carry them'),
         '<body>',
         generate_nav_header(relative_path),
         '<main class="browse-page list-page">',
         '<h1>Entries with illustrations</h1>',
-        f'<p class="browse-intro">{len(shown):,} entries carry a line drawing or a labelled diagram '
-        f'({drawings:,} illustrations; a diagram appears on the page of each word it labels). '
+        f'<p class="browse-intro">{len(drawings):,} illustrations, on the pages of {len(shown):,} entries. '
+        'Each drawing is shown once, with links to the entries that carry it; '
+        'a diagram appears on the page of each word it labels. '
         '<a href="index.html">All lists</a>.</p>',
     ]
 
-    def cards(group):
-        return ('<div class="illustrated-grid">'
-                + ''.join(_illustrated_card_html(e, illustration_map[e['id']][0], relative_path) for e in group)
+    def rows(group):
+        return ('<div class="illustrated-list">'
+                + ''.join(_illustrated_row_html(ill, members, relative_path) for ill, members in group)
                 + '</div>')
 
-    if len(shown) <= group_threshold:
-        html_parts.append(cards(shown))
+    if len(drawings) <= group_threshold:
+        html_parts.append(rows(drawings.values()))
     else:
         groups = defaultdict(list)
-        for e in shown:
-            slugs = [semantic_tag_slug(t) for t in e.get('metadata', {}).get('tags', {}).get('semantic') or []]
+        for ill, members in drawings.values():
+            slugs = [semantic_tag_slug(t) for t in members[0].get('metadata', {}).get('tags', {}).get('semantic') or []]
             slugs = [s for s in slugs if s and s != 'general']
-            groups[slugs[0] if slugs else ''].append(e)
+            groups[slugs[0] if slugs else ''].append((ill, members))
         ordered = sorted(groups.items(), key=lambda kv: (kv[0] == '', tag_labels.get(kv[0], kv[0]).lower()))
         jump = ''.join(f'<a href="#topic-{slug or "other"}">{html.escape(tag_labels.get(slug, slug) or "other")}</a>'
                        for slug, _ in ordered)
@@ -1391,8 +1402,8 @@ def generate_illustrated_list_page(entries: list, illustration_map: dict, tag_la
             html_parts.append(
                 f'<section class="kana-section" id="topic-{slug or "other"}">'
                 f'<h2 class="kana-row-heading"><span class="kana-name">{label}</span>'
-                f'<span class="kana-count">{len(group):,} entries</span></h2>'
-                f'{cards(group)}</section>')
+                f'<span class="kana-count">{len(group):,} illustrations</span></h2>'
+                f'{rows(group)}</section>')
     html_parts.append('</main>')
     html_parts.append(_page_footer_scripts(relative_path))
     return '\n'.join(html_parts)
