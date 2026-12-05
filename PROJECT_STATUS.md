@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-05 (19 candidates queued from the economics field)
+
+A candidates cycle brainstormed the economics field (308 entries already in it) with two independent models: 97 proposals, 72 already entries, 19 of the other 25 queued (国内総生産, 貿易摩擦, 景気後退, 為替相場, 財政赤字, 購買力, 独占禁止法, 上振れ / 下振れ, 値崩れ, …); 6 rejected as transparent compounds or specialist terms. No words marked as missing inside entries remain to be queued.
+
 ### 2026-12-05 (11 new entries: closure, brainstorm and ezFurigana words)
 
 The Routine added 11 entries (34220–34230): させていただく and さておき (words the dictionary already used without defining), 天板, 合作, 遺作 and リメイク (words missing from the cooking and creation fields), and 微減, 終身, 賞味, 棟 and 仇 (words ezFurigana users looked up and did not find). 成す, also looked up, is the same word as the existing 為す entry and is now listed there as another spelling. The dictionary has 33,975 entries.
@@ -71,8 +75,4 @@ Most of the 34,000 entries have never been read for their spellings. Every polis
 ### 2026-12-04 (12 new entries, sixth cycle of the 00:15 UTC run)
 
 34208–34219, all brainstorm from the color field (no closure or ezFurigana candidates queued): アイボリー, エメラルドグリーン, セピア, ワインレッド, 同系色, 色見本, 色覚, 赤紫, 青み, イエロー, パープル, 迷彩. Self-check: gpt-6.1-sol on the 12 plus one back-referenced neighbour; 2 flags applied (ワインレッド tagged clothing; 迷彩 can be figurative too). 6 kana links judged, 0 flagged. おかしな screened unique.
-
-### 2026-12-02 (34 candidates queued, eighth cycle of the 01:16 UTC run)
-
-Candidates mode. No closure candidates (no unresolved no-entry markers) and no ezFurigana rows pending. Brainstorm, field direction (17 of 20 survivors added): 下向き, 南下, 反時計回り, Uターン, うつ伏せ, 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ, 上手 (かみて), 下手 (しもて), 北向き, 階上, 階下. Seeds 00955–00976 (17 of 22 added): 〜日間, また今度, またもや, またしても, またまた, またとない, 向こう見ず, 胸囲, 胸に刻む, みどりの日, 二千円札, 数ヶ月, ここだけの話, ここ一番, この度, この辺, ど真ん中. Queue 57 → 91.
 
