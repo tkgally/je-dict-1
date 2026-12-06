@@ -30,7 +30,7 @@
     },
     {
       "id": "18617_netsuwosamasu_ex2",
-      "japanese": "⟦スープ→スープ：00395_suupu⟧⟦の→の：09472_no⟧⟦{熱|ねつ}→熱：01690_netsu⟧⟦を→を：00422_wo⟧⟦{冷|さ}まして→冷ます：02113_samasu⟧⟦から→から：00504_kara⟧⟦{飲|の}んで→飲む：00322_nomu⟧⟦ください→下さい：02899_kudasai⟧。",
+      "japanese": "⟦スープ→スープ：00395_suupu⟧⟦の→の：09472_no⟧⟦{熱|ねつ}→熱：01690_netsu⟧⟦を→を：00422_wo⟧⟦{冷|さ}まして→冷ます：02113_samasu⟧⟦から→から：00504_kara⟧⟦{飲|の}んで→飲む：00322_nomu⟧⟦ください→ください：02899_kudasai⟧。",
       "english": "Please let the soup cool down before drinking it.",
       "notes": null,
       "has_audio": true,
@@ -80,10 +80,18 @@
     }
   ],
   "notes": "COMMON PATTERNS:\n⟦{冷|さ}ます→冷ます：02113_samasu⟧ is transitive (someone cools something). The intransitive form is ⟦{熱|ねつ}→熱：01690_netsu⟧⟦が→が：00051_ga⟧⟦{冷|さ}める→冷める：02114_sameru⟧ (the heat/enthusiasm cools on its own).\n\nCOMMON COLLOCATIONS:\n- {熱|ねつ}を{冷|さ}ます (to cool down heat/enthusiasm)\n- ⟦{熱|ねつ}→熱：01690_netsu⟧⟦が→が：00051_ga⟧⟦{冷|さ}める→冷める：02114_sameru⟧ (for heat/enthusiasm to cool)\n- ⟦{頭|あたま}→頭：00574_atama⟧⟦を→を：00422_wo⟧⟦{冷|ひ}やす→冷やす：02403_hiyasu⟧ (to cool one's head = to calm down — different expression)\n\nSIMILAR WORDS:\n- ⟦{水|みず}→水：02258_mizu⟧⟦を→を：00422_wo⟧⟦{差|さ}す→差す：17637_sasu⟧: to pour cold water on — to spoil the mood\n- {興|きょう}ざめ⟦する→する：00392_suru⟧: to lose interest — describes the result of losing enthusiasm\n- ⟦{頭|あたま}→頭：00574_atama⟧⟦を→を：00422_wo⟧⟦{冷|ひ}やす→冷やす：02403_hiyasu⟧: to cool one's head — to calm down and think rationally",
-  "cross_references": [],
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "33227_atamawohiyasu",
+      "reading": "あたまをひやす",
+      "headword": "{頭|あたま}を{冷|ひ}やす",
+      "label": "to cool one's head"
+    }
+  ],
   "metadata": {
     "created": "2026-03-22T09:59:07Z",
-    "modified": "2026-09-04T12:31:09Z",
+    "modified": "2026-12-06T01:45:33Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {

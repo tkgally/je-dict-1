@@ -105,7 +105,7 @@
   "examples": [
     {
       "id": "19704_zesshoku_ex1",
-      "japanese": "⟦{検査|けんさ}→検査：02707_kensa⟧⟦{前|まえ}→前：02255_mae⟧⟦は→は：00079_ha⟧{絶食|ぜっしょく}⟦して→する：00392_suru⟧⟦ください→下さい：02899_kudasai⟧。",
+      "japanese": "⟦{検査|けんさ}→検査：02707_kensa⟧⟦{前|まえ}→前：02255_mae⟧⟦は→は：00079_ha⟧{絶食|ぜっしょく}⟦して→する：00392_suru⟧⟦ください→ください：02899_kudasai⟧。",
       "english": "Please fast before the examination.",
       "sense_numbers": [
         1
@@ -134,8 +134,17 @@
       "notes": null
     }
   ],
-  "notes": "Composed of {絶|ぜつ} (to cut off, cease) + {食|しょく} (food, eating). Refers to complete abstention from food, as opposed to simply skipping a meal. Most commonly encountered in medical contexts (pre-surgery or pre-examination fasting) and in references to hunger strikes.\n\nCOMMON COLLOCATIONS:\n- {絶食|ぜっしょく}⟦する→する：00392_suru⟧ — to fast\n- {絶食|ぜっしょく}⟦{状態|じょうたい}→状態：03345_joutai⟧ — state of fasting\n- {絶食|ぜっしょく}ストライキ — hunger strike\n- {絶食|ぜっしょく}⟦{期間|きかん}→期間：00229_kikan⟧ — fasting period\n\nSIMILAR WORDS:\n- {断食|だんじき} — fasting; often used for religious or health-motivated fasting\n- {欠食|けっしょく} — skipping a meal; less severe than complete fasting\n- ファスティング — fasting; loanword used in health/diet contexts",
+  "notes": "Composed of {絶|ぜつ} (to cut off, cease) + {食|しょく} (food, eating). Refers to complete abstention from food, as opposed to simply skipping a meal. Most commonly encountered in medical contexts (pre-surgery or pre-examination fasting) and in references to hunger strikes.\n\nCOMMON COLLOCATIONS:\n- {絶食|ぜっしょく}⟦する→する：00392_suru⟧ — to fast\n- {絶食|ぜっしょく}⟦{状態|じょうたい}→状態：03345_joutai⟧ — state of fasting\n- {絶食|ぜっしょく}ストライキ — hunger strike\n- {絶食|ぜっしょく}⟦{期間|きかん}→期間：00229_kikan⟧ — fasting period\n\nSIMILAR WORDS:\n- ⟦{断食|だんじき}→断食：34102_danjiki⟧ — fasting; often used for religious or health-motivated fasting\n- {欠食|けっしょく} — skipping a meal; less severe than complete fasting\n- ファスティング — fasting; loanword used in health/diet contexts",
   "schema_version": "2.0",
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "34102_danjiki",
+      "reading": "だんじき",
+      "headword": "{断食|だんじき}",
+      "label": "fasting"
+    }
+  ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
@@ -153,6 +162,6 @@
       "transitivity": "intransitive"
     },
     "created": "2026-03-26T14:26:37Z",
-    "modified": "2026-09-04T12:31:09Z"
+    "modified": "2026-12-06T01:45:33Z"
   }
 }

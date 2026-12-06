@@ -3153,6 +3153,8 @@ because the split will otherwise regenerate as fast as it is cleaned.
 
 **Status 2026-12-05.** 01000–05999 swept: 905 links in 683 entries. 2,059 remain from 06000 upward. 06000–06999 swept the same day (124 links, 107 entries); 1,912 remain from 07000 upward. 07000–08999 swept the same day (158 links, 143 entries); 1,777 remain from 09000 upward.
 
+**Status 2026-12-06.** 09000–19999 swept: 866 links in 778 entries. 899 remain from 20000 upward.
+
 ### For the curator: a "location/space" semantic tag
 
 `VALID_SEMANTIC` has no tag for physical location or space. The 2026-08-17 polish run hit this

@@ -15,7 +15,7 @@
   "examples": [
     {
       "id": "15666_shinsatsushitsu_ex1",
-      "japanese": "{診察室|しんさつしつ}⟦に→に：00314_ni⟧お⟦{入|はい}り→入る：00494_hairu⟧⟦ください→下さい：02899_kudasai⟧。",
+      "japanese": "{診察室|しんさつしつ}⟦に→に：00314_ni⟧お⟦{入|はい}り→入る：00494_hairu⟧⟦ください→ください：02899_kudasai⟧。",
       "english": "Please come into the examination room.",
       "notes": null,
       "has_audio": true,
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "notes": "USAGE:\nCommonly seen on signs in hospitals and clinics, often numbered (⟦{第|だい}{一|いち}→第一：19377_daiichi⟧{診察室|しんさつしつ}, ⟦{第|だい}→第〜：03960_dai⟧⟦{二|に}→二：00736_ni⟧{診察室|しんさつしつ}). Patients typically wait in the ⟦{待合室|まちあいしつ}→待合室：07373_machiaishitsu⟧ (waiting room) until called.\n\nFORMS:\n⟦{診察|しんさつ}→診察：03259_shinsatsu⟧ (medical examination) + ⟦{室|しつ}→室：09946_shitsu⟧ (room). The 〜⟦{室|しつ}→室：09946_shitsu⟧ suffix is productive for room names.\n\nSIMILAR WORDS:\n- ⟦{待合室|まちあいしつ}→待合室：07373_machiaishitsu⟧: waiting room\n- {処置室|しょちしつ}: treatment room\n- {手術室|しゅじゅつしつ}: operating room",
+  "notes": "USAGE:\nCommonly seen on signs in hospitals and clinics, often numbered (⟦{第|だい}{一|いち}→第一：19377_daiichi⟧{診察室|しんさつしつ}, ⟦{第|だい}→第〜：03960_dai⟧⟦{二|に}→二：00736_ni⟧{診察室|しんさつしつ}). Patients typically wait in the ⟦{待合室|まちあいしつ}→待合室：07373_machiaishitsu⟧ (waiting room) until called.\n\nFORMS:\n⟦{診察|しんさつ}→診察：03259_shinsatsu⟧ (medical examination) + ⟦{室|しつ}→室：09946_shitsu⟧ (room). The 〜⟦{室|しつ}→室：09946_shitsu⟧ suffix is productive for room names.\n\nSIMILAR WORDS:\n- ⟦{待合室|まちあいしつ}→待合室：07373_machiaishitsu⟧: waiting room\n- {処置室|しょちしつ}: treatment room\n- ⟦{手術室|しゅじゅつしつ}→手術室：32321_shujutsushitsu⟧: operating room",
   "cross_references": [
     {
       "type": "contrast",
@@ -66,11 +66,18 @@
       "reading": "そうだんしつ",
       "headword": "{相談室|そうだんしつ}",
       "label": "consultation room"
+    },
+    {
+      "type": "contrast",
+      "target_id": "32321_shujutsushitsu",
+      "reading": "しゅじゅつしつ",
+      "headword": "{手術室|しゅじゅつしつ}",
+      "label": "operating room"
     }
   ],
   "metadata": {
     "created": "2026-03-08T06:46:10Z",
-    "modified": "2026-09-04T12:29:40Z",
+    "modified": "2026-12-06T01:45:33Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
