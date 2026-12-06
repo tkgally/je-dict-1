@@ -202,6 +202,10 @@ From the first Routine cycle (4 December 2026):
     ceramic cup needs cues that glass never has: a visibly thick, slightly uneven rim, a bare
     clay foot ring seen from a little below, throwing ridges, a painted motif. A wavy glaze line
     alone reads as a water level.
+30. **An open sheet can face the wrong way.** A single-sided mesh (the pleated leaf of the 扇子)
+    gets its normals from `recalc_face_normals`, which may point them away from the viewer; the
+    renderer then hatches the whole sheet dark as an inside. Check the summed normal after
+    building and reverse the faces if it points away (`sensu.py`).
 
 ## Technical notes
 
