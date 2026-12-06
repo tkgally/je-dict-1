@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-06 (19 more new entries: brainstorm and ezFurigana words)
+
+A second new-entries cycle added 19 entries (34268–34286): ボディーソープ, 十三夜, ダース, 十二単, 膝を交える, 下向き, 南下, 反時計回り and Uターン (brainstormed from 十二, 十三, 膝 and the daily-life and direction fields), and 大蔵省, か国, 偽善者, クイーン, 窪む, 公示, 子機, 賛美, 雑魚 and 深化 (looked up on ezFurigana and not found). The candidate うつ伏せ was the existing 俯せ entry under another spelling; it is now listed there. The self-check found one error, which was fixed: 大蔵省 lost bank supervision in 1998, not 2001. 窪 joined the kanji index.
+
 ### 2026-12-06 (20 new entries: brainstorm and ezFurigana words)
 
 The Routine added 20 entries (34248–34267): ささがき, 合わせ調味料, プロデュース, 縫製, 習作, レジ打ち, こけし, 分秒を争う, あれ以来 and 一分一秒 (brainstormed from the cooking, creation and culture fields and from レジ, 分 and あれ), and シティ, 市電, 全景, 素粒子, 二極化, ひれ伏す, 震わせる, 労組, イスラム and 炎天下 (looked up on ezFurigana and not found). No closure candidates were waiting. The independent self-check found nothing to fix.
@@ -65,10 +69,4 @@ A candidates cycle brainstormed the economics field (308 entries already in it) 
 ### 2026-12-05 (11 new entries: closure, brainstorm and ezFurigana words)
 
 The Routine added 11 entries (34220–34230): させていただく and さておき (words the dictionary already used without defining), 天板, 合作, 遺作 and リメイク (words missing from the cooking and creation fields), and 微減, 終身, 賞味, 棟 and 仇 (words ezFurigana users looked up and did not find). 成す, also looked up, is the same word as the existing 為す entry and is now listed there as another spelling. The dictionary has 33,975 entries.
-
-### 2026-12-04 (entry pages show an "Also written" line; a sweep to fill it in joins every polishing cycle)
-
-At Tom's request, the other spellings and forms of a word are now shown on its entry page, under the reading: "Also written: 身体" on 体, "Also read: あす" on 明日, "Also: ゆく" on 行く, "Also written: 併せる · Also: 合わす (あわす)" on 合わせる. They are the same data the search form uses (the entry's `alternate_forms`), given as plain text. A form can be marked search-only: the search finds it, but the page does not teach it. Of the 596 forms stored so far, 456 are shown and 140 are search-only: rare, obsolete or nonstandard spellings such as 迚も, 屹度, 其れ, 営養, 附録. Two wrong ones were removed (滔々 on とうとう "finally", 溜め on ため). The guidance changed with this: the field now also takes a kana, mixed or okurigana spelling that is common in print (子ども, 行なう), since the page should show it even though the search finds it by rule.
-
-Most of the 34,000 entries have never been read for their spellings. Every polishing cycle of the scheduled Routine now starts by reading the next 300 entries, in ID order, for this alone (from a listing of headword, reading and gloss), adds what it is sure of, and moves a cursor; at three or four polishing cycles a day the whole dictionary takes about five to six weeks. New entries get their spellings when they are written. This session did the first block (00001–00302) as a trial: 27 forms, on 24 entries (近ごろ, 日射し and 陽射し, 薫り, 書き留め, 缶詰め, 視る, 稔る, むし歯; 近々 also read きんきん). The check that refuses a spelling which is another entry's headword turned up one probable duplicate pair, 附属 (00050) and 付属 (27518), noted for consolidation.
 
