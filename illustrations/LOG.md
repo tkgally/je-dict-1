@@ -158,3 +158,18 @@ check (new agent): identified as an uchiwa; its remarks were on the band of bare
 paper, which is how real uchiwa look in all three photographs. **Published.** Possibly weak: the
 handle is a plain stick with no node or split shown. 扇子 was not drawn: the Commons search for it
 returned only uchiwa pictures, and the cycle ended with one drawing; it stays at the top of the queue.
+
+## 2026-12-06 — Routine illustrations cycle (00:15 UTC run, cycle 6)
+
+Drew 扇子 (04039) as `sensu` (Blender): a pleated paper leaf built as a zigzag sheet (fold depth in
+proportion to the radius, every fold also drawn as a fine line), 13 inner sticks bare between the
+rivet and the leaf, a thicker guard stick at each edge, and a rivet; opened to about 120 degrees, seen
+nearly face-on with no ground. Three blind checks, each by a new agent, all named a folding fan (扇子).
+Round 1 asked for a visible rivet and thicker guard sticks (done); round 2 found the stick tips
+poking past the lower edge of the paper as a jagged second arc (fixed: the sticks now stop at the
+leaf); round 3 mentioned only things real fans have (two folds per stick, crowded sticks at the
+pivot). **Left drafted, not published:** Commons returned HTTP 429 for every image download, so no
+reference photograph was looked at (File:Sensu_by_Nathan_Berther.jpg, CC BY-SA 4.0, was found
+but could not be opened). Before publishing, compare it with a photograph. Lesson for the leaf: an
+open sheet built with bmesh can end up facing away from the viewer and then hatches as an
+"inside"; `sensu.py` flips its faces toward the viewer.
