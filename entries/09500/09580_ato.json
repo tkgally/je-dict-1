@@ -2,7 +2,7 @@
   "id": "09580_ato",
   "headword": "{後|あと}",
   "reading": "あと",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, conjunction",
   "gloss": "after, later, remaining",
   "definitions": [
     {
@@ -19,6 +19,11 @@
       "sense_number": 3,
       "gloss": "behind, back",
       "explanation": "The position or location at the rear."
+    },
+    {
+      "sense_number": 4,
+      "gloss": "(conjunction, casual) also; and another thing; oh, and",
+      "explanation": "At the start of a sentence in casual speech, adds one more item or request to what has been said. Written in kana: あと."
     }
   ],
   "examples": [
@@ -67,9 +72,39 @@
         1,
         3
       ]
+    },
+    {
+      "id": "09580_ato_ex6",
+      "japanese": "あと、⟦{牛乳|ぎゅうにゅう}→牛乳：00777_gyuunyuu⟧⟦も→も：00484_mo⟧⟦{買|か}って→買う：00489_kau⟧きて。",
+      "english": "Oh, and buy some milk too.",
+      "sense_numbers": [
+        4
+      ],
+      "has_audio": false,
+      "notes": null
+    },
+    {
+      "id": "09580_ato_ex7",
+      "japanese": "⟦{以上|いじょう}→以上：01308_ijou⟧です。あと、⟦{明日|あした}→明日：00501_ashita⟧⟦の→の：09472_no⟧⟦{会議|かいぎ}→会議：00710_kaigi⟧⟦は→は：00079_ha⟧{十時|じゅうじ}⟦から→から：00504_kara⟧です。",
+      "english": "That's all. Oh, and tomorrow's meeting starts at ten.",
+      "sense_numbers": [
+        4
+      ],
+      "has_audio": false,
+      "notes": null
+    },
+    {
+      "id": "09580_ato_ex8",
+      "japanese": "あと、⟦もう→もう：00602_mou⟧⟦{一|ひと}つ→一つ：02948_hitotsu⟧⟦お{願|ねが}い→お願い：10299_onegai⟧⟦が→が：00051_ga⟧⟦ある→ある：00006_aru⟧んだ⟦けど→けど：09477_kedo⟧。",
+      "english": "And there's one more thing I'd like to ask you.",
+      "sense_numbers": [
+        4
+      ],
+      "has_audio": false,
+      "notes": null
     }
   ],
-  "notes": "COMMON EXPRESSIONS:\n- {後|あと}⟦で→で：00502_de⟧ (later)\n- 〜⟦の→の：09472_no⟧{後|あと}, 〜た{後|あと}⟦で→で：00502_de⟧ (after ~)\n- {後|あと}⟦から→から：00504_kara⟧ (afterward, from behind)\n- あと〜 (~ more, remaining ~)\n\nUSAGE:\n- あと⟦{五分|ごふん}→五分：09573_gofun⟧ (five more minutes)\n- あと⟦{三|みっ}つ→三つ：02970_mittsu⟧ (three more)\n- あと⟦は→は：00079_ha⟧〜 (as for the rest...)\n\nSIMILAR WORDS:\n- ⟦{後|のち}→後：03545_nochi⟧: the same character read のち; formal and written\n- ⟦{後|ご}→後：30157_go⟧: the reading in compounds (⟦{食後|しょくご}→食後：09499_shokugo⟧, ⟦{午後|ごご}→午後：00544_gogo⟧)\n- ⟦{後|うし}ろ→後ろ：00683_ushiro⟧: behind, in space. あと is mainly about time and what remains.\n\nWATCH OUT:\nDo not confuse with ⟦{跡|あと}→跡：02174_ato⟧ (trace, mark), which has the same reading.",
+  "notes": "COMMON EXPRESSIONS:\n- {後|あと}⟦で→で：00502_de⟧ (later)\n- 〜⟦の→の：09472_no⟧{後|あと}, 〜た{後|あと}⟦で→で：00502_de⟧ (after ~)\n- {後|あと}⟦から→から：00504_kara⟧ (afterward, from behind)\n- あと〜 (~ more, remaining ~)\n\nUSAGE:\n- あと⟦{五分|ごふん}→五分：09573_gofun⟧ (five more minutes)\n- あと⟦{三|みっ}つ→三つ：02970_mittsu⟧ (three more)\n- あと⟦は→は：00079_ha⟧〜 (as for the rest...)\n- あと、〜 at the start of a sentence (sense 4): oh, and ~; casual speech only. In writing or formal speech use また or ⟦それ→それ：00994_sore⟧⟦から→から：00504_kara⟧.\n\nSIMILAR WORDS:\n- ⟦{後|のち}→後：03545_nochi⟧: the same character read のち; formal and written\n- ⟦{後|ご}→後：30157_go⟧: the reading in compounds (⟦{食後|しょくご}→食後：09499_shokugo⟧, ⟦{午後|ごご}→午後：00544_gogo⟧)\n- ⟦{後|うし}ろ→後ろ：00683_ushiro⟧: behind, in space. あと is mainly about time and what remains.\n\nWATCH OUT:\nDo not confuse with ⟦{跡|あと}→跡：02174_ato⟧ (trace, mark), which has the same reading.",
   "cross_references": [
     {
       "type": "related",
@@ -144,12 +179,13 @@
   ],
   "metadata": {
     "created": "2026-02-03T01:43:49Z",
-    "modified": "2026-10-03T13:18:25Z",
+    "modified": "2026-12-07T12:48:51Z",
     "ai_model": "opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "conjunction"
       ],
       "formality": "neutral",
       "politeness": "plain",
