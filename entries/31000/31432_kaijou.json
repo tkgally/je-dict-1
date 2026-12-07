@@ -46,7 +46,15 @@
   ],
   "notes": "COMMON COLLOCATIONS:\n- {開場|かいじょう}⟦{時間|じかん}→時間：00468_jikan⟧: doors-open time\n- {開場|かいじょう}⟦する→する：00392_suru⟧: (a venue) opens its doors\n- {開場|かいじょう}⟦を→を：00422_wo⟧⟦{待|ま}つ→待つ：00469_matsu⟧: to wait for the doors to open\n\nWATCH OUT:\nTickets and posters list two times: {開場|かいじょう} (doors open) and ⟦{開演|かいえん}→開演：23500_kaien⟧ (the performance starts). Do not confuse {開場|かいじょう} with its homophones ⟦{会場|かいじょう}→会場：01269_kaijou⟧ (venue) and ⟦{海上|かいじょう}→海上：09799_kaijou⟧ (at sea). The opposite is {閉場|へいじょう}, when the venue closes.",
   "schema_version": "2.0",
-  "cross_references": [],
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "23500_kaien",
+      "reading": "かいえん",
+      "headword": "{開演|かいえん}",
+      "label": "start of a performance"
+    }
+  ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
@@ -65,7 +73,7 @@
       "transitivity": "intransitive"
     },
     "created": "2026-10-02T08:10:07Z",
-    "modified": "2026-10-02T08:13:03Z"
+    "modified": "2026-12-07T02:09:47Z"
   },
   "conjugation": {
     "type": "suru",
