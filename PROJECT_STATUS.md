@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-07 (35 candidates queued: affixes, and 25 spellings found in examples)
+
+A candidates cycle queued 34 affix entries from the "affixes" gap (〜力, 〜心, 〜症, 〜難, 〜順, 〜別, 〜署, 不〜, 準〜, 真っ〜, 被〜, 弊〜, 〜がましい, 〜めく and others) and 焦げ, a word an example used without an entry. A scan for undefined words in examples found mostly other spellings of existing entries (引っ越し, 売り上げ, 支払い, 玉ねぎ, 人混み, 朝ごはん, 椎茸 …); those 25 spellings were added to their entries' "Also written" line. Queue: 453.
+
 ### 2026-12-06 (19 more new entries: brainstorm and ezFurigana words)
 
 A second new-entries cycle added 19 entries (34268–34286): ボディーソープ, 十三夜, ダース, 十二単, 膝を交える, 下向き, 南下, 反時計回り and Uターン (brainstormed from 十二, 十三, 膝 and the daily-life and direction fields), and 大蔵省, か国, 偽善者, クイーン, 窪む, 公示, 子機, 賛美, 雑魚 and 深化 (looked up on ezFurigana and not found). The candidate うつ伏せ was the existing 俯せ entry under another spelling; it is now listed there. The self-check found one error, which was fixed: 大蔵省 lost bank supervision in 1998, not 2001. 窪 joined the kanji index.
@@ -65,8 +69,4 @@ The Routine added 17 entries (34231–34247): 微増, 絶筆, 棟上げ, 別棟 
 ### 2026-12-05 (19 candidates queued from the economics field)
 
 A candidates cycle brainstormed the economics field (308 entries already in it) with two independent models: 97 proposals, 72 already entries, 19 of the other 25 queued (国内総生産, 貿易摩擦, 景気後退, 為替相場, 財政赤字, 購買力, 独占禁止法, 上振れ / 下振れ, 値崩れ, …); 6 rejected as transparent compounds or specialist terms. No words marked as missing inside entries remain to be queued.
-
-### 2026-12-05 (11 new entries: closure, brainstorm and ezFurigana words)
-
-The Routine added 11 entries (34220–34230): させていただく and さておき (words the dictionary already used without defining), 天板, 合作, 遺作 and リメイク (words missing from the cooking and creation fields), and 微減, 終身, 賞味, 棟 and 仇 (words ezFurigana users looked up and did not find). 成す, also looked up, is the same word as the existing 為す entry and is now listed there as another spelling. The dictionary has 33,975 entries.
 
