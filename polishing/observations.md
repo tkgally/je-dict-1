@@ -1572,3 +1572,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-07 34278: audio checks heard にじゅっかこく for にじゅうかこく in 34278_kakoku_ex3; both readings are in use, the furigana is not wrong.
 - [entry] 2026-12-07 34243: audio checks heard ぜんしつ for ぜんしゅつ (前出) in 34243_zenshutsu_ex1 and ex3; a TTS mispronunciation, the furigana is right.
 - [entry] 2026-12-07 candidates closure scan: examples often use a commoner spelling than the headword: 03704 引越し (引っ越し), 04102 売上 (売り上げ), 03193 支払 (支払い), 07555 届出 (届け出), 04100 受取 (受け取り), 07346 取消 (取り消し), 24479 仔猫 (子猫), 03709 人込み (人混み), 20170 建ち並ぶ (立ち並ぶ). The spellings are now in alternate_forms, but the linker does not read alternate_forms, so these words stay unlinked in examples (about 400 occurrences).
+- [entry] 2026-12-07 spellings sweep 02420–02729: 02611 お目にかかる and 02785 お目に掛かる are one word in two spellings (a pure spelling duplicate for consolidation; お目にかかる is the usual spelling).
