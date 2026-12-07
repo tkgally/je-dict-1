@@ -2341,3 +2341,34 @@ kana surface to a kanji-headed entry (きて→来る, たち→達, しまう�
 independently checked. Same review path, no tiering.
 
 **RESOLVED 2026-12-01.** Read in full base by base from 2026-11-28 to 2026-11-30 (3,893 links outside ください: about 270 retargeted to the entry that holds the sense, about 40 unlinked, the rest kept; see the item's notes in backlog-queue.json). The last 3,520 were ください → 02899 下さい, the polite-request word, which 02899 covers in both senses: settled as a convention (routine2.md §E) with one aggregated `keep` line in reviews/link_decisions.jsonl. One link whose surface had swallowed the て of the verb (04579 見直し⟦てください⟧) was corrected.
+
+### P66. `⟦ください⟧` inline links are split across two base forms — 1,560 instances
+
+Filed from the 2026-08-17 polish run. Links to 02899_kudasai are written both ways:
+
+| Base form written | Instances | Share |
+|---|---|---|
+| `⟦ください→ください：02899_kudasai⟧` | 1,323 | 84.8% |
+| `⟦ください→下さい：02899_kudasai⟧` | 237 | 15.2% |
+
+The entry's own headword is `{下|くだ}さい`, so the 237 are the technically-correct form and the
+1,323 are the common-practice form. Both resolve, so nothing is broken — this is a consistency
+item, not an integrity one.
+
+The observation asked "which base form wins". The recommendation is **`ください`**, on two
+grounds: it is 85% of existing usage, and the auxiliary/polite-request ください that these links
+almost always mark is conventionally written in kana. Normalising the 237 is a one-line
+mechanical sweep once the ruling is made; normalising the 1,323 is not.
+
+**This needs a curator ruling before any sweep runs**, and the ruling belongs in the
+`inline-word-links` skill (recorded as a recommendation in Tooling 133's prompt-guidance note),
+because the split will otherwise regenerate as fast as it is cleaned.
+
+**Status 2026-12-02.** Tom ruled on 2026-10-23 for the kana base `ください` (inline-word-links skill). The linker already emits it, so the remaining `→下さい` links are legacy, not regenerating. 784 links in 506 entries (00000–00999 and the cycle's other touched entries) swept to `→ください`; 2,964 remain in 2,518 files from 01000 upward.
+
+**Status 2026-12-05.** 01000–05999 swept: 905 links in 683 entries. 2,059 remain from 06000 upward. 06000–06999 swept the same day (124 links, 107 entries); 1,912 remain from 07000 upward. 07000–08999 swept the same day (158 links, 143 entries); 1,777 remain from 09000 upward.
+
+**Status 2026-12-06.** 09000–19999 swept: 866 links in 778 entries. 899 remain from 20000 upward.
+
+**Resolved 2026-12-07** (routine 2026-12-07_004): the last 911 links (20000 upward, 807 entries) moved to the kana base; 0 ⟦ください→下さい⟧ links remain, 3,751 use ⟦ください→ください⟧.
+
