@@ -1568,3 +1568,6 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-05 polish: 14277 賞賛 and 21287 称賛 (both しょうさん, 'praise') are one word under two spellings, linked as 'homophone'. A consolidation question (称賛 is the standard newspaper spelling today); the 14277 notes already say both spellings are standard.
 - [entry] 2026-12-05 spellings sweep 00605–00904: 00719 込む ('to be crowded') and 02574 混む are one word in two spellings for the 'crowded' sense (混む is the usual spelling today); 込む also has its other uses (compound-verb 〜込む). A consolidation question.
 - [entry] 2026-12-05 polish: 30938 カニ is 04325 蟹 written in katakana (its own explanation says so): a pure spelling duplicate for consolidation.
+- [entry] 2026-12-07 34286: audio checks heard しんこくか for しんか in 34286_shinka_ex3 (少子化の問題は年々深化しており…); the TTS itself said 深刻化, which is the natural verb for a worsening problem. The example may want a context where 深化 fits (understanding, relations deepen).
+- [entry] 2026-12-07 34278: audio checks heard にじゅっかこく for にじゅうかこく in 34278_kakoku_ex3; both readings are in use, the furigana is not wrong.
+- [entry] 2026-12-07 34243: audio checks heard ぜんしつ for ぜんしゅつ (前出) in 34243_zenshutsu_ex1 and ex3; a TTS mispronunciation, the furigana is right.
