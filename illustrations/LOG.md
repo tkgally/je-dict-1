@@ -173,3 +173,22 @@ reference photograph was looked at (File:Sensu_by_Nathan_Berther.jpg, CC BY-SA 4
 but could not be opened). Before publishing, compare it with a photograph. Lesson for the leaf: an
 open sheet built with bmesh can end up facing away from the viewer and then hatches as an
 "inside"; `sensu.py` flips its faces toward the viewer.
+
+## 2026-12-08 — Routine illustrations cycle (00:15 UTC run, cycle 6)
+
+Drew 箸 (01026, also shown on 10275 お箸) as `hashi` (Blender): a pair of round chopsticks 23 cm long
+that taper to fine Japanese-style points, with the upper 7 cm hatched light as lacquer, lying with
+their tips on a small pillow-shaped 箸置き; seen from above at an angle, with no shadow from the sticks.
+One Commons photograph was usable (a hashioki with waribashi; SOURCES.md); the other search hits
+showed shop displays. First blind check: chopsticks on a chopstick rest; it noted the rest sat too far
+from the tips, the sticks nearly touched and the grip hatching was heavy. All three were fixed (rest
+moved toward the tips, wider gap, light hatch). Second blind check (new agent): chopsticks on a
+chopstick rest; its remaining points (one stick not tapering, the sticks passing through the rest)
+are not in the picture. **Published.** Possibly weak: the rest is small and reads as a bone or
+peanut shape; it is secondary to the word.
+
+Tried 座布団 (06120) as `zabuton`: a slab and a flattened dome fused with `blend`. Three renders all
+read as a flat board or a mattress: a dome broad enough to show bulges the edges into lobes, and a
+narrower one disappears inside the slab. **Left drafted, not blind-checked.** A stuffed cushion
+probably needs its top built directly (a grid surface whose height falls off toward the edges,
+then rounded over the sides) rather than blended from primitives.

@@ -58,6 +58,10 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 団扇 | [File:Uchiwa.jpg](https://commons.wikimedia.org/wiki/File:Uchiwa.jpg) | Haragayato | GFDL; CC BY-SA 3.0 | 2026-12-05 | face shape, bare ribs below the paper, bow, handle |
 | 団扇 | [File:Gifu_uchiwa.jpg](https://commons.wikimedia.org/wiki/File:Gifu_uchiwa.jpg) | Opqr | CC BY-SA 4.0 | 2026-12-05 | ribs running to the rim; range of face shapes |
 | 団扇 | [File:Uchiwa_(6115956796).jpg](https://commons.wikimedia.org/wiki/File:Uchiwa_(6115956796).jpg) | niconico0 | CC BY 2.0 | 2026-12-05 | ribs fanning from the handle, arched lower edge of the paper |
+| 箸 | [File:Hashioki_20210924_224120.jpg](https://commons.wikimedia.org/wiki/File:Hashioki_20210924_224120.jpg) | Ka23 13 | CC BY-SA 4.0 | 2026-12-08 | chopsticks lying with their tips on a rest; size of the rest against the sticks |
+| 座布団 | [File:Zabuton01.jpg](https://commons.wikimedia.org/wiki/File:Zabuton01.jpg) | 鯨六寸 | GFDL; CC BY 3.0 | 2026-12-08 | thickness, rounded edges, centre tuft and puckers |
+| 座布団 | [File:Zabuton.jpg](https://commons.wikimedia.org/wiki/File:Zabuton.jpg) | Lusheeta~commonswiki (assumed by Commons) | GFDL; CC BY-SA 3.0; CC BY-SA 2.1 jp | 2026-12-08 | square outline, centre tuft, small thread loops at the corners |
+| 座布団 | [File:Zabuton_(9541262085).jpg](https://commons.wikimedia.org/wiki/File:Zabuton_(9541262085).jpg) | Manabu Itoh | CC BY-SA 2.0 | 2026-12-08 | (downloaded; used only as a third view) |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.

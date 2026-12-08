@@ -48,6 +48,8 @@ diagrams in `src/`, built into `svg/`:
 | `usukine` | 臼 and 杵 | 26038_usu, 26037_kine |
 | `uchiwa` | 団扇 | 04544_uchiwa (published by the Routine, 2026-12-05) |
 | `sensu` | 扇子 | 04039_sensu (drafted by the Routine, 2026-12-06: not yet checked against a photograph) |
+| `hashi` | 箸 | 01026_hashi, 10275_ohashi (published by the Routine, 2026-12-08) |
+| `zabuton` | 座布団 | 06120_zabuton (drafted by the Routine, 2026-12-08: still reads as a flat board) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
 
