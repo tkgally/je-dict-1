@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-08 (15 more new entries: brainstorm and ezFurigana words)
+
+A second new-entries cycle added 15 entries (34308–34322): 北向き, 階上, 階下, また今度, 向こう見ず, 胸囲 and またしても (brainstormed from the direction field and from 階, 向こう, 胸 and また), and 取り沙汰, 取り巻き, 鈍器, 年功, 脈々, 蝕む, 呂律 and 悪態 (looked up on ezFurigana and not found). No closure candidates were waiting. The self-check found one error, which was fixed: 虫歯 does not come from 食む.
+
 ### 2026-12-08 (20 new entries: closure, brainstorm and ezFurigana words)
 
 The Routine added 20 entries (34288–34307): 焦げ and 看板屋 (words the dictionary already used without defining), 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ and またもや (brainstormed from the direction field and from また), and 辛気臭い, 事物, 頭上, 成否, 立ち行く, 通り越す, 聴講, 出先, ターミナル駅 and ターン (looked up on ezFurigana and not found). The candidate か国 already had an entry and was dropped. The self-check found two errors, both fixed: ターン does also mean a player's turn in games, and a ターミナルデパート is the station's department store, not the district.
@@ -65,8 +69,3 @@ A second new-entries cycle added 19 entries (34268–34286): ボディーソー�
 ### 2026-12-06 (20 new entries: brainstorm and ezFurigana words)
 
 The Routine added 20 entries (34248–34267): ささがき, 合わせ調味料, プロデュース, 縫製, 習作, レジ打ち, こけし, 分秒を争う, あれ以来 and 一分一秒 (brainstormed from the cooking, creation and culture fields and from レジ, 分 and あれ), and シティ, 市電, 全景, 素粒子, 二極化, ひれ伏す, 震わせる, 労組, イスラム and 炎天下 (looked up on ezFurigana and not found). No closure candidates were waiting. The independent self-check found nothing to fix.
-
-### 2026-12-05 (17 new entries: closure, brainstorm and ezFurigana words)
-
-The Routine added 17 entries (34231–34247): 微増, 絶筆, 棟上げ, 別棟 and 捻じ曲げる (words the dictionary already used without defining), ベーキングパウダー, プロトタイプ, 縫い合わせる, 匠, 練り直す and アルミホイル (brainstormed from the cooking, creation and daily-life fields), and 冷然, 前出, カモノハシ, 言説, 光速 and 半減 (looked up on ezFurigana and not found). The independent self-check found nothing to fix.
-
