@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -2882,6 +2882,18 @@
     "date": "2026-09-08"
    }
   },
+  "おかげさまで": {
+   "target": "26572_okagesamade",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "This fixed greeting expression has no competing reading in modern Japanese.",
+    "model": "claude:opus",
+    "date": "2026-12-08"
+   }
+  },
   "おかしい": {
    "target": "00875_okashii",
    "tier": "unique",
@@ -2926,6 +2938,18 @@
     "reviewed": 24,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "おから": {
+   "target": "32611_okara",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "As a standalone word, おから practically always means soy pulp.",
+    "model": "claude:opus",
+    "date": "2026-12-08"
    }
   },
   "おかわり": {
@@ -4254,6 +4278,18 @@
     "reviewed": 1,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "かかりつけ": {
+   "target": "33731_kakaritsuke",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "掛かり付け is just a kanji spelling of the same word and has no competing homophone.",
+    "model": "claude:opus",
+    "date": "2026-12-08"
    }
   },
   "かかる": {
@@ -7971,6 +8007,21 @@
     "reviewed": 1,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "ごと": {
+   "target": "34287_goto",
+   "tier": "verify",
+   "competitors": [
+    "〜毎 (every, each: 日ごと, 一時間ごと)",
+    "〜事 (thing, matter: 願いごと, 考えごと, 隠しごと)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The suffix ごと meaning \"every\" (毎) is at least as frequent as ごと meaning \"together with,\" and 事 also appears as ごと in many compounds.",
+    "model": "claude:opus",
+    "date": "2026-12-08"
    }
   },
   "ごとく": {
