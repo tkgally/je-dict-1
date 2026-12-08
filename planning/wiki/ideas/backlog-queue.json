@@ -1,7 +1,7 @@
 {
   "_doc": "Machine-readable index of open, batch-addressable backlog items for the Routine's systemic-fix mode (prompts/routine2.md §B). The wiki-maintenance session keeps this in sync with the prose backlog pages (ideas/cleanup-backlog.md, ideas/tooling-backlog.md). The selector (pipeline/routine_next.py) picks the lowest-'priority'-number item with status=='open' AND batch_ready==true. EVERY fix is verified per-entry before changing anything (the detectors are read-only review queues); 'fix_type' only indicates how safe the transform is once verified.",
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "items": [
     {
       "id": "furigana-reading-truncated",
@@ -1408,19 +1408,19 @@
     {
       "id": "tag-education-disciplines",
       "title": "Sole-`education` on the names of academic disciplines",
-      "source": "ideas/cleanup-backlog.md#p68-sole-education-on-the-names-of-academic-disciplines--20-entries",
+      "source": "ideas/cleanup-backlog-resolved.md#p68-sole-education-on-the-names-of-academic-disciplines--20-entries",
       "detect": "metadata.tags.semantic == ['education'] and the gloss names a body of knowledge rather than a schooling process",
       "filter": "read the gloss -- the 〜学 shape alone is not the predicate (入学/退学/通学/中学 are correctly `education`)",
       "fix_type": "content",
       "verify": "per-entry",
       "priority": 14,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 20,
+      "status": "resolved",
+      "scope_estimate": 0,
       "scope_unit": "entries",
       "scope_measured_at": "2026-08-27",
       "severity": "warn",
-      "notes": "461 entries carry sole-`education`; the gloss-keyword filter the filing run proposed cuts to 178 with poor precision (it keeps 課題/復習/黒板/単位/算数). The precise family is discipline names -- 科学 化学 医学 数学 幾何学 工学 薬学 歯学 生態学 -> `science`; 文学 純文学 現代文学 -> `art`/`language`; 哲学 心理学 社会学 経営学 歴史学 地理学 東洋学 中国学 漢学 -> by denotation. Same failure mode as the 2026-08-26 漢語/漢詩/紀行 migrations: tagged by where a learner meets the word, not by what it denotes."
+      "notes": "461 entries carry sole-`education`; the gloss-keyword filter the filing run proposed cuts to 178 with poor precision (it keeps 課題/復習/黒板/単位/算数). The precise family is discipline names -- 科学 化学 医学 数学 幾何学 工学 薬学 歯学 生態学 -> `science`; 文学 純文学 現代文学 -> `art`/`language`; 哲学 心理学 社会学 経営学 歴史学 地理学 東洋学 中国学 漢学 -> by denotation. Same failure mode as the 2026-08-26 漢語/漢詩/紀行 migrations: tagged by where a learner meets the word, not by what it denotes. RESOLVED 2026-12-08: 26 entries retagged by denotation (education kept second on disciplines); the other 428 sole-education entries are schooling words."
     },
     {
       "id": "furigana-kana-only-braces",

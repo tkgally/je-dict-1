@@ -3385,39 +3385,6 @@ filter and returns a list a single polish run could clear. The unrestricted vers
 built; it re-measures the frontier. Two blocks of 21 and 9 consecutive entries also mean this is
 not 57 separate decisions — it is three sittings.
 
-### P68. Sole-`education` on the names of academic disciplines — ~20 entries
-
-The 2026-08-26 accuracy-review run migrated {漢語|かんご} → `language`, {漢詩|かんし} → `art` and
-{紀行|きこう} → `travel`, all three tagged sole-`education`, and named the shared error precisely:
-tagging a word by *where a learner would encounter it* rather than by what it denotes. It asked
-for a `--check` for sole-`education` entries whose gloss contains no schooling vocabulary.
-
-Measured: **461 entries carry `semantic: ["education"]` alone.** The proposed filter (gloss
-without school/class/student/exam/… vocabulary) cuts that to **178**, but the cut is not precise
-— it keeps {課題|かだい}, {復習|ふくしゅう}, {黒板|こくばん}, {単位|たんい}, {算数|さんすう},
-{習字|しゅうじ}, all of which really are school words whose glosses simply do not repeat the word
-"school".
-
-The precise sub-family is **the names of disciplines**. Of the 45 sole-`education` entries whose
-reading ends 〜がく/〜ろん/〜じゅつ, roughly half denote a *field of knowledge* rather than a
-schooling process, and `science` is in `VALID_SEMANTIC`:
-
-{科学|かがく}, {化学|かがく}, {医学|いがく}, {数学|すうがく}, {幾何学|きかがく},
-{物理|ぶつり} (from the wider list), {工学|こうがく}, {薬学|やくがく}, {歯学|しがく},
-{生態学|せいたいがく} → `science`; {文学|ぶんがく}, {純文学|じゅんぶんがく},
-{現代|げんだい}{文学|ぶんがく} → `art` or `language`; {哲学|てつがく}, {心理学|しんりがく},
-{社会学|しゃかいがく}, {経営学|けいえいがく}, {歴史学|れきしがく}, {地理学|ちりがく},
-{東洋学|とうようがく}, {中国学|ちゅうごくがく}, {漢学|かんがく} → `science` / `history` /
-`geography` / `culture` as the denotation dictates.
-
-The other half of the 45 — {入学|にゅうがく}, {進学|しんがく}, {退学|たいがく}, {通学|つうがく},
-{在学|ざいがく}, {休学|きゅうがく}, {就学|しゅうがく}, {復学|ふくがく}, {停学|ていがく},
-{共学|きょうがく}, {私学|しがく}, {中学|ちゅうがく}, {小学|しょうがく} — are schooling processes
-and institutions, and `education` is correct for every one of them. **The 〜学 shape alone is not
-the predicate**; the predicate is "denotes a body of knowledge", which needs a gloss read. At ~20
-entries this is a half-hour of judgment, not a sweep — worth doing inside a `systemic-fix` batch
-with the entries open.
-
 ## Updates 2026-08-31 (wiki harvest)
 
 ### The katakana-in-furigana-braces population is filed twice, once open and once blocked
