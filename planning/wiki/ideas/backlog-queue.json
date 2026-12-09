@@ -344,16 +344,16 @@
     {
       "id": "kanji-written-auxiliary-verbs",
       "title": "Auxiliary verbs written in kanji in example sentences",
-      "source": "ideas/cleanup-backlog.md#priority-26",
+      "source": "ideas/cleanup-backlog-resolved.md#priority-26",
       "detect": "python3 -c \"import json,glob,re\\nfor f in glob.glob('entries/*/[0-9]*.json'):\\n    d=json.load(open(f)); s=json.dumps(d,ensure_ascii=False)\\n    if re.search(r'(?:て|で)\\\\{置\\\\|', s): print(d['id'], d['headword'])\"",
       "fix_type": "semantic-verify",
       "verify": "per-entry",
       "priority": 15,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 7,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "info",
-      "notes": "Contemporary Japanese writes AUXILIARY verbs in kana (〜ておく/てみる/ていく/てくる), reserving kanji for the same verbs as MAIN verbs. 01092_oku wrote 〜て{置|お}く in 5 of its own examples while its notes used kana. Measured 2026-07-25 (occurrences/entries): て行く 222/200, て来る 203/34, て見る 168/138, て置く 7/7. NOT batch_ready and NOT mechanical: those counts are a superset -- the same strings are correct when the verb is the MAIN verb of a te-form sequence (持って{来|き}て, 駅で{見|み}た). Only the ておく row (7 entries) is a clean bounded batch. てみる/ていく/てくる need a documented house convention FIRST (example-sentences skill is the natural home) -- a blanket rewrite there is a style imposition, not a correction. Curator decision gates the rest. Ruled by Tom 2026-10-23 (enhancement/assessment-2026-10-23.md §4 D5): auxiliary いく/くる/みる/おく (and しまう, あげる, くれる, もらう) after a て-form are written in kana; kanji only for a main verb with its own meaning (example-sentences skill, Common Issues 9). Every occurrence needs reading in context."
+      "notes": "Contemporary Japanese writes AUXILIARY verbs in kana (〜ておく/てみる/ていく/てくる), reserving kanji for the same verbs as MAIN verbs. 01092_oku wrote 〜て{置|お}く in 5 of its own examples while its notes used kana. Measured 2026-07-25 (occurrences/entries): て行く 222/200, て来る 203/34, て見る 168/138, て置く 7/7. NOT batch_ready and NOT mechanical: those counts are a superset -- the same strings are correct when the verb is the MAIN verb of a te-form sequence (持って{来|き}て, 駅で{見|み}た). Only the ておく row (7 entries) is a clean bounded batch. てみる/ていく/てくる need a documented house convention FIRST (example-sentences skill is the natural home) -- a blanket rewrite there is a style imposition, not a correction. Curator decision gates the rest. Ruled by Tom 2026-10-23 (enhancement/assessment-2026-10-23.md §4 D5): auxiliary いく/くる/みる/おく (and しまう, あげる, くれる, もらう) after a て-form are written in kana; kanji only for a main verb with its own meaning (example-sentences skill, Common Issues 9). Every occurrence needs reading in context. RESOLVED 2026-12-09 (routine systemic-fix): the て置く row had already been cleared (the detector's one hit, 01092, is its own 'not 〜て置く' warning). A wider scan of notes and examples for て/で + kanji 行・来・見・置・上・仕舞・呉・貰 found 128 lines; nearly all were main verbs (歩いて行く, 透けて見える, 電車で行く, 茹で上がる, 育て上げる, やって来る as 17013's headword). 18 auxiliary occurrences in 10 entries were converted to kana (連れていく, 訪ねてくる, 持っていく, 〜ていく/〜てくる in 00119/00254)."
     },
     {
       "id": "furigana-no-pipe-span",

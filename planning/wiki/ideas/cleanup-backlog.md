@@ -1343,41 +1343,6 @@ generalises to the reverse case (an ichidan-tagged godan verb) and to `verb-suru
 `add_conjugations.py --force` on whatever it flags after confirming the class per entry. Until
 then the reading-shape scan above plus the 31-entry allowlist is a usable one-off pass.
 
-## Priority 26: Auxiliary verbs written in kanji in example sentences
-
-**Source**: 2026-07-25 routine polish run (01092_oku)
-
-Contemporary Japanese writes **auxiliary** (helper) verbs in hiragana — 〜ておく, 〜てみる,
-〜ていく, 〜てくる — reserving kanji for the same verbs used as **main** verbs (物を置く,
-映画を見る). 01092_oku wrote the auxiliary as 〜て{置|お}く in **5 of its own examples** while its
-notes wrote it in kana: the entry contradicts itself, and the examples model a spelling that
-learner-facing prose should not.
-
-**Scope** (measured 2026-07-25, dictionary-wide, occurrences / distinct entries):
-
-| Written form | Occurrences | Entries |
-|---|--:|--:|
-| 〜て{行\|い}く | 222 | 200 |
-| 〜て{来\|く}る | 203 | 34 |
-| 〜て{見\|み}る | 168 | 138 |
-| 〜て{置\|お}く | 7 | 7 |
-
-**This priority is not uniformly actionable and must not be swept mechanically.** The counts
-above are a *superset*: the same strings are correct when the verb is the **main** verb of a
-te-form sequence (「持って{来|き}て」, 「駅で{見|み}た」 — 見る as a full verb after a te-form
-clause is not an auxiliary at all). The 〜ておく row is the cleanest cut (7 entries, and おく is
-almost never a main verb in that position); 〜ていく / 〜てくる are the most contested, since 行く
-and 来る in kanji after て are common in edited prose and a blanket rewrite would be a style
-imposition rather than a correction.
-
-**Suggested action**: treat the **〜ておく family (7 entries) as a bounded, verifiable batch**
-— open each, confirm the auxiliary reading, convert to kana, update `modified`. Treat 〜てみる /
-〜ていく / 〜てくる as a **documentation question first**: decide and record a house convention
-(the `example-sentences` skill is the natural home) before any sweep, then size the work from the
-convention. The detector rule — te-form immediately followed by a kanji-written
-置く/見る/来る/行く/しまう — is cheap to write but needs the main-verb-vs-auxiliary discrimination
-above to be useful, so it is best paired with the convention decision rather than shipped alone.
-
 ## Priority 27: Dead inline-link target IDs
 
 **Source**: 2026-07-26 routine polish runs (two, 10 + 2 bad links written) → dictionary-wide scan run by the 2026-07-26 wiki harvest

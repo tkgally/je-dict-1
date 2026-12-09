@@ -2407,3 +2407,41 @@ because the split will otherwise regenerate as fast as it is cleaned.
 
 **Resolved 2026-12-07** (routine 2026-12-07_004): the last 911 links (20000 upward, 807 entries) moved to the kana base; 0 ⟦ください→下さい⟧ links remain, 3,751 use ⟦ください→ください⟧.
 
+
+
+## Priority 26: Auxiliary verbs written in kanji in example sentences
+
+**Source**: 2026-07-25 routine polish run (01092_oku)
+
+Contemporary Japanese writes **auxiliary** (helper) verbs in hiragana — 〜ておく, 〜てみる,
+〜ていく, 〜てくる — reserving kanji for the same verbs used as **main** verbs (物を置く,
+映画を見る). 01092_oku wrote the auxiliary as 〜て{置|お}く in **5 of its own examples** while its
+notes wrote it in kana: the entry contradicts itself, and the examples model a spelling that
+learner-facing prose should not.
+
+**Scope** (measured 2026-07-25, dictionary-wide, occurrences / distinct entries):
+
+| Written form | Occurrences | Entries |
+|---|--:|--:|
+| 〜て{行\|い}く | 222 | 200 |
+| 〜て{来\|く}る | 203 | 34 |
+| 〜て{見\|み}る | 168 | 138 |
+| 〜て{置\|お}く | 7 | 7 |
+
+**This priority is not uniformly actionable and must not be swept mechanically.** The counts
+above are a *superset*: the same strings are correct when the verb is the **main** verb of a
+te-form sequence (「持って{来|き}て」, 「駅で{見|み}た」 — 見る as a full verb after a te-form
+clause is not an auxiliary at all). The 〜ておく row is the cleanest cut (7 entries, and おく is
+almost never a main verb in that position); 〜ていく / 〜てくる are the most contested, since 行く
+and 来る in kanji after て are common in edited prose and a blanket rewrite would be a style
+imposition rather than a correction.
+
+**Suggested action**: treat the **〜ておく family (7 entries) as a bounded, verifiable batch**
+— open each, confirm the auxiliary reading, convert to kana, update `modified`. Treat 〜てみる /
+〜ていく / 〜てくる as a **documentation question first**: decide and record a house convention
+(the `example-sentences` skill is the natural home) before any sweep, then size the work from the
+convention. The detector rule — te-form immediately followed by a kanji-written
+置く/見る/来る/行く/しまう — is cheap to write but needs the main-verb-vs-auxiliary discrimination
+above to be useful, so it is best paired with the convention decision rather than shipped alone.
+
+**RESOLVED 2026-12-09 (routine systemic-fix).** The 〜て置く row had already been cleared (the detector's one remaining hit, 01092 置く, is that entry's own warning "not 〜て置く"). Tom's ruling of 2026-10-23 (example-sentences skill, Common Issues 10) settled the convention for the rest, so a wider scan of notes and examples for て/で followed by kanji 行・来・見・置・上・仕舞・呉・貰 was read line by line: 128 lines, nearly all main verbs or compounds that stay in kanji (歩いて行く, 急いで行く, 透けて見える, 電車で行く, 茹で上がる, 育て上げる, やって来る as the headword of 17013). 18 auxiliary occurrences in 10 entries were converted to kana: 00119, 00254 (〜ていく, 〜てくる), 00562, 01171, 01182, 01240, 02081, 05976, 06791, 15331. 連れてくる (no entry) was queued as a candidate.
