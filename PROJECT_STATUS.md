@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-09 (38 candidates queued: brainstorm from この, その, 喉 and others, and the education field)
+
+A candidates cycle queued 38 words. From the headwords 喉 to そして: そこら, そこら中, そちら様, 三百, 例の, 喉を潤す, のど自慢, その分, その場, その頃. From the education field: school life and exams (給食当番, 赤点, 校歌, 校章, 学級委員, 学級閉鎖, 学級崩壊, 三者面談, 身体測定, 登校拒否, 卒業アルバム, 合格発表, 推薦入試, 一般入試, 受験戦争, 夏期講習, 飛び級, 学年末, 学童保育, オープンキャンパス, シラバス) and teaching and degrees (教育実習, 教員免許, 教職, 学部生, 修士課程, 博士課程, 高専). No closure words were waiting.
+
 ### 2026-12-09 (15 new entries: closure, brainstorm and ezFurigana words)
 
 A new-entries cycle added 15 entries (34323–34337): 連れてくる (used in 連れる without an entry), この辺, この度, ど真ん中, ここだけの話, またとない, 数ヶ月 and 胸に刻む (brainstormed from この, ここ, 真ん中, また, ヶ月 and 胸), and 性器, 全裸, 取り合い, 笑える, へんてこ, 石ころ and 開け放つ (looked up on ezFurigana and not found). The self-check found nothing to fix.
@@ -65,8 +69,4 @@ The Routine added 20 entries (34288–34307): 焦げ and 看板屋 (words the di
 ### 2026-12-07 (35 candidates queued: affixes, and 25 spellings found in examples)
 
 A candidates cycle queued 34 affix entries from the "affixes" gap (〜力, 〜心, 〜症, 〜難, 〜順, 〜別, 〜署, 不〜, 準〜, 真っ〜, 被〜, 弊〜, 〜がましい, 〜めく and others) and 焦げ, a word an example used without an entry. A scan for undefined words in examples found mostly other spellings of existing entries (引っ越し, 売り上げ, 支払い, 玉ねぎ, 人混み, 朝ごはん, 椎茸 …); those 25 spellings were added to their entries' "Also written" line. Queue: 453.
-
-### 2026-12-06 (19 more new entries: brainstorm and ezFurigana words)
-
-A second new-entries cycle added 19 entries (34268–34286): ボディーソープ, 十三夜, ダース, 十二単, 膝を交える, 下向き, 南下, 反時計回り and Uターン (brainstormed from 十二, 十三, 膝 and the daily-life and direction fields), and 大蔵省, か国, 偽善者, クイーン, 窪む, 公示, 子機, 賛美, 雑魚 and 深化 (looked up on ezFurigana and not found). The candidate うつ伏せ was the existing 俯せ entry under another spelling; it is now listed there. The self-check found one error, which was fixed: 大蔵省 lost bank supervision in 1998, not 2001. 窪 joined the kanji index.
 
