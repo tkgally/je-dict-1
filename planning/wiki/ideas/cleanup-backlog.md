@@ -3110,56 +3110,6 @@ Harvested the 12 observations from the 2026-08-21 wiki run, the 2026-08-21 polis
 priority; two standing items get their hot spots identified; three harvested proposals were
 refuted by the measurement and are recorded as refutations rather than items.
 
-### P67. The interrogative family — 12 basic-tier entries, six semantic labels and four POS labels
-
-Two observations arrived from opposite ends of the same family. The 2026-08-21 polish run found
-**00534 誰** carrying the off-list semantic tag `interrogative` and guessed it was "likely a small
-family (question words) worth migrating together". The 2026-08-22 accuracy-review run found
-**01484 なぜ** tagged `pos: ["noun"]` while its near-synonyms どうして and なんで are both `adverb`,
-and guessed "worth checking the whole interrogative family for the same slip". Measured, both
-guesses are right, and the family is smaller and worse than either run supposed:
-
-| Entry | Tier | `pos` | `semantic` |
-|---|---|---|---|
-| 00498 {何\|なに} | basic | `pronoun` | *(none)* |
-| 00534 {誰\|だれ} | basic | `pronoun` | `interrogative` ← off-list |
-| 00536 いつ | basic | `adverb` | `grammatical` |
-| 00539 どこ | basic | `pronoun` | `direction`, `grammatical` |
-| 00543 どう | basic | `adverb` | `interrogative` ← off-list |
-| 00547 どれ | basic | `pronoun` | `grammatical` |
-| 00551 どの | basic | `pre-noun-adjectival` | `grammatical` |
-| 00834 どうして | basic | `adverb` | `descriptive` |
-| 00927 どちら | basic | `pronoun` | `direction` |
-| 01484 なぜ | basic | **`noun`** | `general` |
-| 02924 どんな | basic | `pre-noun-adjectival` | *(none)* |
-| 03875 {何\|なん}で | basic | `adverb` | `descriptive` |
-
-**Twelve entries, all basic tier**, carrying **six different semantic labels** (`interrogative`
-×2, `grammatical` ×4, `direction` ×2, `descriptive` ×2, `general` ×1, nothing at all ×2) and
-**four POS labels**. This is the same shape as
-[P38 (tag incoherence inside a closed lexical family)](#priority-38), but on a far more visible
-population: these are among the first words any learner looks up, and they are a genuinely
-closed set — there is no judgment call about membership, unlike the tableware family P38 was
-measured on.
-
-Three of the labels are defensible on their own and only look wrong beside each other
-(`grammatical`, `direction` for the place/choice words, `descriptive` for the manner words).
-Three are not:
-
-- **`interrogative` (00534, 00543) is off-list** and therefore a P20 migration by definition;
-  both are already in `build/data/unknown_semantic_baseline.json`.
-- **`pos: ["noun"]` on 01484 なぜ is plainly wrong** — it is an interrogative adverb, and the two
-  entries for the same meaning (00834 どうして, 03875 なんで) are both `adverb`. This is the
-  template-default slip the observing run suspected.
-- **00498 何 and 02924 どんな carry no semantic tag at all**, which is
-  [`tag-missing-semantic-entirely`](#updates-2026-08-11) territory (79 entries dictionary-wide).
-
-**Scope**: 12 entries. **Blocked on one convention decision** — which in-list tag the family
-takes. `grammatical` is the plurality (4 of 10 tagged) and is the only candidate that fits all
-twelve; adopting it would retire `interrogative` from the off-list tail and give the
-`direction`/`descriptive` members a consistent home. Filed at `needs-decision` rather than
-`open` for that reason: migrating without a ruling just re-scatters the family.
-
 ### P20's largest hot spot has a name: the 2026-01-25 creation run
 
 The 2026-08-22 accuracy-review run found six off-list tags in a 50-ID window (12743 `sensation`

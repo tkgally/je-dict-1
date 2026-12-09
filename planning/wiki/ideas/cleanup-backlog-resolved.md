@@ -2445,3 +2445,56 @@ convention. The detector rule — te-form immediately followed by a kanji-writte
 above to be useful, so it is best paired with the convention decision rather than shipped alone.
 
 **RESOLVED 2026-12-09 (routine systemic-fix).** The 〜て置く row had already been cleared (the detector's one remaining hit, 01092 置く, is that entry's own warning "not 〜て置く"). Tom's ruling of 2026-10-23 (example-sentences skill, Common Issues 10) settled the convention for the rest, so a wider scan of notes and examples for て/で followed by kanji 行・来・見・置・上・仕舞・呉・貰 was read line by line: 128 lines, nearly all main verbs or compounds that stay in kanji (歩いて行く, 急いで行く, 透けて見える, 電車で行く, 茹で上がる, 育て上げる, やって来る as the headword of 17013). 18 auxiliary occurrences in 10 entries were converted to kana: 00119, 00254 (〜ていく, 〜てくる), 00562, 01171, 01182, 01240, 02081, 05976, 06791, 15331. 連れてくる (no entry) was queued as a candidate.
+
+
+### P67. The interrogative family — 12 basic-tier entries, six semantic labels and four POS labels
+
+Two observations arrived from opposite ends of the same family. The 2026-08-21 polish run found
+**00534 誰** carrying the off-list semantic tag `interrogative` and guessed it was "likely a small
+family (question words) worth migrating together". The 2026-08-22 accuracy-review run found
+**01484 なぜ** tagged `pos: ["noun"]` while its near-synonyms どうして and なんで are both `adverb`,
+and guessed "worth checking the whole interrogative family for the same slip". Measured, both
+guesses are right, and the family is smaller and worse than either run supposed:
+
+| Entry | Tier | `pos` | `semantic` |
+|---|---|---|---|
+| 00498 {何\|なに} | basic | `pronoun` | *(none)* |
+| 00534 {誰\|だれ} | basic | `pronoun` | `interrogative` ← off-list |
+| 00536 いつ | basic | `adverb` | `grammatical` |
+| 00539 どこ | basic | `pronoun` | `direction`, `grammatical` |
+| 00543 どう | basic | `adverb` | `interrogative` ← off-list |
+| 00547 どれ | basic | `pronoun` | `grammatical` |
+| 00551 どの | basic | `pre-noun-adjectival` | `grammatical` |
+| 00834 どうして | basic | `adverb` | `descriptive` |
+| 00927 どちら | basic | `pronoun` | `direction` |
+| 01484 なぜ | basic | **`noun`** | `general` |
+| 02924 どんな | basic | `pre-noun-adjectival` | *(none)* |
+| 03875 {何\|なん}で | basic | `adverb` | `descriptive` |
+
+**Twelve entries, all basic tier**, carrying **six different semantic labels** (`interrogative`
+×2, `grammatical` ×4, `direction` ×2, `descriptive` ×2, `general` ×1, nothing at all ×2) and
+**four POS labels**. This is the same shape as
+[P38 (tag incoherence inside a closed lexical family)](#priority-38), but on a far more visible
+population: these are among the first words any learner looks up, and they are a genuinely
+closed set — there is no judgment call about membership, unlike the tableware family P38 was
+measured on.
+
+Three of the labels are defensible on their own and only look wrong beside each other
+(`grammatical`, `direction` for the place/choice words, `descriptive` for the manner words).
+Three are not:
+
+- **`interrogative` (00534, 00543) is off-list** and therefore a P20 migration by definition;
+  both are already in `build/data/unknown_semantic_baseline.json`.
+- **`pos: ["noun"]` on 01484 なぜ is plainly wrong** — it is an interrogative adverb, and the two
+  entries for the same meaning (00834 どうして, 03875 なんで) are both `adverb`. This is the
+  template-default slip the observing run suspected.
+- **00498 何 and 02924 どんな carry no semantic tag at all**, which is
+  [`tag-missing-semantic-entirely`](#updates-2026-08-11) territory (79 entries dictionary-wide).
+
+**Scope**: 12 entries. **Blocked on one convention decision** — which in-list tag the family
+takes. `grammatical` is the plurality (4 of 10 tagged) and is the only candidate that fits all
+twelve; adopting it would retire `interrogative` from the off-list tail and give the
+`direction`/`descriptive` members a consistent home. Filed at `needs-decision` rather than
+`open` for that reason: migrating without a ruling just re-scatters the family.
+
+**RESOLVED 2026-12-09 (routine systemic-fix).** Re-checked all twelve entries: each already carries the semantic tag `grammatical` and the POS the 2026-10-23 ruling gives (pronoun: 何, 誰, どこ, どれ, どちら; adverb: いつ, どう, どうして, なぜ, 何で; pre-noun-adjectival: どの, どんな). The off-list `interrogative` tag and なぜ's `noun` POS were fixed by earlier runs. どこ and どちら also keep `direction`, which the ruling allows. No entry changed.
