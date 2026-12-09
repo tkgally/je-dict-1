@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-09 (15 new entries: closure, brainstorm and ezFurigana words)
+
+A new-entries cycle added 15 entries (34323–34337): 連れてくる (used in 連れる without an entry), この辺, この度, ど真ん中, ここだけの話, またとない, 数ヶ月 and 胸に刻む (brainstormed from この, ここ, 真ん中, また, ヶ月 and 胸), and 性器, 全裸, 取り合い, 笑える, へんてこ, 石ころ and 開け放つ (looked up on ezFurigana and not found). The self-check found nothing to fix.
+
 ### 2026-12-08 (15 more new entries: brainstorm and ezFurigana words)
 
 A second new-entries cycle added 15 entries (34308–34322): 北向き, 階上, 階下, また今度, 向こう見ず, 胸囲 and またしても (brainstormed from the direction field and from 階, 向こう, 胸 and また), and 取り沙汰, 取り巻き, 鈍器, 年功, 脈々, 蝕む, 呂律 and 悪態 (looked up on ezFurigana and not found). No closure candidates were waiting. The self-check found one error, which was fixed: 虫歯 does not come from 食む.
@@ -66,6 +70,3 @@ A candidates cycle queued 34 affix entries from the "affixes" gap (〜力, 〜�
 
 A second new-entries cycle added 19 entries (34268–34286): ボディーソープ, 十三夜, ダース, 十二単, 膝を交える, 下向き, 南下, 反時計回り and Uターン (brainstormed from 十二, 十三, 膝 and the daily-life and direction fields), and 大蔵省, か国, 偽善者, クイーン, 窪む, 公示, 子機, 賛美, 雑魚 and 深化 (looked up on ezFurigana and not found). The candidate うつ伏せ was the existing 俯せ entry under another spelling; it is now listed there. The self-check found one error, which was fixed: 大蔵省 lost bank supervision in 1998, not 2001. 窪 joined the kanji index.
 
-### 2026-12-06 (20 new entries: brainstorm and ezFurigana words)
-
-The Routine added 20 entries (34248–34267): ささがき, 合わせ調味料, プロデュース, 縫製, 習作, レジ打ち, こけし, 分秒を争う, あれ以来 and 一分一秒 (brainstormed from the cooking, creation and culture fields and from レジ, 分 and あれ), and シティ, 市電, 全景, 素粒子, 二極化, ひれ伏す, 震わせる, 労組, イスラム and 炎天下 (looked up on ezFurigana and not found). No closure candidates were waiting. The independent self-check found nothing to fix.
