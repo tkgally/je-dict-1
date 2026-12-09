@@ -1576,3 +1576,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 
 - 2026-12-08 [entry] 02785 お目に掛かる and 02611 お目にかかる are one word under two spellings (pure spelling duplicate); consolidate into 02611 with retire_entry.py --duplicate (found in the spellings sweep).
 - 2026-12-08 [entry] 14364 諌める: headword uses the variant 諌; 諫める is the standard spelling (now listed under Also written). Consider making 諫める the headword (ID unchanged).
+- 2026-12-09 [entry] 14385 道標 and 17240 道しるべ are one word (みちしるべ) under two spellings (pure spelling duplicate); consolidate with retire_entry.py --duplicate, keeping 道標's どうひょう reading note (found in polish).
