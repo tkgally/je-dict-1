@@ -2,6 +2,38 @@
 
 Items moved here from [cleanup-backlog.md](cleanup-backlog.md) on 2026-09-26 because they are resolved, shipped, retired or refuted (by their `backlog-queue.json` status where they have one, otherwise by the status the item itself records). Kept for the record and for their measurements. If an item here turns out to be open, move it back.
 
+## Priority 28: Mixed bullet markers (`・` vs `- `) inside notes fields
+
+**RESOLVED (2026-12-10).** Systemic-fix cycle: the detector found one line-initial `・` left in the whole dictionary (06964 {奏者|そうしゃ}, indented with an ideographic space, which `normalize_notes.py`'s bullet pattern, allowing only ASCII spaces and tabs as indent, never matched); it was folded into the preceding bullet. The other 18,271 had been converted in earlier cycles. Zero remain.
+
+**Source**: 2026-07-27 routine polish observation (00908–07441 priority lane, 06650–06655 frontier).
+
+Older `notes` fields use `・` (nakaguro) as their list-bullet marker; newer ones use `- `.
+Both render, but the mixed convention is visible on the live site, and
+`score_note_quality.py`'s bullet check treats the two alike, so nothing ever surfaces it.
+**7 of the 13 entries** polished on 2026-07-27 still carried `・` bullets — consistent with
+the co-occurrence noted in [P21](#priority-21-unlinked-自動詞他動詞-labels-and-particles-in-compound-verb-notes)
+update 2026-07-23, where `・` bullets travel with the same pre-2026 note templates as the
+zero-link band.
+
+**Measured scope (2026-07-27)**: **18,272 line-initial `・` instances across 2,524 entries**
+— i.e. the older convention is not a pocket, it is roughly a twelfth of the dictionary.
+
+**Proposed normalization**: line-initial `・` → `- `, **inside the `notes` field only**.
+
+**What must not be touched**: `・` is real Japanese punctuation — the compound-name and
+loanword separator (コーヒー・ブレイク, ニュー・ヨーク) and the list separator *within* a line.
+The rule is therefore anchored twice: start-of-line **and** inside `notes`. `・` in example
+sentences, headwords, glosses, and mid-line inside a notes bullet stays.
+
+**Risk and sequencing**: the anchored rule is close to mechanically safe, but at 18k
+instances a blind sweep is exactly the kind of "provably safe" transformation that has
+burned this project before (see [P25](#priority-25-fabricated-conjugation-tables-from-a-mis-assigned-verb-class)).
+Sequence it as: (1) add the count to a detector so the number is reproducible, (2) sample
+~30 entries for line-initial `・` used as genuine punctuation, (3) sweep in ID blocks with
+validation after each. Cheap, cosmetic, dictionary-wide — a good low-risk `systemic-fix`
+item once step 2 clears.
+
 ## P68. Sole-`education` on the names of academic disciplines — ~20 entries
 
 **RESOLVED (2026-12-08).** Systemic-fix cycle: of the 454 entries tagged `education` alone, 26 name a discipline or a fact of one (科学, 医学, 数学, 文学, 哲学, 物理, 工学, 化学, 代数, 幾何学, 経営学, 東洋学, 薬学, 歯学, 歴史学, 社会学, 地理学, 漢学, 中国学, 現代文学, 地域研究, 因数分解, 引算) or are not school words at all (仮説, 論証, 歴史学者). Each now carries the tag of what it denotes first (`science`, `health`, `number`, `art`/`language`, `history`, `geography`, `society`, `culture`, `business`), with `education` kept as a second tag on the disciplines and dropped from 仮説, 論証 and 歴史学者. The other 428 were read by gloss and are schooling words, where `education` is right.

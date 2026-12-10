@@ -373,16 +373,16 @@
     {
       "id": "notes-bullet-nakaguro",
       "title": "Mixed bullet markers (・ vs '- ') inside notes fields",
-      "source": "ideas/cleanup-backlog.md#priority-28",
+      "source": "ideas/cleanup-backlog-resolved.md#priority-28",
       "detect": "python3 -c \"import json,glob,re;\\nfor f in sorted(glob.glob('entries/*/[0-9]*.json')):\\n    d=json.load(open(f,encoding='utf-8')); n=d.get('notes') or ''\\n    n='\\\\n'.join(map(str,n)) if isinstance(n,list) else n\\n    c=len(re.findall(r'(?m)^\\\\s*・', n))\\n    if c: print(d['id'], c)\"",
       "fix_type": "mechanical",
       "verify": "spot-check",
       "priority": 16,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 18272,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "info",
-      "notes": "Measured 2026-07-27: 18,272 line-initial ・ instances across 2,524 entries (~1/12 of the dictionary). Older notes templates use ・ as the list bullet; the house convention is '- '. Both render, and score_note_quality.py's bullet check treats them alike, so nothing surfaces it. Safe rule is doubly anchored: line-initial AND inside the notes field only -- ・ is real punctuation as a compound-name/loanword separator (コーヒー・ブレイク) and as a mid-line list separator, so example sentences, headwords, glosses, and mid-line ・ must not be touched. Sequence: reproduce the count in a detector, sample ~30 entries for line-initial ・ used as genuine punctuation, then sweep in ID blocks with validation after each. Ruled by Tom 2026-10-23 (enhancement/assessment-2026-10-23.md §4 D5): line-initial ・ in notes becomes '- ' (vocabulary-notes skill). Mechanical, but limited to line starts inside the notes field; spot-check ~30 entries first for a ・ that is real punctuation."
+      "notes": "Measured 2026-07-27: 18,272 line-initial ・ instances across 2,524 entries (~1/12 of the dictionary). Older notes templates use ・ as the list bullet; the house convention is '- '. Both render, and score_note_quality.py's bullet check treats them alike, so nothing surfaces it. Safe rule is doubly anchored: line-initial AND inside the notes field only -- ・ is real punctuation as a compound-name/loanword separator (コーヒー・ブレイク) and as a mid-line list separator, so example sentences, headwords, glosses, and mid-line ・ must not be touched. Sequence: reproduce the count in a detector, sample ~30 entries for line-initial ・ used as genuine punctuation, then sweep in ID blocks with validation after each. Ruled by Tom 2026-10-23 (enhancement/assessment-2026-10-23.md §4 D5): line-initial ・ in notes becomes '- ' (vocabulary-notes skill). Mechanical, but limited to line starts inside the notes field; spot-check ~30 entries first for a ・ that is real punctuation. RESOLVED 2026-12-10: one instance left (06964, ideographic-space indent), fixed; detector returns 0."
     },
     {
       "id": "adjective-set-compound-examples",

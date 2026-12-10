@@ -1397,36 +1397,6 @@ Two details make it a real gate rather than a comfortable one. It was **negative
 Of the 99, **7 families are a different problem wearing this one's clothes**: 捻る/捩じる, 焼き立て/焼きたて, 翳む/霞む, 追い掛ける/追いかける, 控え目/控えめ, 見積り/見積もり, and the とき pair `02918`/`10077` are **near-duplicate entries**, where both targets are defensible because the word is held twice. No amount of link work converges them. They are tagged `near-duplicate-pair` in the allowlist file and filed as `entry-pair-consolidation` (needs-decision — merging touches live URLs and is the curator's call). Deferring them now costs nothing, because the allowlist keeps them out of the CI gate. **The general lesson: when a detector's queue stops shrinking, check whether the residue is a different defect class before spending another batch on it.**
 
 
-## Priority 28: Mixed bullet markers (`・` vs `- `) inside notes fields
-
-**Source**: 2026-07-27 routine polish observation (00908–07441 priority lane, 06650–06655 frontier).
-
-Older `notes` fields use `・` (nakaguro) as their list-bullet marker; newer ones use `- `.
-Both render, but the mixed convention is visible on the live site, and
-`score_note_quality.py`'s bullet check treats the two alike, so nothing ever surfaces it.
-**7 of the 13 entries** polished on 2026-07-27 still carried `・` bullets — consistent with
-the co-occurrence noted in [P21](#priority-21-unlinked-自動詞他動詞-labels-and-particles-in-compound-verb-notes)
-update 2026-07-23, where `・` bullets travel with the same pre-2026 note templates as the
-zero-link band.
-
-**Measured scope (2026-07-27)**: **18,272 line-initial `・` instances across 2,524 entries**
-— i.e. the older convention is not a pocket, it is roughly a twelfth of the dictionary.
-
-**Proposed normalization**: line-initial `・` → `- `, **inside the `notes` field only**.
-
-**What must not be touched**: `・` is real Japanese punctuation — the compound-name and
-loanword separator (コーヒー・ブレイク, ニュー・ヨーク) and the list separator *within* a line.
-The rule is therefore anchored twice: start-of-line **and** inside `notes`. `・` in example
-sentences, headwords, glosses, and mid-line inside a notes bullet stays.
-
-**Risk and sequencing**: the anchored rule is close to mechanically safe, but at 18k
-instances a blind sweep is exactly the kind of "provably safe" transformation that has
-burned this project before (see [P25](#priority-25-fabricated-conjugation-tables-from-a-mis-assigned-verb-class)).
-Sequence it as: (1) add the count to a detector so the number is reproducible, (2) sample
-~30 entries for line-initial `・` used as genuine punctuation, (3) sweep in ID blocks with
-validation after each. Cheap, cosmetic, dictionary-wide — a good low-risk `systemic-fix`
-item once step 2 clears.
-
 ## Priority 29: Adjective examples that teach a phrase where the language uses a set compound
 
 **Source**: 2026-07-27 routine polish observation (00908–07441 priority lane).
