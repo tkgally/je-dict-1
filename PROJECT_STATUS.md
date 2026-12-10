@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-10 (20 new entries: brainstorm and ezFurigana words)
+
+A new-entries cycle added 20 entries (34346–34365). Brainstormed: 上手(かみて) and 下手(しもて) (the sides of a stage and of a river, with a warning that 上手 is English "stage left"), ～日間, またまた, and six economics terms (国内総生産, 自由貿易, 景気後退, 経済制裁, 貿易摩擦, 為替相場). Looked up on ezFurigana and not found: 作り, 床(とこ), 開き, アイコンタクト, 泡(あぶく), アルミ缶, 至り, イタリアン, 逸する, 曰く. The self-check found one error, which was fixed: 14 and 24 days are じゅうよっか and にじゅうよっか, not にち.
+
 ### 2026-12-09 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34338–34345): 二千円札, ここ一番, みどりの日, その場 and 例の (brainstormed from 二千, ここ, 緑 and その), and 愛し合う, 意識的 and 言い草 (looked up on ezFurigana and not found). The self-check found one error, which was fixed: あの can also point to something both people know, so the contrast with 例の was reworded.
@@ -65,8 +69,3 @@ A new-entries cycle added 15 entries (34323–34337): 連れてくる (used in �
 ### 2026-12-08 (15 more new entries: brainstorm and ezFurigana words)
 
 A second new-entries cycle added 15 entries (34308–34322): 北向き, 階上, 階下, また今度, 向こう見ず, 胸囲 and またしても (brainstormed from the direction field and from 階, 向こう, 胸 and また), and 取り沙汰, 取り巻き, 鈍器, 年功, 脈々, 蝕む, 呂律 and 悪態 (looked up on ezFurigana and not found). No closure candidates were waiting. The self-check found one error, which was fixed: 虫歯 does not come from 食む.
-
-### 2026-12-08 (20 new entries: closure, brainstorm and ezFurigana words)
-
-The Routine added 20 entries (34288–34307): 焦げ and 看板屋 (words the dictionary already used without defining), 上側, 右回り, 左回り, 真正面, 逆向き, 通路側, 斜め後ろ and またもや (brainstormed from the direction field and from また), and 辛気臭い, 事物, 頭上, 成否, 立ち行く, 通り越す, 聴講, 出先, ターミナル駅 and ターン (looked up on ezFurigana and not found). The candidate か国 already had an entry and was dropped. The self-check found two errors, both fixed: ターン does also mean a player's turn in games, and a ターミナルデパート is the station's department store, not the district.
-
