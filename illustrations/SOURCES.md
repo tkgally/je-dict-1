@@ -62,6 +62,8 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 座布団 | [File:Zabuton01.jpg](https://commons.wikimedia.org/wiki/File:Zabuton01.jpg) | 鯨六寸 | GFDL; CC BY 3.0 | 2026-12-08 | thickness, rounded edges, centre tuft and puckers |
 | 座布団 | [File:Zabuton.jpg](https://commons.wikimedia.org/wiki/File:Zabuton.jpg) | Lusheeta~commonswiki (assumed by Commons) | GFDL; CC BY-SA 3.0; CC BY-SA 2.1 jp | 2026-12-08 | square outline, centre tuft, small thread loops at the corners |
 | 座布団 | [File:Zabuton_(9541262085).jpg](https://commons.wikimedia.org/wiki/File:Zabuton_(9541262085).jpg) | Manabu Itoh | CC BY-SA 2.0 | 2026-12-08 | (downloaded; used only as a third view) |
+| 徳利 | [File:Tokkuri_sake.JPG](https://commons.wikimedia.org/wiki/File:Tokkuri_sake.JPG) | User:Kentin | GFDL; CC BY-SA 3.0 | 2026-12-10 | full low belly, narrow neck, flared mouth, bamboo-leaf brushwork |
+| 徳利 | [File:Tokkuri_and_Choko_(sake_cup)_in_Osaka_-_Apr_18,_2019.jpg](https://commons.wikimedia.org/wiki/File:Tokkuri_and_Choko_(sake_cup)_in_Osaka_-_Apr_18,_2019.jpg) | shankar s. | CC BY 2.0 | 2026-12-10 | proportions of flask and cup, cup served beside the flask |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.

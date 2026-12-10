@@ -207,6 +207,14 @@ From the first Routine cycle (4 December 2026):
     renderer then hatches the whole sheet dark as an inside. Check the summed normal after
     building and reverse the faces if it points away (`sensu.py`).
 
+From the Routine cycle of 10 December 2026:
+
+31. **Find which way a painted motif faces before placing it.** On a turned body the angle `u` of a
+    painted mark is not simply related to the camera's `az`: on the 徳利 at az -30, a leaf cluster at
+    u 15 sat at the right edge and one at u 170 at the left, and the one facing the viewer was near
+    u 60. A motif at the silhouette reads as clipped (the blind check said so). Render once with a
+    single test mark, see where it lands, then place the motif.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
