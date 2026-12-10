@@ -192,3 +192,17 @@ read as a flat board or a mattress: a dome broad enough to show bulges the edges
 narrower one disappears inside the slab. **Left drafted, not blind-checked.** A stuffed cushion
 probably needs its top built directly (a grid surface whose height falls off toward the edges,
 then rounded over the sides) rather than blended from primitives.
+
+## 2026-12-10 — Routine illustrations cycle (00:15 UTC run, cycle 7)
+
+Drew 徳利 (19495; also shown on 18478 お猪口) as `tokkuri` (Blender): a one-gō ceramic flask, 14 cm tall, with a full low
+belly, a long taper to a narrow neck and a small flared mouth, a painted band under the shoulder and one above the foot, and a
+cluster of three dark bamboo leaves between them; a small thick-walled sake cup with sake in it stands in front, to the right.
+Two Commons photographs (SOURCES.md). The painted decoration and the cup are there because a plain turned flask reads as a
+vase (lesson 29). First version: the leaves were fat and merged into a tulip-shaped blob; made thinner and longer. First blind
+check: sake flask (tokkuri) with a choko; it noted a leaf cluster cut off at the edge of the body and the cup nearly touching
+the flask; both fixed (leaf clusters moved so one faces the viewer, the rest behind; cup moved away). Second blind check
+(new agent): tokkuri and choko, "easy to identify"; its other points (the cup lacking an inner rim, the shading) are not in
+the picture or are the renderer's house style. **Published.** Possibly weak: the neck may be a little short and wide; the leaf
+cluster is small at 240 px. Only one drawing this cycle (the run was near its end). The entry pages were not built locally
+to look at the figure (step 7) for lack of time.
