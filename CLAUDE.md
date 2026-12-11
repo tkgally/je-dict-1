@@ -50,7 +50,7 @@ external/ezfurigana/  Reports from ezFurigana (received/*.tsv: words not found, 
 illustrations/      Code-drawn illustrations and diagrams: svg/ (drawings), catalog.json (which entries show which
                     drawing, and its status), queue.json (words waiting to be drawn). Start at illustrations/RESUME.md
 .claude/skills/     Detailed guidelines (entry-guidelines, verb-entry, vocabulary-notes, inline-word-links, …)
-.github/workflows/  validate.yml (PR gates + tests), pages.yml (site build + deploy)
+.github/workflows/  validate.yml (PR gates + tests), pages.yml (site build + deploy to GitHub Pages, and to Cloudflare via wrangler.jsonc when the CLOUDFLARE_API_TOKEN secret is set)
 archive/            Retired prompts, plans, old session logs and sweep snapshots (nothing reads them; archive/README.md)
 ```
 
