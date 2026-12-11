@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-11 (8 more new entries: brainstorm and ezFurigana words)
+
+A short new-entries cycle at the end of the run added 8 entries (34386–34388, 34390–34394): 貿易収支, 上振れ, 下振れ (economics field), 帰する (one-kanji する verbs), and お告げ, 怖じ気, オフィシャル, エノキダケ (looked up on ezFurigana and not found). 乗じる was written and then discarded before commit: it is the same verb as the existing entry 乗ずる (18394), so it was listed there as another form instead, as were 殉じる (under 殉ずる) and 断じる (under 断ずる), which were also removed from the queue. The self-check found nothing to fix.
+
 ### 2026-12-11 (29 candidates queued: one-kanji する and じる verbs)
 
 A candidates cycle queued 29 words from the "one-kanji する verbs" gap (verbs such as 称する and 準じる, which ezFurigana lookups showed the dictionary lacked as a class): 乗じる, 免じる, 帰する, 律する, 念じる, 擁する, 服する, 欲する, 殉じる, 略する, 解する, 託する, 資する, 際する, 任じる, 奏する, 排する, 損じる, 先んじる, 冠する, 抗する, 断じる, 模する, 浴する, 窮する, 訳する, 賭する, 配する, 魅する. Four proposals were rejected as rare or not standard. No closure words were waiting.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34346–34365). Brainstormed: 上手(か�
 ### 2026-12-09 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34338–34345): 二千円札, ここ一番, みどりの日, その場 and 例の (brainstormed from 二千, ここ, 緑 and その), and 愛し合う, 意識的 and 言い草 (looked up on ezFurigana and not found). The self-check found one error, which was fixed: あの can also point to something both people know, so the contrast with 例の was reworded.
-
-### 2026-12-09 (38 candidates queued: brainstorm from この, その, 喉 and others, and the education field)
-
-A candidates cycle queued 38 words. From the headwords 喉 to そして: そこら, そこら中, そちら様, 三百, 例の, 喉を潤す, のど自慢, その分, その場, その頃. From the education field: school life and exams (給食当番, 赤点, 校歌, 校章, 学級委員, 学級閉鎖, 学級崩壊, 三者面談, 身体測定, 登校拒否, 卒業アルバム, 合格発表, 推薦入試, 一般入試, 受験戦争, 夏期講習, 飛び級, 学年末, 学童保育, オープンキャンパス, シラバス) and teaching and degrees (教育実習, 教員免許, 教職, 学部生, 修士課程, 博士課程, 高専). No closure words were waiting.
