@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-11 (29 candidates queued: one-kanji する and じる verbs)
+
+A candidates cycle queued 29 words from the "one-kanji する verbs" gap (verbs such as 称する and 準じる, which ezFurigana lookups showed the dictionary lacked as a class): 乗じる, 免じる, 帰する, 律する, 念じる, 擁する, 服する, 欲する, 殉じる, 略する, 解する, 託する, 資する, 際する, 任じる, 奏する, 排する, 損じる, 先んじる, 冠する, 抗する, 断じる, 模する, 浴する, 窮する, 訳する, 賭する, 配する, 魅する. Four proposals were rejected as rare or not standard. No closure words were waiting.
+
 ### 2026-12-11 (20 new entries: closure, brainstorm and ezFurigana words)
 
 A new-entries cycle added 20 entries (34366–34385). Closure (words already used in the dictionary): 国民総生産, 御伽衆, 別嬪. Brainstormed from the economics field: 財政赤字, 貿易赤字, 貿易黒字, 購買力, 保護貿易, 個人消費, 直接税, 間接税. Looked up on ezFurigana and not found: 穿つ, 膿む, 浮つく, 似非, 追い立てる, 陥れる, 落とし込む, 驚くべき, 恐るべき. The self-check found no errors; one wrong inline link (として in 減らそうとしている) was removed.
@@ -65,7 +69,3 @@ A short new-entries cycle at the end of the run added 8 entries (34338–34345):
 ### 2026-12-09 (38 candidates queued: brainstorm from この, その, 喉 and others, and the education field)
 
 A candidates cycle queued 38 words. From the headwords 喉 to そして: そこら, そこら中, そちら様, 三百, 例の, 喉を潤す, のど自慢, その分, その場, その頃. From the education field: school life and exams (給食当番, 赤点, 校歌, 校章, 学級委員, 学級閉鎖, 学級崩壊, 三者面談, 身体測定, 登校拒否, 卒業アルバム, 合格発表, 推薦入試, 一般入試, 受験戦争, 夏期講習, 飛び級, 学年末, 学童保育, オープンキャンパス, シラバス) and teaching and degrees (教育実習, 教員免許, 教職, 学部生, 修士課程, 博士課程, 高専). No closure words were waiting.
-
-### 2026-12-09 (15 new entries: closure, brainstorm and ezFurigana words)
-
-A new-entries cycle added 15 entries (34323–34337): 連れてくる (used in 連れる without an entry), この辺, この度, ど真ん中, ここだけの話, またとない, 数ヶ月 and 胸に刻む (brainstormed from この, ここ, 真ん中, また, ヶ月 and 胸), and 性器, 全裸, 取り合い, 笑える, へんてこ, 石ころ and 開け放つ (looked up on ezFurigana and not found). The self-check found nothing to fix.
