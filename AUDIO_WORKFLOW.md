@@ -278,6 +278,14 @@ path, so moving to a custom subdomain (for example `audio1.tkgje.jp`, a CNAME to
 has no user site, so the default URLs are `https://tkgally.github.io/je-dict-audio-1/…`.
 Browsers play MP3s from another origin without CORS headers.
 
+**Served from Cloudflare R2 since 2026-12-11.** Each audio repository's
+`.github/workflows/r2-copy.yml` copies its MP3s, on every push to `main`, to the R2 bucket
+`tkgje-audio` under a folder named after the repository, and ends by printing what the folder
+holds. The bucket is served at `https://audio.tkgje.jp/`. Each store in `audio/config.json` has
+a `serve_url` there, which the site uses for its play buttons (`build/audio_manifest.py`); a
+store without one falls back to `base_url`. `base_url` stays the GitHub Pages address, which
+`verify` checks and where the spot-check pages are published (the R2 copy takes only MP3s).
+
 **How a Routine session writes to it** (verified 2026-09-25): a session can push only to the
 repositories attached to it. `add_repo` (owner, repo, access `push`) attaches one of Tom's
 repositories mid-session, because his GitHub connection can push to all of them. `publish` then
