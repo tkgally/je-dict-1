@@ -7,8 +7,9 @@ An example has a valid recording when audio/manifest/<range>.jsonl holds a
 line for its id whose "h" equals the first 16 hex digits of
 audio_text.text_hash(example["japanese"]). A changed example (new text or new
 furigana) therefore shows no play button until it is re-recorded.
-The URL is the store's base_url (audio/config.json) plus the file path, so the
-audio can move to another host by editing the config alone.
+The URL is the store's serve_url (audio/config.json; since 2026-12-11 the copy in
+Cloudflare R2 at audio.tkgje.jp), or its base_url (GitHub Pages) when it has none,
+plus the file path, so the audio can move to another host by editing the config alone.
 """
 import json
 from pathlib import Path
@@ -29,7 +30,7 @@ def _load():
     stores = {}
     try:
         cfg = json.loads((AUDIO / "config.json").read_text(encoding="utf-8"))
-        stores = {s["id"]: s["base_url"] for s in cfg.get("stores", [])}
+        stores = {s["id"]: s.get("serve_url") or s["base_url"] for s in cfg.get("stores", [])}
     except (OSError, ValueError, KeyError):
         pass
     records = {}

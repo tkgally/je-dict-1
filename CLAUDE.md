@@ -35,8 +35,8 @@ articles/           Expository articles (JSON; ten as of 2026-09-09). See "Artic
 explore/            Explore page sources: tags.json (names of the tag-level places), groups/<tag>.json (curated
                     groups). See "Explore page" below
 audio/              Example audio, text only: config.json, manifest/ (recorded examples), needs_human.jsonl,
-                    runs.jsonl, regression/ (163 known-answer clips), testset/. MP3s live in the audio repository
-                    (tkgally/je-dict-audio-1, GitHub Pages), never here. See AUDIO_WORKFLOW.md
+                    runs.jsonl, regression/ (163 known-answer clips), testset/. MP3s live in the audio repositories
+                    (tkgally/je-dict-audio-1..4; served from Cloudflare R2 at audio.tkgje.jp), never here. See AUDIO_WORKFLOW.md
 pipeline/           Routine selector (routine_next.py), config, metrics, ledgers
 prompts/            Task prompts; prompts/routine2.md is the scheduled Routine
 planning/wiki/      Knowledge base (research library + backlog); planning/maintain-knowledge-base.md

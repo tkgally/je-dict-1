@@ -325,7 +325,7 @@ def build_explore(entries: list, out_dir: Path, tag_names: dict = None, groups: 
     if stores is None:
         try:
             cfg = json.loads((ROOT / 'audio' / 'config.json').read_text(encoding='utf-8'))
-            stores = {s['id']: s['base_url'] for s in cfg.get('stores', [])}
+            stores = {s['id']: s.get('serve_url') or s['base_url'] for s in cfg.get('stores', [])}
         except (OSError, ValueError, KeyError):
             stores = {}
     index = {'version': 1, 'tiers': list(TIERS), 'cats': list(CATS),
