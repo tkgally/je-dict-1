@@ -1581,3 +1581,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - 2026-12-10 [entry] 04342 引算 and 05333 引き算 are one word (ひきざん) in two spellings; consolidate (spellings sweep).
 - 2026-12-10 [entry] 04482 逆様 and 17232 逆さま are one word (さかさま) in two spellings; consolidate (spellings sweep).
 - [tooling] 2026-12-11 new-entries: check_duplicate.py and brainstorm_candidates.py filter did not catch 乗じる as the same word as entry 18394 乗ずる (the じる/ずる forms of one verb); mk wrote 34389 before alternate_forms refused 乗ずる. The file was discarded before commit and 乗じる listed under 18394. The duplicate checks should treat 〜じる and 〜ずる as one lemma. The same check found 殉じる and 断じる queued in cycle 6 although 09029 殉ずる and 20377 断ずる exist; removed from the queue and listed as other forms of those entries.
+- 2026-12-11 [entry] 05083 卸売 and 16873 卸売り are one word (おろしうり) in two spellings; consolidate (spellings sweep).
