@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-11 (20 new entries: closure, brainstorm and ezFurigana words)
+
+A new-entries cycle added 20 entries (34366–34385). Closure (words already used in the dictionary): 国民総生産, 御伽衆, 別嬪. Brainstormed from the economics field: 財政赤字, 貿易赤字, 貿易黒字, 購買力, 保護貿易, 個人消費, 直接税, 間接税. Looked up on ezFurigana and not found: 穿つ, 膿む, 浮つく, 似非, 追い立てる, 陥れる, 落とし込む, 驚くべき, 恐るべき. The self-check found no errors; one wrong inline link (として in 減らそうとしている) was removed.
+
 ### 2026-12-10 (20 new entries: brainstorm and ezFurigana words)
 
 A new-entries cycle added 20 entries (34346–34365). Brainstormed: 上手(かみて) and 下手(しもて) (the sides of a stage and of a river, with a warning that 上手 is English "stage left"), ～日間, またまた, and six economics terms (国内総生産, 自由貿易, 景気後退, 経済制裁, 貿易摩擦, 為替相場). Looked up on ezFurigana and not found: 作り, 床(とこ), 開き, アイコンタクト, 泡(あぶく), アルミ缶, 至り, イタリアン, 逸する, 曰く. The self-check found one error, which was fixed: 14 and 24 days are じゅうよっか and にじゅうよっか, not にち.
@@ -65,7 +69,3 @@ A candidates cycle queued 38 words. From the headwords 喉 to そして: そこ�
 ### 2026-12-09 (15 new entries: closure, brainstorm and ezFurigana words)
 
 A new-entries cycle added 15 entries (34323–34337): 連れてくる (used in 連れる without an entry), この辺, この度, ど真ん中, ここだけの話, またとない, 数ヶ月 and 胸に刻む (brainstormed from この, ここ, 真ん中, また, ヶ月 and 胸), and 性器, 全裸, 取り合い, 笑える, へんてこ, 石ころ and 開け放つ (looked up on ezFurigana and not found). The self-check found nothing to fix.
-
-### 2026-12-08 (15 more new entries: brainstorm and ezFurigana words)
-
-A second new-entries cycle added 15 entries (34308–34322): 北向き, 階上, 階下, また今度, 向こう見ず, 胸囲 and またしても (brainstormed from the direction field and from 階, 向こう, 胸 and また), and 取り沙汰, 取り巻き, 鈍器, 年功, 脈々, 蝕む, 呂律 and 悪態 (looked up on ezFurigana and not found). No closure candidates were waiting. The self-check found one error, which was fixed: 虫歯 does not come from 食む.
