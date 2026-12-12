@@ -215,6 +215,15 @@ From the Routine cycle of 10 December 2026:
     u 60. A motif at the silhouette reads as clipped (the blind check said so). Render once with a
     single test mark, see where it lands, then place the motif.
 
+From the Routine cycle of 12 December 2026:
+
+32. **Paint on a surface must follow that surface's own profile.** The 茶碗's rice grains were placed
+    on a guessed formula for the mound and sank beneath it, so the rice read as a lid; interpolate the
+    same profile points the `lathe` uses.
+33. **Thin frame members are lines, not tubes.** The umbrella's ribs and stretchers as tubes 0.25 cm
+    thick drew two outlines that merged into heavy black bars at 240 px; `s.lines(...)` gives one clean
+    stroke, still hidden where the canopy covers it.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

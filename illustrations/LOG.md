@@ -206,3 +206,26 @@ the flask; both fixed (leaf clusters moved so one faces the viewer, the rest beh
 the picture or are the renderer's house style. **Published.** Possibly weak: the neck may be a little short and wide; the leaf
 cluster is small at 240 px. Only one drawing this cycle (the run was near its end). The entry pages were not built locally
 to look at the figure (step 7) for lack of time.
+
+## 2026-12-12 — Routine illustrations cycle (09:34 UTC run, cycle 2)
+
+Drew 茶碗 (01019) as `chawan` (Blender): a stoneware rice bowl 11.5 cm across on a low foot ring, a double band under
+the rim and one above the foot, ten small five-petalled flowers on the side, filled with a mound of cooked rice drawn
+as about 200 small grain outlines in the fine line weight. Two Commons photographs (SOURCES.md). First version: the
+grains were placed on a guessed surface and sank under the mound, so the rice read as a lid; the grains now follow the
+mound's own profile, and are spaced so they do not overlap. First blind check: a bowl of rice (ご飯茶碗); it found the
+mound too high and the grains too sparse (both fixed). Second blind check (new agent): rice in a 茶碗; its other points
+(the ground shadow, the diagonal shading, the rim's thickness) are the house style or the real object. **Published.**
+Possibly weak: the grains are evenly spaced outlines and could read as seeds.
+
+Drew 傘 (00639) as `kasa` (Blender): an ordinary open umbrella, about 95 cm across, eight panels with a scalloped edge
+(a custom canopy mesh, `top()` in `kasa.py`), seams over the ribs, rib-tip caps, a ferrule, a straight shaft, a runner
+and a crook handle; seen from a little below (el -12) so the ribs, stretchers and the shaded inside of the canopy show.
+Two Commons photographs. First version (from a little above): the blind check named it an umbrella but said the shaft
+looked pasted on, with nothing joining it to the canopy; it is now drawn from below with the frame. Ribs and stretchers
+are single lines: as thin tubes their two outlines merged into heavy black bars. Second blind check (new agent): an
+umbrella (傘, 雨傘); it raised only clarity points. **Published.** Possibly weak: the lines meeting at the runner are
+busy at 240 px; the hatching falls on some panels of the inside and not others (the light). The crook handle must lie
+across the view: at az -90 it was edge-on.
+
+Both entry pages were built locally and looked at, at 1100 and 390 px: each figure sits beside or above the headword as intended.
