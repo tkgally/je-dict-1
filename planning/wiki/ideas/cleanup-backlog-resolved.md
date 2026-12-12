@@ -2530,3 +2530,29 @@ twelve; adopting it would retire `interrogative` from the off-list tail and give
 `open` for that reason: migrating without a ruling just re-scatters the family.
 
 **RESOLVED 2026-12-09 (routine systemic-fix).** Re-checked all twelve entries: each already carries the semantic tag `grammatical` and the POS the 2026-10-23 ruling gives (pronoun: 何, 誰, どこ, どれ, どちら; adverb: いつ, どう, どうして, なぜ, 何で; pre-noun-adjectival: どの, どんな). The off-list `interrogative` tag and なぜ's `noun` POS were fixed by earlier runs. どこ and どちら also keep `direction`, which the ruling allows. No entry changed.
+
+## Priority 54: The compound-verb conjugation preamble (37 entries) — bounded, pending a curator call
+
+**Source**: filed twice — 2026-08-10 routine polish (removed by hand in 06850, 06853, 06854,
+06855) and again on the 06856–06864 block in the same run's second observation.
+**Measured 2026-08-10: 37 entries** whose notes open with a negative / te-form / past triad and
+also carry a `FORMATION:` section.
+
+Every one of those three lines restates information the entry's `conjugation` field already
+holds and the page already renders as a table, so the preamble is duplicated content occupying
+the top of the notes — the position a learner reads first and where the FORMATION and USAGE
+material should be.
+
+**Detect**: notes contain `FORMATION` and the first ~400 characters mention negative, te-form,
+and past. **Scope**: **37 entries** (01935, 03102, 06703, 06856, 06857, 06859, 06861–06864,
+06972, 06974, …). **Status**: **needs-decision** — batch-ready the moment it is taken.
+
+**Why it is parked rather than open.** The polish run that removed four of them noted the
+consistency risk and left the rest, and that instinct is right in general — but the measurement
+changes the calculus. The filing assumed the preamble is a dictionary-wide convention that
+would be expensive to break; it is **37 entries**, a creation-batch habit rather than a house
+style. Either decision can therefore be executed in a single run, which makes this cheap to
+settle rather than something to keep deferring.
+
+**Resolved 2026-12-12** (Routine systemic-fix, Tom's ruling of 2026-10-23): the triad was removed from the 17 entries that still carried it (09333, 10572, 10573, 10585, 10586, 10588, 10589, 10590, 10670, 10679, 12803, 12804, 12805, 12806, 12817, 17622, 17637), and a mid-notes form list in 27378 was cut to one line on the godan class; the others had been cleaned since August. A re-scan for notes listing negative, te-form and past finds none.
+
