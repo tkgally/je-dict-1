@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-12 (14 new entries: brainstorm and ezFurigana words)
+
+A new-entries cycle added 14 entries (34395–34408). Brainstormed (economics field and the "affixes" gap): 独占禁止法, 値崩れ, 新〜, 〜人前, 〜流, 準〜, 〜力. From ezFurigana lookups: お手元, 思い起こす, お約束, オレンジ色, オーソドックス, 帰りがけ, 返り咲く. No closure candidates were queued. The candidate 〜層 was dropped (the entry 層 already covers the suffix). Self-check: 2 flags, both applied.
+
 ### 2026-12-11 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34386–34388, 34390–34394): 貿易収支, 上振れ, 下振れ (economics field), 帰する (one-kanji する verbs), and お告げ, 怖じ気, オフィシャル, エノキダケ (looked up on ezFurigana and not found). 乗じる was written and then discarded before commit: it is the same verb as the existing entry 乗ずる (18394), so it was listed there as another form instead, as were 殉じる (under 殉ずる) and 断じる (under 断ずる), which were also removed from the queue. The self-check found nothing to fix.
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (34366–34385). Closure (words already use
 
 A new-entries cycle added 20 entries (34346–34365). Brainstormed: 上手(かみて) and 下手(しもて) (the sides of a stage and of a river, with a warning that 上手 is English "stage left"), ～日間, またまた, and six economics terms (国内総生産, 自由貿易, 景気後退, 経済制裁, 貿易摩擦, 為替相場). Looked up on ezFurigana and not found: 作り, 床(とこ), 開き, アイコンタクト, 泡(あぶく), アルミ缶, 至り, イタリアン, 逸する, 曰く. The self-check found one error, which was fixed: 14 and 24 days are じゅうよっか and にじゅうよっか, not にち.
 
-### 2026-12-09 (8 more new entries: brainstorm and ezFurigana words)
-
-A short new-entries cycle at the end of the run added 8 entries (34338–34345): 二千円札, ここ一番, みどりの日, その場 and 例の (brainstormed from 二千, ここ, 緑 and その), and 愛し合う, 意識的 and 言い草 (looked up on ezFurigana and not found). The self-check found one error, which was fixed: あの can also point to something both people know, so the contrast with 例の was reworded.
