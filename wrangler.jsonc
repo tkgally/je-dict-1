@@ -7,5 +7,10 @@
   "assets": {
     "directory": "./docs",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // www.tkgje.jp is served by this Worker (since 2026-12-12). tkgje.jp without www is
+  // redirected to it by a Redirect Rule in the Cloudflare dashboard.
+  "routes": [
+    { "pattern": "www.tkgje.jp", "custom_domain": true }
+  ]
 }
