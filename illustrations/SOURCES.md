@@ -64,6 +64,10 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 座布団 | [File:Zabuton_(9541262085).jpg](https://commons.wikimedia.org/wiki/File:Zabuton_(9541262085).jpg) | Manabu Itoh | CC BY-SA 2.0 | 2026-12-08 | (downloaded; used only as a third view) |
 | 徳利 | [File:Tokkuri_sake.JPG](https://commons.wikimedia.org/wiki/File:Tokkuri_sake.JPG) | User:Kentin | GFDL; CC BY-SA 3.0 | 2026-12-10 | full low belly, narrow neck, flared mouth, bamboo-leaf brushwork |
 | 徳利 | [File:Tokkuri_and_Choko_(sake_cup)_in_Osaka_-_Apr_18,_2019.jpg](https://commons.wikimedia.org/wiki/File:Tokkuri_and_Choko_(sake_cup)_in_Osaka_-_Apr_18,_2019.jpg) | shankar s. | CC BY 2.0 | 2026-12-10 | proportions of flask and cup, cup served beside the flask |
+| 茶碗 | [File:Rice-with-chawan--2024-07-10.jpg](https://commons.wikimedia.org/wiki/File:Rice-with-chawan--2024-07-10.jpg) | RuinDig/Yuki Uchida | CC BY 4.0 | 2026-12-12 | Bowl shape and depth; how the rice mounds above the rim |
+| 茶碗 | [File:Rice_seasoned_with_Natto.jpg](https://commons.wikimedia.org/wiki/File:Rice_seasoned_with_Natto.jpg) | Qbwr8296 | CC BY-SA 4.0 | 2026-12-12 | Bowl seen from a little above; rim and wall |
+| 傘 | [File:Black_Umbrella_(4745928736).jpg](https://commons.wikimedia.org/wiki/File:Black_Umbrella_(4745928736).jpg) | nathanmac87 | CC BY 2.0 | 2026-12-12 | Underside: ribs, stretchers, runner; eight panels |
+| 傘 | [File:Umbrella_-_Paraguas.jpg](https://commons.wikimedia.org/wiki/File:Umbrella_-_Paraguas.jpg) | Art DiNo | CC BY-SA 2.0 | 2026-12-12 | Open umbrella from the side: canopy depth, shaft length |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.
