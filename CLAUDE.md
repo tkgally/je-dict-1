@@ -2,7 +2,8 @@
 
 A dictionary for intermediate learners of Japanese who can read kana and are building
 vocabulary. Live site: https://www.tkgje.jp/, a static site built by GitHub Actions from the
-entry JSON and served by GitHub Pages. About 32,000 entries as of October 2026. Entries are
+entry JSON and served by Cloudflare Workers (`wrangler.jsonc`; since 2026-12-12; the GitHub Pages
+copy is still deployed alongside it). About 32,000 entries as of October 2026. Entries are
 polished, verified, and connected to each other, and the dictionary keeps growing: new entries
 define words it already uses (internal closure), words found by brainstorming outward from
 its headwords and semantic fields (since 2026-10-23), and words that users of
