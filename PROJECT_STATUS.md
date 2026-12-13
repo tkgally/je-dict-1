@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-13 (7 more new entries: suffixes and ezFurigana words)
+
+A short new-entries cycle at the end of the run added 7 entries (34429–34435): 〜順, 〜署, 〜回目 (affixes gap), and かつら, からすると, カーネーション, 〜街 (looked up on ezFurigana and not found). 21 existing links where 順 is used as a suffix (年齢順, 番号順, 小さい順) now point to 〜順. The candidate 丸〜 was dropped (丸 already has the sense "whole, entire"). Self-check: nothing to fix.
+
 ### 2026-12-13 (20 new entries: affixes and ezFurigana words)
 
 A new-entries cycle added 20 entries (34409–34428). From the "affixes" gap: 〜園, 〜院, 〜別, 〜柄, 〜汁, 〜漬け, 〜病, 〜症, 〜難. From ezFurigana lookups: 大〜 (おお), おぼろ, 〜回戦, 海戦, 係官, 化する, 過多, カタルシス, 片割れ, カトリック, 喝. 30 existing links where 別, 柄 or 難 was used as a suffix (男女別, チェック柄, 経営難) were pointed to the new suffix entries. The candidate 〜鍋 was dropped (鍋 already has the hot-pot sense). Self-check: 2 flags, both applied.
@@ -65,8 +69,4 @@ A short new-entries cycle at the end of the run added 8 entries (34386–34388, 
 ### 2026-12-11 (29 candidates queued: one-kanji する and じる verbs)
 
 A candidates cycle queued 29 words from the "one-kanji する verbs" gap (verbs such as 称する and 準じる, which ezFurigana lookups showed the dictionary lacked as a class): 乗じる, 免じる, 帰する, 律する, 念じる, 擁する, 服する, 欲する, 殉じる, 略する, 解する, 託する, 資する, 際する, 任じる, 奏する, 排する, 損じる, 先んじる, 冠する, 抗する, 断じる, 模する, 浴する, 窮する, 訳する, 賭する, 配する, 魅する. Four proposals were rejected as rare or not standard. No closure words were waiting.
-
-### 2026-12-11 (20 new entries: closure, brainstorm and ezFurigana words)
-
-A new-entries cycle added 20 entries (34366–34385). Closure (words already used in the dictionary): 国民総生産, 御伽衆, 別嬪. Brainstormed from the economics field: 財政赤字, 貿易赤字, 貿易黒字, 購買力, 保護貿易, 個人消費, 直接税, 間接税. Looked up on ezFurigana and not found: 穿つ, 膿む, 浮つく, 似非, 追い立てる, 陥れる, 落とし込む, 驚くべき, 恐るべき. The self-check found no errors; one wrong inline link (として in 減らそうとしている) was removed.
 
