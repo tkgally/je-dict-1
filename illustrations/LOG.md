@@ -229,3 +229,13 @@ busy at 240 px; the hatching falls on some panels of the inside and not others (
 across the view: at az -90 it was edge-on.
 
 Both entry pages were built locally and looked at, at 1100 and 390 px: each figure sits beside or above the headword as intended.
+
+## 2026-12-13 — Tom reviews the five Routine drawings (interactive)
+
+Tom looked at the five published drawings on a review page. **Approved:** 団扇 (`uchiwa`), 箸 (`hashi`),
+徳利 (`tokkuri`), 傘 (`kasa`). **Revise:** 茶碗 (`chawan`). His words: it "needs to be redone so that it
+seems to be full of rice; the current image looks as though rice grains are scattered on the surface of
+another substance." The drawing stays on the site until the redraw replaces it. Lesson for rice and
+similar fillings: separate grain outlines on a smooth mound read as seeds on a surface; the mass itself
+has to look like heaped grains (lumpy edge and silhouette, grains overlapping and packed, no smooth
+dome showing between them).

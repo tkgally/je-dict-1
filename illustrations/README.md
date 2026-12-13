@@ -46,12 +46,12 @@ diagrams in `src/`, built into `svg/`:
 | `koma` | 独楽 | 10104_koma |
 | `toro` | 灯籠 | 13409_tourou |
 | `usukine` | 臼 and 杵 | 26038_usu, 26037_kine |
-| `uchiwa` | 団扇 | 04544_uchiwa (published by the Routine, 2026-12-05) |
+| `uchiwa` | 団扇 | 04544_uchiwa (drawn by the Routine 2026-12-05; approved by Tom 2026-12-13) |
 | `sensu` | 扇子 | 04039_sensu (drafted by the Routine, 2026-12-06: not yet checked against a photograph) |
-| `hashi` | 箸 | 01026_hashi, 10275_ohashi (published by the Routine, 2026-12-08) |
-| `tokkuri` | 徳利 (with お猪口) | 19495_tokkuri, 18478_ochoko (published by the Routine, 2026-12-10) |
-| `chawan` | 茶碗 | 01019_chawan (published by the Routine, 2026-12-12) |
-| `kasa` | 傘 | 00639_kasa (published by the Routine, 2026-12-12) |
+| `hashi` | 箸 | 01026_hashi, 10275_ohashi (drawn by the Routine 2026-12-08; approved by Tom 2026-12-13) |
+| `tokkuri` | 徳利 (with お猪口) | 19495_tokkuri, 18478_ochoko (drawn by the Routine 2026-12-10; approved by Tom 2026-12-13) |
+| `chawan` | 茶碗 | 01019_chawan (published by the Routine 2026-12-12; Tom asked for a redraw 2026-12-13, see LOG.md) |
+| `kasa` | 傘 | 00639_kasa (drawn by the Routine 2026-12-12; approved by Tom 2026-12-13) |
 | `zabuton` | 座布団 | 06120_zabuton (drafted by the Routine, 2026-12-08: still reads as a flat board) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
