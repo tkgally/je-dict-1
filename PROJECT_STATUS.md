@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-13 (20 new entries: affixes and ezFurigana words)
+
+A new-entries cycle added 20 entries (34409–34428). From the "affixes" gap: 〜園, 〜院, 〜別, 〜柄, 〜汁, 〜漬け, 〜病, 〜症, 〜難. From ezFurigana lookups: 大〜 (おお), おぼろ, 〜回戦, 海戦, 係官, 化する, 過多, カタルシス, 片割れ, カトリック, 喝. 30 existing links where 別, 柄 or 難 was used as a suffix (男女別, チェック柄, 経営難) were pointed to the new suffix entries. The candidate 〜鍋 was dropped (鍋 already has the hot-pot sense). Self-check: 2 flags, both applied.
+
 ### 2026-12-12 (14 new entries: brainstorm and ezFurigana words)
 
 A new-entries cycle added 14 entries (34395–34408). Brainstormed (economics field and the "affixes" gap): 独占禁止法, 値崩れ, 新〜, 〜人前, 〜流, 準〜, 〜力. From ezFurigana lookups: お手元, 思い起こす, お約束, オレンジ色, オーソドックス, 帰りがけ, 返り咲く. No closure candidates were queued. The candidate 〜層 was dropped (the entry 層 already covers the suffix). Self-check: 2 flags, both applied.
@@ -65,8 +69,4 @@ A candidates cycle queued 29 words from the "one-kanji する verbs" gap (verbs 
 ### 2026-12-11 (20 new entries: closure, brainstorm and ezFurigana words)
 
 A new-entries cycle added 20 entries (34366–34385). Closure (words already used in the dictionary): 国民総生産, 御伽衆, 別嬪. Brainstormed from the economics field: 財政赤字, 貿易赤字, 貿易黒字, 購買力, 保護貿易, 個人消費, 直接税, 間接税. Looked up on ezFurigana and not found: 穿つ, 膿む, 浮つく, 似非, 追い立てる, 陥れる, 落とし込む, 驚くべき, 恐るべき. The self-check found no errors; one wrong inline link (として in 減らそうとしている) was removed.
-
-### 2026-12-10 (20 new entries: brainstorm and ezFurigana words)
-
-A new-entries cycle added 20 entries (34346–34365). Brainstormed: 上手(かみて) and 下手(しもて) (the sides of a stage and of a river, with a warning that 上手 is English "stage left"), ～日間, またまた, and six economics terms (国内総生産, 自由貿易, 景気後退, 経済制裁, 貿易摩擦, 為替相場). Looked up on ezFurigana and not found: 作り, 床(とこ), 開き, アイコンタクト, 泡(あぶく), アルミ缶, 至り, イタリアン, 逸する, 曰く. The self-check found one error, which was fixed: 14 and 24 days are じゅうよっか and にじゅうよっか, not にち.
 
