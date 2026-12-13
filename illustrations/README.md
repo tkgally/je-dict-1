@@ -50,7 +50,7 @@ diagrams in `src/`, built into `svg/`:
 | `sensu` | 扇子 | 04039_sensu (drafted by the Routine, 2026-12-06: not yet checked against a photograph) |
 | `hashi` | 箸 | 01026_hashi, 10275_ohashi (drawn by the Routine 2026-12-08; approved by Tom 2026-12-13) |
 | `tokkuri` | 徳利 (with お猪口) | 19495_tokkuri, 18478_ochoko (drawn by the Routine 2026-12-10; approved by Tom 2026-12-13) |
-| `chawan` | 茶碗 | 01019_chawan (published by the Routine 2026-12-12; Tom asked for a redraw 2026-12-13, see LOG.md) |
+| `chawan` | 茶碗 | 01019_chawan (published by the Routine 2026-12-12; Tom asked for a redraw 2026-12-13; redrawn and published again 2026-12-13, see LOG.md) |
 | `kasa` | 傘 | 00639_kasa (drawn by the Routine 2026-12-12; approved by Tom 2026-12-13) |
 | `zabuton` | 座布団 | 06120_zabuton (drafted by the Routine, 2026-12-08: still reads as a flat board) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |

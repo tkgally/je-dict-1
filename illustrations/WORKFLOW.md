@@ -224,6 +224,15 @@ From the Routine cycle of 12 December 2026:
     thick drew two outlines that merged into heavy black bars at 240 px; `s.lines(...)` gives one clean
     stroke, still hidden where the canopy covers it.
 
+From the Routine redraw of 13 December 2026:
+
+34. **A heaped filling is built of its pieces, not painted on a dome.** Grain outlines painted on a smooth
+    mound read as seeds scattered over another substance (Tom, on the first 茶碗). The redraw builds the
+    rice from about 400 small solid grains over an unshaded core set just beneath them, so the heap's
+    silhouette is itself lumpy with grains. Give such small parts `style={"contour": "d"}` (new in
+    `bl.py`): their outlines are then drawn at the inner weight, not the heavy outline weight, which
+    otherwise turns a mass of grains black.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

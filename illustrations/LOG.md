@@ -239,3 +239,15 @@ another substance." The drawing stays on the site until the redraw replaces it. 
 similar fillings: separate grain outlines on a smooth mound read as seeds on a surface; the mass itself
 has to look like heaped grains (lumpy edge and silhouette, grains overlapping and packed, no smooth
 dome showing between them).
+
+## 2026-12-13 — Routine redraw of 茶碗
+
+Redrew `chawan` as Tom asked. The rice is now about 400 separate solid grains laid on the slope of the
+mound (same profile points as before, lesson 32) over an unshaded core just beneath them, so the outline
+of the heap is made of grains and nothing smooth shows between them. Grain outlines are drawn at the
+inner line weight through a new opt-in style key in `bl.py` (`"contour": "d"`); at full outline weight the
+rice was nearly black. The bowl is unchanged. Blind check (fresh agent, 240 px): "a rice bowl heaped
+with cooked rice" (茶碗, ご飯); it also said the flowers look flat near the edges, the bowl's hatching runs
+close to the cross-hatched shadow, and at 240 px the grains look a little like seeds. **Published.**
+Possibly still weak: the grains are uniform in size. No new word was drawn this cycle (time), and the
+entry page was not rebuilt locally: the slug, size and placement are unchanged.
