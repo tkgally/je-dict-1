@@ -41,6 +41,7 @@ to make the drawings look natural.
   poor, tighten `prompts/illustrations.md` and the lessons in `WORKFLOW.md`, or lower the mode's
   weight in `pipeline/routine-config.json`. Do not start stage 4 (the review interface) until
   Tom says so.
+- **2026-12-13:** the Routine redrew 茶碗 (`chawan`) after Tom's `revise` (rice now built of grains) and published it again; it waits for his verdict.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).

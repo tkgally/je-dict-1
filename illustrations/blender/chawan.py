@@ -2,7 +2,7 @@
 low foot ring, with painted bands and a scatter of small painted flowers, filled with a mound of
 cooked rice. References: SOURCES.md (chawan)."""
 import math, random, sys
-from bl import Scene, catmull, save
+from bl import Scene, catmull, save, move, rot
 
 
 def wall_r(v):
@@ -21,45 +21,39 @@ def build():
     rim = [(5.82, 6.08), (5.68, 6.16), (5.5, 6.05)]
     inner = catmull([(5.4, 5.85), (5.15, 4.5), (4.5, 3.0), (3.2, 1.55), (1.8, 1.05)], per=10)
     s.lathe("bowl", foot + outer + rim + inner + [(0, 1.0)], seg=128)
-    # cooked rice: a soft mound that meets the inner wall a little below the rim
-    mound = catmull([(5.25, 5.5), (4.6, 6.4), (3.2, 7.0), (1.6, 7.3), (0.0, 7.4)], per=10)
-    s.lathe("rice", [(0, 3.0), (4.7, 3.0)] + mound, seg=128)
-    # rice grains: small closed outlines scattered over the visible top of the mound
-    random.seed(7)
-    def rsurf(u, v):
-        # v: radius on the mound (0..5); height follows the mound roughly
-        r = v
-        prof = [(0.0, 7.4), (1.6, 7.3), (3.2, 7.0), (4.6, 6.4), (5.25, 5.5)]
-        z = 5.4
-        for (r0, z0), (r1, z1) in zip(prof, prof[1:]):
+    # cooked rice (redrawn 2026-12-13 at Tom's request): a mound built of the grains themselves.
+    # A smooth core sits just under them, unshaded, so no other substance shows between grains, and
+    # the grains form the outline of the heap (lesson 34).
+    prof = catmull([(5.25, 5.5), (4.6, 6.4), (3.2, 7.0), (1.6, 7.3), (0.0, 7.4)], per=10)
+    core = [(r, z - 0.12) for r, z in prof]
+    s.lathe("rice", [(0, 3.0), (4.7, 3.0)] + core, seg=128, style={"shade": False, "shadow": False, "contour": "d"})
+    pr = sorted(prof)                      # (r, z) by radius, the same points the lathe uses (lesson 32)
+    def mz(r):
+        for (r0, z0), (r1, z1) in zip(pr, pr[1:]):
             if r0 <= r <= r1:
-                z = z0 + (z1 - z0) * (r - r0) / (r1 - r0)
-                break
-        a = math.radians(u)
-        n = (0.15 * r * math.cos(a), 0.15 * r * math.sin(a), 1.0)
-        return ((r * math.cos(a), r * math.sin(a), z), n)
-    grains, placed = [], []
-    for i in range(6000):
-        if len(placed) >= 200:
+                return z0 + (z1 - z0) * (r - r0) / (r1 - r0)
+        return pr[-1][1] if r > pr[-1][0] else pr[0][1]
+    def slope(r):
+        h = 0.05
+        return (mz(r + h) - mz(r - h)) / (2 * h)
+    random.seed(11)
+    placed = []
+    for i in range(40000):
+        if len(placed) >= 520:
             break
-        r = 4.6 * math.sqrt(random.random())
-        u0 = random.uniform(0, 360)
-        xy = (r * math.cos(math.radians(u0)), r * math.sin(math.radians(u0)))
-        if any(math.dist(xy, q) < 0.5 for q in placed):
+        r = 5.0 * math.sqrt(random.random())
+        a = random.uniform(0, 2 * math.pi)
+        x, y = r * math.cos(a), r * math.sin(a)
+        if any((x - q[0]) ** 2 + (y - q[1]) ** 2 < 0.48 ** 2 for q in placed):
             continue
-        placed.append(xy)
-        ang = random.uniform(0, math.pi)
-        L, W = 0.3, 0.13
-        pts = []
-        for k in range(13):
-            t = 2 * math.pi * k / 12
-            dx, dy = L * math.cos(t), W * math.sin(t)
-            x = dx * math.cos(ang) - dy * math.sin(ang)
-            y = dx * math.sin(ang) + dy * math.cos(ang)
-            rr = max(0.05, r + y)
-            pts.append((u0 + math.degrees(x / max(r, 0.5)), rr))
-        grains.append(pts)
-    s.surf_lines("grains", rsurf, grains, weight="f", lift_by=0.12)
+        placed.append((x, y))
+        z = mz(r) - 0.02
+        # tilt the grain to lie on the slope of the mound, then turn it at random about the normal
+        tilt = math.degrees(math.atan(slope(r)))
+        M = (move(x, y, z) @ rot("Z", math.degrees(a)) @ rot("Y", -tilt)
+             @ rot("Z", random.uniform(0, 180)) @ rot("X", random.uniform(-25, 25)))
+        s.ball(f"g{i}", r=0.36, scale=(1.0, 0.42, 0.38), seg=14, M=M,
+               style={"shade": False, "shadow": False, "contour": "d"})
     # painted decoration: a double band under the rim and one above the foot
     def surf(u, v):
         r = wall_r(v)

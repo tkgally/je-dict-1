@@ -427,7 +427,27 @@ class Scene:
         # patches take part in occlusion of nothing and get no outline: hide them from Line Art
         for ob in hidden:
             ob.hide_set(True) if ob.name in bpy.context.view_layer.objects else None
-        passes.append(("l", self._lineart(cam, {"use_contour"}, crease)))
+        contour = self._lineart(cam, {"use_contour"}, crease)
+        # a solid with style {"contour": "d"|"f"} draws its own outlines at that lighter weight
+        # (many small parts, such as rice grains, would otherwise all take the heavy outline)
+        light_obs = {}
+        for ob, st in self.solids:
+            if st.get("contour") and st.get("outline", True):
+                light_obs.setdefault(st["contour"], []).append(ob)
+        for cw, obs in light_obs.items():
+            vs = [ob.matrix_world @ v.co for ob in obs for v in ob.data.vertices]
+            kdl = kdtree.KDTree(len(vs))
+            for i, v in enumerate(vs):
+                kdl.insert(v, i)
+            kdl.balance()
+            reach = 0.06
+            keep, thin = [], []
+            for stroke in contour:
+                near = sum(1 for p in stroke if kdl.find(p)[2] < reach)
+                (thin if near >= 0.8 * len(stroke) else keep).append(stroke)
+            contour = keep
+            passes.append((cw, thin))
+        passes.append(("l", contour))
         passes.append(("d", self._lineart(cam, {"use_crease", "use_intersection"}, crease)))
         loose = self._lineart(cam, {"use_loose"}, crease)
         for ob in hidden:
