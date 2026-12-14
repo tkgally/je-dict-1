@@ -3,7 +3,7 @@
   "id": "14494_senbatsu",
   "headword": "{選抜|せんばつ}",
   "reading": "せんばつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "selection; picking out the best",
   "definitions": [
     {
@@ -44,7 +44,7 @@
       ]
     }
   ],
-  "notes": "Implies careful selection of the best from a larger pool. Commonly used for competitive team selection, academic programs, and tournaments.\n\nCOMMON COLLOCATIONS:\n- {選抜|せんばつ}⟦メンバー→メンバー：00275_menbaa⟧ (selected members)\n- {選抜|せんばつ}⟦{試験|しけん}→試験：01422_shiken⟧ (selection exam)\n- {選抜|せんばつ}⟦チーム→チーム：03858_chiimu⟧ (select team)\n- {選抜|せんばつ}⟦{大会|たいかい}→大会：03386_taikai⟧ (invitational tournament)\n\nParticularly well known in the context of {選抜|せんばつ}⟦{高校|こうこう}{野球|やきゅう}→高校野球：21950_koukouyakyuu⟧⟦{大会|たいかい}→大会：03386_taikai⟧ (Spring Koshien), the spring invitational high school baseball tournament, often referred to simply as {選抜|せんばつ} or ⟦{春|はる}→春：00627_haru⟧⟦の→の：09472_no⟧{選抜|せんばつ}.",
+  "notes": "Implies careful selection of the best from a larger pool. Commonly used for competitive team selection, academic programs, and tournaments.\n\nCOMMON COLLOCATIONS:\n- {選抜|せんばつ}⟦メンバー→メンバー：00275_menbaa⟧ (selected members)\n- {選抜|せんばつ}⟦{試験|しけん}→試験：01422_shiken⟧ (selection exam)\n- {選抜|せんばつ}⟦チーム→チーム：03858_chiimu⟧ (select team)\n- {選抜|せんばつ}⟦{大会|たいかい}→大会：03386_taikai⟧ (invitational tournament)\n\nUSAGE:\n{選抜|せんばつ}⟦する→する：00392_suru⟧ is transitive: ⟦{代表|だいひょう}→代表：03419_daihyou⟧⟦を→を：00422_wo⟧{選抜|せんばつ}⟦する→する：00392_suru⟧ (to select the representatives). Particularly well known in the context of {選抜|せんばつ}⟦{高校|こうこう}{野球|やきゅう}→高校野球：21950_koukouyakyuu⟧⟦{大会|たいかい}→大会：03386_taikai⟧ (Spring Koshien), the spring invitational high school baseball tournament, often referred to simply as {選抜|せんばつ} or ⟦{春|はる}→春：00627_haru⟧⟦の→の：09472_no⟧{選抜|せんばつ}.",
   "cross_references": [
     {
       "type": "synonym",
@@ -70,18 +70,112 @@
   ],
   "metadata": {
     "created": "2026-03-01T12:09:59Z",
-    "modified": "2026-09-02T04:01:37Z",
+    "modified": "2026-12-14T01:23:21Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
-        "action"
-      ]
+        "sports",
+        "education"
+      ],
+      "verb_class": "suru",
+      "transitivity": "transitive"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{選抜|せんばつ}する",
+        "negative": "{選抜|せんばつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{選抜|せんばつ}します",
+        "negative": "{選抜|せんばつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{選抜|せんばつ}した",
+        "negative": "{選抜|せんばつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{選抜|せんばつ}しました",
+        "negative": "{選抜|せんばつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{選抜|せんばつ}して",
+        "negative": "{選抜|せんばつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{選抜|せんばつ}している",
+        "negative": "{選抜|せんばつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{選抜|せんばつ}しています",
+        "negative": "{選抜|せんばつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{選抜|せんばつ}していた",
+        "negative": "{選抜|せんばつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{選抜|せんばつ}していました",
+        "negative": "{選抜|せんばつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{選抜|せんばつ}すれば",
+        "negative": "{選抜|せんばつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{選抜|せんばつ}したら",
+        "negative": "{選抜|せんばつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{選抜|せんばつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{選抜|せんばつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{選抜|せんばつ}できる",
+        "negative": "{選抜|せんばつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{選抜|せんばつ}される",
+        "negative": "{選抜|せんばつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{選抜|せんばつ}させる",
+        "negative": "{選抜|せんばつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{選抜|せんばつ}しろ",
+        "negative": "{選抜|せんばつ}するな"
+      }
+    ]
   }
 }
