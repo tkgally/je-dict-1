@@ -70,3 +70,4 @@ to make the drawings look natural.
   mistake cannot recur.
 - At the end of the session, update "Where things stand" above, add an entry to `LOG.md`, and
   open or update the pull request.
+- **2026-12-14:** Tom sent the 13 December 茶碗 redraw back (`revise` again): the grains must be packed and touching across the whole surface, front included, slightly larger at the front and smaller at the back, with a slightly different viewing angle. Left to the Routine's next illustrations cycle. He also ruled that tall drawings keep enlarging only as far as fits the window (the 5 December behaviour stays).
