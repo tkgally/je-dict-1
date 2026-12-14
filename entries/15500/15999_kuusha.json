@@ -9,7 +9,7 @@
     {
       "sense_number": 1,
       "gloss": "vacant taxi; available cab",
-      "explanation": "A taxi that has no passengers and is available for hire. The rooftop sign or dashboard indicator shows this status. Opposite of 賃走 (occupied) or 回送 (not in service)."
+      "explanation": "A taxi that has no passengers and is available for hire. The rooftop sign or dashboard indicator shows this status. Opposite of {賃走|ちんそう} (occupied) or {回送|かいそう} (not in service)."
     },
     {
       "sense_number": 2,
@@ -60,7 +60,7 @@
     },
     {
       "id": "15999_kuusha_ex5",
-      "japanese": "{空車|くうしゃ}{回送|かいそう}⟦の→の：09472_no⟧⟦{距離|きょり}→距離：05331_kyori⟧⟦を→を：00422_wo⟧⟦{減|へ}らす→減らす：02414_herasu⟧こと⟦が→が：00051_ga⟧⟦{課題|かだい}→課題：00132_kadai⟧だ。",
+      "japanese": "{空車|くうしゃ}⟦{回送|かいそう}→回送：31253_kaisou⟧⟦の→の：09472_no⟧⟦{距離|きょり}→距離：05331_kyori⟧⟦を→を：00422_wo⟧⟦{減|へ}らす→減らす：02414_herasu⟧こと⟦が→が：00051_ga⟧⟦{課題|かだい}→課題：00132_kadai⟧だ。",
       "english": "Reducing the distance driven empty is a challenge.",
       "notes": null,
       "has_audio": true,
@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "notes": "USAGE:\nMost commonly encountered on taxi signs in Japan. Japanese taxis display {空車|くうしゃ} on the rooftop light or dashboard when available. The opposite states are {賃走|ちんそう} (metered/occupied), {回送|かいそう} (out of service/returning to base), and ⟦{迎車|げいしゃ}→迎車：24720_geisha⟧ (dispatched to pick up a customer).\n\nCOMMON COLLOCATIONS:\n- {空車|くうしゃ}⟦の→の：09472_no⟧⟦タクシー→タクシー：00816_takushii⟧ (an available taxi)\n- {空車|くうしゃ}⟦{表示|ひょうじ}→表示：03143_hyouji⟧ (vacant indicator)\n- {空車|くうしゃ}⟦{率|りつ}→率：03802_ritsu⟧ (empty-vehicle ratio)\n\nSIMILAR WORDS:\n- {回送|かいそう}: out of service, deadheading — a taxi not accepting passengers\n- {賃走|ちんそう}: metered, occupied — a taxi currently carrying a fare",
+  "notes": "USAGE:\nMost commonly encountered on taxi signs in Japan. Japanese taxis display {空車|くうしゃ} on the rooftop light or dashboard when available. The opposite states are {賃走|ちんそう} (metered/occupied), ⟦{回送|かいそう}→回送：31253_kaisou⟧ (out of service/returning to base), and ⟦{迎車|げいしゃ}→迎車：24720_geisha⟧ (dispatched to pick up a customer).\n\nCOMMON COLLOCATIONS:\n- {空車|くうしゃ}⟦の→の：09472_no⟧⟦タクシー→タクシー：00816_takushii⟧ (an available taxi)\n- {空車|くうしゃ}⟦{表示|ひょうじ}→表示：03143_hyouji⟧ (vacant indicator)\n- {空車|くうしゃ}⟦{率|りつ}→率：03802_ritsu⟧ (empty-vehicle ratio)\n\nSIMILAR WORDS:\n- ⟦{回送|かいそう}→回送：31253_kaisou⟧: out of service, deadheading — a taxi not accepting passengers\n- {賃走|ちんそう}: metered, occupied — a taxi currently carrying a fare",
   "cross_references": [
     {
       "type": "contrast",
@@ -87,11 +87,18 @@
       "reading": "まんしゃ",
       "headword": "{満車|まんしゃ}",
       "label": "full (parking lot)"
+    },
+    {
+      "type": "contrast",
+      "target_id": "31253_kaisou",
+      "reading": "かいそう",
+      "headword": "{回送|かいそう}",
+      "label": "out of service, deadheading"
     }
   ],
   "metadata": {
     "created": "2026-03-09T06:20:44Z",
-    "modified": "2026-09-02T04:01:43Z",
+    "modified": "2026-12-14T01:54:05Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
