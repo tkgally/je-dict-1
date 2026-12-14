@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-14 (14 new entries: brainstorm and ezFurigana words)
+
+A new-entries cycle added 14 entries (34436–34449). Brainstormed from basic headwords: そこら, そこら中, そちら様, その頃, その分, のど自慢; from the education field: 校歌, 赤点. From ezFurigana lookups: 気取る, 気休め, 極論, ぎょっと, 機動隊, 決め台詞. Self-check: no flags.
+
 ### 2026-12-14 (71 candidates queued: compounds of basic words, electronics, mimetic adverbs)
 
 A candidates cycle queued 71 words from three brainstorm batches: compounds and register partners of basic headwords (両隣, 隣近所, 四十肩, 夕刻, 不惑, 愛妻, 腕利き, 腕が立つ, 鍋奉行, 地ビール, 酒癖, すまない), the electronics field (電子辞書, 電気ケトル, ルーター, ドライブレコーダー, 文字化け, 予測変換, 待ち受け), and mimetic adverbs (めっきり, くよくよ, ずらり, しんと, ぽんと, にやり, ぺこり). No closure words were waiting: every undefined word found in the examples was a fragment, a spelling of an entry, or part of an idiom that has its own entry. すいません and ファミリーレストラン were added as spellings of すみません and ファミレス instead of entries.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34409–34428). From the "affixes" gap: �
 ### 2026-12-12 (14 new entries: brainstorm and ezFurigana words)
 
 A new-entries cycle added 14 entries (34395–34408). Brainstormed (economics field and the "affixes" gap): 独占禁止法, 値崩れ, 新〜, 〜人前, 〜流, 準〜, 〜力. From ezFurigana lookups: お手元, 思い起こす, お約束, オレンジ色, オーソドックス, 帰りがけ, 返り咲く. No closure candidates were queued. The candidate 〜層 was dropped (the entry 層 already covers the suffix). Self-check: 2 flags, both applied.
-
-### 2026-12-11 (8 more new entries: brainstorm and ezFurigana words)
-
-A short new-entries cycle at the end of the run added 8 entries (34386–34388, 34390–34394): 貿易収支, 上振れ, 下振れ (economics field), 帰する (one-kanji する verbs), and お告げ, 怖じ気, オフィシャル, エノキダケ (looked up on ezFurigana and not found). 乗じる was written and then discarded before commit: it is the same verb as the existing entry 乗ずる (18394), so it was listed there as another form instead, as were 殉じる (under 殉ずる) and 断じる (under 断ずる), which were also removed from the queue. The self-check found nothing to fix.
 

@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-14",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -13033,6 +13033,18 @@
     "reviewed": 2,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "だからといって": {
+   "target": "34181_dakaratoitte",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "Whether sentence-initial or after a noun (X だからといって), the string is the set expression 'just because… doesn't mean'; a literal quotation 「だから」と言って is negligible.",
+    "model": "claude:opus",
+    "date": "2026-12-14"
    }
   },
   "だけでなく": {
