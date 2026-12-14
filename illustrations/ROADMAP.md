@@ -37,7 +37,8 @@ Laid out by Tom on 2 December 2026. Each stage ends when Tom says it has.
   (240 px square, 160 × 320 tall) and under the headword block on a phone. A diagram is a centred
   block between the header and the definitions (360 px square, 480 px wide). A click lifts the
   drawing above the entry and enlarges it, over about a second, to the entry's width (narrower if
-  the window is too short to show it whole); a click anywhere shrinks it back (Tom, 2026-12-05;
+  the window is too short to show it whole; Tom kept this on 2026-12-14 rather than full width with
+  scrolling); a click anywhere shrinks it back (Tom, 2026-12-05;
   `zoom_script` in `build/illustrations.py`).
 - **Ground.** The site has no dark mode today. The figure sets a white ground behind the drawing
   all the same, so a dark theme added later cannot make the lines vanish.
