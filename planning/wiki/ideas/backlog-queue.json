@@ -2289,10 +2289,10 @@
       "priority": 18,
       "batch_ready": true,
       "status": "open",
-      "scope_estimate": 527,
+      "scope_estimate": 302,
       "scope_measured_at": "2026-12-13",
       "severity": "medium",
-      "notes": "Measured 2026-12-01: 811 definitions in 803 entries (for example 00495 いる: 部屋に猫がいる in the explanation). validate.py and verify_furigana.py do not check this field. Seen by polish: 14058, 14069, 14079, 14853, 18100, 18334, 14083. 2026-12-13: first batch, 203 explanations in 199 entries (00301–13765 in detector order) given furigana: SudachiPy readings proposed, every one read and corrected by hand (言う read ゆう, the day-name kanji 土 火 木 日 in 〜曜日 entries, counter 〜人 as にん, 大佐/中佐/少佐 prefixes, 四字熟語, 民法典). 587 entries remain, counted with inline links excluded (the stored detect also counts kanji inside link markup, which needs no furigana). Next batch starts after 13765. 2026-12-13 (second batch): 60 more entries (13768–15094) done the same way; corrected by hand: 家 in 脚本家 → か, 渡〜 → と, 緒 → お, the parts of 結末, 飲食店 and 芸能界 → まつ, てん, かい. 527 remain; next batch starts after 15094."
+      "notes": "Measured 2026-12-01: 811 definitions in 803 entries (for example 00495 いる: 部屋に猫がいる in the explanation). validate.py and verify_furigana.py do not check this field. Seen by polish: 14058, 14069, 14079, 14853, 18100, 18334, 14083. 2026-12-13: first batch, 203 explanations in 199 entries (00301–13765 in detector order) given furigana: SudachiPy readings proposed, every one read and corrected by hand (言う read ゆう, the day-name kanji 土 火 木 日 in 〜曜日 entries, counter 〜人 as にん, 大佐/中佐/少佐 prefixes, 四字熟語, 民法典). 587 entries remain, counted with inline links excluded (the stored detect also counts kanji inside link markup, which needs no furigana). Next batch starts after 13765. 2026-12-13 (second batch): 60 more entries (13768–15094) done the same way; corrected by hand: 家 in 脚本家 → か, 渡〜 → と, 緒 → お, the parts of 結末, 飲食店 and 芸能界 → まつ, てん, かい. 527 remain; next batch starts after 15094. 2026-12-14 (third batch): 229 more entries (15095–17948) done the same way; corrected by hand: morpheme readings matched to the compound (竹林 ちく+りん, 鉱山 こう+ざん, 安否 あん+ぴ, 産毛 うぶ+げ, 浅薄 せん+ぱく, 白拍子, 散蓮華 ちりれんげ), and redundant '(reading)' parentheses after furigana removed. 302 remain; next batch starts after 17948."
     },
     {
       "id": "notes-headerless-trailing-paragraph",
