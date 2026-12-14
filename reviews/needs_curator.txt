@@ -6,7 +6,7 @@
 # rulings and what was done are in polishing/sessions/curator_2026-11-05.md. The old lines are in git history.
 # Cleared 2026-12-07 in an interactive curator session: Tom approved the recommendations for the 17 non-audio entry lines;
 # rulings and what was done are in polishing/sessions/curator_2026-12-07.md. The old lines are in git history.
-# Cleared 2026-12-14 in an interactive curator session: Tom approved the recommendations for the 12435 小さじ and 15087 微々たる lines;
+# Cleared 2026-12-14 in an interactive curator session: Tom ruled on the 世論 (05315/16145), 12435 小さじ and 15087 微々たる lines;
 # rulings are in polishing/sessions/curator_2026-12-14.md. The old lines are in git history.
 2026-10-26T02:32:25Z audio-drift — audio_maintenance.py drift warns: "left-for-human rate 3.1% is high" (this run 14 of 444 held, 3.2%; many are digit or Latin examples such as 1.5ボルト, 2.4ギガヘルツ, USB, IT).
 2026-10-27T13:46Z audio-drift — audio_maintenance.py drift warns: "left-for-human rate 2.8% is high" (this run held 1 of 475, 0.2%: 32299 異国情緒, where the TTS said いこくじょうじょう; the furigana is right).
@@ -22,4 +22,3 @@
 2026-11-05T17:24Z audio-drift — audio_maintenance.py drift still warns: "first-pass rate 78.2% is well below the baseline 92%" (recent runs; 79.8% on 2026-11-05 01:12Z). Needs-human rate 0.
 2026-11-27T01:21:02Z audio-spotcheck — please listen and rate: https://tkgally.github.io/je-dict-audio-3/review/spotcheck-2026-11-27.html (then upload the downloaded ratings file to audio/spotchecks/ in je-dict-1)
 2026-12-04T01:17Z prune-branch claude/brave-carson-9tn5y2 — absorbed
-2026-12-07T02:40Z duplicate-reading 05315 世論 (せろん) and 16145 世論 (よろん) are one word under its two readings (05315's own notes say so); merging them means retiring one ID, a curator decision. Suggest keeping 16145 (よろん, the commoner reading) with せろん noted under PRONUNCIATION. 2026-12-14: Tom approved merging under よろん; held because 05315 is a core entry and 16145 is general, so either way needs a core-tier exception (see polishing/sessions/curator_2026-12-14.md).
