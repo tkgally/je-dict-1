@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-14 (71 candidates queued: compounds of basic words, electronics, mimetic adverbs)
+
+A candidates cycle queued 71 words from three brainstorm batches: compounds and register partners of basic headwords (両隣, 隣近所, 四十肩, 夕刻, 不惑, 愛妻, 腕利き, 腕が立つ, 鍋奉行, 地ビール, 酒癖, すまない), the electronics field (電子辞書, 電気ケトル, ルーター, ドライブレコーダー, 文字化け, 予測変換, 待ち受け), and mimetic adverbs (めっきり, くよくよ, ずらり, しんと, ぽんと, にやり, ぺこり). No closure words were waiting: every undefined word found in the examples was a fragment, a spelling of an entry, or part of an idiom that has its own entry. すいません and ファミリーレストラン were added as spellings of すみません and ファミレス instead of entries.
+
 ### 2026-12-13 (7 more new entries: suffixes and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 7 entries (34429–34435): 〜順, 〜署, 〜回目 (affixes gap), and かつら, からすると, カーネーション, 〜街 (looked up on ezFurigana and not found). 21 existing links where 順 is used as a suffix (年齢順, 番号順, 小さい順) now point to 〜順. The candidate 丸〜 was dropped (丸 already has the sense "whole, entire"). Self-check: nothing to fix.
@@ -65,8 +69,4 @@ A new-entries cycle added 14 entries (34395–34408). Brainstormed (economics fi
 ### 2026-12-11 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34386–34388, 34390–34394): 貿易収支, 上振れ, 下振れ (economics field), 帰する (one-kanji する verbs), and お告げ, 怖じ気, オフィシャル, エノキダケ (looked up on ezFurigana and not found). 乗じる was written and then discarded before commit: it is the same verb as the existing entry 乗ずる (18394), so it was listed there as another form instead, as were 殉じる (under 殉ずる) and 断じる (under 断ずる), which were also removed from the queue. The self-check found nothing to fix.
-
-### 2026-12-11 (29 candidates queued: one-kanji する and じる verbs)
-
-A candidates cycle queued 29 words from the "one-kanji する verbs" gap (verbs such as 称する and 準じる, which ezFurigana lookups showed the dictionary lacked as a class): 乗じる, 免じる, 帰する, 律する, 念じる, 擁する, 服する, 欲する, 殉じる, 略する, 解する, 託する, 資する, 際する, 任じる, 奏する, 排する, 損じる, 先んじる, 冠する, 抗する, 断じる, 模する, 浴する, 窮する, 訳する, 賭する, 配する, 魅する. Four proposals were rejected as rare or not standard. No closure words were waiting.
 
