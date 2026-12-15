@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-15 (10 new entries: affixes and ezFurigana words)
+
+A new-entries cycle added 10 entries (34458–34467). Brainstormed affixes: 〜がましい, 〜めく, 〜度目, 弊〜, 不〜. From ezFurigana lookups: 口走る, 苦肉の策, 韓流, ぎくり, くだん (with 件 as its kanji spelling). Self-check: two notes softened (晴れがましい is a positive 〜がましい word; 韓流 is also read かんりゅう) and one wrong link removed (として in ぎくりとして).
+
 ### 2026-12-14 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34450–34457): six from brainstorming (両隣, 隣近所, 四十肩, 夕刻 from basic headwords; めっきり, くよくよ, mimetic adverbs) and two ezFurigana lookups, 巨漢 and きらり. Self-check: one tag fixed.
@@ -65,8 +69,4 @@ A candidates cycle queued 71 words from three brainstorm batches: compounds and 
 ### 2026-12-13 (7 more new entries: suffixes and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 7 entries (34429–34435): 〜順, 〜署, 〜回目 (affixes gap), and かつら, からすると, カーネーション, 〜街 (looked up on ezFurigana and not found). 21 existing links where 順 is used as a suffix (年齢順, 番号順, 小さい順) now point to 〜順. The candidate 丸〜 was dropped (丸 already has the sense "whole, entire"). Self-check: nothing to fix.
-
-### 2026-12-13 (20 new entries: affixes and ezFurigana words)
-
-A new-entries cycle added 20 entries (34409–34428). From the "affixes" gap: 〜園, 〜院, 〜別, 〜柄, 〜汁, 〜漬け, 〜病, 〜症, 〜難. From ezFurigana lookups: 大〜 (おお), おぼろ, 〜回戦, 海戦, 係官, 化する, 過多, カタルシス, 片割れ, カトリック, 喝. 30 existing links where 別, 柄 or 難 was used as a suffix (男女別, チェック柄, 経営難) were pointed to the new suffix entries. The candidate 〜鍋 was dropped (鍋 already has the hot-pot sense). Self-check: 2 flags, both applied.
 
