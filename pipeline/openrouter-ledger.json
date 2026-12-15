@@ -1,78 +1,15 @@
 {
   "_doc": "Daily OpenRouter spend ledger for the accuracy-review mode. Auto-reset by date (UTC). The Routine appends each accuracy-review run's estimated spend to 'spent_usd' and 'calls'. 'daily_cap_usd' is kept in sync with routine-config.json openrouter.daily_cap_usd.",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "daily_cap_usd": 15.0,
-  "spent_usd": 2.8356,
+  "spent_usd": 4.9994,
   "calls": [
     {
-      "ts": "2026-12-14T01:24:15Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 13,
-      "est_usd": 0.0852
-    },
-    {
-      "ts": "2026-12-14T01:36:42Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 178,
-      "est_usd": 0.0828
-    },
-    {
-      "ts": "2026-12-14T01:39:06Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 100,
-      "est_usd": 0.058
-    },
-    {
-      "ts": "2026-12-14T01:40:52Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 100,
-      "est_usd": 0.0473
-    },
-    {
-      "ts": "2026-12-14T02:06:40Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 55,
-      "est_usd": 0.3599
-    },
-    {
-      "ts": "2026-12-14T02:17:18Z",
-      "mode": "conjugation-check",
-      "phase": "conjugation-check",
-      "entries": 9,
-      "est_usd": 0.0
-    },
-    {
-      "ts": "2026-12-14T02:30:24Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 16,
-      "est_usd": 0.1039
-    },
-    {
-      "ts": "2026-12-14T02:45:52Z",
+      "ts": "2026-12-15T01:28:27Z",
       "mode": "accuracy-review",
       "phase": "accuracy-review",
-      "entries": 300,
-      "est_usd": 1.9809
-    },
-    {
-      "ts": "2026-12-14T02:57:08Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 6,
-      "est_usd": 0.0401
-    },
-    {
-      "ts": "2026-12-14T03:09:25Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 12,
-      "est_usd": 0.0775
+      "entries": 759,
+      "est_usd": 4.9994
     }
   ]
 }
