@@ -1516,3 +1516,12 @@ where new-entry batches inevitably sit as they extend the corpus.
 the directory it implies (`30495 → entries/30000/`) and, better, to warn when a batch of the
 requested size would cross a boundary. One line of output removes a class of error that
 currently depends on `validate.py` catching it after the files are written.
+
+## definition-explanation-bare-kanji: kanji without furigana in `definitions[].explanation` (resolved 2026-12-15)
+
+Measured 2026-12-01 at 811 explanations in 803 entries; neither `validate.py` nor `verify_furigana.py`
+read this field. Four Routine batches (2026-12-13 to 2026-12-15) gave every bare kanji furigana:
+SudachiPy proposed readings and each was read and set by hand (morpheme readings inside compounds,
+counters, day-name kanji, 四字熟語, okurigana kept outside the braces). Zero remain with links excluded.
+`validate.py` now fails an entry with a bare kanji in an explanation
+(`find_bare_kanji_explanation_errors`, test `build/tests/test_validate_explanation_kanji.py`).
