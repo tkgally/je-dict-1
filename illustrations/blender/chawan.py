@@ -14,6 +14,9 @@ def wall_r(v):
     return 5.8
 
 
+AZ, EL = -40, 29
+
+
 def build():
     s = Scene()
     foot = [(0, 0.3), (2.05, 0.3), (2.15, 0.0), (2.55, 0.0), (2.6, 0.45)]
@@ -24,7 +27,7 @@ def build():
     # cooked rice (redrawn 2026-12-13 at Tom's request): a mound built of the grains themselves.
     # A smooth core sits just under them, unshaded, so no other substance shows between grains, and
     # the grains form the outline of the heap (lesson 34).
-    prof = catmull([(5.25, 5.5), (4.6, 6.4), (3.2, 7.0), (1.6, 7.3), (0.0, 7.4)], per=10)
+    prof = catmull([(5.25, 5.5), (4.6, 6.45), (3.2, 7.2), (1.6, 7.55), (0.0, 7.65)], per=10)
     core = [(r, z - 0.12) for r, z in prof]
     s.lathe("rice", [(0, 3.0), (4.7, 3.0)] + core, seg=128, style={"shade": False, "shadow": False, "contour": "d"})
     pr = sorted(prof)                      # (r, z) by radius, the same points the lathe uses (lesson 32)
@@ -36,23 +39,30 @@ def build():
     def slope(r):
         h = 0.05
         return (mz(r + h) - mz(r - h)) / (2 * h)
+    # Redrawn again 2026-12-15 (Tom, 2026-12-14): grains packed and touching over the whole visible
+    # surface, front included, and a little larger toward the viewer, smaller at the back, so the
+    # heap shows its perspective. Spacing is less than a grain's length, so neighbours touch.
+    va = math.radians(AZ)
+    def near(x, y):                       # +5 at the front of the heap (toward the viewer), -5 at the back
+        return x * math.sin(va) - y * math.cos(va)
     random.seed(11)
     placed = []
-    for i in range(40000):
-        if len(placed) >= 520:
+    for i in range(200000):
+        if len(placed) >= 1300:
             break
-        r = 5.0 * math.sqrt(random.random())
+        r = 5.15 * math.sqrt(random.random())
         a = random.uniform(0, 2 * math.pi)
         x, y = r * math.cos(a), r * math.sin(a)
-        if any((x - q[0]) ** 2 + (y - q[1]) ** 2 < 0.48 ** 2 for q in placed):
+        f = 1.0 + 0.2 * near(x, y) / 5.0      # 0.8 at the back to 1.2 at the front
+        if any((x - q[0]) ** 2 + (y - q[1]) ** 2 < (0.33 * (f + q[2]) / 2) ** 2 for q in placed):
             continue
-        placed.append((x, y))
-        z = mz(r) - 0.02
+        placed.append((x, y, f))
+        z = mz(r) - 0.03
         # tilt the grain to lie on the slope of the mound, then turn it at random about the normal
         tilt = math.degrees(math.atan(slope(r)))
         M = (move(x, y, z) @ rot("Z", math.degrees(a)) @ rot("Y", -tilt)
              @ rot("Z", random.uniform(0, 180)) @ rot("X", random.uniform(-25, 25)))
-        s.ball(f"g{i}", r=0.36, scale=(1.0, 0.42, 0.38), seg=14, M=M,
+        s.ball(f"g{i}", r=0.40 * f, scale=(1.0, 0.45, 0.4), seg=12, M=M,
                style={"shade": False, "shadow": False, "contour": "d"})
     # painted decoration: a double band under the rim and one above the foot
     def surf(u, v):
@@ -81,6 +91,5 @@ def build():
 
 
 if __name__ == "__main__":
-    az = float(sys.argv[2]) if len(sys.argv) > 2 else -30
-    d = build().render("chawan", "茶碗 (chawan, rice bowl)", az=az, el=24, ground=0.0, shade_at=0.12, shadow_len=0.04)
+    d = build().render("chawan", "茶碗 (chawan, rice bowl)", az=AZ, el=EL, ground=0.0, shade_at=0.12, shadow_len=0.04)
     save(d, "chawan", png=sys.argv[1] if len(sys.argv) > 1 else None)

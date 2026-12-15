@@ -233,6 +233,15 @@ From the Routine redraw of 13 December 2026:
     `bl.py`): their outlines are then drawn at the inner weight, not the heavy outline weight, which
     otherwise turns a mass of grains black.
 
+From the Routine cycle of 15 December 2026:
+
+35. **Perspective in a mass of small parts comes from their size.** The renderer is orthographic, so
+    grains of one size look equally near. Scale each piece by its distance toward the viewer (about ±20%
+    across the 茶碗), and space them closer than their length so they touch (Tom, 2026-12-14).
+36. **A dark-hatched gap does not say "opening".** Seen through the gap beside a slid 障子, a hatched
+    surface was read as a wall, a shadow or a third panel. An opening needs something recognisable
+    beyond it, or a view that shows its depth.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

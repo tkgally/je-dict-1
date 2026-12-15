@@ -68,6 +68,8 @@ Add a row for every photograph consulted, before the drawing is shown to Tom.
 | 茶碗 | [File:Rice_seasoned_with_Natto.jpg](https://commons.wikimedia.org/wiki/File:Rice_seasoned_with_Natto.jpg) | Qbwr8296 | CC BY-SA 4.0 | 2026-12-12 | Bowl seen from a little above; rim and wall |
 | 傘 | [File:Black_Umbrella_(4745928736).jpg](https://commons.wikimedia.org/wiki/File:Black_Umbrella_(4745928736).jpg) | nathanmac87 | CC BY 2.0 | 2026-12-12 | Underside: ribs, stretchers, runner; eight panels |
 | 傘 | [File:Umbrella_-_Paraguas.jpg](https://commons.wikimedia.org/wiki/File:Umbrella_-_Paraguas.jpg) | Art DiNo | CC BY-SA 2.0 | 2026-12-12 | Open umbrella from the side: canopy depth, shaft length |
+| 障子 | [File:Shouji_(Paper_Sliding-Door).jpg](https://commons.wikimedia.org/wiki/File:Shouji_(Paper_Sliding-Door).jpg) | Hideyuki KAMON | CC BY-SA 2.0 | 2026-12-15 | Frame, lattice of paper panes, proportions of the bars |
+| 障子 | [File:Shōji_and_Engawa_of_the_former_Miura_residence_6-10_Reisenmachi_Hakata-ku_Fukuoka_20240119.jpg](https://commons.wikimedia.org/wiki/File:Sh%C5%8Dji_and_Engawa_of_the_former_Miura_residence_6-10_Reisenmachi_Hakata-ku_Fukuoka_20240119.jpg) | LLAAYY | CC BY 4.0 | 2026-12-15 | Panels with kick panels in a sill and lintel, one slid open; grid of four columns |
 
 Sizes that are facts rather than images (a shamisen is about 97 cm long; a kendama about 16 cm) come
 from general knowledge and were checked against the photographs.
