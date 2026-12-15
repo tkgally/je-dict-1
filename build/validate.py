@@ -357,6 +357,31 @@ def find_bare_kanji_headword_errors(entry: dict) -> list[str]:
     return []
 
 
+def find_bare_kanji_explanation_errors(entry: dict) -> list[str]:
+    """Error if a `definitions[].explanation` contains kanji outside furigana or a link.
+
+    The explanation is shown on the entry page under each gloss. The cleanup
+    sweep (backlog item definition-explanation-bare-kanji, 2026-12-13 to
+    2026-12-15) brought the dictionary to zero, so any bare kanji here is a new
+    regression: wrap it as {漢字|かんじ} (the inline linker leaves links alone).
+    """
+    if not isinstance(entry, dict):
+        return []
+    errors = []
+    for i, d in enumerate(entry.get('definitions') or []):
+        text = d.get('explanation') if isinstance(d, dict) else None
+        if not isinstance(text, str):
+            continue
+        stripped = re.sub(r'\{[^{}]*\}|⟦[^⟧]*⟧', '', text)
+        m = KANJI_CHAR_RE.search(stripped)
+        if m:
+            errors.append(
+                f"Bare kanji in 'definitions[{i}].explanation': {m.group(0)!r} has no furigana "
+                f"(wrap with {{kanji|reading}})"
+            )
+    return errors
+
+
 def find_furigana_brace_warnings(entry: dict) -> list[str]:
     """Warnings for a pipe-less brace group that contains kanji, e.g. `{稀}`."""
     warnings = []
@@ -581,6 +606,7 @@ def validate_entry_file(file_path: Path, schema: dict, all_ids: set, validator: 
     # only fire with --ratchet.
     errors.extend(find_furigana_brace_errors(entry))
     errors.extend(find_bare_kanji_headword_errors(entry))
+    errors.extend(find_bare_kanji_explanation_errors(entry))
     errors.extend(find_latin_furigana_errors(entry))
     errors.extend(find_fullwidth_alnum_errors(entry))
     if RATCHET:

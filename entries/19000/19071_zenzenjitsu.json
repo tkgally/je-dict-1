@@ -9,7 +9,7 @@
     {
       "sense_number": 1,
       "gloss": "two days before (a specified event or date)",
-      "explanation": "The day that is two days before a referenced event or date. Unlike 一昨日 (the day before yesterday, relative to today), 前々日 is used relative to any specified date."
+      "explanation": "The day that is two days before a referenced event or date. Unlike {一昨日|おととい} (the day before yesterday, relative to today), {前々日|ぜんぜんじつ} is used relative to any specified date."
     }
   ],
   "examples": [
@@ -44,7 +44,7 @@
       "notes": null
     }
   ],
-  "notes": "{前々日|ぜんぜんじつ} means two days before a specified event or date — always relative to that event, not to the present.\n\nETYMOLOGY:\nCompound of {前々|ぜんぜん} (two before) + {日|じつ} (day).\n\nRELATED WORDS:\n- ⟦{前日|ぜんじつ}→前日：03108_zenjitsu⟧: the day before (an event)\n- ⟦{翌日|よくじつ}→翌日：17960_yokujitsu⟧: the day after (an event)\n- {翌々日|よくよくじつ}: two days after (an event)\n\nSIMILAR WORDS:\n- {一昨日|おととい}: the day before yesterday — counted from today; {前々日|ぜんぜんじつ} counts from a specified date or event and is more formal, common in written notices and schedules",
+  "notes": "{前々日|ぜんぜんじつ} means two days before a specified event or date — always relative to that event, not to the present.\n\nETYMOLOGY:\nCompound of {前々|ぜんぜん} (two before) + {日|じつ} (day).\n\nRELATED WORDS:\n- ⟦{前日|ぜんじつ}→前日：03108_zenjitsu⟧: the day before (an event)\n- ⟦{翌日|よくじつ}→翌日：17960_yokujitsu⟧: the day after (an event)\n- ⟦{翌々日|よくよくじつ}→翌々日：34094_yokuyokujitsu⟧: two days after (an event)\n\nSIMILAR WORDS:\n- {一昨日|おととい}: the day before yesterday — counted from today; {前々日|ぜんぜんじつ} counts from a specified date or event and is more formal, common in written notices and schedules",
   "schema_version": "2.0",
   "cross_references": [
     {
@@ -67,6 +67,13 @@
       "reading": "ぜんぜんげつ",
       "headword": "{前々月|ぜんぜんげつ}",
       "label": "the month before last"
+    },
+    {
+      "type": "related",
+      "target_id": "34094_yokuyokujitsu",
+      "reading": "よくよくじつ",
+      "headword": "{翌々日|よくよくじつ}",
+      "label": "two days after"
     }
   ],
   "metadata": {
@@ -82,6 +89,6 @@
       ]
     },
     "created": "2026-03-24T04:47:36Z",
-    "modified": "2026-10-19T00:57:41Z"
+    "modified": "2026-12-15T02:16:40Z"
   }
 }

@@ -2281,18 +2281,18 @@
     {
       "id": "definition-explanation-bare-kanji",
       "title": "Bare kanji (no furigana) in definitions[].explanation",
-      "source": "polishing/observations.md 2026-11-29 [tooling]",
+      "source": "planning/wiki/ideas/tooling-backlog-resolved.md#definition-explanation-bare-kanji",
       "detect": "python3 - <<'X'\nimport json,glob,re\nfor f in sorted(glob.glob('entries/*/*.json')):\n    for d in json.load(open(f)).get('definitions') or []:\n        if re.search(r'[\\u4e00-\\u9fff]', re.sub(r'\\{[^}]*\\}','',d.get('explanation') or '')): print(f); break\nX",
       "filter": "kanji outside a {漢字|かんじ} wrapper or a link",
       "fix_type": "add furigana by hand (the reading is known from context) or move the Japanese out of the English explanation",
       "verify": "detect returns 0; then add the check to validate.py",
       "priority": 18,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 302,
-      "scope_measured_at": "2026-12-13",
+      "status": "resolved",
+      "scope_estimate": 0,
+      "scope_measured_at": "2026-12-15",
       "severity": "medium",
-      "notes": "Measured 2026-12-01: 811 definitions in 803 entries (for example 00495 いる: 部屋に猫がいる in the explanation). validate.py and verify_furigana.py do not check this field. Seen by polish: 14058, 14069, 14079, 14853, 18100, 18334, 14083. 2026-12-13: first batch, 203 explanations in 199 entries (00301–13765 in detector order) given furigana: SudachiPy readings proposed, every one read and corrected by hand (言う read ゆう, the day-name kanji 土 火 木 日 in 〜曜日 entries, counter 〜人 as にん, 大佐/中佐/少佐 prefixes, 四字熟語, 民法典). 587 entries remain, counted with inline links excluded (the stored detect also counts kanji inside link markup, which needs no furigana). Next batch starts after 13765. 2026-12-13 (second batch): 60 more entries (13768–15094) done the same way; corrected by hand: 家 in 脚本家 → か, 渡〜 → と, 緒 → お, the parts of 結末, 飲食店 and 芸能界 → まつ, てん, かい. 527 remain; next batch starts after 15094. 2026-12-14 (third batch): 229 more entries (15095–17948) done the same way; corrected by hand: morpheme readings matched to the compound (竹林 ちく+りん, 鉱山 こう+ざん, 安否 あん+ぴ, 産毛 うぶ+げ, 浅薄 せん+ぱく, 白拍子, 散蓮華 ちりれんげ), and redundant '(reading)' parentheses after furigana removed. 302 remain; next batch starts after 17948."
+      "notes": "Measured 2026-12-01: 811 definitions in 803 entries (for example 00495 いる: 部屋に猫がいる in the explanation). validate.py and verify_furigana.py do not check this field. Seen by polish: 14058, 14069, 14079, 14853, 18100, 18334, 14083. 2026-12-13: first batch, 203 explanations in 199 entries (00301–13765 in detector order) given furigana: SudachiPy readings proposed, every one read and corrected by hand (言う read ゆう, the day-name kanji 土 火 木 日 in 〜曜日 entries, counter 〜人 as にん, 大佐/中佐/少佐 prefixes, 四字熟語, 民法典). 587 entries remain, counted with inline links excluded (the stored detect also counts kanji inside link markup, which needs no furigana). Next batch starts after 13765. 2026-12-13 (second batch): 60 more entries (13768–15094) done the same way; corrected by hand: 家 in 脚本家 → か, 渡〜 → と, 緒 → お, the parts of 結末, 飲食店 and 芸能界 → まつ, てん, かい. 527 remain; next batch starts after 15094. 2026-12-14 (third batch): 229 more entries (15095–17948) done the same way; corrected by hand: morpheme readings matched to the compound (竹林 ちく+りん, 鉱山 こう+ざん, 安否 あん+ぴ, 産毛 うぶ+げ, 浅薄 せん+ぱく, 白拍子, 散蓮華 ちりれんげ), and redundant '(reading)' parentheses after furigana removed. 302 remain; next batch starts after 17948. 2026-12-15 (fourth and last batch): the remaining 302 explanations in 299 entries (17956–34278) given furigana the same way; corrected by hand: 一昨日 おととい, 前々日 ぜんぜんじつ, 天干 てんかん, 土/水 as elements ど/すい, 町 as municipality ちょう (町民, 市区町村 しくちょうそん), 貴様's parts き+さま, 継子扱い ままこ, 四十九日 しじゅうくにち, 二十四節気 にじゅうしせっき, 四字熟語 よじじゅくご, 上手 かみて (stage), 小汚い こ, prefix 女 じょ, okurigana split out of compounds (申し訳, 取り越し苦労 ぐろう, 素っ気). Zero remain (links excluded). validate.py now rejects bare kanji in definitions[].explanation (find_bare_kanji_explanation_errors; test build/tests/test_validate_explanation_kanji.py)."
     },
     {
       "id": "notes-headerless-trailing-paragraph",
