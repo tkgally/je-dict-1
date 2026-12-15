@@ -42,6 +42,7 @@ to make the drawings look natural.
   weight in `pipeline/routine-config.json`. Do not start stage 4 (the review interface) until
   Tom says so.
 - **2026-12-13:** the Routine redrew 茶碗 (`chawan`) after Tom's `revise` (rice now built of grains) and published it again; it waits for his verdict.
+- **2026-12-15:** the Routine redrew 茶碗 a second time after Tom's 14 December note (packed, touching grains, larger in front, new angle) and published it; blind checks found the rice a dense texture at 240 px. 障子 (`shoji`) was drawn and left `drafted`: the gap beside the slid panel did not read as an opening.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).

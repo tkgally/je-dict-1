@@ -251,3 +251,27 @@ with cooked rice" (茶碗, ご飯); it also said the flowers look flat near the 
 close to the cross-hatched shadow, and at 240 px the grains look a little like seeds. **Published.**
 Possibly still weak: the grains are uniform in size. No new word was drawn this cycle (time), and the
 entry page was not rebuilt locally: the slug, size and placement are unchanged.
+
+## 2026-12-15 — Routine illustrations cycle (00:15 UTC run, cycle 3)
+
+**茶碗 (`chawan`, 01019) redrawn a second time**, as Tom asked on 2026-12-14. The rice is now about
+1,300 grains placed so that neighbours touch (centre spacing less than a grain's length) over the whole
+mound, front included; each grain is scaled by its distance toward the viewer, about 20% larger at the
+front and 20% smaller at the back; the view moved from az -30, el 24 to az -40, el 29; the heap is a
+little higher (apex 7.65 cm, was 7.4). Three blind checks (each a fresh agent, 240 px) all named it a
+rice bowl of cooked rice (茶碗, ご飯茶碗). All three said the packed grains read as a dense texture at
+240 px ("seeds", "gravel"); between rounds the grains were made fewer and a little larger, which
+lightened it. They contradicted each other on the heap (too flat; too high). **Published** in answer
+to Tom's note. Possibly still weak: the dense texture of the rice at phone size, which follows from
+packing the grains; Tom should judge whether it reads as rice.
+
+**障子 (`shoji`, 04201) drawn, left drafted.** Two shōji in a sill and lintel between two posts, the
+front one slid across the back one, lattice bars as single strokes over unshaded paper, a wooden kick
+panel with a little grain, and the room beyond hatched dark in the gap. All three blind checks named
+it a shōji, but the second and third still could not tell what the hatched gap was (an opening, a
+wall, a third panel), and found the partly hidden back panel confusing. **Drafted, not published**
+(three rounds). It stays in the queue. A next attempt might show the doors from inside a room with
+the gap opening onto something legible (a veranda edge, a garden line), or show a single panel.
+
+**Skipped** 風呂敷 for this cycle (knotted cloth is beyond this toolchain at present; left queued),
+and 座布団 (an earlier drafted attempt; see 2026-12-08).
