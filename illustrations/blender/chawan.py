@@ -29,7 +29,7 @@ def build():
     # the grains form the outline of the heap (lesson 34).
     prof = catmull([(5.25, 5.5), (4.6, 6.45), (3.2, 7.2), (1.6, 7.55), (0.0, 7.65)], per=10)
     core = [(r, z - 0.12) for r, z in prof]
-    s.lathe("rice", [(0, 3.0), (4.7, 3.0)] + core, seg=128, style={"shade": False, "shadow": False, "contour": "d"})
+    s.lathe("rice", [(0, 3.0), (4.7, 3.0)] + core, seg=128, style={"shade": False, "shadow": False, "contour": "f"})
     pr = sorted(prof)                      # (r, z) by radius, the same points the lathe uses (lesson 32)
     def mz(r):
         for (r0, z0), (r1, z1) in zip(pr, pr[1:]):
@@ -39,6 +39,11 @@ def build():
     def slope(r):
         h = 0.05
         return (mz(r + h) - mz(r - h)) / (2 * h)
+    # Lines thinned 2026-12-16 (Tom chose it from a side-by-side preview): the grains' outlines and
+    # the joins where grains meet are at the fine weight (0.6), so the packed heap reads as white
+    # rice rather than a dark, gravelly texture at 240 px. In the published SVG the grain joins were
+    # moved from the "d" pass to "f" by hand (strokes lying along the rice contours); a re-render from
+    # this file puts those joins back at "d" until bl.py can give a solid's intersections its weight.
     # Redrawn again 2026-12-15 (Tom, 2026-12-14): grains packed and touching over the whole visible
     # surface, front included, and a little larger toward the viewer, smaller at the back, so the
     # heap shows its perspective. Spacing is less than a grain's length, so neighbours touch.
@@ -63,7 +68,7 @@ def build():
         M = (move(x, y, z) @ rot("Z", math.degrees(a)) @ rot("Y", -tilt)
              @ rot("Z", random.uniform(0, 180)) @ rot("X", random.uniform(-25, 25)))
         s.ball(f"g{i}", r=0.40 * f, scale=(1.0, 0.45, 0.4), seg=12, M=M,
-               style={"shade": False, "shadow": False, "contour": "d"})
+               style={"shade": False, "shadow": False, "contour": "f"})
     # painted decoration: a double band under the rim and one above the foot
     def surf(u, v):
         r = wall_r(v)

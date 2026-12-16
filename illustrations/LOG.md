@@ -275,3 +275,14 @@ the gap opening onto something legible (a veranda edge, a garden line), or show 
 
 **Skipped** 風呂敷 for this cycle (knotted cloth is beyond this toolchain at present; left queued),
 and 座布団 (an earlier drafted attempt; see 2026-12-08).
+
+## 2026-12-16 — Tom's ruling on 茶碗 (interactive)
+
+**茶碗 (`chawan`, 01019) approved with thinner grain lines.** Tom compared the 2026-12-14 drawing,
+the 2026-12-15 redraw and a preview of the 2026-12-15 redraw with only the rice lines thinned, at
+240 px and 120 px, and chose the thinned one. The packed grains drawn at the inner weight (1.0) made
+the heap read dark and gravelly at 240 px; at the fine weight (0.6) it reads as white rice. In the
+SVG the rice contour pass and the grain joins (strokes of the "d" crease/intersection pass lying
+along the rice contours) moved to a new `chawan-f` class; bowl, rim, bands and foot keep their
+weights. `blender/chawan.py` now asks for `contour: "f"` on the rice; its comment notes that a
+re-render puts the grain joins back at "d" until `bl.py` can weight a solid's intersections.
