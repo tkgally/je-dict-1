@@ -286,3 +286,21 @@ SVG the rice contour pass and the grain joins (strokes of the "d" crease/interse
 along the rice contours) moved to a new `chawan-f` class; bowl, rim, bands and foot keep their
 weights. `blender/chawan.py` now asks for `contour: "f"` on the rice; its comment notes that a
 re-render puts the grain joins back at "d" until `bl.py` can weight a solid's intersections.
+
+## 2026-12-16 — Routine illustrations cycle
+
+**土鍋 (`donabe`, 07949) drawn and published.** A wide, shallow earthenware pot about 21 cm across with
+a thick rim and lid seat, two short ear handles curling up from the rim, and a high domed lid with
+throwing ridges (rings following the dome's own profile), a small steam hole facing the viewer and a
+hollow ring knob; az -20, el 22. One round of changes after the first render (the ears were thin sticks;
+the body a little deep; the steam hole at the side). Blind check (fresh agent, 240 px): "an earthenware
+cooking pot with a lid, the kind used for hot-pot dishes: a donabe (土鍋)", naming the side handles, ring
+knob and steam hole; its remarks on the ridged lid, the busy rim and the hatching describe intended
+features. Possibly weak: it does not look specifically like clay (the agent said it could pass for a
+casserole); the ridges are the main cue.
+
+**鈴 (`suzu`, 03890) drawn, left drafted.** A small round bell with a raised middle band, a loop on a
+boss, and a slit with round end holes painted on the lower half. All three blind checks named it a
+jingle bell (鈴), but each read the slit as a painted band, a seam or a mouth rather than an opening, and
+the middle band as a lid edge. Drafted after three rounds; it stays in the queue. Lesson 37: cut the slit
+into the shell next time.
