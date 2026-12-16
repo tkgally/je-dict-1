@@ -3,7 +3,7 @@
   "headword": "{乱走|らんそう}",
   "reading": "らんそう",
   "romaji": "ransou",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "reckless driving; running amok",
   "definitions": [
     {
@@ -84,17 +84,20 @@
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "transportation"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     },
     "schema_version": "2.0",
     "created": "2026-05-03T00:00:00Z",
-    "modified": "2026-10-28T13:12:39Z"
+    "modified": "2026-12-16T13:09:40Z"
   },
   "cross_references": [
     {
@@ -118,5 +121,95 @@
       "headword": "{逃走|とうそう}",
       "label": "fleeing"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{乱走|らんそう}する",
+        "negative": "{乱走|らんそう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{乱走|らんそう}します",
+        "negative": "{乱走|らんそう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{乱走|らんそう}した",
+        "negative": "{乱走|らんそう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{乱走|らんそう}しました",
+        "negative": "{乱走|らんそう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{乱走|らんそう}して",
+        "negative": "{乱走|らんそう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{乱走|らんそう}している",
+        "negative": "{乱走|らんそう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{乱走|らんそう}しています",
+        "negative": "{乱走|らんそう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{乱走|らんそう}していた",
+        "negative": "{乱走|らんそう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{乱走|らんそう}していました",
+        "negative": "{乱走|らんそう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{乱走|らんそう}すれば",
+        "negative": "{乱走|らんそう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{乱走|らんそう}したら",
+        "negative": "{乱走|らんそう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{乱走|らんそう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{乱走|らんそう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{乱走|らんそう}できる",
+        "negative": "{乱走|らんそう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{乱走|らんそう}される",
+        "negative": "{乱走|らんそう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{乱走|らんそう}させる",
+        "negative": "{乱走|らんそう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{乱走|らんそう}しろ",
+        "negative": "{乱走|らんそう}するな"
+      }
+    ]
+  }
 }

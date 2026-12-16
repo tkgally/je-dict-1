@@ -2,7 +2,7 @@
   "id": "05534_shouchou",
   "headword": "{象徴|しょうちょう}",
   "reading": "しょうちょう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "symbol; emblem",
   "definitions": [
     {
@@ -83,18 +83,111 @@
   ],
   "metadata": {
     "created": "2026-01-16T07:49:47Z",
-    "modified": "2026-11-06T10:37:23Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{象徴|しょうちょう}する",
+        "negative": "{象徴|しょうちょう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{象徴|しょうちょう}します",
+        "negative": "{象徴|しょうちょう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{象徴|しょうちょう}した",
+        "negative": "{象徴|しょうちょう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{象徴|しょうちょう}しました",
+        "negative": "{象徴|しょうちょう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{象徴|しょうちょう}して",
+        "negative": "{象徴|しょうちょう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{象徴|しょうちょう}している",
+        "negative": "{象徴|しょうちょう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{象徴|しょうちょう}しています",
+        "negative": "{象徴|しょうちょう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{象徴|しょうちょう}していた",
+        "negative": "{象徴|しょうちょう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{象徴|しょうちょう}していました",
+        "negative": "{象徴|しょうちょう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{象徴|しょうちょう}すれば",
+        "negative": "{象徴|しょうちょう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{象徴|しょうちょう}したら",
+        "negative": "{象徴|しょうちょう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{象徴|しょうちょう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{象徴|しょうちょう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{象徴|しょうちょう}できる",
+        "negative": "{象徴|しょうちょう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{象徴|しょうちょう}される",
+        "negative": "{象徴|しょうちょう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{象徴|しょうちょう}させる",
+        "negative": "{象徴|しょうちょう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{象徴|しょうちょう}しろ",
+        "negative": "{象徴|しょうちょう}するな"
+      }
+    ]
   }
 }

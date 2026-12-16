@@ -2,7 +2,7 @@
   "id": "04146_koutai",
   "headword": "{交替|こうたい}",
   "reading": "こうたい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "alternation, change, shift, relief",
   "definitions": [
     {
@@ -97,19 +97,22 @@
   ],
   "metadata": {
     "created": "2026-01-13T14:00:38Z",
-    "modified": "2026-09-19T12:38:12Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "change",
         "work"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -119,5 +122,95 @@
       "headword": "{交代|こうたい}",
       "note": "replacement (交代)"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{交替|こうたい}する",
+        "negative": "{交替|こうたい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{交替|こうたい}します",
+        "negative": "{交替|こうたい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{交替|こうたい}した",
+        "negative": "{交替|こうたい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{交替|こうたい}しました",
+        "negative": "{交替|こうたい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{交替|こうたい}して",
+        "negative": "{交替|こうたい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{交替|こうたい}している",
+        "negative": "{交替|こうたい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{交替|こうたい}しています",
+        "negative": "{交替|こうたい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{交替|こうたい}していた",
+        "negative": "{交替|こうたい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{交替|こうたい}していました",
+        "negative": "{交替|こうたい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{交替|こうたい}すれば",
+        "negative": "{交替|こうたい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{交替|こうたい}したら",
+        "negative": "{交替|こうたい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{交替|こうたい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{交替|こうたい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{交替|こうたい}できる",
+        "negative": "{交替|こうたい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{交替|こうたい}される",
+        "negative": "{交替|こうたい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{交替|こうたい}させる",
+        "negative": "{交替|こうたい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{交替|こうたい}しろ",
+        "negative": "{交替|こうたい}するな"
+      }
+    ]
+  }
 }

@@ -2,7 +2,7 @@
   "id": "05401_ichijiteishi",
   "headword": "{一時停止|いちじていし}",
   "reading": "いちじていし",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "pause; temporary stop",
   "definitions": [
     {
@@ -158,12 +158,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T05:48:20Z",
-    "modified": "2026-11-06T10:37:23Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "legal"
@@ -172,7 +173,99 @@
       "politeness": "plain",
       "semantic": [
         "technology"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{一時停止|いちじていし}する",
+        "negative": "{一時停止|いちじていし}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{一時停止|いちじていし}します",
+        "negative": "{一時停止|いちじていし}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{一時停止|いちじていし}した",
+        "negative": "{一時停止|いちじていし}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{一時停止|いちじていし}しました",
+        "negative": "{一時停止|いちじていし}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{一時停止|いちじていし}して",
+        "negative": "{一時停止|いちじていし}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{一時停止|いちじていし}している",
+        "negative": "{一時停止|いちじていし}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{一時停止|いちじていし}しています",
+        "negative": "{一時停止|いちじていし}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{一時停止|いちじていし}していた",
+        "negative": "{一時停止|いちじていし}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{一時停止|いちじていし}していました",
+        "negative": "{一時停止|いちじていし}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{一時停止|いちじていし}すれば",
+        "negative": "{一時停止|いちじていし}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{一時停止|いちじていし}したら",
+        "negative": "{一時停止|いちじていし}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{一時停止|いちじていし}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{一時停止|いちじていし}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{一時停止|いちじていし}できる",
+        "negative": "{一時停止|いちじていし}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{一時停止|いちじていし}される",
+        "negative": "{一時停止|いちじていし}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{一時停止|いちじていし}させる",
+        "negative": "{一時停止|いちじていし}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{一時停止|いちじていし}しろ",
+        "negative": "{一時停止|いちじていし}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "04171_sakujo",
   "headword": "{削除|さくじょ}",
   "reading": "さくじょ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "deletion, removal, elimination",
   "definitions": [
     {
@@ -83,18 +83,111 @@
   ],
   "metadata": {
     "created": "2026-01-13T14:00:18Z",
-    "modified": "2026-12-05T01:18:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "technology"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{削除|さくじょ}する",
+        "negative": "{削除|さくじょ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{削除|さくじょ}します",
+        "negative": "{削除|さくじょ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{削除|さくじょ}した",
+        "negative": "{削除|さくじょ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{削除|さくじょ}しました",
+        "negative": "{削除|さくじょ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{削除|さくじょ}して",
+        "negative": "{削除|さくじょ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{削除|さくじょ}している",
+        "negative": "{削除|さくじょ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{削除|さくじょ}しています",
+        "negative": "{削除|さくじょ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{削除|さくじょ}していた",
+        "negative": "{削除|さくじょ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{削除|さくじょ}していました",
+        "negative": "{削除|さくじょ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{削除|さくじょ}すれば",
+        "negative": "{削除|さくじょ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{削除|さくじょ}したら",
+        "negative": "{削除|さくじょ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{削除|さくじょ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{削除|さくじょ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{削除|さくじょ}できる",
+        "negative": "{削除|さくじょ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{削除|さくじょ}される",
+        "negative": "{削除|さくじょ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{削除|さくじょ}させる",
+        "negative": "{削除|さくじょ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{削除|さくじょ}しろ",
+        "negative": "{削除|さくじょ}するな"
+      }
+    ]
   }
 }

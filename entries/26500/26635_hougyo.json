@@ -3,7 +3,7 @@
   "headword": "{放魚|ほうぎょ}",
   "reading": "ほうぎょ",
   "romaji": "hougyo",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "releasing fish; fish stocking",
   "definitions": [
     {
@@ -15,7 +15,7 @@
   "examples": [
     {
       "id": "26635_hougyo_ex1",
-      "japanese": "⟦{川|かわ}→川：02186_kawa⟧⟦に→に：00314_ni⟧{稚魚|ちぎょ}⟦を→を：00422_wo⟧{放魚|ほうぎょ}⟦した→する：00392_suru⟧。",
+      "japanese": "⟦{川|かわ}→川：02186_kawa⟧⟦に→に：00314_ni⟧⟦{稚魚|ちぎょ}→稚魚：31877_chigyo⟧⟦を→を：00422_wo⟧{放魚|ほうぎょ}⟦した→する：00392_suru⟧。",
       "english": "Young fish were released into the river.",
       "sense_numbers": [
         1
@@ -35,7 +35,7 @@
     },
     {
       "id": "26635_hougyo_ex3",
-      "japanese": "{漁協|ぎょきょう}⟦は→は：00079_ha⟧{鮎|あゆ}⟦の→の：09472_no⟧{放魚|ほうぎょ}⟦を→を：00422_wo⟧⟦{通|つう}じて→通じる：02289_tsuujiru⟧⟦{河川|かせん}→河川：13276_kasen⟧⟦の→の：09472_no⟧⟦{生態系|せいたいけい}→生態系：04626_seitaikei⟧⟦の→の：09472_no⟧⟦{回復|かいふく}→回復：03812_kaifuku⟧⟦に→に：00314_ni⟧⟦{取|と}り{組|く}んでいる→取り組む：04225_torikumu⟧。",
+      "japanese": "⟦{漁協|ぎょきょう}→漁協：33571_gyokyou⟧⟦は→は：00079_ha⟧⟦{鮎|あゆ}→鮎：31757_ayu⟧⟦の→の：09472_no⟧{放魚|ほうぎょ}⟦を→を：00422_wo⟧⟦{通|つう}じて→通じる：02289_tsuujiru⟧⟦{河川|かせん}→河川：13276_kasen⟧⟦の→の：09472_no⟧⟦{生態系|せいたいけい}→生態系：04626_seitaikei⟧⟦の→の：09472_no⟧⟦{回復|かいふく}→回復：03812_kaifuku⟧⟦に→に：00314_ni⟧⟦{取|と}り{組|く}んでいる→取り組む：04225_torikumu⟧。",
       "english": "The fishing cooperative is working to restore the river ecosystem through the release of sweetfish.",
       "sense_numbers": [
         1
@@ -44,23 +44,26 @@
       "notes": null
     }
   ],
-  "notes": "A compound of {放|ほう} (release) and {魚|ぎょ} (fish). Refers to the deliberate release of fish into natural or managed water bodies.\n\nCOMMON COLLOCATIONS:\n- {放魚|ほうぎょ}⟦{事業|じぎょう}→事業：11421_jigyou⟧: fish stocking program\n- {放魚|ほうぎょ}⟦{量|りょう}→量：03799_ryou⟧: quantity of fish released\n- {稚魚|ちぎょ}⟦の→の：09472_no⟧{放魚|ほうぎょ}: release of juvenile fish\n\nSIMILAR WORDS:\n- ⟦{放流|ほうりゅう}→放流：18495_houryuu⟧: releasing (fish) into the wild (more common term for fishery stocking)\n- ⟦{養殖|ようしょく}→養殖：08648_youshoku⟧: fish farming; aquaculture (raising fish in controlled environments)\n- {稚魚|ちぎょ}: fry; juvenile fish (young fish often used in stocking programs)\n\nUSAGE:\n⟦{放流|ほうりゅう}→放流：18495_houryuu⟧ is the more commonly used term for fish stocking in both everyday and official contexts. {放魚|ほうぎょ} is a more specific term that emphasizes the fish themselves rather than the act of flowing/releasing.",
+  "notes": "A compound of {放|ほう} (release) and {魚|ぎょ} (fish). Refers to the deliberate release of fish into natural or managed water bodies.\n\nCOMMON COLLOCATIONS:\n- {放魚|ほうぎょ}⟦{事業|じぎょう}→事業：11421_jigyou⟧: fish stocking program\n- {放魚|ほうぎょ}⟦{量|りょう}→量：03799_ryou⟧: quantity of fish released\n- ⟦{稚魚|ちぎょ}→稚魚：31877_chigyo⟧⟦の→の：09472_no⟧{放魚|ほうぎょ}: release of juvenile fish\n\nSIMILAR WORDS:\n- ⟦{放流|ほうりゅう}→放流：18495_houryuu⟧: releasing (fish) into the wild (more common term for fishery stocking)\n- ⟦{養殖|ようしょく}→養殖：08648_youshoku⟧: fish farming; aquaculture (raising fish in controlled environments)\n- ⟦{稚魚|ちぎょ}→稚魚：31877_chigyo⟧: fry; juvenile fish (young fish often used in stocking programs)\n\nUSAGE:\n⟦{放流|ほうりゅう}→放流：18495_houryuu⟧ is the more commonly used term for fish stocking in both everyday and official contexts. {放魚|ほうぎょ} is a more specific term that emphasizes the fish themselves rather than the act of flowing/releasing.",
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "nature",
         "animal-fish"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     },
     "schema_version": "2.0",
     "created": "2026-05-03T00:00:00Z",
-    "modified": "2026-09-02T04:02:27Z"
+    "modified": "2026-12-16T13:09:59Z"
   },
   "cross_references": [
     {
@@ -76,6 +79,103 @@
       "reading": "ようしょく",
       "headword": "{養殖|ようしょく}",
       "label": "fish farming"
+    },
+    {
+      "type": "contrast",
+      "target_id": "31877_chigyo",
+      "reading": "ちぎょ",
+      "headword": "{稚魚|ちぎょ}",
+      "label": "fry"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{放魚|ほうぎょ}する",
+        "negative": "{放魚|ほうぎょ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{放魚|ほうぎょ}します",
+        "negative": "{放魚|ほうぎょ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{放魚|ほうぎょ}した",
+        "negative": "{放魚|ほうぎょ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{放魚|ほうぎょ}しました",
+        "negative": "{放魚|ほうぎょ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{放魚|ほうぎょ}して",
+        "negative": "{放魚|ほうぎょ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{放魚|ほうぎょ}している",
+        "negative": "{放魚|ほうぎょ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{放魚|ほうぎょ}しています",
+        "negative": "{放魚|ほうぎょ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{放魚|ほうぎょ}していた",
+        "negative": "{放魚|ほうぎょ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{放魚|ほうぎょ}していました",
+        "negative": "{放魚|ほうぎょ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{放魚|ほうぎょ}すれば",
+        "negative": "{放魚|ほうぎょ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{放魚|ほうぎょ}したら",
+        "negative": "{放魚|ほうぎょ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{放魚|ほうぎょ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{放魚|ほうぎょ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{放魚|ほうぎょ}できる",
+        "negative": "{放魚|ほうぎょ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{放魚|ほうぎょ}される",
+        "negative": "{放魚|ほうぎょ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{放魚|ほうぎょ}させる",
+        "negative": "{放魚|ほうぎょ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{放魚|ほうぎょ}しろ",
+        "negative": "{放魚|ほうぎょ}するな"
+      }
+    ]
+  }
 }

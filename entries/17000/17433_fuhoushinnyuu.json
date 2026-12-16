@@ -3,7 +3,7 @@
   "id": "17433_fuhoushinnyuu",
   "headword": "{不法|ふほう}{侵入|しんにゅう}",
   "reading": "ふほうしんにゅう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "trespassing, unlawful entry",
   "definitions": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "id": "17433_fuhoushinnyuu_ex3",
-      "japanese": "⟦{深夜|しんや}→深夜：00368_shinya⟧⟦に→に：00314_ni⟧⟦{学校|がっこう}→学校：00055_gakkou⟧⟦に→に：00314_ni⟧{不法|ふほう}{侵入|しんにゅう}⟦した→する：00392_suru⟧⟦{疑|うたが}い→疑い：09757_utagai⟧で、⟦{男|おとこ}→男：00561_otoko⟧⟦が→が：00051_ga⟧{取|と}り{調|しら}べ⟦を→を：00422_wo⟧⟦{受|う}けている→受ける：01215_ukeru⟧。",
+      "japanese": "⟦{深夜|しんや}→深夜：00368_shinya⟧⟦に→に：00314_ni⟧⟦{学校|がっこう}→学校：00055_gakkou⟧⟦に→に：00314_ni⟧{不法|ふほう}{侵入|しんにゅう}⟦した→する：00392_suru⟧⟦{疑|うたが}い→疑い：09757_utagai⟧で、⟦{男|おとこ}→男：00561_otoko⟧⟦が→が：00051_ga⟧⟦{取|と}り{調|しら}べ→取り調べ：31611_torishirabe⟧⟦を→を：00422_wo⟧⟦{受|う}けている→受ける：01215_ukeru⟧。",
       "english": "A man is being questioned on suspicion of illegally entering a school late at night.",
       "notes": null,
       "has_audio": true,
@@ -56,12 +56,13 @@
   ],
   "metadata": {
     "created": "2026-03-17T23:22:36Z",
-    "modified": "2026-09-02T04:01:48Z",
+    "modified": "2026-12-16T13:09:57Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
@@ -70,7 +71,99 @@
       ],
       "semantic": [
         "law"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}する",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}します",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}した",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}しました",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}して",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}している",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}しています",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}していた",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}していました",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}すれば",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}したら",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}できる",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}される",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}させる",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{不法|ふほう}{侵入|しんにゅう}しろ",
+        "negative": "{不法|ふほう}{侵入|しんにゅう}するな"
+      }
+    ]
   }
 }

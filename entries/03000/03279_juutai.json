@@ -2,7 +2,7 @@
   "id": "03279_juutai",
   "headword": "{渋滞|じゅうたい}",
   "reading": "じゅうたい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "traffic jam, congestion",
   "definitions": [
     {
@@ -90,18 +90,21 @@
   ],
   "metadata": {
     "created": "2026-01-12T00:56:40Z",
-    "modified": "2026-09-02T04:01:03Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "transportation"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -111,5 +114,95 @@
       "headword": "{重体|じゅうたい}",
       "note": "critical condition"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{渋滞|じゅうたい}する",
+        "negative": "{渋滞|じゅうたい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{渋滞|じゅうたい}します",
+        "negative": "{渋滞|じゅうたい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{渋滞|じゅうたい}した",
+        "negative": "{渋滞|じゅうたい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{渋滞|じゅうたい}しました",
+        "negative": "{渋滞|じゅうたい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{渋滞|じゅうたい}して",
+        "negative": "{渋滞|じゅうたい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{渋滞|じゅうたい}している",
+        "negative": "{渋滞|じゅうたい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{渋滞|じゅうたい}しています",
+        "negative": "{渋滞|じゅうたい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{渋滞|じゅうたい}していた",
+        "negative": "{渋滞|じゅうたい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{渋滞|じゅうたい}していました",
+        "negative": "{渋滞|じゅうたい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{渋滞|じゅうたい}すれば",
+        "negative": "{渋滞|じゅうたい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{渋滞|じゅうたい}したら",
+        "negative": "{渋滞|じゅうたい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{渋滞|じゅうたい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{渋滞|じゅうたい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{渋滞|じゅうたい}できる",
+        "negative": "{渋滞|じゅうたい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{渋滞|じゅうたい}される",
+        "negative": "{渋滞|じゅうたい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{渋滞|じゅうたい}させる",
+        "negative": "{渋滞|じゅうたい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{渋滞|じゅうたい}しろ",
+        "negative": "{渋滞|じゅうたい}するな"
+      }
+    ]
+  }
 }

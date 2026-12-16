@@ -2,7 +2,7 @@
   "id": "05017_daboku",
   "headword": "{打撲|だぼく}",
   "reading": "だぼく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "bruise, contusion",
   "definitions": [
     {
@@ -122,12 +122,13 @@
   ],
   "metadata": {
     "created": "2026-01-14T10:37:17Z",
-    "modified": "2026-11-06T09:35:28Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "domain": [
@@ -136,7 +137,99 @@
       "politeness": "plain",
       "semantic": [
         "health"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{打撲|だぼく}する",
+        "negative": "{打撲|だぼく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{打撲|だぼく}します",
+        "negative": "{打撲|だぼく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{打撲|だぼく}した",
+        "negative": "{打撲|だぼく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{打撲|だぼく}しました",
+        "negative": "{打撲|だぼく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{打撲|だぼく}して",
+        "negative": "{打撲|だぼく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{打撲|だぼく}している",
+        "negative": "{打撲|だぼく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{打撲|だぼく}しています",
+        "negative": "{打撲|だぼく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{打撲|だぼく}していた",
+        "negative": "{打撲|だぼく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{打撲|だぼく}していました",
+        "negative": "{打撲|だぼく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{打撲|だぼく}すれば",
+        "negative": "{打撲|だぼく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{打撲|だぼく}したら",
+        "negative": "{打撲|だぼく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{打撲|だぼく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{打撲|だぼく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{打撲|だぼく}できる",
+        "negative": "{打撲|だぼく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{打撲|だぼく}される",
+        "negative": "{打撲|だぼく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{打撲|だぼく}させる",
+        "negative": "{打撲|だぼく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{打撲|だぼく}しろ",
+        "negative": "{打撲|だぼく}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "03289_seizou",
   "headword": "{製造|せいぞう}",
   "reading": "せいぞう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "manufacture, production",
   "definitions": [
     {
@@ -90,19 +90,112 @@
   ],
   "metadata": {
     "created": "2026-01-12T01:11:15Z",
-    "modified": "2026-12-05T01:18:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "creation",
         "business"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{製造|せいぞう}する",
+        "negative": "{製造|せいぞう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{製造|せいぞう}します",
+        "negative": "{製造|せいぞう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{製造|せいぞう}した",
+        "negative": "{製造|せいぞう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{製造|せいぞう}しました",
+        "negative": "{製造|せいぞう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{製造|せいぞう}して",
+        "negative": "{製造|せいぞう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{製造|せいぞう}している",
+        "negative": "{製造|せいぞう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{製造|せいぞう}しています",
+        "negative": "{製造|せいぞう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{製造|せいぞう}していた",
+        "negative": "{製造|せいぞう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{製造|せいぞう}していました",
+        "negative": "{製造|せいぞう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{製造|せいぞう}すれば",
+        "negative": "{製造|せいぞう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{製造|せいぞう}したら",
+        "negative": "{製造|せいぞう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{製造|せいぞう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{製造|せいぞう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{製造|せいぞう}できる",
+        "negative": "{製造|せいぞう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{製造|せいぞう}される",
+        "negative": "{製造|せいぞう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{製造|せいぞう}させる",
+        "negative": "{製造|せいぞう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{製造|せいぞう}しろ",
+        "negative": "{製造|せいぞう}するな"
+      }
+    ]
   }
 }

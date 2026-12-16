@@ -3,7 +3,7 @@
   "headword": "{転所|てんしょ}",
   "reading": "てんしょ",
   "romaji": "tensho",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "transfer to a different facility; relocation",
   "definitions": [
     {
@@ -44,23 +44,26 @@
       "notes": null
     }
   ],
-  "notes": "A compound of {転|てん} (transfer/change) and ⟦{所|しょ}→〜所：09844_sho⟧ (place/facility). Used specifically for institutional transfers — when a person is moved from one facility or institution to another.\n\nCOMMON COLLOCATIONS:\n- ⟦{施設|しせつ}→施設：02503_shisetsu⟧⟦の→の：09472_no⟧{転所|てんしょ}: facility transfer\n- {転所|てんしょ}⟦{手続|てつづ}き→手続き：05453_tetsuzuki⟧: transfer procedures\n- {転所|てんしょ}⟦{先|さき}→先：02883_saki⟧: destination facility (after transfer)\n\nSIMILAR WORDS:\n- {転院|てんいん}: hospital transfer (specifically between hospitals)\n- ⟦{転居|てんきょ}→転居：15236_tenkyo⟧: change of residence; moving house (general relocation)\n- ⟦{異動|いどう}→異動：01818_idou⟧: personnel transfer (within an organization, for employees)\n- ⟦{入所|にゅうしょ}→入所：12025_nyuusho⟧: admission to a facility (entering a care home, institution, etc.)",
+  "notes": "A compound of {転|てん} (transfer/change) and ⟦{所|しょ}→〜所：09844_sho⟧ (place/facility). Used specifically for institutional transfers — when a person is moved from one facility or institution to another.\n\nCOMMON COLLOCATIONS:\n- ⟦{施設|しせつ}→施設：02503_shisetsu⟧⟦の→の：09472_no⟧{転所|てんしょ}: facility transfer\n- {転所|てんしょ}⟦{手続|てつづ}き→手続き：05453_tetsuzuki⟧: transfer procedures\n- {転所|てんしょ}⟦{先|さき}→先：02883_saki⟧: destination facility (after transfer)\n\nSIMILAR WORDS:\n- ⟦{転院|てんいん}→転院：33336_tenin⟧: hospital transfer (specifically between hospitals)\n- ⟦{転居|てんきょ}→転居：15236_tenkyo⟧: change of residence; moving house (general relocation)\n- ⟦{異動|いどう}→異動：01818_idou⟧: personnel transfer (within an organization, for employees)\n- ⟦{入所|にゅうしょ}→入所：12025_nyuusho⟧: admission to a facility (entering a care home, institution, etc.)",
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "society",
         "health"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     },
     "schema_version": "2.0",
     "created": "2026-05-03T00:00:00Z",
-    "modified": "2026-09-02T04:02:27Z"
+    "modified": "2026-12-16T13:09:59Z"
   },
   "cross_references": [
     {
@@ -83,6 +86,103 @@
       "reading": "にゅうしょ",
       "headword": "{入所|にゅうしょ}",
       "label": "admission to a facility"
+    },
+    {
+      "type": "contrast",
+      "target_id": "33336_tenin",
+      "reading": "てんいん",
+      "headword": "{転院|てんいん}",
+      "label": "hospital transfer"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{転所|てんしょ}する",
+        "negative": "{転所|てんしょ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{転所|てんしょ}します",
+        "negative": "{転所|てんしょ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{転所|てんしょ}した",
+        "negative": "{転所|てんしょ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{転所|てんしょ}しました",
+        "negative": "{転所|てんしょ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{転所|てんしょ}して",
+        "negative": "{転所|てんしょ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{転所|てんしょ}している",
+        "negative": "{転所|てんしょ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{転所|てんしょ}しています",
+        "negative": "{転所|てんしょ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{転所|てんしょ}していた",
+        "negative": "{転所|てんしょ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{転所|てんしょ}していました",
+        "negative": "{転所|てんしょ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{転所|てんしょ}すれば",
+        "negative": "{転所|てんしょ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{転所|てんしょ}したら",
+        "negative": "{転所|てんしょ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{転所|てんしょ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{転所|てんしょ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{転所|てんしょ}できる",
+        "negative": "{転所|てんしょ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{転所|てんしょ}される",
+        "negative": "{転所|てんしょ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{転所|てんしょ}させる",
+        "negative": "{転所|てんしょ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{転所|てんしょ}しろ",
+        "negative": "{転所|てんしょ}するな"
+      }
+    ]
+  }
 }

@@ -2,7 +2,7 @@
   "id": "07344_hensou",
   "headword": "{返送|へんそう}",
   "reading": "へんそう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "return shipping; sending back",
   "definitions": [
     {
@@ -96,18 +96,111 @@
   ],
   "metadata": {
     "created": "2026-01-19T04:35:46Z",
-    "modified": "2026-12-05T15:03:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "business"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{返送|へんそう}する",
+        "negative": "{返送|へんそう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{返送|へんそう}します",
+        "negative": "{返送|へんそう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{返送|へんそう}した",
+        "negative": "{返送|へんそう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{返送|へんそう}しました",
+        "negative": "{返送|へんそう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{返送|へんそう}して",
+        "negative": "{返送|へんそう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{返送|へんそう}している",
+        "negative": "{返送|へんそう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{返送|へんそう}しています",
+        "negative": "{返送|へんそう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{返送|へんそう}していた",
+        "negative": "{返送|へんそう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{返送|へんそう}していました",
+        "negative": "{返送|へんそう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{返送|へんそう}すれば",
+        "negative": "{返送|へんそう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{返送|へんそう}したら",
+        "negative": "{返送|へんそう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{返送|へんそう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{返送|へんそう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{返送|へんそう}できる",
+        "negative": "{返送|へんそう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{返送|へんそう}される",
+        "negative": "{返送|へんそう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{返送|へんそう}させる",
+        "negative": "{返送|へんそう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{返送|へんそう}しろ",
+        "negative": "{返送|へんそう}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "05016_nenza",
   "headword": "{捻挫|ねんざ}",
   "reading": "ねんざ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "sprain",
   "definitions": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "id": "05016_nenza_ex5",
-      "japanese": "⟦{軽|かる}い→軽い：00785_karui⟧{捻挫|ねんざ}⟦だと→だ：09496_da⟧⟦{思|おも}って→思う：00492_omou⟧⟦{放|ほう}っておいたら→放っておく：18382_houtteoku⟧、⟦なかなか→なかなか：01547_nakanaka⟧{腫|は}れ⟦が→が：00051_ga⟧⟦{引|ひ}かなくて→引く：01978_hiku⟧⟦{病院|びょういん}→病院：00577_byouin⟧⟦に→に：00314_ni⟧⟦{行|い}くことになった→行く：00119_iku⟧。",
+      "japanese": "⟦{軽|かる}い→軽い：00785_karui⟧{捻挫|ねんざ}⟦だと→だ：09496_da⟧⟦{思|おも}って→思う：00492_omou⟧⟦{放|ほう}っておいたら→放っておく：18382_houtteoku⟧、⟦なかなか→なかなか：01547_nakanaka⟧⟦{腫|は}れ→腫れ：31804_hare⟧⟦が→が：00051_ga⟧⟦{引|ひ}かなくて→引く：01978_hiku⟧⟦{病院|びょういん}→病院：00577_byouin⟧⟦に→に：00314_ni⟧⟦{行|い}くことになった→行く：00119_iku⟧。",
       "english": "I thought it was a minor sprain and left it alone, but the swelling wouldn't go down and I ended up going to the hospital.",
       "notes": null,
       "has_audio": true,
@@ -103,18 +103,111 @@
   ],
   "metadata": {
     "created": "2026-01-14T10:37:17Z",
-    "modified": "2026-09-30T05:51:25Z",
+    "modified": "2026-12-16T13:09:57Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "health"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{捻挫|ねんざ}する",
+        "negative": "{捻挫|ねんざ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{捻挫|ねんざ}します",
+        "negative": "{捻挫|ねんざ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{捻挫|ねんざ}した",
+        "negative": "{捻挫|ねんざ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{捻挫|ねんざ}しました",
+        "negative": "{捻挫|ねんざ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{捻挫|ねんざ}して",
+        "negative": "{捻挫|ねんざ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{捻挫|ねんざ}している",
+        "negative": "{捻挫|ねんざ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{捻挫|ねんざ}しています",
+        "negative": "{捻挫|ねんざ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{捻挫|ねんざ}していた",
+        "negative": "{捻挫|ねんざ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{捻挫|ねんざ}していました",
+        "negative": "{捻挫|ねんざ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{捻挫|ねんざ}すれば",
+        "negative": "{捻挫|ねんざ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{捻挫|ねんざ}したら",
+        "negative": "{捻挫|ねんざ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{捻挫|ねんざ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{捻挫|ねんざ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{捻挫|ねんざ}できる",
+        "negative": "{捻挫|ねんざ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{捻挫|ねんざ}される",
+        "negative": "{捻挫|ねんざ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{捻挫|ねんざ}させる",
+        "negative": "{捻挫|ねんざ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{捻挫|ねんざ}しろ",
+        "negative": "{捻挫|ねんざ}するな"
+      }
+    ]
   }
 }

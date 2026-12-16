@@ -2,7 +2,7 @@
   "id": "06592_kaikon",
   "headword": "{悔恨|かいこん}",
   "reading": "かいこん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "remorse; deep regret",
   "definitions": [
     {
@@ -73,12 +73,13 @@
   ],
   "metadata": {
     "created": "2026-01-18T00:57:28Z",
-    "modified": "2026-10-06T18:23:02Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "style": [
@@ -87,7 +88,99 @@
       "politeness": "plain",
       "semantic": [
         "emotion"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{悔恨|かいこん}する",
+        "negative": "{悔恨|かいこん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{悔恨|かいこん}します",
+        "negative": "{悔恨|かいこん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{悔恨|かいこん}した",
+        "negative": "{悔恨|かいこん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{悔恨|かいこん}しました",
+        "negative": "{悔恨|かいこん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{悔恨|かいこん}して",
+        "negative": "{悔恨|かいこん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{悔恨|かいこん}している",
+        "negative": "{悔恨|かいこん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{悔恨|かいこん}しています",
+        "negative": "{悔恨|かいこん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{悔恨|かいこん}していた",
+        "negative": "{悔恨|かいこん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{悔恨|かいこん}していました",
+        "negative": "{悔恨|かいこん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{悔恨|かいこん}すれば",
+        "negative": "{悔恨|かいこん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{悔恨|かいこん}したら",
+        "negative": "{悔恨|かいこん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{悔恨|かいこん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{悔恨|かいこん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{悔恨|かいこん}できる",
+        "negative": "{悔恨|かいこん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{悔恨|かいこん}される",
+        "negative": "{悔恨|かいこん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{悔恨|かいこん}させる",
+        "negative": "{悔恨|かいこん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{悔恨|かいこん}しろ",
+        "negative": "{悔恨|かいこん}するな"
+      }
+    ]
   }
 }

@@ -3,7 +3,7 @@
   "headword": "{離別|りべつ}",
   "reading": "りべつ",
   "romaji": "ribetsu",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "separation; parting; divorce",
   "definitions": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "21514_ribetsu_ex3",
-      "japanese": "⟦{幼|おさな}い→幼い：02337_osanai⟧{頃|ころ}⟦に→に：00314_ni⟧⟦{母親|ははおや}→母親：03564_hahaoya⟧⟦と→と：00512_to⟧{離別|りべつ}し、⟦{祖父母|そふぼ}→祖父母：03110_sofubo⟧⟦に→に：00314_ni⟧⟦{育|そだ}てられた→育てる：01235_sodateru⟧。",
+      "japanese": "⟦{幼|おさな}い→幼い：02337_osanai⟧⟦{頃|ころ}→頃：32850_koro⟧⟦に→に：00314_ni⟧⟦{母親|ははおや}→母親：03564_hahaoya⟧⟦と→と：00512_to⟧{離別|りべつ}し、⟦{祖父母|そふぼ}→祖父母：03110_sofubo⟧⟦に→に：00314_ni⟧⟦{育|そだ}てられた→育てる：01235_sodateru⟧。",
       "english": "Separated from my mother at a young age, I was raised by my grandparents.",
       "sense_numbers": [
         1
@@ -122,16 +122,109 @@
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "society",
         "family"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     },
     "created": "2026-04-02T14:13:07Z",
-    "modified": "2026-09-02T04:02:03Z"
+    "modified": "2026-12-16T13:09:57Z"
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{離別|りべつ}する",
+        "negative": "{離別|りべつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{離別|りべつ}します",
+        "negative": "{離別|りべつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{離別|りべつ}した",
+        "negative": "{離別|りべつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{離別|りべつ}しました",
+        "negative": "{離別|りべつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{離別|りべつ}して",
+        "negative": "{離別|りべつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{離別|りべつ}している",
+        "negative": "{離別|りべつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{離別|りべつ}しています",
+        "negative": "{離別|りべつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{離別|りべつ}していた",
+        "negative": "{離別|りべつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{離別|りべつ}していました",
+        "negative": "{離別|りべつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{離別|りべつ}すれば",
+        "negative": "{離別|りべつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{離別|りべつ}したら",
+        "negative": "{離別|りべつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{離別|りべつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{離別|りべつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{離別|りべつ}できる",
+        "negative": "{離別|りべつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{離別|りべつ}される",
+        "negative": "{離別|りべつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{離別|りべつ}させる",
+        "negative": "{離別|りべつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{離別|りべつ}しろ",
+        "negative": "{離別|りべつ}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "07345_soufu",
   "headword": "{送付|そうふ}",
   "reading": "そうふ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "sending; forwarding; dispatch",
   "definitions": [
     {
@@ -96,12 +96,13 @@
   ],
   "metadata": {
     "created": "2026-01-19T04:35:46Z",
-    "modified": "2026-12-05T15:03:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "domain": [
@@ -110,7 +111,99 @@
       "politeness": "plain",
       "semantic": [
         "business"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{送付|そうふ}する",
+        "negative": "{送付|そうふ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{送付|そうふ}します",
+        "negative": "{送付|そうふ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{送付|そうふ}した",
+        "negative": "{送付|そうふ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{送付|そうふ}しました",
+        "negative": "{送付|そうふ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{送付|そうふ}して",
+        "negative": "{送付|そうふ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{送付|そうふ}している",
+        "negative": "{送付|そうふ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{送付|そうふ}しています",
+        "negative": "{送付|そうふ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{送付|そうふ}していた",
+        "negative": "{送付|そうふ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{送付|そうふ}していました",
+        "negative": "{送付|そうふ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{送付|そうふ}すれば",
+        "negative": "{送付|そうふ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{送付|そうふ}したら",
+        "negative": "{送付|そうふ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{送付|そうふ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{送付|そうふ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{送付|そうふ}できる",
+        "negative": "{送付|そうふ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{送付|そうふ}される",
+        "negative": "{送付|そうふ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{送付|そうふ}させる",
+        "negative": "{送付|そうふ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{送付|そうふ}しろ",
+        "negative": "{送付|そうふ}するな"
+      }
+    ]
   }
 }

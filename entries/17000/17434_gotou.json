@@ -3,7 +3,7 @@
   "id": "17434_gotou",
   "headword": "{誤答|ごとう}",
   "reading": "ごとう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "wrong answer, incorrect answer",
   "definitions": [
     {
@@ -70,19 +70,112 @@
   ],
   "metadata": {
     "created": "2026-03-17T23:22:57Z",
-    "modified": "2026-11-15T02:16:45Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "education",
         "evaluation"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{誤答|ごとう}する",
+        "negative": "{誤答|ごとう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{誤答|ごとう}します",
+        "negative": "{誤答|ごとう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{誤答|ごとう}した",
+        "negative": "{誤答|ごとう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{誤答|ごとう}しました",
+        "negative": "{誤答|ごとう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{誤答|ごとう}して",
+        "negative": "{誤答|ごとう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{誤答|ごとう}している",
+        "negative": "{誤答|ごとう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{誤答|ごとう}しています",
+        "negative": "{誤答|ごとう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{誤答|ごとう}していた",
+        "negative": "{誤答|ごとう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{誤答|ごとう}していました",
+        "negative": "{誤答|ごとう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{誤答|ごとう}すれば",
+        "negative": "{誤答|ごとう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{誤答|ごとう}したら",
+        "negative": "{誤答|ごとう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{誤答|ごとう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{誤答|ごとう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{誤答|ごとう}できる",
+        "negative": "{誤答|ごとう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{誤答|ごとう}される",
+        "negative": "{誤答|ごとう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{誤答|ごとう}させる",
+        "negative": "{誤答|ごとう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{誤答|ごとう}しろ",
+        "negative": "{誤答|ごとう}するな"
+      }
+    ]
   }
 }

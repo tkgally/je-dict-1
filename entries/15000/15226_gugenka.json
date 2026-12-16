@@ -3,7 +3,7 @@
   "id": "15226_gugenka",
   "headword": "{具現化|ぐげんか}",
   "reading": "ぐげんか",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "embodiment; realization; materialization",
   "definitions": [
     {
@@ -63,18 +63,111 @@
   ],
   "metadata": {
     "created": "2026-03-05T09:42:02Z",
-    "modified": "2026-09-02T04:01:40Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{具現化|ぐげんか}する",
+        "negative": "{具現化|ぐげんか}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{具現化|ぐげんか}します",
+        "negative": "{具現化|ぐげんか}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{具現化|ぐげんか}した",
+        "negative": "{具現化|ぐげんか}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{具現化|ぐげんか}しました",
+        "negative": "{具現化|ぐげんか}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{具現化|ぐげんか}して",
+        "negative": "{具現化|ぐげんか}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{具現化|ぐげんか}している",
+        "negative": "{具現化|ぐげんか}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{具現化|ぐげんか}しています",
+        "negative": "{具現化|ぐげんか}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{具現化|ぐげんか}していた",
+        "negative": "{具現化|ぐげんか}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{具現化|ぐげんか}していました",
+        "negative": "{具現化|ぐげんか}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{具現化|ぐげんか}すれば",
+        "negative": "{具現化|ぐげんか}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{具現化|ぐげんか}したら",
+        "negative": "{具現化|ぐげんか}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{具現化|ぐげんか}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{具現化|ぐげんか}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{具現化|ぐげんか}できる",
+        "negative": "{具現化|ぐげんか}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{具現化|ぐげんか}される",
+        "negative": "{具現化|ぐげんか}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{具現化|ぐげんか}させる",
+        "negative": "{具現化|ぐげんか}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{具現化|ぐげんか}しろ",
+        "negative": "{具現化|ぐげんか}するな"
+      }
+    ]
   }
 }

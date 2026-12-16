@@ -3,7 +3,7 @@
   "id": "14730_shitami",
   "headword": "{下見|したみ}",
   "reading": "したみ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "preliminary visit; preview; scouting",
   "definitions": [
     {
@@ -48,18 +48,111 @@
   "cross_references": [],
   "metadata": {
     "created": "2026-03-03T09:48:37Z",
-    "modified": "2026-09-02T04:01:38Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "action"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{下見|したみ}する",
+        "negative": "{下見|したみ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{下見|したみ}します",
+        "negative": "{下見|したみ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{下見|したみ}した",
+        "negative": "{下見|したみ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{下見|したみ}しました",
+        "negative": "{下見|したみ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{下見|したみ}して",
+        "negative": "{下見|したみ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{下見|したみ}している",
+        "negative": "{下見|したみ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{下見|したみ}しています",
+        "negative": "{下見|したみ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{下見|したみ}していた",
+        "negative": "{下見|したみ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{下見|したみ}していました",
+        "negative": "{下見|したみ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{下見|したみ}すれば",
+        "negative": "{下見|したみ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{下見|したみ}したら",
+        "negative": "{下見|したみ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{下見|したみ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{下見|したみ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{下見|したみ}できる",
+        "negative": "{下見|したみ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{下見|したみ}される",
+        "negative": "{下見|したみ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{下見|したみ}させる",
+        "negative": "{下見|したみ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{下見|したみ}しろ",
+        "negative": "{下見|したみ}するな"
+      }
+    ]
   }
 }

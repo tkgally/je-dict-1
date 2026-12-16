@@ -2,7 +2,7 @@
   "id": "06318_sanpatsu",
   "headword": "{散髪|さんぱつ}",
   "reading": "さんぱつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "haircut",
   "definitions": [
     {
@@ -76,12 +76,13 @@
   ],
   "metadata": {
     "created": "2026-01-17T09:43:13Z",
-    "modified": "2026-11-02T01:31:39Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "colloquial"
@@ -91,7 +92,99 @@
       "semantic": [
         "appearance",
         "daily-life"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{散髪|さんぱつ}する",
+        "negative": "{散髪|さんぱつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{散髪|さんぱつ}します",
+        "negative": "{散髪|さんぱつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{散髪|さんぱつ}した",
+        "negative": "{散髪|さんぱつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{散髪|さんぱつ}しました",
+        "negative": "{散髪|さんぱつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{散髪|さんぱつ}して",
+        "negative": "{散髪|さんぱつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{散髪|さんぱつ}している",
+        "negative": "{散髪|さんぱつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{散髪|さんぱつ}しています",
+        "negative": "{散髪|さんぱつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{散髪|さんぱつ}していた",
+        "negative": "{散髪|さんぱつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{散髪|さんぱつ}していました",
+        "negative": "{散髪|さんぱつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{散髪|さんぱつ}すれば",
+        "negative": "{散髪|さんぱつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{散髪|さんぱつ}したら",
+        "negative": "{散髪|さんぱつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{散髪|さんぱつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{散髪|さんぱつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{散髪|さんぱつ}できる",
+        "negative": "{散髪|さんぱつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{散髪|さんぱつ}される",
+        "negative": "{散髪|さんぱつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{散髪|さんぱつ}させる",
+        "negative": "{散髪|さんぱつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{散髪|さんぱつ}しろ",
+        "negative": "{散髪|さんぱつ}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "05823_shochi",
   "headword": "{処置|しょち}",
   "reading": "しょち",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "treatment; measure; action",
   "definitions": [
     {
@@ -118,12 +118,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T09:49:34Z",
-    "modified": "2026-10-05T13:48:33Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "medical"
@@ -132,7 +133,99 @@
       "politeness": "plain",
       "semantic": [
         "action"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{処置|しょち}する",
+        "negative": "{処置|しょち}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{処置|しょち}します",
+        "negative": "{処置|しょち}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{処置|しょち}した",
+        "negative": "{処置|しょち}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{処置|しょち}しました",
+        "negative": "{処置|しょち}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{処置|しょち}して",
+        "negative": "{処置|しょち}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{処置|しょち}している",
+        "negative": "{処置|しょち}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{処置|しょち}しています",
+        "negative": "{処置|しょち}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{処置|しょち}していた",
+        "negative": "{処置|しょち}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{処置|しょち}していました",
+        "negative": "{処置|しょち}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{処置|しょち}すれば",
+        "negative": "{処置|しょち}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{処置|しょち}したら",
+        "negative": "{処置|しょち}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{処置|しょち}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{処置|しょち}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{処置|しょち}できる",
+        "negative": "{処置|しょち}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{処置|しょち}される",
+        "negative": "{処置|しょち}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{処置|しょち}させる",
+        "negative": "{処置|しょち}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{処置|しょち}しろ",
+        "negative": "{処置|しょち}するな"
+      }
+    ]
   }
 }

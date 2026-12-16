@@ -2,7 +2,7 @@
   "id": "10292_hanraku",
   "headword": "{反落|はんらく}",
   "reading": "はんらく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "decline after a rise; reactionary drop",
   "definitions": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "id": "10292_hanraku_ex2",
-      "japanese": "{日経平均|にっけいへいきん}⟦は→は：00079_ha⟧⟦{前日|ぜんじつ}→前日：03108_zenjitsu⟧⟦の→の：09472_no⟧⟦{上昇|じょうしょう}→上昇：11296_joushou⟧⟦から→から：00504_kara⟧{反落|はんらく}⟦した→する：00392_suru⟧。",
+      "japanese": "⟦{日経平均|にっけいへいきん}→日経平均：31835_nikkeiheikin⟧⟦は→は：00079_ha⟧⟦{前日|ぜんじつ}→前日：03108_zenjitsu⟧⟦の→の：09472_no⟧⟦{上昇|じょうしょう}→上昇：11296_joushou⟧⟦から→から：00504_kara⟧{反落|はんらく}⟦した→する：00392_suru⟧。",
       "english": "The Nikkei average pulled back from the previous day's rise.",
       "notes": null,
       "has_audio": true,
@@ -76,17 +76,110 @@
   ],
   "metadata": {
     "created": "2026-02-05T18:12:12Z",
-    "modified": "2026-10-08T07:23:33Z",
+    "modified": "2026-12-16T13:09:57Z",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "economics"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{反落|はんらく}する",
+        "negative": "{反落|はんらく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{反落|はんらく}します",
+        "negative": "{反落|はんらく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{反落|はんらく}した",
+        "negative": "{反落|はんらく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{反落|はんらく}しました",
+        "negative": "{反落|はんらく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{反落|はんらく}して",
+        "negative": "{反落|はんらく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{反落|はんらく}している",
+        "negative": "{反落|はんらく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{反落|はんらく}しています",
+        "negative": "{反落|はんらく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{反落|はんらく}していた",
+        "negative": "{反落|はんらく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{反落|はんらく}していました",
+        "negative": "{反落|はんらく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{反落|はんらく}すれば",
+        "negative": "{反落|はんらく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{反落|はんらく}したら",
+        "negative": "{反落|はんらく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{反落|はんらく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{反落|はんらく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{反落|はんらく}できる",
+        "negative": "{反落|はんらく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{反落|はんらく}される",
+        "negative": "{反落|はんらく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{反落|はんらく}させる",
+        "negative": "{反落|はんらく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{反落|はんらく}しろ",
+        "negative": "{反落|はんらく}するな"
+      }
+    ]
   }
 }

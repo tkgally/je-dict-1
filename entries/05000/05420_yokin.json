@@ -2,7 +2,7 @@
   "id": "05420_yokin",
   "headword": "{預金|よきん}",
   "reading": "よきん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "deposit; savings",
   "definitions": [
     {
@@ -96,19 +96,112 @@
   ],
   "metadata": {
     "created": "2026-01-16T06:00:17Z",
-    "modified": "2026-10-10T18:34:13Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "finance",
         "money"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{預金|よきん}する",
+        "negative": "{預金|よきん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{預金|よきん}します",
+        "negative": "{預金|よきん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{預金|よきん}した",
+        "negative": "{預金|よきん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{預金|よきん}しました",
+        "negative": "{預金|よきん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{預金|よきん}して",
+        "negative": "{預金|よきん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{預金|よきん}している",
+        "negative": "{預金|よきん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{預金|よきん}しています",
+        "negative": "{預金|よきん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{預金|よきん}していた",
+        "negative": "{預金|よきん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{預金|よきん}していました",
+        "negative": "{預金|よきん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{預金|よきん}すれば",
+        "negative": "{預金|よきん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{預金|よきん}したら",
+        "negative": "{預金|よきん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{預金|よきん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{預金|よきん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{預金|よきん}できる",
+        "negative": "{預金|よきん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{預金|よきん}される",
+        "negative": "{預金|よきん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{預金|よきん}させる",
+        "negative": "{預金|よきん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{預金|よきん}しろ",
+        "negative": "{預金|よきん}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "06301_keiren",
   "headword": "{痙攣|けいれん}",
   "reading": "けいれん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "spasm; convulsion; cramp",
   "definitions": [
     {
@@ -97,12 +97,13 @@
   ],
   "metadata": {
     "created": "2026-01-17T08:52:02Z",
-    "modified": "2026-12-05T03:11:44Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "medical"
@@ -111,7 +112,99 @@
       "politeness": "plain",
       "semantic": [
         "health"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{痙攣|けいれん}する",
+        "negative": "{痙攣|けいれん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{痙攣|けいれん}します",
+        "negative": "{痙攣|けいれん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{痙攣|けいれん}した",
+        "negative": "{痙攣|けいれん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{痙攣|けいれん}しました",
+        "negative": "{痙攣|けいれん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{痙攣|けいれん}して",
+        "negative": "{痙攣|けいれん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{痙攣|けいれん}している",
+        "negative": "{痙攣|けいれん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{痙攣|けいれん}しています",
+        "negative": "{痙攣|けいれん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{痙攣|けいれん}していた",
+        "negative": "{痙攣|けいれん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{痙攣|けいれん}していました",
+        "negative": "{痙攣|けいれん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{痙攣|けいれん}すれば",
+        "negative": "{痙攣|けいれん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{痙攣|けいれん}したら",
+        "negative": "{痙攣|けいれん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{痙攣|けいれん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{痙攣|けいれん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{痙攣|けいれん}できる",
+        "negative": "{痙攣|けいれん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{痙攣|けいれん}される",
+        "negative": "{痙攣|けいれん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{痙攣|けいれん}させる",
+        "negative": "{痙攣|けいれん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{痙攣|けいれん}しろ",
+        "negative": "{痙攣|けいれん}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "03035_boshuu",
   "headword": "{募集|ぼしゅう}",
   "reading": "ぼしゅう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "recruitment, taking applications",
   "definitions": [
     {
@@ -62,18 +62,111 @@
   ],
   "metadata": {
     "created": "2026-01-11T10:41:41Z",
-    "modified": "2026-09-02T02:55:10Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "work"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{募集|ぼしゅう}する",
+        "negative": "{募集|ぼしゅう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{募集|ぼしゅう}します",
+        "negative": "{募集|ぼしゅう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{募集|ぼしゅう}した",
+        "negative": "{募集|ぼしゅう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{募集|ぼしゅう}しました",
+        "negative": "{募集|ぼしゅう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{募集|ぼしゅう}して",
+        "negative": "{募集|ぼしゅう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{募集|ぼしゅう}している",
+        "negative": "{募集|ぼしゅう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{募集|ぼしゅう}しています",
+        "negative": "{募集|ぼしゅう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{募集|ぼしゅう}していた",
+        "negative": "{募集|ぼしゅう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{募集|ぼしゅう}していました",
+        "negative": "{募集|ぼしゅう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{募集|ぼしゅう}すれば",
+        "negative": "{募集|ぼしゅう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{募集|ぼしゅう}したら",
+        "negative": "{募集|ぼしゅう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{募集|ぼしゅう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{募集|ぼしゅう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{募集|ぼしゅう}できる",
+        "negative": "{募集|ぼしゅう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{募集|ぼしゅう}される",
+        "negative": "{募集|ぼしゅう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{募集|ぼしゅう}させる",
+        "negative": "{募集|ぼしゅう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{募集|ぼしゅう}しろ",
+        "negative": "{募集|ぼしゅう}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "03014_oubo",
   "headword": "{応募|おうぼ}",
   "reading": "おうぼ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "application, entry",
   "definitions": [
     {
@@ -76,18 +76,111 @@
   ],
   "metadata": {
     "created": "2026-01-11T10:41:41Z",
-    "modified": "2026-09-02T03:02:30Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "work"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{応募|おうぼ}する",
+        "negative": "{応募|おうぼ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{応募|おうぼ}します",
+        "negative": "{応募|おうぼ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{応募|おうぼ}した",
+        "negative": "{応募|おうぼ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{応募|おうぼ}しました",
+        "negative": "{応募|おうぼ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{応募|おうぼ}して",
+        "negative": "{応募|おうぼ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{応募|おうぼ}している",
+        "negative": "{応募|おうぼ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{応募|おうぼ}しています",
+        "negative": "{応募|おうぼ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{応募|おうぼ}していた",
+        "negative": "{応募|おうぼ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{応募|おうぼ}していました",
+        "negative": "{応募|おうぼ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{応募|おうぼ}すれば",
+        "negative": "{応募|おうぼ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{応募|おうぼ}したら",
+        "negative": "{応募|おうぼ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{応募|おうぼ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{応募|おうぼ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{応募|おうぼ}できる",
+        "negative": "{応募|おうぼ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{応募|おうぼ}される",
+        "negative": "{応募|おうぼ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{応募|おうぼ}させる",
+        "negative": "{応募|おうぼ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{応募|おうぼ}しろ",
+        "negative": "{応募|おうぼ}するな"
+      }
+    ]
   }
 }

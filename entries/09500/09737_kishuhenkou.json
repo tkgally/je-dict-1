@@ -2,7 +2,7 @@
   "id": "09737_kishuhenkou",
   "headword": "{機種|きしゅ}{変更|へんこう}",
   "reading": "きしゅへんこう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "phone upgrade; device change",
   "definitions": [
     {
@@ -46,18 +46,21 @@
   "notes": "{機種|きしゅ}{変更|へんこう} is commonly abbreviated as {機変|きへん}.\n\nCOMMON COLLOCATIONS:\n- {機種|きしゅ}{変更|へんこう}⟦する→する：00392_suru⟧ (to upgrade/change phones)\n- {機種|きしゅ}{変更|へんこう}{手続|てつづ}き (phone upgrade procedure)\n- {機種|きしゅ}{変更|へんこう}⟦キャンペーン→キャンペーン：10809_kyanpeen⟧ (phone upgrade campaign)\n\nRELATED WORDS:\n- ⟦データ{移行|いこう}→データ移行：09814_deetaikou⟧: data transfer\n- ⟦{乗|の}り{換|か}え→乗り換え：16130_norikae⟧: carrier switch\n- ⟦{新規|しんき}→新規：06289_shinki⟧⟦{契約|けいやく}→契約：02698_keiyaku⟧: new contract",
   "metadata": {
     "created": "2026-02-03T07:20:33Z",
-    "modified": "2026-10-04T12:21:55Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "technology"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "cross_references": [
@@ -96,5 +99,95 @@
       "headword": "{乗|の}り{換|か}え",
       "label": "carrier switch"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}する",
+        "negative": "{機種|きしゅ}{変更|へんこう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}します",
+        "negative": "{機種|きしゅ}{変更|へんこう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}した",
+        "negative": "{機種|きしゅ}{変更|へんこう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}しました",
+        "negative": "{機種|きしゅ}{変更|へんこう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}して",
+        "negative": "{機種|きしゅ}{変更|へんこう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}している",
+        "negative": "{機種|きしゅ}{変更|へんこう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}しています",
+        "negative": "{機種|きしゅ}{変更|へんこう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}していた",
+        "negative": "{機種|きしゅ}{変更|へんこう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}していました",
+        "negative": "{機種|きしゅ}{変更|へんこう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}すれば",
+        "negative": "{機種|きしゅ}{変更|へんこう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}したら",
+        "negative": "{機種|きしゅ}{変更|へんこう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}できる",
+        "negative": "{機種|きしゅ}{変更|へんこう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}される",
+        "negative": "{機種|きしゅ}{変更|へんこう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}させる",
+        "negative": "{機種|きしゅ}{変更|へんこう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{機種|きしゅ}{変更|へんこう}しろ",
+        "negative": "{機種|きしゅ}{変更|へんこう}するな"
+      }
+    ]
+  }
 }

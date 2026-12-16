@@ -2,7 +2,7 @@
   "id": "03329_zouka",
   "headword": "{増加|ぞうか}",
   "reading": "ぞうか",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "increase, rise",
   "definitions": [
     {
@@ -118,19 +118,22 @@
   ],
   "metadata": {
     "created": "2026-01-12T01:14:35Z",
-    "modified": "2026-12-05T13:59:14Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "change",
         "quantity"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -140,5 +143,95 @@
       "headword": "{造花|ぞうか}",
       "note": "homophone: artificial flower"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{増加|ぞうか}する",
+        "negative": "{増加|ぞうか}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{増加|ぞうか}します",
+        "negative": "{増加|ぞうか}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{増加|ぞうか}した",
+        "negative": "{増加|ぞうか}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{増加|ぞうか}しました",
+        "negative": "{増加|ぞうか}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{増加|ぞうか}して",
+        "negative": "{増加|ぞうか}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{増加|ぞうか}している",
+        "negative": "{増加|ぞうか}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{増加|ぞうか}しています",
+        "negative": "{増加|ぞうか}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{増加|ぞうか}していた",
+        "negative": "{増加|ぞうか}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{増加|ぞうか}していました",
+        "negative": "{増加|ぞうか}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{増加|ぞうか}すれば",
+        "negative": "{増加|ぞうか}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{増加|ぞうか}したら",
+        "negative": "{増加|ぞうか}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{増加|ぞうか}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{増加|ぞうか}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{増加|ぞうか}できる",
+        "negative": "{増加|ぞうか}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{増加|ぞうか}される",
+        "negative": "{増加|ぞうか}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{増加|ぞうか}させる",
+        "negative": "{増加|ぞうか}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{増加|ぞうか}しろ",
+        "negative": "{増加|ぞうか}するな"
+      }
+    ]
+  }
 }

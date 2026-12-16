@@ -2,7 +2,7 @@
   "id": "04519_dantei",
   "headword": "{断定|だんてい}",
   "reading": "だんてい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "conclusion, definite assertion",
   "definitions": [
     {
@@ -83,19 +83,112 @@
   ],
   "metadata": {
     "created": "2026-01-14T00:33:36Z",
-    "modified": "2026-10-31T12:21:44Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "cognition",
         "communication"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{断定|だんてい}する",
+        "negative": "{断定|だんてい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{断定|だんてい}します",
+        "negative": "{断定|だんてい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{断定|だんてい}した",
+        "negative": "{断定|だんてい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{断定|だんてい}しました",
+        "negative": "{断定|だんてい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{断定|だんてい}して",
+        "negative": "{断定|だんてい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{断定|だんてい}している",
+        "negative": "{断定|だんてい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{断定|だんてい}しています",
+        "negative": "{断定|だんてい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{断定|だんてい}していた",
+        "negative": "{断定|だんてい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{断定|だんてい}していました",
+        "negative": "{断定|だんてい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{断定|だんてい}すれば",
+        "negative": "{断定|だんてい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{断定|だんてい}したら",
+        "negative": "{断定|だんてい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{断定|だんてい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{断定|だんてい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{断定|だんてい}できる",
+        "negative": "{断定|だんてい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{断定|だんてい}される",
+        "negative": "{断定|だんてい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{断定|だんてい}させる",
+        "negative": "{断定|だんてい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{断定|だんてい}しろ",
+        "negative": "{断定|だんてい}するな"
+      }
+    ]
   }
 }

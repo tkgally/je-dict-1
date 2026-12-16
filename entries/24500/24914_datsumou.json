@@ -3,7 +3,7 @@
   "headword": "{脱毛|だつもう}",
   "reading": "だつもう",
   "romaji": "datsumou",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "hair removal; depilation; hair loss",
   "definitions": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "24914_datsumou_ex3",
-      "japanese": "レーザー{脱毛|だつもう}⟦は→は：00079_ha⟧⟦{痛|いた}み→痛み：01795_itami⟧⟦が→が：00051_ga⟧⟦{少|すく}ない→少ない：01136_sukunai⟧⟦と→と：00512_to⟧⟦{言|い}われている→言う：00515_iu⟧。",
+      "japanese": "⟦レーザー→レーザー：31190_reezaa⟧{脱毛|だつもう}⟦は→は：00079_ha⟧⟦{痛|いた}み→痛み：01795_itami⟧⟦が→が：00051_ga⟧⟦{少|すく}ない→少ない：01136_sukunai⟧⟦と→と：00512_to⟧⟦{言|い}われている→言う：00515_iu⟧。",
       "english": "Laser hair removal is said to involve little pain.",
       "sense_numbers": [
         1
@@ -79,7 +79,7 @@
       "notes": null
     }
   ],
-  "notes": "A compound of {脱|だつ} (removal, shedding) and {毛|もう} (hair). This word covers two distinct meanings: the cosmetic procedure of deliberately removing body hair, and the medical condition of involuntary hair loss.\n\nIn modern Japan, {脱毛|だつもう} most commonly refers to cosmetic hair removal, which is widely practiced. Hair removal salons are ubiquitous in urban areas and cater to both women and men.\n\nCOMMON COLLOCATIONS:\n- {脱毛|だつもう}⟦サロン→サロン：10952_saron⟧: hair removal salon\n- レーザー{脱毛|だつもう}: laser hair removal\n- ⟦{医療|いりょう}→医療：01836_iryou⟧{脱毛|だつもう}: medical hair removal\n- ⟦{全身|ぜんしん}→全身：03313_zenshin⟧{脱毛|だつもう}: full-body hair removal\n- {脱毛|だつもう}⟦クリーム→クリーム：00253_kuriimu⟧: depilatory cream\n- {脱毛|だつもう}{症|しょう}: alopecia (the medical condition)\n\nSIMILAR WORDS:\n- ⟦{除毛|じょもう}→除毛：24933_jomou⟧: hair removal (surface-level only, e.g., shaving or cream; does not destroy the follicle)\n- {剃毛|ていもう}: shaving body hair (specifically with a razor)\n- ⟦{薄毛|うすげ}→薄毛：20459_usuge⟧: thinning hair",
+  "notes": "A compound of ⟦{脱|だつ}→脱〜：31355_datsu⟧ (removal, shedding) and {毛|もう} (hair). This word covers two distinct meanings: the cosmetic procedure of deliberately removing body hair, and the medical condition of involuntary hair loss.\n\nIn modern Japan, {脱毛|だつもう} most commonly refers to cosmetic hair removal, which is widely practiced. Hair removal salons are ubiquitous in urban areas and cater to both women and men.\n\nCOMMON COLLOCATIONS:\n- {脱毛|だつもう}⟦サロン→サロン：10952_saron⟧: hair removal salon\n- ⟦レーザー→レーザー：31190_reezaa⟧{脱毛|だつもう}: laser hair removal\n- ⟦{医療|いりょう}→医療：01836_iryou⟧{脱毛|だつもう}: medical hair removal\n- ⟦{全身|ぜんしん}→全身：03313_zenshin⟧{脱毛|だつもう}: full-body hair removal\n- {脱毛|だつもう}⟦クリーム→クリーム：00253_kuriimu⟧: depilatory cream\n- {脱毛|だつもう}{症|しょう}: alopecia (the medical condition)\n\nSIMILAR WORDS:\n- ⟦{除毛|じょもう}→除毛：24933_jomou⟧: hair removal (surface-level only, e.g., shaving or cream; does not destroy the follicle)\n- {剃毛|ていもう}: shaving body hair (specifically with a razor)\n- ⟦{薄毛|うすげ}→薄毛：20459_usuge⟧: thinning hair",
   "schema_version": "2.0",
   "cross_references": [
     {
@@ -129,16 +129,109 @@
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "health",
         "appearance"
-      ]
+      ],
+      "transitivity": "both",
+      "verb_class": "suru"
     },
     "created": "2026-04-21T13:07:32Z",
-    "modified": "2026-09-02T04:02:20Z"
+    "modified": "2026-12-16T13:09:57Z"
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{脱毛|だつもう}する",
+        "negative": "{脱毛|だつもう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{脱毛|だつもう}します",
+        "negative": "{脱毛|だつもう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{脱毛|だつもう}した",
+        "negative": "{脱毛|だつもう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{脱毛|だつもう}しました",
+        "negative": "{脱毛|だつもう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{脱毛|だつもう}して",
+        "negative": "{脱毛|だつもう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{脱毛|だつもう}している",
+        "negative": "{脱毛|だつもう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{脱毛|だつもう}しています",
+        "negative": "{脱毛|だつもう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{脱毛|だつもう}していた",
+        "negative": "{脱毛|だつもう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{脱毛|だつもう}していました",
+        "negative": "{脱毛|だつもう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{脱毛|だつもう}すれば",
+        "negative": "{脱毛|だつもう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{脱毛|だつもう}したら",
+        "negative": "{脱毛|だつもう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{脱毛|だつもう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{脱毛|だつもう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{脱毛|だつもう}できる",
+        "negative": "{脱毛|だつもう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{脱毛|だつもう}される",
+        "negative": "{脱毛|だつもう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{脱毛|だつもう}させる",
+        "negative": "{脱毛|だつもう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{脱毛|だつもう}しろ",
+        "negative": "{脱毛|だつもう}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "03662_yoki",
   "headword": "{予期|よき}",
   "reading": "よき",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "expectation, anticipation",
   "definitions": [
     {
@@ -69,12 +69,13 @@
   ],
   "metadata": {
     "created": "2026-01-12T16:06:00Z",
-    "modified": "2026-10-30T12:48:46Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "style": [
         "literary"
@@ -83,7 +84,99 @@
       "politeness": "plain",
       "semantic": [
         "cognition"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{予期|よき}する",
+        "negative": "{予期|よき}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{予期|よき}します",
+        "negative": "{予期|よき}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{予期|よき}した",
+        "negative": "{予期|よき}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{予期|よき}しました",
+        "negative": "{予期|よき}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{予期|よき}して",
+        "negative": "{予期|よき}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{予期|よき}している",
+        "negative": "{予期|よき}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{予期|よき}しています",
+        "negative": "{予期|よき}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{予期|よき}していた",
+        "negative": "{予期|よき}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{予期|よき}していました",
+        "negative": "{予期|よき}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{予期|よき}すれば",
+        "negative": "{予期|よき}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{予期|よき}したら",
+        "negative": "{予期|よき}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{予期|よき}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{予期|よき}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{予期|よき}できる",
+        "negative": "{予期|よき}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{予期|よき}される",
+        "negative": "{予期|よき}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{予期|よき}させる",
+        "negative": "{予期|よき}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{予期|よき}しろ",
+        "negative": "{予期|よき}するな"
+      }
+    ]
   }
 }

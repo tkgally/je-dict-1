@@ -3,7 +3,7 @@
   "id": "11230_itten",
   "headword": "{一転|いってん}",
   "reading": "いってん",
-  "part_of_speech": "noun, adverb",
+  "part_of_speech": "noun, adverb, suru verb",
   "gloss": "sudden change, reversal, complete turnaround",
   "definitions": [
     {
@@ -48,12 +48,13 @@
   "cross_references": [],
   "metadata": {
     "created": "2026-02-15T02:43:51Z",
-    "modified": "2026-10-16T12:30:06Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
         "noun",
+        "verb-suru",
         "adverb"
       ],
       "formality": "neutral",
@@ -63,7 +64,9 @@
       ],
       "semantic": [
         "change"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -73,5 +76,95 @@
       "headword": "{一点|いってん}",
       "note": "one point (一点)"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{一転|いってん}する",
+        "negative": "{一転|いってん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{一転|いってん}します",
+        "negative": "{一転|いってん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{一転|いってん}した",
+        "negative": "{一転|いってん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{一転|いってん}しました",
+        "negative": "{一転|いってん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{一転|いってん}して",
+        "negative": "{一転|いってん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{一転|いってん}している",
+        "negative": "{一転|いってん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{一転|いってん}しています",
+        "negative": "{一転|いってん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{一転|いってん}していた",
+        "negative": "{一転|いってん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{一転|いってん}していました",
+        "negative": "{一転|いってん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{一転|いってん}すれば",
+        "negative": "{一転|いってん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{一転|いってん}したら",
+        "negative": "{一転|いってん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{一転|いってん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{一転|いってん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{一転|いってん}できる",
+        "negative": "{一転|いってん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{一転|いってん}される",
+        "negative": "{一転|いってん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{一転|いってん}させる",
+        "negative": "{一転|いってん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{一転|いってん}しろ",
+        "negative": "{一転|いってん}するな"
+      }
+    ]
+  }
 }

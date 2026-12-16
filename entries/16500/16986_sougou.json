@@ -3,7 +3,7 @@
   "id": "16986_sougou",
   "headword": "{総合|そうごう}",
   "reading": "そうごう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "synthesis; comprehensive; overall",
   "definitions": [
     {
@@ -63,18 +63,111 @@
   ],
   "metadata": {
     "created": "2026-03-15T05:53:16Z",
-    "modified": "2026-09-02T04:01:46Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{総合|そうごう}する",
+        "negative": "{総合|そうごう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{総合|そうごう}します",
+        "negative": "{総合|そうごう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{総合|そうごう}した",
+        "negative": "{総合|そうごう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{総合|そうごう}しました",
+        "negative": "{総合|そうごう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{総合|そうごう}して",
+        "negative": "{総合|そうごう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{総合|そうごう}している",
+        "negative": "{総合|そうごう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{総合|そうごう}しています",
+        "negative": "{総合|そうごう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{総合|そうごう}していた",
+        "negative": "{総合|そうごう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{総合|そうごう}していました",
+        "negative": "{総合|そうごう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{総合|そうごう}すれば",
+        "negative": "{総合|そうごう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{総合|そうごう}したら",
+        "negative": "{総合|そうごう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{総合|そうごう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{総合|そうごう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{総合|そうごう}できる",
+        "negative": "{総合|そうごう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{総合|そうごう}される",
+        "negative": "{総合|そうごう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{総合|そうごう}させる",
+        "negative": "{総合|そうごう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{総合|そうごう}しろ",
+        "negative": "{総合|そうごう}するな"
+      }
+    ]
   }
 }
