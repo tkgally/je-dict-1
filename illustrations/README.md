@@ -54,6 +54,8 @@ diagrams in `src/`, built into `svg/`:
 | `kasa` | 傘 | 00639_kasa (drawn by the Routine 2026-12-12; approved by Tom 2026-12-13) |
 | `zabuton` | 座布団 | 06120_zabuton (drafted by the Routine, 2026-12-08: still reads as a flat board) |
 | `shoji` | 障子 | 04201_shouji (drafted by the Routine, 2026-12-15: the gap beside the slid panel is not clearly an opening) |
+| `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; waits for Tom's review) |
+| `suzu` | 鈴 | 03890_suzu (drafted by the Routine, 2026-12-16: the slit reads as a painted band, not an opening) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
 

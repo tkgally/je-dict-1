@@ -75,3 +75,7 @@ Sizes that are facts rather than images (a shamisen is about 97 cm long; a kenda
 from general knowledge and were checked against the photographs.
 
 The first trial's references are in `trial-2026-12-02/SOURCES.md`.
+| 土鍋 | [File:Cainz_Donabe_Hakusen-nagashi_19cm_1.jpg](https://commons.wikimedia.org/wiki/File:Cainz_Donabe_Hakusen-nagashi_19cm_1.jpg) | Qurren | GFDL; CC BY-SA 3.0 | 2026-12-16 | Low wide body, domed lid with throwing ridges, ring knob, steam hole, ear handles |
+| 土鍋 | [File:Cainz_Donabe_Hakusen-nagashi_19cm_2.jpg](https://commons.wikimedia.org/wiki/File:Cainz_Donabe_Hakusen-nagashi_19cm_2.jpg) | Qurren | GFDL; CC BY-SA 3.0 | 2026-12-16 | Body with lid off: thick rim with lid seat, ear handles curling up |
+| 鈴 | [File:Suzu_MET_DP353272.jpg](https://commons.wikimedia.org/wiki/File:Suzu_MET_DP353272.jpg) | The Metropolitan Museum of Art | CC0 | 2026-12-16 | Small round bells: raised middle band, loop, slit |
+| 鈴 | [File:Suzu_MET_DP105128(2).jpg](https://commons.wikimedia.org/wiki/File:Suzu_MET_DP105128(2).jpg) | The Metropolitan Museum of Art | CC0 | 2026-12-16 | Small round bells seen from several sides |

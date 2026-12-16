@@ -242,6 +242,15 @@ From the Routine cycle of 15 December 2026:
     surface was read as a wall, a shadow or a third panel. An opening needs something recognisable
     beyond it, or a view that shows its depth.
 
+From the Routine cycle of 16 December 2026:
+
+37. **A slit painted black reads as a stroke, not an opening.** Three blind checks of the 鈴 called its
+    slit (a black band painted on the ball, with round holes at its ends) a painted band, a seam or a
+    mouth, and its raised middle band a lid edge. An opening probably has to be cut into the shell
+    (`s.boolean` with a thin slab and two cylinders) so the renderer hatches the inside dark and the cut
+    edges draw as outlines; the view also has to show both end holes well inside the outline (about
+    az 0, el -32 for a slit in the x-z plane).
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
