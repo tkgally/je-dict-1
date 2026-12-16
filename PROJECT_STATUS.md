@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-16 (12 new entries: closure, brainstorm and ezFurigana words)
+
+A new-entries cycle added 12 entries (34468–34479). Closure: 陰ながら (used in the notes of 陰). Brainstorm: 三百 (note さんびゃく), 喉を潤す, 推薦入試, 教育実習. From ezFurigana lookups: 怪訝, 決起, 県境, ぐうぐう, 上方 (Kamigata), 切子 (cut glass), 機動. New kanji 訝 given an ID. Self-check: no content flags; one wrong link removed (ながら in 陰ながら).
+
 ### 2026-12-15 (10 new entries: affixes and ezFurigana words)
 
 A new-entries cycle added 10 entries (34458–34467). Brainstormed affixes: 〜がましい, 〜めく, 〜度目, 弊〜, 不〜. From ezFurigana lookups: 口走る, 苦肉の策, 韓流, ぎくり, くだん (with 件 as its kanji spelling). Self-check: two notes softened (晴れがましい is a positive 〜がましい word; 韓流 is also read かんりゅう) and one wrong link removed (として in ぎくりとして).
@@ -65,8 +69,3 @@ A new-entries cycle added 14 entries (34436–34449). Brainstormed from basic he
 ### 2026-12-14 (71 candidates queued: compounds of basic words, electronics, mimetic adverbs)
 
 A candidates cycle queued 71 words from three brainstorm batches: compounds and register partners of basic headwords (両隣, 隣近所, 四十肩, 夕刻, 不惑, 愛妻, 腕利き, 腕が立つ, 鍋奉行, 地ビール, 酒癖, すまない), the electronics field (電子辞書, 電気ケトル, ルーター, ドライブレコーダー, 文字化け, 予測変換, 待ち受け), and mimetic adverbs (めっきり, くよくよ, ずらり, しんと, ぽんと, にやり, ぺこり). No closure words were waiting: every undefined word found in the examples was a fragment, a spelling of an entry, or part of an idiom that has its own entry. すいません and ファミリーレストラン were added as spellings of すみません and ファミレス instead of entries.
-
-### 2026-12-13 (7 more new entries: suffixes and ezFurigana words)
-
-A short new-entries cycle at the end of the run added 7 entries (34429–34435): 〜順, 〜署, 〜回目 (affixes gap), and かつら, からすると, カーネーション, 〜街 (looked up on ezFurigana and not found). 21 existing links where 順 is used as a suffix (年齢順, 番号順, 小さい順) now point to 〜順. The candidate 丸〜 was dropped (丸 already has the sense "whole, entire"). Self-check: nothing to fix.
-
