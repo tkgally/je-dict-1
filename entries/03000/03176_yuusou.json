@@ -2,7 +2,7 @@
   "id": "03176_yuusou",
   "headword": "{郵送|ゆうそう}",
   "reading": "ゆうそう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "mailing, postal delivery",
   "definitions": [
     {
@@ -102,18 +102,111 @@
   ],
   "metadata": {
     "created": "2026-01-11T12:02:41Z",
-    "modified": "2026-12-05T01:41:24Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{郵送|ゆうそう}する",
+        "negative": "{郵送|ゆうそう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{郵送|ゆうそう}します",
+        "negative": "{郵送|ゆうそう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{郵送|ゆうそう}した",
+        "negative": "{郵送|ゆうそう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{郵送|ゆうそう}しました",
+        "negative": "{郵送|ゆうそう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{郵送|ゆうそう}して",
+        "negative": "{郵送|ゆうそう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{郵送|ゆうそう}している",
+        "negative": "{郵送|ゆうそう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{郵送|ゆうそう}しています",
+        "negative": "{郵送|ゆうそう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{郵送|ゆうそう}していた",
+        "negative": "{郵送|ゆうそう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{郵送|ゆうそう}していました",
+        "negative": "{郵送|ゆうそう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{郵送|ゆうそう}すれば",
+        "negative": "{郵送|ゆうそう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{郵送|ゆうそう}したら",
+        "negative": "{郵送|ゆうそう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{郵送|ゆうそう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{郵送|ゆうそう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{郵送|ゆうそう}できる",
+        "negative": "{郵送|ゆうそう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{郵送|ゆうそう}される",
+        "negative": "{郵送|ゆうそう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{郵送|ゆうそう}させる",
+        "negative": "{郵送|ゆうそう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{郵送|ゆうそう}しろ",
+        "negative": "{郵送|ゆうそう}するな"
+      }
+    ]
   }
 }

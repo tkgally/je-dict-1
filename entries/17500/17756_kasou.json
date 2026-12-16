@@ -3,7 +3,7 @@
   "id": "17756_kasou",
   "headword": "{仮想|かそう}",
   "reading": "かそう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "virtual, imaginary, hypothetical",
   "definitions": [
     {
@@ -97,12 +97,13 @@
   "cross_references": [],
   "metadata": {
     "created": "2026-03-18T23:12:49Z",
-    "modified": "2026-11-03T12:21:47Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
@@ -111,7 +112,99 @@
       ],
       "domain": [
         "technical"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{仮想|かそう}する",
+        "negative": "{仮想|かそう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{仮想|かそう}します",
+        "negative": "{仮想|かそう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{仮想|かそう}した",
+        "negative": "{仮想|かそう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{仮想|かそう}しました",
+        "negative": "{仮想|かそう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{仮想|かそう}して",
+        "negative": "{仮想|かそう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{仮想|かそう}している",
+        "negative": "{仮想|かそう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{仮想|かそう}しています",
+        "negative": "{仮想|かそう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{仮想|かそう}していた",
+        "negative": "{仮想|かそう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{仮想|かそう}していました",
+        "negative": "{仮想|かそう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{仮想|かそう}すれば",
+        "negative": "{仮想|かそう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{仮想|かそう}したら",
+        "negative": "{仮想|かそう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{仮想|かそう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{仮想|かそう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{仮想|かそう}できる",
+        "negative": "{仮想|かそう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{仮想|かそう}される",
+        "negative": "{仮想|かそう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{仮想|かそう}させる",
+        "negative": "{仮想|かそう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{仮想|かそう}しろ",
+        "negative": "{仮想|かそう}するな"
+      }
+    ]
   }
 }

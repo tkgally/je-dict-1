@@ -3,7 +3,7 @@
   "id": "16165_kantan",
   "headword": "{感嘆|かんたん}",
   "reading": "かんたん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "admiration; wonder; exclamation",
   "definitions": [
     {
@@ -84,18 +84,111 @@
   ],
   "metadata": {
     "created": "2026-03-11T00:56:38Z",
-    "modified": "2026-09-02T04:01:44Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "emotion"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{感嘆|かんたん}する",
+        "negative": "{感嘆|かんたん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{感嘆|かんたん}します",
+        "negative": "{感嘆|かんたん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{感嘆|かんたん}した",
+        "negative": "{感嘆|かんたん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{感嘆|かんたん}しました",
+        "negative": "{感嘆|かんたん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{感嘆|かんたん}して",
+        "negative": "{感嘆|かんたん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{感嘆|かんたん}している",
+        "negative": "{感嘆|かんたん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{感嘆|かんたん}しています",
+        "negative": "{感嘆|かんたん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{感嘆|かんたん}していた",
+        "negative": "{感嘆|かんたん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{感嘆|かんたん}していました",
+        "negative": "{感嘆|かんたん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{感嘆|かんたん}すれば",
+        "negative": "{感嘆|かんたん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{感嘆|かんたん}したら",
+        "negative": "{感嘆|かんたん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{感嘆|かんたん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{感嘆|かんたん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{感嘆|かんたん}できる",
+        "negative": "{感嘆|かんたん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{感嘆|かんたん}される",
+        "negative": "{感嘆|かんたん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{感嘆|かんたん}させる",
+        "negative": "{感嘆|かんたん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{感嘆|かんたん}しろ",
+        "negative": "{感嘆|かんたん}するな"
+      }
+    ]
   }
 }

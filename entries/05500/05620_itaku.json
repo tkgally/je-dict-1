@@ -2,7 +2,7 @@
   "id": "05620_itaku",
   "headword": "{委託|いたく}",
   "reading": "いたく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "entrustment; consignment",
   "definitions": [
     {
@@ -90,12 +90,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T08:21:56Z",
-    "modified": "2026-12-07",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "business"
@@ -105,7 +106,99 @@
       "semantic": [
         "business",
         "law"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{委託|いたく}する",
+        "negative": "{委託|いたく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{委託|いたく}します",
+        "negative": "{委託|いたく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{委託|いたく}した",
+        "negative": "{委託|いたく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{委託|いたく}しました",
+        "negative": "{委託|いたく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{委託|いたく}して",
+        "negative": "{委託|いたく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{委託|いたく}している",
+        "negative": "{委託|いたく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{委託|いたく}しています",
+        "negative": "{委託|いたく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{委託|いたく}していた",
+        "negative": "{委託|いたく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{委託|いたく}していました",
+        "negative": "{委託|いたく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{委託|いたく}すれば",
+        "negative": "{委託|いたく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{委託|いたく}したら",
+        "negative": "{委託|いたく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{委託|いたく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{委託|いたく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{委託|いたく}できる",
+        "negative": "{委託|いたく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{委託|いたく}される",
+        "negative": "{委託|いたく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{委託|いたく}させる",
+        "negative": "{委託|いたく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{委託|いたく}しろ",
+        "negative": "{委託|いたく}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "05618_hoji",
   "headword": "{保持|ほじ}",
   "reading": "ほじ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "retention; maintenance; holding",
   "definitions": [
     {
@@ -76,18 +76,111 @@
   ],
   "metadata": {
     "created": "2026-01-16T08:20:19Z",
-    "modified": "2026-11-06T01:49:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{保持|ほじ}する",
+        "negative": "{保持|ほじ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{保持|ほじ}します",
+        "negative": "{保持|ほじ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{保持|ほじ}した",
+        "negative": "{保持|ほじ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{保持|ほじ}しました",
+        "negative": "{保持|ほじ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{保持|ほじ}して",
+        "negative": "{保持|ほじ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{保持|ほじ}している",
+        "negative": "{保持|ほじ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{保持|ほじ}しています",
+        "negative": "{保持|ほじ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{保持|ほじ}していた",
+        "negative": "{保持|ほじ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{保持|ほじ}していました",
+        "negative": "{保持|ほじ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{保持|ほじ}すれば",
+        "negative": "{保持|ほじ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{保持|ほじ}したら",
+        "negative": "{保持|ほじ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{保持|ほじ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{保持|ほじ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{保持|ほじ}できる",
+        "negative": "{保持|ほじ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{保持|ほじ}される",
+        "negative": "{保持|ほじ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{保持|ほじ}させる",
+        "negative": "{保持|ほじ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{保持|ほじ}しろ",
+        "negative": "{保持|ほじ}するな"
+      }
+    ]
   }
 }

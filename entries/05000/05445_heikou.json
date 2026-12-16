@@ -2,7 +2,7 @@
   "id": "05445_heikou",
   "headword": "{平行|へいこう}",
   "reading": "へいこう",
-  "part_of_speech": "noun, na-adjective",
+  "part_of_speech": "noun, na-adjective, suru verb",
   "gloss": "parallel",
   "definitions": [
     {
@@ -104,19 +104,22 @@
   ],
   "metadata": {
     "created": "2026-01-16T07:37:08Z",
-    "modified": "2026-10-07T00:40:14Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
         "noun",
+        "verb-suru",
         "adjective-na"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "science"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -126,5 +129,95 @@
       "headword": "{並行|へいこう}",
       "note": "parallel, concurrent"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{平行|へいこう}する",
+        "negative": "{平行|へいこう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{平行|へいこう}します",
+        "negative": "{平行|へいこう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{平行|へいこう}した",
+        "negative": "{平行|へいこう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{平行|へいこう}しました",
+        "negative": "{平行|へいこう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{平行|へいこう}して",
+        "negative": "{平行|へいこう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{平行|へいこう}している",
+        "negative": "{平行|へいこう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{平行|へいこう}しています",
+        "negative": "{平行|へいこう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{平行|へいこう}していた",
+        "negative": "{平行|へいこう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{平行|へいこう}していました",
+        "negative": "{平行|へいこう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{平行|へいこう}すれば",
+        "negative": "{平行|へいこう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{平行|へいこう}したら",
+        "negative": "{平行|へいこう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{平行|へいこう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{平行|へいこう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{平行|へいこう}できる",
+        "negative": "{平行|へいこう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{平行|へいこう}される",
+        "negative": "{平行|へいこう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{平行|へいこう}させる",
+        "negative": "{平行|へいこう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{平行|へいこう}しろ",
+        "negative": "{平行|へいこう}するな"
+      }
+    ]
+  }
 }

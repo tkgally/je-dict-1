@@ -2,7 +2,7 @@
   "id": "07117_funkotsusaishin",
   "headword": "{粉骨砕身|ふんこつさいしん}",
   "reading": "ふんこつさいしん",
-  "part_of_speech": "noun; adverb (と); na-adjective",
+  "part_of_speech": "noun; adverb (と); na-adjective, suru verb",
   "gloss": "working oneself to the bone",
   "definitions": [
     {
@@ -58,16 +58,24 @@
       "reading": "いっしょうけんめい",
       "headword": "{一生懸命|いっしょうけんめい}",
       "label": "with all one's might"
+    },
+    {
+      "type": "contrast",
+      "target_id": "33769_shinimonogurui",
+      "reading": "しにものぐるい",
+      "headword": "{死|し}に{物狂|ものぐる}い",
+      "label": "desperately, like one's life depends…"
     }
   ],
   "metadata": {
     "created": "2026-01-18T23:18:44Z",
-    "modified": "2026-09-06T12:25:20Z",
+    "modified": "2026-12-16T13:09:59Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
         "noun",
+        "verb-suru",
         "adverb",
         "adjective-na"
       ],
@@ -76,7 +84,99 @@
       "semantic": [
         "idiom",
         "descriptive"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}する",
+        "negative": "{粉骨砕身|ふんこつさいしん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}します",
+        "negative": "{粉骨砕身|ふんこつさいしん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}した",
+        "negative": "{粉骨砕身|ふんこつさいしん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}しました",
+        "negative": "{粉骨砕身|ふんこつさいしん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}して",
+        "negative": "{粉骨砕身|ふんこつさいしん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}している",
+        "negative": "{粉骨砕身|ふんこつさいしん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}しています",
+        "negative": "{粉骨砕身|ふんこつさいしん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}していた",
+        "negative": "{粉骨砕身|ふんこつさいしん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}していました",
+        "negative": "{粉骨砕身|ふんこつさいしん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}すれば",
+        "negative": "{粉骨砕身|ふんこつさいしん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}したら",
+        "negative": "{粉骨砕身|ふんこつさいしん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}できる",
+        "negative": "{粉骨砕身|ふんこつさいしん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}される",
+        "negative": "{粉骨砕身|ふんこつさいしん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}させる",
+        "negative": "{粉骨砕身|ふんこつさいしん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{粉骨砕身|ふんこつさいしん}しろ",
+        "negative": "{粉骨砕身|ふんこつさいしん}するな"
+      }
+    ]
   }
 }

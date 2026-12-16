@@ -2,7 +2,7 @@
   "id": "09150_rouei",
   "headword": "{漏洩|ろうえい}",
   "reading": "ろうえい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "leakage, disclosure",
   "definitions": [
     {
@@ -69,18 +69,111 @@
   ],
   "metadata": {
     "created": "2026-01-31T11:26:51Z",
-    "modified": "2026-10-04T13:02:03Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "both",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{漏洩|ろうえい}する",
+        "negative": "{漏洩|ろうえい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{漏洩|ろうえい}します",
+        "negative": "{漏洩|ろうえい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{漏洩|ろうえい}した",
+        "negative": "{漏洩|ろうえい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{漏洩|ろうえい}しました",
+        "negative": "{漏洩|ろうえい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{漏洩|ろうえい}して",
+        "negative": "{漏洩|ろうえい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{漏洩|ろうえい}している",
+        "negative": "{漏洩|ろうえい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{漏洩|ろうえい}しています",
+        "negative": "{漏洩|ろうえい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{漏洩|ろうえい}していた",
+        "negative": "{漏洩|ろうえい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{漏洩|ろうえい}していました",
+        "negative": "{漏洩|ろうえい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{漏洩|ろうえい}すれば",
+        "negative": "{漏洩|ろうえい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{漏洩|ろうえい}したら",
+        "negative": "{漏洩|ろうえい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{漏洩|ろうえい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{漏洩|ろうえい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{漏洩|ろうえい}できる",
+        "negative": "{漏洩|ろうえい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{漏洩|ろうえい}される",
+        "negative": "{漏洩|ろうえい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{漏洩|ろうえい}させる",
+        "negative": "{漏洩|ろうえい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{漏洩|ろうえい}しろ",
+        "negative": "{漏洩|ろうえい}するな"
+      }
+    ]
   }
 }

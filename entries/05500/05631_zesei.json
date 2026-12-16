@@ -2,7 +2,7 @@
   "id": "05631_zesei",
   "headword": "{是正|ぜせい}",
   "reading": "ぜせい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "correction; rectification",
   "definitions": [
     {
@@ -76,12 +76,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T08:21:56Z",
-    "modified": "2026-11-06T01:49:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "domain": [
@@ -91,7 +92,99 @@
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{是正|ぜせい}する",
+        "negative": "{是正|ぜせい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{是正|ぜせい}します",
+        "negative": "{是正|ぜせい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{是正|ぜせい}した",
+        "negative": "{是正|ぜせい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{是正|ぜせい}しました",
+        "negative": "{是正|ぜせい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{是正|ぜせい}して",
+        "negative": "{是正|ぜせい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{是正|ぜせい}している",
+        "negative": "{是正|ぜせい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{是正|ぜせい}しています",
+        "negative": "{是正|ぜせい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{是正|ぜせい}していた",
+        "negative": "{是正|ぜせい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{是正|ぜせい}していました",
+        "negative": "{是正|ぜせい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{是正|ぜせい}すれば",
+        "negative": "{是正|ぜせい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{是正|ぜせい}したら",
+        "negative": "{是正|ぜせい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{是正|ぜせい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{是正|ぜせい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{是正|ぜせい}できる",
+        "negative": "{是正|ぜせい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{是正|ぜせい}される",
+        "negative": "{是正|ぜせい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{是正|ぜせい}させる",
+        "negative": "{是正|ぜせい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{是正|ぜせい}しろ",
+        "negative": "{是正|ぜせい}するな"
+      }
+    ]
   }
 }

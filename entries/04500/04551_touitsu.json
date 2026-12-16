@@ -2,7 +2,7 @@
   "id": "04551_touitsu",
   "headword": "{統一|とういつ}",
   "reading": "とういつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "unity, unification",
   "definitions": [
     {
@@ -90,18 +90,111 @@
   ],
   "metadata": {
     "created": "2026-01-14T00:33:36Z",
-    "modified": "2026-11-06T01:49:27Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{統一|とういつ}する",
+        "negative": "{統一|とういつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{統一|とういつ}します",
+        "negative": "{統一|とういつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{統一|とういつ}した",
+        "negative": "{統一|とういつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{統一|とういつ}しました",
+        "negative": "{統一|とういつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{統一|とういつ}して",
+        "negative": "{統一|とういつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{統一|とういつ}している",
+        "negative": "{統一|とういつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{統一|とういつ}しています",
+        "negative": "{統一|とういつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{統一|とういつ}していた",
+        "negative": "{統一|とういつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{統一|とういつ}していました",
+        "negative": "{統一|とういつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{統一|とういつ}すれば",
+        "negative": "{統一|とういつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{統一|とういつ}したら",
+        "negative": "{統一|とういつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{統一|とういつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{統一|とういつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{統一|とういつ}できる",
+        "negative": "{統一|とういつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{統一|とういつ}される",
+        "negative": "{統一|とういつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{統一|とういつ}させる",
+        "negative": "{統一|とういつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{統一|とういつ}しろ",
+        "negative": "{統一|とういつ}するな"
+      }
+    ]
   }
 }

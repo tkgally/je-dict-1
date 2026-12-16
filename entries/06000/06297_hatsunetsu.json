@@ -2,7 +2,7 @@
   "id": "06297_hatsunetsu",
   "headword": "{発熱|はつねつ}",
   "reading": "はつねつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "fever; generating heat",
   "definitions": [
     {
@@ -131,12 +131,13 @@
   ],
   "metadata": {
     "created": "2026-01-17T08:49:23Z",
-    "modified": "2026-12-05T03:11:44Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "domain": [
@@ -146,7 +147,99 @@
       "politeness": "plain",
       "semantic": [
         "health"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{発熱|はつねつ}する",
+        "negative": "{発熱|はつねつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{発熱|はつねつ}します",
+        "negative": "{発熱|はつねつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{発熱|はつねつ}した",
+        "negative": "{発熱|はつねつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{発熱|はつねつ}しました",
+        "negative": "{発熱|はつねつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{発熱|はつねつ}して",
+        "negative": "{発熱|はつねつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{発熱|はつねつ}している",
+        "negative": "{発熱|はつねつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{発熱|はつねつ}しています",
+        "negative": "{発熱|はつねつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{発熱|はつねつ}していた",
+        "negative": "{発熱|はつねつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{発熱|はつねつ}していました",
+        "negative": "{発熱|はつねつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{発熱|はつねつ}すれば",
+        "negative": "{発熱|はつねつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{発熱|はつねつ}したら",
+        "negative": "{発熱|はつねつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{発熱|はつねつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{発熱|はつねつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{発熱|はつねつ}できる",
+        "negative": "{発熱|はつねつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{発熱|はつねつ}される",
+        "negative": "{発熱|はつねつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{発熱|はつねつ}させる",
+        "negative": "{発熱|はつねつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{発熱|はつねつ}しろ",
+        "negative": "{発熱|はつねつ}するな"
+      }
+    ]
   }
 }

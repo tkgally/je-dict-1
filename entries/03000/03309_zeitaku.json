@@ -2,7 +2,7 @@
   "id": "03309_zeitaku",
   "headword": "{贅沢|ぜいたく}",
   "reading": "ぜいたく",
-  "part_of_speech": "na-adjective",
+  "part_of_speech": "na-adjective, suru verb",
   "gloss": "luxury, extravagance",
   "definitions": [
     {
@@ -118,20 +118,113 @@
   ],
   "metadata": {
     "created": "2026-01-12T01:12:55Z",
-    "modified": "2026-10-06T00:21:39Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "schema_version": "2.0",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
         "adjective-na",
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "descriptive"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{贅沢|ぜいたく}する",
+        "negative": "{贅沢|ぜいたく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{贅沢|ぜいたく}します",
+        "negative": "{贅沢|ぜいたく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{贅沢|ぜいたく}した",
+        "negative": "{贅沢|ぜいたく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{贅沢|ぜいたく}しました",
+        "negative": "{贅沢|ぜいたく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{贅沢|ぜいたく}して",
+        "negative": "{贅沢|ぜいたく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{贅沢|ぜいたく}している",
+        "negative": "{贅沢|ぜいたく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{贅沢|ぜいたく}しています",
+        "negative": "{贅沢|ぜいたく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{贅沢|ぜいたく}していた",
+        "negative": "{贅沢|ぜいたく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{贅沢|ぜいたく}していました",
+        "negative": "{贅沢|ぜいたく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{贅沢|ぜいたく}すれば",
+        "negative": "{贅沢|ぜいたく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{贅沢|ぜいたく}したら",
+        "negative": "{贅沢|ぜいたく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{贅沢|ぜいたく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{贅沢|ぜいたく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{贅沢|ぜいたく}できる",
+        "negative": "{贅沢|ぜいたく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{贅沢|ぜいたく}される",
+        "negative": "{贅沢|ぜいたく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{贅沢|ぜいたく}させる",
+        "negative": "{贅沢|ぜいたく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{贅沢|ぜいたく}しろ",
+        "negative": "{贅沢|ぜいたく}するな"
+      }
+    ]
   }
 }

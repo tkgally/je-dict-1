@@ -2,7 +2,7 @@
   "id": "06639_zatsudan",
   "headword": "{雑談|ざつだん}",
   "reading": "ざつだん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "chat; small talk; casual conversation",
   "definitions": [
     {
@@ -40,15 +40,16 @@
       ]
     }
   ],
-  "notes": "FORMS:\n⟦{雑|ざつ}→雑：14582_zatsu⟧ (miscellaneous, various) + {談|だん} (talk, conversation) → miscellaneous talk\n\nCOMMON EXPRESSIONS:\n- {雑談|ざつだん}⟦する→する：00392_suru⟧ (to chat, to have small talk)\n- {雑談|ざつだん}⟦で→で：00502_de⟧⟦{盛|も}り{上|あ}がる→盛り上がる：06344_moriagaru⟧ (to get excited chatting)\n- {雑談|ざつだん}{力|りょく} (ability to make small talk - a valued social skill)\n\nSIMILAR WORDS:\n- ⟦{世間話|せけんばなし}→世間話：07021_sekenbanashi⟧ (small talk) - more about everyday topics, news\n- ⟦おしゃべり→お喋り：01911_oshaberi⟧ (chatting) - more casual, often longer conversations\n- {雑談|ざつだん} - general casual talk, often in work/formal settings\n- ⟦{井戸端|いどばた}{会議|かいぎ}→井戸端会議：07402_idobatakaigi⟧ (gossip session) - informal neighborhood gossip\n\nUSAGE:\n{雑談|ざつだん} is neutral and often used in workplace contexts. {雑談|ざつだん}{力|りょく} (small talk skills) is considered an important social skill in Japanese business culture for building relationships.",
+  "notes": "FORMS:\n⟦{雑|ざつ}→雑：14582_zatsu⟧ (miscellaneous, various) + {談|だん} (talk, conversation) → miscellaneous talk\n\nCOMMON EXPRESSIONS:\n- {雑談|ざつだん}⟦する→する：00392_suru⟧ (to chat, to have small talk)\n- {雑談|ざつだん}⟦で→で：00502_de⟧⟦{盛|も}り{上|あ}がる→盛り上がる：06344_moriagaru⟧ (to get excited chatting)\n- {雑談|ざつだん}⟦{力|りょく}→〜力：34401_ryoku⟧ (ability to make small talk - a valued social skill)\n\nSIMILAR WORDS:\n- ⟦{世間話|せけんばなし}→世間話：07021_sekenbanashi⟧ (small talk) - more about everyday topics, news\n- ⟦おしゃべり→お喋り：01911_oshaberi⟧ (chatting) - more casual, often longer conversations\n- {雑談|ざつだん} - general casual talk, often in work/formal settings\n- ⟦{井戸端|いどばた}{会議|かいぎ}→井戸端会議：07402_idobatakaigi⟧ (gossip session) - informal neighborhood gossip\n\nUSAGE:\n{雑談|ざつだん} is neutral and often used in workplace contexts. {雑談|ざつだん}⟦{力|りょく}→〜力：34401_ryoku⟧ (small talk skills) is considered an important social skill in Japanese business culture for building relationships.",
   "metadata": {
     "created": "2026-01-18T03:30:27Z",
-    "modified": "2026-11-07T13:06:06Z",
+    "modified": "2026-12-16T13:09:57Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "domain": [
@@ -57,7 +58,9 @@
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
   },
   "cross_references": [
@@ -110,5 +113,95 @@
       "headword": "よもやま{話|ばなし}",
       "label": "miscellaneous chat"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{雑談|ざつだん}する",
+        "negative": "{雑談|ざつだん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{雑談|ざつだん}します",
+        "negative": "{雑談|ざつだん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{雑談|ざつだん}した",
+        "negative": "{雑談|ざつだん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{雑談|ざつだん}しました",
+        "negative": "{雑談|ざつだん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{雑談|ざつだん}して",
+        "negative": "{雑談|ざつだん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{雑談|ざつだん}している",
+        "negative": "{雑談|ざつだん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{雑談|ざつだん}しています",
+        "negative": "{雑談|ざつだん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{雑談|ざつだん}していた",
+        "negative": "{雑談|ざつだん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{雑談|ざつだん}していました",
+        "negative": "{雑談|ざつだん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{雑談|ざつだん}すれば",
+        "negative": "{雑談|ざつだん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{雑談|ざつだん}したら",
+        "negative": "{雑談|ざつだん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{雑談|ざつだん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{雑談|ざつだん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{雑談|ざつだん}できる",
+        "negative": "{雑談|ざつだん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{雑談|ざつだん}される",
+        "negative": "{雑談|ざつだん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{雑談|ざつだん}させる",
+        "negative": "{雑談|ざつだん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{雑談|ざつだん}しろ",
+        "negative": "{雑談|ざつだん}するな"
+      }
+    ]
+  }
 }

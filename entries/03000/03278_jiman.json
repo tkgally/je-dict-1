@@ -2,7 +2,7 @@
   "id": "03278_jiman",
   "headword": "{自慢|じまん}",
   "reading": "じまん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "pride, boasting",
   "definitions": [
     {
@@ -110,18 +110,111 @@
   ],
   "metadata": {
     "created": "2026-01-12T00:56:35Z",
-    "modified": "2026-11-05T00:46:26Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "emotion"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{自慢|じまん}する",
+        "negative": "{自慢|じまん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{自慢|じまん}します",
+        "negative": "{自慢|じまん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{自慢|じまん}した",
+        "negative": "{自慢|じまん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{自慢|じまん}しました",
+        "negative": "{自慢|じまん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{自慢|じまん}して",
+        "negative": "{自慢|じまん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{自慢|じまん}している",
+        "negative": "{自慢|じまん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{自慢|じまん}しています",
+        "negative": "{自慢|じまん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{自慢|じまん}していた",
+        "negative": "{自慢|じまん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{自慢|じまん}していました",
+        "negative": "{自慢|じまん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{自慢|じまん}すれば",
+        "negative": "{自慢|じまん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{自慢|じまん}したら",
+        "negative": "{自慢|じまん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{自慢|じまん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{自慢|じまん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{自慢|じまん}できる",
+        "negative": "{自慢|じまん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{自慢|じまん}される",
+        "negative": "{自慢|じまん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{自慢|じまん}させる",
+        "negative": "{自慢|じまん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{自慢|じまん}しろ",
+        "negative": "{自慢|じまん}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "05624_kakutoku",
   "headword": "{獲得|かくとく}",
   "reading": "かくとく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "acquisition; obtaining",
   "definitions": [
     {
@@ -90,18 +90,111 @@
   ],
   "metadata": {
     "created": "2026-01-16T08:21:56Z",
-    "modified": "2026-11-01T01:44:47Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "action"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{獲得|かくとく}する",
+        "negative": "{獲得|かくとく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{獲得|かくとく}します",
+        "negative": "{獲得|かくとく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{獲得|かくとく}した",
+        "negative": "{獲得|かくとく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{獲得|かくとく}しました",
+        "negative": "{獲得|かくとく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{獲得|かくとく}して",
+        "negative": "{獲得|かくとく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{獲得|かくとく}している",
+        "negative": "{獲得|かくとく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{獲得|かくとく}しています",
+        "negative": "{獲得|かくとく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{獲得|かくとく}していた",
+        "negative": "{獲得|かくとく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{獲得|かくとく}していました",
+        "negative": "{獲得|かくとく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{獲得|かくとく}すれば",
+        "negative": "{獲得|かくとく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{獲得|かくとく}したら",
+        "negative": "{獲得|かくとく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{獲得|かくとく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{獲得|かくとく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{獲得|かくとく}できる",
+        "negative": "{獲得|かくとく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{獲得|かくとく}される",
+        "negative": "{獲得|かくとく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{獲得|かくとく}させる",
+        "negative": "{獲得|かくとく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{獲得|かくとく}しろ",
+        "negative": "{獲得|かくとく}するな"
+      }
+    ]
   }
 }

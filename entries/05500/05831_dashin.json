@@ -2,7 +2,7 @@
   "id": "05831_dashin",
   "headword": "{打診|だしん}",
   "reading": "だしん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "sounding out; informal inquiry",
   "definitions": [
     {
@@ -118,12 +118,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T09:49:34Z",
-    "modified": "2026-11-01T13:33:45Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "domain": [
@@ -132,7 +133,99 @@
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{打診|だしん}する",
+        "negative": "{打診|だしん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{打診|だしん}します",
+        "negative": "{打診|だしん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{打診|だしん}した",
+        "negative": "{打診|だしん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{打診|だしん}しました",
+        "negative": "{打診|だしん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{打診|だしん}して",
+        "negative": "{打診|だしん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{打診|だしん}している",
+        "negative": "{打診|だしん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{打診|だしん}しています",
+        "negative": "{打診|だしん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{打診|だしん}していた",
+        "negative": "{打診|だしん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{打診|だしん}していました",
+        "negative": "{打診|だしん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{打診|だしん}すれば",
+        "negative": "{打診|だしん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{打診|だしん}したら",
+        "negative": "{打診|だしん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{打診|だしん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{打診|だしん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{打診|だしん}できる",
+        "negative": "{打診|だしん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{打診|だしん}される",
+        "negative": "{打診|だしん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{打診|だしん}させる",
+        "negative": "{打診|だしん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{打診|だしん}しろ",
+        "negative": "{打診|だしん}するな"
+      }
+    ]
   }
 }

@@ -3,7 +3,7 @@
   "id": "16408_tannin",
   "headword": "{担任|たんにん}",
   "reading": "たんにん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "homeroom teacher; person in charge",
   "definitions": [
     {
@@ -115,19 +115,112 @@
   ],
   "metadata": {
     "created": "2026-03-12T08:57:06Z",
-    "modified": "2026-11-14T08:58:53Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "education",
         "occupation"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{担任|たんにん}する",
+        "negative": "{担任|たんにん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{担任|たんにん}します",
+        "negative": "{担任|たんにん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{担任|たんにん}した",
+        "negative": "{担任|たんにん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{担任|たんにん}しました",
+        "negative": "{担任|たんにん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{担任|たんにん}して",
+        "negative": "{担任|たんにん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{担任|たんにん}している",
+        "negative": "{担任|たんにん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{担任|たんにん}しています",
+        "negative": "{担任|たんにん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{担任|たんにん}していた",
+        "negative": "{担任|たんにん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{担任|たんにん}していました",
+        "negative": "{担任|たんにん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{担任|たんにん}すれば",
+        "negative": "{担任|たんにん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{担任|たんにん}したら",
+        "negative": "{担任|たんにん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{担任|たんにん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{担任|たんにん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{担任|たんにん}できる",
+        "negative": "{担任|たんにん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{担任|たんにん}される",
+        "negative": "{担任|たんにん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{担任|たんにん}させる",
+        "negative": "{担任|たんにん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{担任|たんにん}しろ",
+        "negative": "{担任|たんにん}するな"
+      }
+    ]
   }
 }

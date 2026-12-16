@@ -2,7 +2,7 @@
   "id": "05407_kattou",
   "headword": "{葛藤|かっとう}",
   "reading": "かっとう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "conflict; dilemma; inner struggle",
   "definitions": [
     {
@@ -67,18 +67,111 @@
   "cross_references": [],
   "metadata": {
     "created": "2026-01-16T05:48:20Z",
-    "modified": "2026-09-20T00:41:58Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "emotion"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{葛藤|かっとう}する",
+        "negative": "{葛藤|かっとう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{葛藤|かっとう}します",
+        "negative": "{葛藤|かっとう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{葛藤|かっとう}した",
+        "negative": "{葛藤|かっとう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{葛藤|かっとう}しました",
+        "negative": "{葛藤|かっとう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{葛藤|かっとう}して",
+        "negative": "{葛藤|かっとう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{葛藤|かっとう}している",
+        "negative": "{葛藤|かっとう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{葛藤|かっとう}しています",
+        "negative": "{葛藤|かっとう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{葛藤|かっとう}していた",
+        "negative": "{葛藤|かっとう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{葛藤|かっとう}していました",
+        "negative": "{葛藤|かっとう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{葛藤|かっとう}すれば",
+        "negative": "{葛藤|かっとう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{葛藤|かっとう}したら",
+        "negative": "{葛藤|かっとう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{葛藤|かっとう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{葛藤|かっとう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{葛藤|かっとう}できる",
+        "negative": "{葛藤|かっとう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{葛藤|かっとう}される",
+        "negative": "{葛藤|かっとう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{葛藤|かっとう}させる",
+        "negative": "{葛藤|かっとう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{葛藤|かっとう}しろ",
+        "negative": "{葛藤|かっとう}するな"
+      }
+    ]
   }
 }

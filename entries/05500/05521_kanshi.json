@@ -2,7 +2,7 @@
   "id": "05521_kanshi",
   "headword": "{監視|かんし}",
   "reading": "かんし",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "surveillance; monitoring",
   "definitions": [
     {
@@ -105,12 +105,13 @@
   ],
   "metadata": {
     "created": "2026-01-16T07:49:47Z",
-    "modified": "2026-09-30T12:22:38Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "domain": [
         "medical"
@@ -119,7 +120,99 @@
       "politeness": "plain",
       "semantic": [
         "action"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{監視|かんし}する",
+        "negative": "{監視|かんし}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{監視|かんし}します",
+        "negative": "{監視|かんし}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{監視|かんし}した",
+        "negative": "{監視|かんし}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{監視|かんし}しました",
+        "negative": "{監視|かんし}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{監視|かんし}して",
+        "negative": "{監視|かんし}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{監視|かんし}している",
+        "negative": "{監視|かんし}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{監視|かんし}しています",
+        "negative": "{監視|かんし}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{監視|かんし}していた",
+        "negative": "{監視|かんし}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{監視|かんし}していました",
+        "negative": "{監視|かんし}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{監視|かんし}すれば",
+        "negative": "{監視|かんし}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{監視|かんし}したら",
+        "negative": "{監視|かんし}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{監視|かんし}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{監視|かんし}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{監視|かんし}できる",
+        "negative": "{監視|かんし}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{監視|かんし}される",
+        "negative": "{監視|かんし}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{監視|かんし}させる",
+        "negative": "{監視|かんし}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{監視|かんし}しろ",
+        "negative": "{監視|かんし}するな"
+      }
+    ]
   }
 }

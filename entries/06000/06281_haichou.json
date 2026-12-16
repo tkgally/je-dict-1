@@ -2,7 +2,7 @@
   "id": "06281_haichou",
   "headword": "{拝聴|はいちょう}",
   "reading": "はいちょう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "listening",
   "definitions": [
     {
@@ -83,18 +83,111 @@
   ],
   "metadata": {
     "created": "2026-01-17T08:22:03Z",
-    "modified": "2026-11-02T01:31:39Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "humble",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{拝聴|はいちょう}する",
+        "negative": "{拝聴|はいちょう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{拝聴|はいちょう}します",
+        "negative": "{拝聴|はいちょう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{拝聴|はいちょう}した",
+        "negative": "{拝聴|はいちょう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{拝聴|はいちょう}しました",
+        "negative": "{拝聴|はいちょう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{拝聴|はいちょう}して",
+        "negative": "{拝聴|はいちょう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{拝聴|はいちょう}している",
+        "negative": "{拝聴|はいちょう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{拝聴|はいちょう}しています",
+        "negative": "{拝聴|はいちょう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{拝聴|はいちょう}していた",
+        "negative": "{拝聴|はいちょう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{拝聴|はいちょう}していました",
+        "negative": "{拝聴|はいちょう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{拝聴|はいちょう}すれば",
+        "negative": "{拝聴|はいちょう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{拝聴|はいちょう}したら",
+        "negative": "{拝聴|はいちょう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{拝聴|はいちょう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{拝聴|はいちょう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{拝聴|はいちょう}できる",
+        "negative": "{拝聴|はいちょう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{拝聴|はいちょう}される",
+        "negative": "{拝聴|はいちょう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{拝聴|はいちょう}させる",
+        "negative": "{拝聴|はいちょう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{拝聴|はいちょう}しろ",
+        "negative": "{拝聴|はいちょう}するな"
+      }
+    ]
   }
 }

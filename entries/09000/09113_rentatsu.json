@@ -2,7 +2,7 @@
   "id": "09113_rentatsu",
   "headword": "{練達|れんたつ}",
   "reading": "れんたつ",
-  "part_of_speech": "noun, na-adjective",
+  "part_of_speech": "noun, na-adjective, suru verb",
   "gloss": "mastery, proficiency, expertise",
   "definitions": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "id": "09113_rentatsu_ex3",
-      "japanese": "{練達|れんたつ}⟦の→の：09472_no⟧⟦{医師|いし}→医師：11851_ishi⟧でなければ、⟦この→この：00962_kono⟧⟦{手術|しゅじゅつ}→手術：03218_shujutsu⟧⟦は→は：00079_ha⟧⟦{難|むずか}しい→難しい：00517_muzukashii⟧。",
+      "japanese": "{練達|れんたつ}⟦の→の：09472_no⟧⟦{医師|いし}→医師：11851_ishi⟧⟦でなければ→でなければ：31968_denakereba⟧、⟦この→この：00962_kono⟧⟦{手術|しゅじゅつ}→手術：03218_shujutsu⟧⟦は→は：00079_ha⟧⟦{難|むずか}しい→難しい：00517_muzukashii⟧。",
       "english": "Unless you're an expert physician, this surgery is difficult.",
       "sense_numbers": [
         1
@@ -76,19 +76,112 @@
   ],
   "metadata": {
     "created": "2026-01-31T10:43:17Z",
-    "modified": "2026-09-30T00:20:19Z",
+    "modified": "2026-12-16T13:09:57Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
         "noun",
+        "verb-suru",
         "adjective-na"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "descriptive"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{練達|れんたつ}する",
+        "negative": "{練達|れんたつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{練達|れんたつ}します",
+        "negative": "{練達|れんたつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{練達|れんたつ}した",
+        "negative": "{練達|れんたつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{練達|れんたつ}しました",
+        "negative": "{練達|れんたつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{練達|れんたつ}して",
+        "negative": "{練達|れんたつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{練達|れんたつ}している",
+        "negative": "{練達|れんたつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{練達|れんたつ}しています",
+        "negative": "{練達|れんたつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{練達|れんたつ}していた",
+        "negative": "{練達|れんたつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{練達|れんたつ}していました",
+        "negative": "{練達|れんたつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{練達|れんたつ}すれば",
+        "negative": "{練達|れんたつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{練達|れんたつ}したら",
+        "negative": "{練達|れんたつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{練達|れんたつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{練達|れんたつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{練達|れんたつ}できる",
+        "negative": "{練達|れんたつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{練達|れんたつ}される",
+        "negative": "{練達|れんたつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{練達|れんたつ}させる",
+        "negative": "{練達|れんたつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{練達|れんたつ}しろ",
+        "negative": "{練達|れんたつ}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "06785_shikibetsu",
   "headword": "{識別|しきべつ}",
   "reading": "しきべつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "identification; recognition; distinction",
   "definitions": [
     {
@@ -83,18 +83,111 @@
   ],
   "metadata": {
     "created": "2026-01-18T06:56:58Z",
-    "modified": "2026-09-02T03:02:30Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "cognition"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{識別|しきべつ}する",
+        "negative": "{識別|しきべつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{識別|しきべつ}します",
+        "negative": "{識別|しきべつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{識別|しきべつ}した",
+        "negative": "{識別|しきべつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{識別|しきべつ}しました",
+        "negative": "{識別|しきべつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{識別|しきべつ}して",
+        "negative": "{識別|しきべつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{識別|しきべつ}している",
+        "negative": "{識別|しきべつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{識別|しきべつ}しています",
+        "negative": "{識別|しきべつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{識別|しきべつ}していた",
+        "negative": "{識別|しきべつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{識別|しきべつ}していました",
+        "negative": "{識別|しきべつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{識別|しきべつ}すれば",
+        "negative": "{識別|しきべつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{識別|しきべつ}したら",
+        "negative": "{識別|しきべつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{識別|しきべつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{識別|しきべつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{識別|しきべつ}できる",
+        "negative": "{識別|しきべつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{識別|しきべつ}される",
+        "negative": "{識別|しきべつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{識別|しきべつ}させる",
+        "negative": "{識別|しきべつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{識別|しきべつ}しろ",
+        "negative": "{識別|しきべつ}するな"
+      }
+    ]
   }
 }

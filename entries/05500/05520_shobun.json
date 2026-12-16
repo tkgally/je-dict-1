@@ -2,7 +2,7 @@
   "id": "05520_shobun",
   "headword": "{処分|しょぶん}",
   "reading": "しょぶん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "disposal; punishment",
   "definitions": [
     {
@@ -132,18 +132,111 @@
   ],
   "metadata": {
     "created": "2026-01-16T07:49:47Z",
-    "modified": "2026-10-10T18:34:30Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "action"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{処分|しょぶん}する",
+        "negative": "{処分|しょぶん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{処分|しょぶん}します",
+        "negative": "{処分|しょぶん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{処分|しょぶん}した",
+        "negative": "{処分|しょぶん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{処分|しょぶん}しました",
+        "negative": "{処分|しょぶん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{処分|しょぶん}して",
+        "negative": "{処分|しょぶん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{処分|しょぶん}している",
+        "negative": "{処分|しょぶん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{処分|しょぶん}しています",
+        "negative": "{処分|しょぶん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{処分|しょぶん}していた",
+        "negative": "{処分|しょぶん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{処分|しょぶん}していました",
+        "negative": "{処分|しょぶん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{処分|しょぶん}すれば",
+        "negative": "{処分|しょぶん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{処分|しょぶん}したら",
+        "negative": "{処分|しょぶん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{処分|しょぶん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{処分|しょぶん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{処分|しょぶん}できる",
+        "negative": "{処分|しょぶん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{処分|しょぶん}される",
+        "negative": "{処分|しょぶん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{処分|しょぶん}させる",
+        "negative": "{処分|しょぶん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{処分|しょぶん}しろ",
+        "negative": "{処分|しょぶん}するな"
+      }
+    ]
   }
 }

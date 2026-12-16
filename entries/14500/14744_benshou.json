@@ -3,7 +3,7 @@
   "id": "14744_benshou",
   "headword": "{弁償|べんしょう}",
   "reading": "べんしょう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "compensation; reimbursement; paying for damages",
   "definitions": [
     {
@@ -77,19 +77,112 @@
   ],
   "metadata": {
     "created": "2026-03-03T09:53:48Z",
-    "modified": "2026-12-06T01:45:24Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "money",
         "law"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{弁償|べんしょう}する",
+        "negative": "{弁償|べんしょう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{弁償|べんしょう}します",
+        "negative": "{弁償|べんしょう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{弁償|べんしょう}した",
+        "negative": "{弁償|べんしょう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{弁償|べんしょう}しました",
+        "negative": "{弁償|べんしょう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{弁償|べんしょう}して",
+        "negative": "{弁償|べんしょう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{弁償|べんしょう}している",
+        "negative": "{弁償|べんしょう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{弁償|べんしょう}しています",
+        "negative": "{弁償|べんしょう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{弁償|べんしょう}していた",
+        "negative": "{弁償|べんしょう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{弁償|べんしょう}していました",
+        "negative": "{弁償|べんしょう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{弁償|べんしょう}すれば",
+        "negative": "{弁償|べんしょう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{弁償|べんしょう}したら",
+        "negative": "{弁償|べんしょう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{弁償|べんしょう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{弁償|べんしょう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{弁償|べんしょう}できる",
+        "negative": "{弁償|べんしょう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{弁償|べんしょう}される",
+        "negative": "{弁償|べんしょう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{弁償|べんしょう}させる",
+        "negative": "{弁償|べんしょう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{弁償|べんしょう}しろ",
+        "negative": "{弁償|べんしょう}するな"
+      }
+    ]
   }
 }

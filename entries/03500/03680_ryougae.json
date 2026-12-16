@@ -2,7 +2,7 @@
   "id": "03680_ryougae",
   "headword": "{両替|りょうがえ}",
   "reading": "りょうがえ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "currency exchange",
   "definitions": [
     {
@@ -90,19 +90,112 @@
   ],
   "metadata": {
     "created": "2026-01-12T16:09:00Z",
-    "modified": "2026-10-31T01:21:33Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "money",
         "travel"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{両替|りょうがえ}する",
+        "negative": "{両替|りょうがえ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{両替|りょうがえ}します",
+        "negative": "{両替|りょうがえ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{両替|りょうがえ}した",
+        "negative": "{両替|りょうがえ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{両替|りょうがえ}しました",
+        "negative": "{両替|りょうがえ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{両替|りょうがえ}して",
+        "negative": "{両替|りょうがえ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{両替|りょうがえ}している",
+        "negative": "{両替|りょうがえ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{両替|りょうがえ}しています",
+        "negative": "{両替|りょうがえ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{両替|りょうがえ}していた",
+        "negative": "{両替|りょうがえ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{両替|りょうがえ}していました",
+        "negative": "{両替|りょうがえ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{両替|りょうがえ}すれば",
+        "negative": "{両替|りょうがえ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{両替|りょうがえ}したら",
+        "negative": "{両替|りょうがえ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{両替|りょうがえ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{両替|りょうがえ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{両替|りょうがえ}できる",
+        "negative": "{両替|りょうがえ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{両替|りょうがえ}される",
+        "negative": "{両替|りょうがえ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{両替|りょうがえ}させる",
+        "negative": "{両替|りょうがえ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{両替|りょうがえ}しろ",
+        "negative": "{両替|りょうがえ}するな"
+      }
+    ]
   }
 }

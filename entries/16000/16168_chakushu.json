@@ -3,7 +3,7 @@
   "id": "16168_chakushu",
   "headword": "{着手|ちゃくしゅ}",
   "reading": "ちゃくしゅ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "starting; embarking on; commencing",
   "definitions": [
     {
@@ -77,12 +77,13 @@
   ],
   "metadata": {
     "created": "2026-03-11T00:57:36Z",
-    "modified": "2026-11-14T08:54:53Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
@@ -92,7 +93,99 @@
       "semantic": [
         "action",
         "work"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{着手|ちゃくしゅ}する",
+        "negative": "{着手|ちゃくしゅ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{着手|ちゃくしゅ}します",
+        "negative": "{着手|ちゃくしゅ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{着手|ちゃくしゅ}した",
+        "negative": "{着手|ちゃくしゅ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{着手|ちゃくしゅ}しました",
+        "negative": "{着手|ちゃくしゅ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{着手|ちゃくしゅ}して",
+        "negative": "{着手|ちゃくしゅ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{着手|ちゃくしゅ}している",
+        "negative": "{着手|ちゃくしゅ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{着手|ちゃくしゅ}しています",
+        "negative": "{着手|ちゃくしゅ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{着手|ちゃくしゅ}していた",
+        "negative": "{着手|ちゃくしゅ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{着手|ちゃくしゅ}していました",
+        "negative": "{着手|ちゃくしゅ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{着手|ちゃくしゅ}すれば",
+        "negative": "{着手|ちゃくしゅ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{着手|ちゃくしゅ}したら",
+        "negative": "{着手|ちゃくしゅ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{着手|ちゃくしゅ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{着手|ちゃくしゅ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{着手|ちゃくしゅ}できる",
+        "negative": "{着手|ちゃくしゅ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{着手|ちゃくしゅ}される",
+        "negative": "{着手|ちゃくしゅ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{着手|ちゃくしゅ}させる",
+        "negative": "{着手|ちゃくしゅ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{着手|ちゃくしゅ}しろ",
+        "negative": "{着手|ちゃくしゅ}するな"
+      }
+    ]
   }
 }

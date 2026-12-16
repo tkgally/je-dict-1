@@ -2,7 +2,7 @@
   "id": "03024_gaishoku",
   "headword": "{外食|がいしょく}",
   "reading": "がいしょく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "eating out, dining out",
   "definitions": [
     {
@@ -89,18 +89,111 @@
   ],
   "metadata": {
     "created": "2026-01-11T10:41:41Z",
-    "modified": "2026-09-29T20:54:36Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "food"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{外食|がいしょく}する",
+        "negative": "{外食|がいしょく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{外食|がいしょく}します",
+        "negative": "{外食|がいしょく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{外食|がいしょく}した",
+        "negative": "{外食|がいしょく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{外食|がいしょく}しました",
+        "negative": "{外食|がいしょく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{外食|がいしょく}して",
+        "negative": "{外食|がいしょく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{外食|がいしょく}している",
+        "negative": "{外食|がいしょく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{外食|がいしょく}しています",
+        "negative": "{外食|がいしょく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{外食|がいしょく}していた",
+        "negative": "{外食|がいしょく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{外食|がいしょく}していました",
+        "negative": "{外食|がいしょく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{外食|がいしょく}すれば",
+        "negative": "{外食|がいしょく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{外食|がいしょく}したら",
+        "negative": "{外食|がいしょく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{外食|がいしょく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{外食|がいしょく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{外食|がいしょく}できる",
+        "negative": "{外食|がいしょく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{外食|がいしょく}される",
+        "negative": "{外食|がいしょく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{外食|がいしょく}させる",
+        "negative": "{外食|がいしょく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{外食|がいしょく}しろ",
+        "negative": "{外食|がいしょく}するな"
+      }
+    ]
   }
 }

@@ -1884,11 +1884,11 @@
       "verify": "make gate",
       "priority": 20,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 256,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "low",
-      "notes": "Measured 2026-10-05: 256 entries (the regex also matches 〜し as a stem of other words; expect some false positives). Reported for the 09000 medical/business block (督促, 延滞, 憔悴, 激昂, 硬直, 麻痺, 発症 …) and 09694–09727 (閉店, 内見, 仲介, 追跡 fixed in polish).",
-      "scope_measured_at": "2026-10-12"
+      "notes": "Measured 2026-10-05: 256 entries (the regex also matches 〜し as a stem of other words; expect some false positives). Reported for the 09000 medical/business block (督促, 延滞, 憔悴, 激昂, 硬直, 麻痺, 発症 …) and 09694–09727 (閉店, 内見, 仲介, 追跡 fixed in polish). Resolved 2026-12-16 (routine systemic-fix): the detector listed 250. 165 nouns with no separate XXする entry got verb-suru, 'suru verb' in part_of_speech, transitivity, verb_class and a conjugation table. 67 had a separate XXする entry; the house convention there is to keep the noun entry noun-only with a prominent_see_also 'verb form' pointer, which 45 lacked and now have. Left as they are: 15 false positives (〜しか, 相応しい, 一段落), 女子会 and 略奪愛 (ad-hoc noun+する, not lexical suru verbs), 早熟 (adjective). The detector still lists the 67 paired entries and the false positives by design.",
+      "scope_measured_at": "2026-12-16"
     },
     {
       "id": "reading-missing-suru",

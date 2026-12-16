@@ -2,7 +2,7 @@
   "id": "01271_kaiwa",
   "headword": "{会話|かいわ}",
   "reading": "かいわ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "conversation; dialogue",
   "definitions": [
     {
@@ -97,18 +97,111 @@
   ],
   "metadata": {
     "created": "2026-01-08T12:49:23Z",
-    "modified": "2026-10-28T12:32:05Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{会話|かいわ}する",
+        "negative": "{会話|かいわ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{会話|かいわ}します",
+        "negative": "{会話|かいわ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{会話|かいわ}した",
+        "negative": "{会話|かいわ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{会話|かいわ}しました",
+        "negative": "{会話|かいわ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{会話|かいわ}して",
+        "negative": "{会話|かいわ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{会話|かいわ}している",
+        "negative": "{会話|かいわ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{会話|かいわ}しています",
+        "negative": "{会話|かいわ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{会話|かいわ}していた",
+        "negative": "{会話|かいわ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{会話|かいわ}していました",
+        "negative": "{会話|かいわ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{会話|かいわ}すれば",
+        "negative": "{会話|かいわ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{会話|かいわ}したら",
+        "negative": "{会話|かいわ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{会話|かいわ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{会話|かいわ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{会話|かいわ}できる",
+        "negative": "{会話|かいわ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{会話|かいわ}される",
+        "negative": "{会話|かいわ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{会話|かいわ}させる",
+        "negative": "{会話|かいわ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{会話|かいわ}しろ",
+        "negative": "{会話|かいわ}するな"
+      }
+    ]
   }
 }

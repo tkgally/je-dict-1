@@ -3,7 +3,7 @@
   "id": "15434_kenma",
   "headword": "{研磨|けんま}",
   "reading": "けんま",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "grinding; polishing",
   "definitions": [
     {
@@ -105,12 +105,13 @@
   ],
   "metadata": {
     "created": "2026-03-06T13:50:32Z",
-    "modified": "2026-12-01T02:55:05Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
@@ -119,7 +120,99 @@
       ],
       "domain": [
         "technical"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{研磨|けんま}する",
+        "negative": "{研磨|けんま}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{研磨|けんま}します",
+        "negative": "{研磨|けんま}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{研磨|けんま}した",
+        "negative": "{研磨|けんま}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{研磨|けんま}しました",
+        "negative": "{研磨|けんま}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{研磨|けんま}して",
+        "negative": "{研磨|けんま}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{研磨|けんま}している",
+        "negative": "{研磨|けんま}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{研磨|けんま}しています",
+        "negative": "{研磨|けんま}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{研磨|けんま}していた",
+        "negative": "{研磨|けんま}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{研磨|けんま}していました",
+        "negative": "{研磨|けんま}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{研磨|けんま}すれば",
+        "negative": "{研磨|けんま}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{研磨|けんま}したら",
+        "negative": "{研磨|けんま}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{研磨|けんま}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{研磨|けんま}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{研磨|けんま}できる",
+        "negative": "{研磨|けんま}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{研磨|けんま}される",
+        "negative": "{研磨|けんま}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{研磨|けんま}させる",
+        "negative": "{研磨|けんま}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{研磨|けんま}しろ",
+        "negative": "{研磨|けんま}するな"
+      }
+    ]
   }
 }

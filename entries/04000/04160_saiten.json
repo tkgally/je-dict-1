@@ -2,7 +2,7 @@
   "id": "04160_saiten",
   "headword": "{採点|さいてん}",
   "reading": "さいてん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "grading, marking, scoring",
   "definitions": [
     {
@@ -66,18 +66,21 @@
   "notes": "COMMON COLLOCATIONS:\n- {採点|さいてん}⟦する→する：00392_suru⟧: to grade, to mark\n- {採点|さいてん}⟦{基準|きじゅん}→基準：00228_kijun⟧: grading criteria\n- {採点|さいてん}⟦{結果|けっか}→結果：02486_kekka⟧: grading results\n- {採点|さいてん}⟦{者|しゃ}→者：04662_sha⟧: grader, marker\n- ⟦{厳|きび}しい→厳しい：01125_kibishii⟧{採点|さいてん}: strict grading\n\nCOMMON PATTERNS:\n- ⟦{試験|しけん}→試験：01422_shiken⟧⟦の→の：09472_no⟧{採点|さいてん}: grading exams\n- ⟦{演技|えんぎ}→演技：01890_engi⟧⟦の→の：09472_no⟧{採点|さいてん}: scoring performances (sports, competitions)\n\nRELATED WORDS:\n- ⟦{点数|てんすう}→点数：04543_tensuu⟧: score, points\n- ⟦{評価|ひょうか}→評価：03583_hyouka⟧: evaluation (broader term)",
   "metadata": {
     "created": "2026-01-13T14:00:29Z",
-    "modified": "2026-10-09T12:26:57Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "education"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
   },
   "cross_references": [
@@ -102,5 +105,95 @@
       "headword": "{答案|とうあん}",
       "label": "answer sheet, exam paper"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{採点|さいてん}する",
+        "negative": "{採点|さいてん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{採点|さいてん}します",
+        "negative": "{採点|さいてん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{採点|さいてん}した",
+        "negative": "{採点|さいてん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{採点|さいてん}しました",
+        "negative": "{採点|さいてん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{採点|さいてん}して",
+        "negative": "{採点|さいてん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{採点|さいてん}している",
+        "negative": "{採点|さいてん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{採点|さいてん}しています",
+        "negative": "{採点|さいてん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{採点|さいてん}していた",
+        "negative": "{採点|さいてん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{採点|さいてん}していました",
+        "negative": "{採点|さいてん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{採点|さいてん}すれば",
+        "negative": "{採点|さいてん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{採点|さいてん}したら",
+        "negative": "{採点|さいてん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{採点|さいてん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{採点|さいてん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{採点|さいてん}できる",
+        "negative": "{採点|さいてん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{採点|さいてん}される",
+        "negative": "{採点|さいてん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{採点|さいてん}させる",
+        "negative": "{採点|さいてん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{採点|さいてん}しろ",
+        "negative": "{採点|さいてん}するな"
+      }
+    ]
+  }
 }

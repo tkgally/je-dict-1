@@ -2,7 +2,7 @@
   "id": "09151_gisou",
   "headword": "{偽装|ぎそう}",
   "reading": "ぎそう",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "disguise, camouflage, falsification",
   "definitions": [
     {
@@ -43,7 +43,7 @@
       "notes": null
     }
   ],
-  "notes": "USAGE: Used as a noun or with ⟦する→する：00392_suru⟧ to form the verb {偽装|ぎそう}⟦する→する：00392_suru⟧ (to disguise, to falsify, to camouflage).\n\nNUANCE: {偽装|ぎそう} implies deliberate deception—making something appear to be what it is not. It has strongly negative connotations when referring to fraud or falsification.\n\nCOMMON COLLOCATIONS:\n- {偽装|ぎそう}⟦{結婚|けっこん}→結婚：02514_kekkon⟧ (sham marriage)\n- ⟦{産地|さんち}→産地：04031_sanchi⟧{偽装|ぎそう} (false origin labeling)\n- {偽装|ぎそう}⟦{工作|こうさく}→工作：12437_kousaku⟧ (disguise operation)\n- {偽装|ぎそう}⟦する→する：00392_suru⟧ (to disguise, falsify)\n- {偽装|ぎそう}⟦を→を：00422_wo⟧⟦{見|み}{抜|ぬ}く→見抜く：06975_minuku⟧ (to see through a disguise)\n\nRELATED WORDS:\n- ⟦{装|よそお}う→装う：09152_yosoou⟧ (to pretend, to dress up)\n- ⟦{見|み}せかけ→見せかけ：09153_misekake⟧ (pretense, facade)\n- カモフラージュ (camouflage - loanword)\n- {詐称|さしょう} (false claim)",
+  "notes": "USAGE: Used as a noun or with ⟦する→する：00392_suru⟧ to form the verb {偽装|ぎそう}⟦する→する：00392_suru⟧ (to disguise, to falsify, to camouflage).\n\nNUANCE: {偽装|ぎそう} implies deliberate deception—making something appear to be what it is not. It has strongly negative connotations when referring to fraud or falsification.\n\nCOMMON COLLOCATIONS:\n- {偽装|ぎそう}⟦{結婚|けっこん}→結婚：02514_kekkon⟧ (sham marriage)\n- ⟦{産地|さんち}→産地：04031_sanchi⟧{偽装|ぎそう} (false origin labeling)\n- {偽装|ぎそう}⟦{工作|こうさく}→工作：12437_kousaku⟧ (disguise operation)\n- {偽装|ぎそう}⟦する→する：00392_suru⟧ (to disguise, falsify)\n- {偽装|ぎそう}⟦を→を：00422_wo⟧⟦{見|み}{抜|ぬ}く→見抜く：06975_minuku⟧ (to see through a disguise)\n\nRELATED WORDS:\n- ⟦{装|よそお}う→装う：09152_yosoou⟧ (to pretend, to dress up)\n- ⟦{見|み}せかけ→見せかけ：09153_misekake⟧ (pretense, facade)\n- カモフラージュ (camouflage - loanword)\n- ⟦{詐称|さしょう}→詐称：30902_sashou⟧ (false claim)",
   "cross_references": [
     {
       "type": "synonym",
@@ -93,22 +93,122 @@
       "reading": "かそう",
       "headword": "{仮装|かそう}",
       "label": "costume"
+    },
+    {
+      "type": "related",
+      "target_id": "30902_sashou",
+      "reading": "さしょう",
+      "headword": "{詐称|さしょう}",
+      "label": "false claim"
     }
   ],
   "metadata": {
     "created": "2026-01-31T11:27:17Z",
-    "modified": "2026-11-11T16:55:13Z",
+    "modified": "2026-12-16T13:09:59Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "abstract"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{偽装|ぎそう}する",
+        "negative": "{偽装|ぎそう}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{偽装|ぎそう}します",
+        "negative": "{偽装|ぎそう}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{偽装|ぎそう}した",
+        "negative": "{偽装|ぎそう}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{偽装|ぎそう}しました",
+        "negative": "{偽装|ぎそう}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{偽装|ぎそう}して",
+        "negative": "{偽装|ぎそう}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{偽装|ぎそう}している",
+        "negative": "{偽装|ぎそう}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{偽装|ぎそう}しています",
+        "negative": "{偽装|ぎそう}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{偽装|ぎそう}していた",
+        "negative": "{偽装|ぎそう}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{偽装|ぎそう}していました",
+        "negative": "{偽装|ぎそう}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{偽装|ぎそう}すれば",
+        "negative": "{偽装|ぎそう}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{偽装|ぎそう}したら",
+        "negative": "{偽装|ぎそう}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{偽装|ぎそう}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{偽装|ぎそう}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{偽装|ぎそう}できる",
+        "negative": "{偽装|ぎそう}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{偽装|ぎそう}される",
+        "negative": "{偽装|ぎそう}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{偽装|ぎそう}させる",
+        "negative": "{偽装|ぎそう}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{偽装|ぎそう}しろ",
+        "negative": "{偽装|ぎそう}するな"
+      }
+    ]
   }
 }

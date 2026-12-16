@@ -2,7 +2,7 @@
   "id": "04523_chouka",
   "headword": "{超過|ちょうか}",
   "reading": "ちょうか",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "excess, exceeding",
   "definitions": [
     {
@@ -89,18 +89,111 @@
   ],
   "metadata": {
     "created": "2026-01-14T00:33:36Z",
-    "modified": "2026-10-24T00:18:49Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "core",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "quantity"
-      ]
+      ],
+      "transitivity": "both",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{超過|ちょうか}する",
+        "negative": "{超過|ちょうか}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{超過|ちょうか}します",
+        "negative": "{超過|ちょうか}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{超過|ちょうか}した",
+        "negative": "{超過|ちょうか}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{超過|ちょうか}しました",
+        "negative": "{超過|ちょうか}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{超過|ちょうか}して",
+        "negative": "{超過|ちょうか}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{超過|ちょうか}している",
+        "negative": "{超過|ちょうか}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{超過|ちょうか}しています",
+        "negative": "{超過|ちょうか}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{超過|ちょうか}していた",
+        "negative": "{超過|ちょうか}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{超過|ちょうか}していました",
+        "negative": "{超過|ちょうか}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{超過|ちょうか}すれば",
+        "negative": "{超過|ちょうか}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{超過|ちょうか}したら",
+        "negative": "{超過|ちょうか}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{超過|ちょうか}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{超過|ちょうか}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{超過|ちょうか}できる",
+        "negative": "{超過|ちょうか}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{超過|ちょうか}される",
+        "negative": "{超過|ちょうか}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{超過|ちょうか}させる",
+        "negative": "{超過|ちょうか}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{超過|ちょうか}しろ",
+        "negative": "{超過|ちょうか}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "04556_tousho",
   "headword": "{投書|とうしょ}",
   "reading": "とうしょ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "letter to the editor, written contribution",
   "definitions": [
     {
@@ -69,18 +69,111 @@
   ],
   "metadata": {
     "created": "2026-01-14T00:33:36Z",
-    "modified": "2026-09-19T12:40:43Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "communication"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{投書|とうしょ}する",
+        "negative": "{投書|とうしょ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{投書|とうしょ}します",
+        "negative": "{投書|とうしょ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{投書|とうしょ}した",
+        "negative": "{投書|とうしょ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{投書|とうしょ}しました",
+        "negative": "{投書|とうしょ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{投書|とうしょ}して",
+        "negative": "{投書|とうしょ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{投書|とうしょ}している",
+        "negative": "{投書|とうしょ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{投書|とうしょ}しています",
+        "negative": "{投書|とうしょ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{投書|とうしょ}していた",
+        "negative": "{投書|とうしょ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{投書|とうしょ}していました",
+        "negative": "{投書|とうしょ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{投書|とうしょ}すれば",
+        "negative": "{投書|とうしょ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{投書|とうしょ}したら",
+        "negative": "{投書|とうしょ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{投書|とうしょ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{投書|とうしょ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{投書|とうしょ}できる",
+        "negative": "{投書|とうしょ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{投書|とうしょ}される",
+        "negative": "{投書|とうしょ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{投書|とうしょ}させる",
+        "negative": "{投書|とうしょ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{投書|とうしょ}しろ",
+        "negative": "{投書|とうしょ}するな"
+      }
+    ]
   }
 }

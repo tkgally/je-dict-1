@@ -2,7 +2,7 @@
   "id": "04486_zoudai",
   "headword": "{増大|ぞうだい}",
   "reading": "ぞうだい",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "increase, growth",
   "definitions": [
     {
@@ -76,19 +76,112 @@
   ],
   "metadata": {
     "created": "2026-01-14T00:33:36Z",
-    "modified": "2026-10-31T12:21:44Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "quantity",
         "change"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{増大|ぞうだい}する",
+        "negative": "{増大|ぞうだい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{増大|ぞうだい}します",
+        "negative": "{増大|ぞうだい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{増大|ぞうだい}した",
+        "negative": "{増大|ぞうだい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{増大|ぞうだい}しました",
+        "negative": "{増大|ぞうだい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{増大|ぞうだい}して",
+        "negative": "{増大|ぞうだい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{増大|ぞうだい}している",
+        "negative": "{増大|ぞうだい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{増大|ぞうだい}しています",
+        "negative": "{増大|ぞうだい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{増大|ぞうだい}していた",
+        "negative": "{増大|ぞうだい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{増大|ぞうだい}していました",
+        "negative": "{増大|ぞうだい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{増大|ぞうだい}すれば",
+        "negative": "{増大|ぞうだい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{増大|ぞうだい}したら",
+        "negative": "{増大|ぞうだい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{増大|ぞうだい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{増大|ぞうだい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{増大|ぞうだい}できる",
+        "negative": "{増大|ぞうだい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{増大|ぞうだい}される",
+        "negative": "{増大|ぞうだい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{増大|ぞうだい}させる",
+        "negative": "{増大|ぞうだい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{増大|ぞうだい}しろ",
+        "negative": "{増大|ぞうだい}するな"
+      }
+    ]
   }
 }

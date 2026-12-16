@@ -2,7 +2,7 @@
   "id": "09020_fukuyaku",
   "headword": "{服薬|ふくやく}",
   "reading": "ふくやく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "taking medicine; medication",
   "definitions": [
     {
@@ -62,11 +62,12 @@
   ],
   "metadata": {
     "created": "2026-01-30T14:54:30Z",
-    "modified": "2026-09-29T16:25:39Z",
+    "modified": "2026-12-16T13:09:40Z",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
@@ -75,7 +76,99 @@
       ],
       "domain": [
         "medical"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{服薬|ふくやく}する",
+        "negative": "{服薬|ふくやく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{服薬|ふくやく}します",
+        "negative": "{服薬|ふくやく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{服薬|ふくやく}した",
+        "negative": "{服薬|ふくやく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{服薬|ふくやく}しました",
+        "negative": "{服薬|ふくやく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{服薬|ふくやく}して",
+        "negative": "{服薬|ふくやく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{服薬|ふくやく}している",
+        "negative": "{服薬|ふくやく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{服薬|ふくやく}しています",
+        "negative": "{服薬|ふくやく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{服薬|ふくやく}していた",
+        "negative": "{服薬|ふくやく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{服薬|ふくやく}していました",
+        "negative": "{服薬|ふくやく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{服薬|ふくやく}すれば",
+        "negative": "{服薬|ふくやく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{服薬|ふくやく}したら",
+        "negative": "{服薬|ふくやく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{服薬|ふくやく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{服薬|ふくやく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{服薬|ふくやく}できる",
+        "negative": "{服薬|ふくやく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{服薬|ふくやく}される",
+        "negative": "{服薬|ふくやく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{服薬|ふくやく}させる",
+        "negative": "{服薬|ふくやく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{服薬|ふくやく}しろ",
+        "negative": "{服薬|ふくやく}するな"
+      }
+    ]
   }
 }

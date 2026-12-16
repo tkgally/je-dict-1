@@ -2,7 +2,7 @@
   "id": "05399_namahaishin",
   "headword": "{生配信|なまはいしん}",
   "reading": "なまはいしん",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "live streaming; live broadcast",
   "definitions": [
     {
@@ -83,18 +83,111 @@
   ],
   "metadata": {
     "created": "2026-01-16T05:48:20Z",
-    "modified": "2026-09-02T03:02:30Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "electronics"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{生配信|なまはいしん}する",
+        "negative": "{生配信|なまはいしん}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{生配信|なまはいしん}します",
+        "negative": "{生配信|なまはいしん}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{生配信|なまはいしん}した",
+        "negative": "{生配信|なまはいしん}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{生配信|なまはいしん}しました",
+        "negative": "{生配信|なまはいしん}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{生配信|なまはいしん}して",
+        "negative": "{生配信|なまはいしん}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{生配信|なまはいしん}している",
+        "negative": "{生配信|なまはいしん}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{生配信|なまはいしん}しています",
+        "negative": "{生配信|なまはいしん}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{生配信|なまはいしん}していた",
+        "negative": "{生配信|なまはいしん}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{生配信|なまはいしん}していました",
+        "negative": "{生配信|なまはいしん}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{生配信|なまはいしん}すれば",
+        "negative": "{生配信|なまはいしん}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{生配信|なまはいしん}したら",
+        "negative": "{生配信|なまはいしん}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{生配信|なまはいしん}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{生配信|なまはいしん}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{生配信|なまはいしん}できる",
+        "negative": "{生配信|なまはいしん}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{生配信|なまはいしん}される",
+        "negative": "{生配信|なまはいしん}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{生配信|なまはいしん}させる",
+        "negative": "{生配信|なまはいしん}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{生配信|なまはいしん}しろ",
+        "negative": "{生配信|なまはいしん}するな"
+      }
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "03244_shouryaku",
   "headword": "{省略|しょうりゃく}",
   "reading": "しょうりゃく",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "omission, abbreviation",
   "definitions": [
     {
@@ -90,18 +90,111 @@
   ],
   "metadata": {
     "created": "2026-01-12T00:53:45Z",
-    "modified": "2026-10-30T00:55:40Z",
+    "modified": "2026-12-16T13:09:40Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "neutral",
       "politeness": "plain",
       "semantic": [
         "language"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{省略|しょうりゃく}する",
+        "negative": "{省略|しょうりゃく}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{省略|しょうりゃく}します",
+        "negative": "{省略|しょうりゃく}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{省略|しょうりゃく}した",
+        "negative": "{省略|しょうりゃく}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{省略|しょうりゃく}しました",
+        "negative": "{省略|しょうりゃく}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{省略|しょうりゃく}して",
+        "negative": "{省略|しょうりゃく}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{省略|しょうりゃく}している",
+        "negative": "{省略|しょうりゃく}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{省略|しょうりゃく}しています",
+        "negative": "{省略|しょうりゃく}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{省略|しょうりゃく}していた",
+        "negative": "{省略|しょうりゃく}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{省略|しょうりゃく}していました",
+        "negative": "{省略|しょうりゃく}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{省略|しょうりゃく}すれば",
+        "negative": "{省略|しょうりゃく}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{省略|しょうりゃく}したら",
+        "negative": "{省略|しょうりゃく}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{省略|しょうりゃく}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{省略|しょうりゃく}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{省略|しょうりゃく}できる",
+        "negative": "{省略|しょうりゃく}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{省略|しょうりゃく}される",
+        "negative": "{省略|しょうりゃく}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{省略|しょうりゃく}させる",
+        "negative": "{省略|しょうりゃく}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{省略|しょうりゃく}しろ",
+        "negative": "{省略|しょうりゃく}するな"
+      }
+    ]
   }
 }

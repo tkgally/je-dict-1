@@ -3,7 +3,7 @@
   "headword": "{自省|じせい}",
   "reading": "じせい",
   "romaji": "jisei",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "self-reflection; introspection; self-examination",
   "definitions": [
     {
@@ -44,7 +44,7 @@
       "notes": null
     }
   ],
-  "notes": "A somewhat literary and formal word. It implies a deeper, more serious form of reflection than simply thinking back on events — there is an element of self-criticism and moral evaluation.\n\nFORMS:\n{自|じ} (self) + {省|せい} (reflect, examine)\n\nCOMMON COLLOCATIONS:\n- {自省|じせい}⟦する→する：00392_suru⟧: to reflect on oneself\n- {自省|じせい}⟦の→の：09472_no⟧⟦{念|ねん}→念：12766_nen⟧: a feeling of self-reflection\n- {自省|じせい}⟦を→を：00422_wo⟧⟦{促|うなが}す→促す：10875_unagasu⟧: to encourage self-reflection\n- {自省|じせい}⟦の→の：09472_no⟧⟦{姿勢|しせい}→姿勢：00371_shisei⟧: an attitude of self-examination\n\nSIMILAR WORDS:\n- ⟦{反省|はんせい}→反省：03570_hansei⟧: reflection, remorse — more common and broader; often used for apologizing or reviewing mistakes\n- {内省|ないせい}: introspection — looking inward at one's thoughts and feelings; more psychological\n- {自己反省|じこはんせい}: self-reflection — a compound synonym; slightly more emphatic",
+  "notes": "A somewhat literary and formal word. It implies a deeper, more serious form of reflection than simply thinking back on events — there is an element of self-criticism and moral evaluation.\n\nFORMS:\n{自|じ} (self) + {省|せい} (reflect, examine)\n\nCOMMON COLLOCATIONS:\n- {自省|じせい}⟦する→する：00392_suru⟧: to reflect on oneself\n- {自省|じせい}⟦の→の：09472_no⟧⟦{念|ねん}→念：12766_nen⟧: a feeling of self-reflection\n- {自省|じせい}⟦を→を：00422_wo⟧⟦{促|うなが}す→促す：10875_unagasu⟧: to encourage self-reflection\n- {自省|じせい}⟦の→の：09472_no⟧⟦{姿勢|しせい}→姿勢：00371_shisei⟧: an attitude of self-examination\n\nSIMILAR WORDS:\n- ⟦{反省|はんせい}→反省：03570_hansei⟧: reflection, remorse — more common and broader; often used for apologizing or reviewing mistakes\n- ⟦{内省|ないせい}→内省：34015_naisei⟧: introspection — looking inward at one's thoughts and feelings; more psychological\n- {自己反省|じこはんせい}: self-reflection — a compound synonym; slightly more emphatic",
   "schema_version": "2.0",
   "cross_references": [
     {
@@ -60,22 +60,122 @@
       "reading": "ないかん",
       "headword": "{内観|ないかん}",
       "label": "introspection"
+    },
+    {
+      "type": "contrast",
+      "target_id": "34015_naisei",
+      "reading": "ないせい",
+      "headword": "{内省|ないせい}",
+      "label": "introspection"
     }
   ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "abstract",
         "cognition"
-      ]
+      ],
+      "transitivity": "intransitive",
+      "verb_class": "suru"
     },
     "created": "2026-03-29T12:11:21Z",
-    "modified": "2026-09-11T17:04:13Z"
+    "modified": "2026-12-16T13:09:59Z"
+  },
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{自省|じせい}する",
+        "negative": "{自省|じせい}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{自省|じせい}します",
+        "negative": "{自省|じせい}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{自省|じせい}した",
+        "negative": "{自省|じせい}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{自省|じせい}しました",
+        "negative": "{自省|じせい}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{自省|じせい}して",
+        "negative": "{自省|じせい}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{自省|じせい}している",
+        "negative": "{自省|じせい}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{自省|じせい}しています",
+        "negative": "{自省|じせい}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{自省|じせい}していた",
+        "negative": "{自省|じせい}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{自省|じせい}していました",
+        "negative": "{自省|じせい}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{自省|じせい}すれば",
+        "negative": "{自省|じせい}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{自省|じせい}したら",
+        "negative": "{自省|じせい}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{自省|じせい}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{自省|じせい}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{自省|じせい}できる",
+        "negative": "{自省|じせい}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{自省|じせい}される",
+        "negative": "{自省|じせい}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{自省|じせい}させる",
+        "negative": "{自省|じせい}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{自省|じせい}しろ",
+        "negative": "{自省|じせい}するな"
+      }
+    ]
   }
 }
