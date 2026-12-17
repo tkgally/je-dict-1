@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-17 (19 new entries: affixes, school words and ezFurigana words)
+
+A new-entries cycle added 19 entries (34480–34499; 34496 unused). Closure: 地方公共団体 (named in 地方自治体). Brainstormed affixes: 真〜, 〜ぶる, 〜心, 多〜, 当〜. School words: 学級委員, シラバス, 学部生, 身体測定, 三者面談. From ezFurigana lookups: 活 (活を入れる; 就活, 婚活), クリエイティブ, ぐるり, 〜げ, 劇場版, 下劣, 減退, 紅潮. The candidate 激高 was already entry 09005 激昂, so 激高 is now listed there as another spelling.
+
 ### 2026-12-17 (45 new candidates: brainstorm, three lenses)
 
 A candidates cycle queued 45 words. The internal-closure stream had nothing left: no entry marks a missing word. Seeds lens (basic headwords 500–519): 6 words, such as 置き忘れる, ためになる, お手柔らかに and 受け答え; the basic seeds are now well covered, so most proposals were existing entries. Emotion field: 22 words, such as 心苦しい, いたたまれない, やりきれない, 気を揉む, 癪に障る, 胸を打つ, 鬱憤 and 解放感 (distinct from 開放感). Compound-verb gap: 17 words, such as 付け入る, 立ち塞がる, 舞い込む, 取り乱す, 差し控える and 落ち合う. The queue now holds 445 candidates.
@@ -65,8 +69,4 @@ A new-entries cycle added 10 entries (34458–34467). Brainstormed affixes: 〜�
 ### 2026-12-14 (8 more new entries: brainstorm and ezFurigana words)
 
 A short new-entries cycle at the end of the run added 8 entries (34450–34457): six from brainstorming (両隣, 隣近所, 四十肩, 夕刻 from basic headwords; めっきり, くよくよ, mimetic adverbs) and two ezFurigana lookups, 巨漢 and きらり. Self-check: one tag fixed.
-
-### 2026-12-14 (14 new entries: brainstorm and ezFurigana words)
-
-A new-entries cycle added 14 entries (34436–34449). Brainstormed from basic headwords: そこら, そこら中, そちら様, その頃, その分, のど自慢; from the education field: 校歌, 赤点. From ezFurigana lookups: 気取る, 気休め, 極論, ぎょっと, 機動隊, 決め台詞. Self-check: no flags.
 
