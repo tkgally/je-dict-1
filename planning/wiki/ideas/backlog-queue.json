@@ -2127,10 +2127,10 @@
       "verify": "make gate",
       "priority": 26,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 15,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "low",
-      "notes": "IDs include 00032, 03863, 04532, 04540, 04551, 23652, 24554, 25005, 28391, 30876; 28700 ミリリットル had split wrong readings ({１|じゅう}{０|ご}). Ruling 2026-10-23 (entry-guidelines, Furigana): a bare digit never carries furigana ({1|いち}テラバイト → 1テラバイト), but a group that fuses a number and its counter into one word is the house form ({3日|みっか}, {1日|ついたち}, {2人|ふたり}); leave those.",
+      "notes": "Resolved 2026-12-17: all 15 stripped; validate.py find_digit_furigana_errors now rejects a digit-only furigana group (hard error). IDs include 00032, 03863, 04532, 04540, 04551, 23652, 24554, 25005, 28391, 30876; 28700 ミリリットル had split wrong readings ({１|じゅう}{０|ご}). Ruling 2026-10-23 (entry-guidelines, Furigana): a bare digit never carries furigana ({1|いち}テラバイト → 1テラバイト), but a group that fuses a number and its counter into one word is the house form ({3日|みっか}, {1日|ついたち}, {2人|ふたり}); leave those.",
       "scope_measured_at": "2026-12-01"
     },
     {

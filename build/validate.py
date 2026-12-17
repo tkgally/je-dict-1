@@ -313,6 +313,28 @@ def find_latin_furigana_errors(entry: dict) -> list[str]:
     return errors
 
 
+_DIGITS_ONLY_RE = re.compile(r'[0-9０-９]+')
+
+
+def find_digit_furigana_errors(entry: dict) -> list[str]:
+    """Error if a furigana group's base is digits alone ({3|さん}, {100|ひゃく}).
+
+    Ruling 2026-10-23 (entry-guidelines, Furigana): a bare digit never carries
+    furigana; write 3, 100%. A group that fuses a number and its counter into
+    one word ({3日|みっか}, {2人|ふたり}) is the house form and passes. The last
+    15 digit-only groups were stripped on 2026-12-17. Hard error, no baseline.
+    """
+    if not isinstance(entry, dict):
+        return []
+    errors = []
+    for field_path, text in _entry_text_fields(entry):
+        for m in _FURIGANA_GROUP_RE.finditer(text):
+            if _DIGITS_ONLY_RE.fullmatch(m.group(1)):
+                errors.append(f"Furigana on bare digits in '{field_path}': {m.group(0)} "
+                              f"(write the digits plainly: {m.group(1)})")
+    return errors
+
+
 _FULLWIDTH_ALNUM_RE = re.compile(r'[０-９Ａ-Ｚａ-ｚ]+')
 
 
@@ -608,6 +630,7 @@ def validate_entry_file(file_path: Path, schema: dict, all_ids: set, validator: 
     errors.extend(find_bare_kanji_headword_errors(entry))
     errors.extend(find_bare_kanji_explanation_errors(entry))
     errors.extend(find_latin_furigana_errors(entry))
+    errors.extend(find_digit_furigana_errors(entry))
     errors.extend(find_fullwidth_alnum_errors(entry))
     if RATCHET:
         errors.extend(find_ratchet_errors(entry))
