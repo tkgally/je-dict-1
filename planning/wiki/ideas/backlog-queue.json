@@ -453,10 +453,10 @@
       "verify": "per-entry",
       "priority": 30,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 4,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "warn",
-      "notes": "Filed 2026-09-04 as the residue of link-baseform-kana (now resolved): 4 links across 03643_yuuki, 04419_ninchishou, 04595_iikaeru, 04598_yusuru, all base やさしい/やさしく → 00475_yasashii, whose headword is 易しい／優しい. build/fix_link_baseform_kana.py deliberately skips multi-variant headwords rather than guessing. Tiny and self-contained; a single per-entry read of each sentence resolves all four."
+      "notes": "Resolved 2026-12-17 (no edit needed): 00475 易しい／優しい was retired into 00765 易しい and 02640 優しい, and all four links already point at the right one (03643, 04419, 04598 → 優しい; 04595 → 易しい), checked sentence by sentence. Filed 2026-09-04 as the residue of link-baseform-kana (now resolved): 4 links across 03643_yuuki, 04419_ninchishou, 04595_iikaeru, 04598_yusuru, all base やさしい/やさしく → 00475_yasashii, whose headword is 易しい／優しい. build/fix_link_baseform_kana.py deliberately skips multi-variant headwords rather than guessing. Tiny and self-contained; a single per-entry read of each sentence resolves all four."
     },
     {
       "id": "link-baseform-braces",
