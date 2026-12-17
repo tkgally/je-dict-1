@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-17 (45 new candidates: brainstorm, three lenses)
+
+A candidates cycle queued 45 words. The internal-closure stream had nothing left: no entry marks a missing word. Seeds lens (basic headwords 500–519): 6 words, such as 置き忘れる, ためになる, お手柔らかに and 受け答え; the basic seeds are now well covered, so most proposals were existing entries. Emotion field: 22 words, such as 心苦しい, いたたまれない, やりきれない, 気を揉む, 癪に障る, 胸を打つ, 鬱憤 and 解放感 (distinct from 開放感). Compound-verb gap: 17 words, such as 付け入る, 立ち塞がる, 舞い込む, 取り乱す, 差し控える and 落ち合う. The queue now holds 445 candidates.
+
 ### 2026-12-16 (12 new entries: closure, brainstorm and ezFurigana words)
 
 A new-entries cycle added 12 entries (34468–34479). Closure: 陰ながら (used in the notes of 陰). Brainstorm: 三百 (note さんびゃく), 喉を潤す, 推薦入試, 教育実習. From ezFurigana lookups: 怪訝, 決起, 県境, ぐうぐう, 上方 (Kamigata), 切子 (cut glass), 機動. New kanji 訝 given an ID. Self-check: no content flags; one wrong link removed (ながら in 陰ながら).
@@ -66,6 +70,3 @@ A short new-entries cycle at the end of the run added 8 entries (34450–34457):
 
 A new-entries cycle added 14 entries (34436–34449). Brainstormed from basic headwords: そこら, そこら中, そちら様, その頃, その分, のど自慢; from the education field: 校歌, 赤点. From ezFurigana lookups: 気取る, 気休め, 極論, ぎょっと, 機動隊, 決め台詞. Self-check: no flags.
 
-### 2026-12-14 (71 candidates queued: compounds of basic words, electronics, mimetic adverbs)
-
-A candidates cycle queued 71 words from three brainstorm batches: compounds and register partners of basic headwords (両隣, 隣近所, 四十肩, 夕刻, 不惑, 愛妻, 腕利き, 腕が立つ, 鍋奉行, 地ビール, 酒癖, すまない), the electronics field (電子辞書, 電気ケトル, ルーター, ドライブレコーダー, 文字化け, 予測変換, 待ち受け), and mimetic adverbs (めっきり, くよくよ, ずらり, しんと, ぽんと, にやり, ぺこり). No closure words were waiting: every undefined word found in the examples was a fragment, a spelling of an entry, or part of an idiom that has its own entry. すいません and ファミリーレストラン were added as spellings of すみません and ファミレス instead of entries.
