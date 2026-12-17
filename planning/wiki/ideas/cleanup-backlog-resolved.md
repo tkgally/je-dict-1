@@ -2556,3 +2556,7 @@ settle rather than something to keep deferring.
 
 **Resolved 2026-12-12** (Routine systemic-fix, Tom's ruling of 2026-10-23): the triad was removed from the 17 entries that still carried it (09333, 10572, 10573, 10585, 10586, 10588, 10589, 10590, 10670, 10679, 12803, 12804, 12805, 12806, 12817, 17622, 17637), and a mid-notes form list in 27378 was cut to one line on the godan class; the others had been cleaned since August. A re-scan for notes listing negative, te-form and past finds none.
 
+
+## link-baseform-kana-multivariant: kana links to the multi-variant headword 易しい／優しい (resolved 2026-12-17)
+
+The four links filed in 2026-09 (03643, 04419, 04595, 04598; base やさしい) pointed at 00475 易しい／優しい. That entry has since been retired into 00765 易しい and 02640 優しい, and each link now points at the right one: 環境にやさしい, 認知症にやさしい町 and やさしく揺する → 優しい; やさしい和語に言い換える → 易しい. Checked sentence by sentence; nothing to edit.
