@@ -1525,3 +1525,11 @@ SudachiPy proposed readings and each was read and set by hand (morpheme readings
 counters, day-name kanji, 四字熟語, okurigana kept outside the braces). Zero remain with links excluded.
 `validate.py` now fails an entry with a bare kanji in an explanation
 (`find_bare_kanji_explanation_errors`, test `build/tests/test_validate_explanation_kanji.py`).
+
+## furigana-on-digits: furigana on bare Arabic digits (resolved 2026-12-17)
+
+Fifteen entries carried digit-only furigana groups ({3|さん}, {100|ひゃく}, {1990|せんきゅうひゃくきゅうじゅう}),
+against the 2026-10-23 ruling that a bare digit carries none. All readings were right; the braces were
+stripped (00032, 03863, 04532, 04540, 04551, 23652, 24554, 25005, 26376, 26415, 28391, 28504, 28787,
+28928, 30876). `validate.py` now rejects a digit-only group (`find_digit_furigana_errors`, hard error,
+test `build/tests/test_validate_digit_furigana.py`); fused number-and-counter groups ({3日|みっか}) pass.
