@@ -251,6 +251,17 @@ From the Routine cycle of 16 December 2026:
     edges draw as outlines; the view also has to show both end holes well inside the outline (about
     az 0, el -32 for a slit in the x-z plane).
 
+From the Routine cycle of 18 December 2026:
+
+38. **A slatted top reads only when the slats' tilted faces show and the gaps stay narrow.** On the
+    賽銭箱, flat-lying slats read as a grate, and slats sunk into a funnel showed only their edges and
+    read as rails over an open box. Set the boards close (gaps about a third of their width) and choose a
+    view high enough to see their sloping faces. Writing that belongs to the object (賽銭) turned "a crate"
+    into a correct identification at once.
+39. **A support must show how it holds the thing.** The 太鼓's saddle blocks were cut to the barrel's
+    curve, but from above the curve was hidden, and every blind check said the drum sat loose on flat
+    blocks. Pick a view (lower, or turned toward the end of the stand) that shows the cradle.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

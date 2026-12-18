@@ -304,3 +304,21 @@ boss, and a slit with round end holes painted on the lower half. All three blind
 jingle bell (鈴), but each read the slit as a painted band, a seam or a mouth rather than an opening, and
 the middle band as a lid edge. Drafted after three rounds; it stays in the queue. Lesson 37: cut the slit
 into the shell next time.
+
+## 2026-12-18 — Routine illustrations cycle
+
+**太鼓 (`taiko`, 04049) drawn, left drafted.** A nagado-daiko about 58 cm long lying on its side on a low
+stand of two saddle blocks and two rails, with hide heads turned over the edge, a row of 44 tacks at each
+end, a ring handle (鐶) on the side and two drumsticks on the floor; az -35, el 20. All three blind checks
+named it a taiko (nagado-daiko) at once. Between rounds the stand was raised and widened so both saddle
+blocks show, and the rail ends were tucked in; each check still found the stand hard to read (the curved
+cradle under the barrel is hidden from this view, so the drum seems to sit on flat blocks), and two found
+the barrel's bulge slight. Drafted after three rounds; it stays in the queue. Next time: a lower view or
+an end-on stand that shows the cradle curve, and a fuller bulge.
+
+**賽銭箱 (`saisenbako`, 24468) drawn, left drafted.** A plank-built box about 90 cm wide with a raised rim,
+slats across the top and four square posts down to the ground; az -28, el 30, lit from the right so the
+long front stays white. The first blind check called it a wooden crate. With 賽銭 written on the front
+(rule 5: writing that belongs to the object) the next two named it an offertory box, but the first read
+the top as a flat grate and, after the slats were sunk into a funnel, the second read them as thin rails
+with wide gaps. Drafted after three rounds; it stays in the queue. Lesson 38.
