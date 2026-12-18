@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-18 (20 new entries: school words, two verbs and ezFurigana words)
+
+A new-entries cycle added 20 entries (34500–34519). Closure: 卑劣 (named in 下劣). School words: 教職, 飛び級, 合格発表, 学級閉鎖, 登校拒否, 修士課程, 博士課程. Brainstormed verbs: 免じる (〜に免じて), 律する. From ezFurigana lookups: ごった返す, 語弊, こよなく, こびりつく, 転げ落ちる, 今世紀, 懇切丁寧, 厳戒, これ見よがし, 再訪.
+
 ### 2026-12-17 (19 new entries: affixes, school words and ezFurigana words)
 
 A new-entries cycle added 19 entries (34480–34499; 34496 unused). Closure: 地方公共団体 (named in 地方自治体). Brainstormed affixes: 真〜, 〜ぶる, 〜心, 多〜, 当〜. School words: 学級委員, シラバス, 学部生, 身体測定, 三者面談. From ezFurigana lookups: 活 (活を入れる; 就活, 婚活), クリエイティブ, ぐるり, 〜げ, 劇場版, 下劣, 減退, 紅潮. The candidate 激高 was already entry 09005 激昂, so 激高 is now listed there as another spelling.
@@ -65,8 +69,4 @@ A new-entries cycle added 12 entries (34468–34479). Closure: 陰ながら (use
 ### 2026-12-15 (10 new entries: affixes and ezFurigana words)
 
 A new-entries cycle added 10 entries (34458–34467). Brainstormed affixes: 〜がましい, 〜めく, 〜度目, 弊〜, 不〜. From ezFurigana lookups: 口走る, 苦肉の策, 韓流, ぎくり, くだん (with 件 as its kanji spelling). Self-check: two notes softened (晴れがましい is a positive 〜がましい word; 韓流 is also read かんりゅう) and one wrong link removed (として in ぎくりとして).
-
-### 2026-12-14 (8 more new entries: brainstorm and ezFurigana words)
-
-A short new-entries cycle at the end of the run added 8 entries (34450–34457): six from brainstorming (両隣, 隣近所, 四十肩, 夕刻 from basic headwords; めっきり, くよくよ, mimetic adverbs) and two ezFurigana lookups, 巨漢 and きらり. Self-check: one tag fixed.
 
