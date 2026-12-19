@@ -83,3 +83,7 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 太鼓 | [File:大太鼓.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%A4%AA%E9%BC%93.jpg) | Ohno.A | CC BY-SA 4.0 | 2026-12-18 | Tack row round the head; plain straight drumsticks |
 | 賽銭箱 | [File:Typical_saisenbako.jpg](https://commons.wikimedia.org/wiki/File:Typical_saisenbako.jpg) | Ocdp | CC BY-SA 3.0 | 2026-12-18 | Raised rim round a top of close-set tilted slats |
 | 賽銭箱 | [File:Sendai_Tōshō-gū_Saisen-bako_(offertory_box)_001.jpg](https://commons.wikimedia.org/wiki/File:Sendai_T%C5%8Dsh%C5%8D-g%C5%AB_Saisen-bako_(offertory_box)_001.jpg) | Naokijp | CC BY-SA 4.0 | 2026-12-18 | Plank body, sawtooth slats, square posts running down to the ground |
+| やかん | [File:Yakan.JPG](https://commons.wikimedia.org/wiki/File:Yakan.JPG) | GATARO | Public domain | 2026-12-19 | Bail handle hinged on lugs in the plane of the spout; wide lid with knob |
+| やかん | [File:Yakan_2.jpg](https://commons.wikimedia.org/wiki/File:Yakan_2.jpg) | Hykw-a4 | CC BY-SA 3.0; GFDL | 2026-12-19 | Round aluminium body, spout from the lower belly, black grip on wire arms |
+| 蚊取り線香 | [File:Katorisenkou1.jpg](https://commons.wikimedia.org/wiki/File:Katorisenkou1.jpg) | Modeha | CC BY-SA 3.0 | 2026-12-19 | Coil over a shallow metal dish |
+| 蚊取り線香 | [File:Mosquito_coil.JPG](https://commons.wikimedia.org/wiki/File:Mosquito_coil.JPG) | مانفی | CC BY-SA 3.0 | 2026-12-19 | Coil on a metal stand, held at its centre tab |

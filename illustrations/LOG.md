@@ -322,3 +322,20 @@ long front stays white. The first blind check called it a wooden crate. With 賽
 (rule 5: writing that belongs to the object) the next two named it an offertory box, but the first read
 the top as a flat grate and, after the slats were sunk into a funnel, the second read them as thin rails
 with wide gaps. Drafted after three rounds; it stays in the queue. Lesson 38.
+
+## 2026-12-19 — Routine illustrations cycle
+
+**やかん (`yakan`, 02476) drawn, left drafted.** A round aluminium kettle about 24 cm across with a
+stepped lid and black knob, a spout from the lower belly curving up, and a bail handle (wire arms, black
+grip) hinged on lugs at the shoulder in the plane of the spout; az -38, el 20 (turned toward the spout
+so its join reads as a curve). All three blind checks named it a kettle (やかん) at once. Between rounds
+the spout was thickened and lengthened and the lugs enlarged; every check still called the spout thin or
+stuck on and the far (right) handle mount hard to see at 240 px. Drafted after three rounds; it stays in
+the queue. Next time: a fuller spout base that widens into the body, and a view that shows both lugs.
+
+**蚊取り線香 (`katorisenkou`, 06751) drawn, left drafted.** A three-turn spiral of incense about 12 cm
+across over a wider shallow metal dish, a wisp of smoke from the outer end; az -25, el 34. All three
+blind checks named it a mosquito coil (蚊取り線香). The coil first lay on a small clip that read as a
+blob, then was raised on a thin pin through its inner end, and a dark ember was added at the lit tip;
+the checks still found the strand reads as wire or a spring (a round tube with even outlines) and the
+centre support unclear. Drafted after three rounds; it stays in the queue. Lesson 40.
