@@ -262,6 +262,13 @@ From the Routine cycle of 18 December 2026:
     curve, but from above the curve was hidden, and every blind check said the drum sat loose on flat
     blocks. Pick a view (lower, or turned toward the end of the stand) that shows the cradle.
 
+From the Routine cycle of 19 December 2026:
+
+40. **A strip of incense is not a round wire.** The 蚊取り線香 built as a round tube with even outlines
+    was read as a wire, a spring or a heating element in all three blind checks. A flat strip with a
+    visible top face (a squashed or rectangular section, wider than tall) and the real holder (a metal
+    stand gripping the centre tab) are probably what the eye needs.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
