@@ -1917,11 +1917,11 @@
       "verify": "detect returns 0; make gate",
       "priority": 30,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 129,
+      "status": "resolved",
+      "scope_estimate": 0,
       "severity": "low",
-      "notes": "Measured 2026-10-05: 260 entries with this detector (the observation estimated 1,277 with a looser count). The 09231–09260 block does it throughout. 2026-12-01: same breakdown also filed under COMMON PATTERNS: as the first notes section around 12400 (9 of 18 entries in 12397–12414, fixed by hand, 2026-11-07); widen the detector to any header followed by a 'X (gloss) + Y (gloss)' line. 2026-12-18: 60 renamed FORMS→ETYMOLOGY (single breakdown line, no existing ETYMOLOGY; 00043–09080); 129 hits left, of which 22 have multi-line FORMS sections and 2 need a hand merge.",
-      "scope_measured_at": "2026-12-01"
+      "notes": "Measured 2026-10-05: 260 entries with this detector (the observation estimated 1,277 with a looser count). The 09231–09260 block does it throughout. 2026-12-01: same breakdown also filed under COMMON PATTERNS: as the first notes section around 12400 (9 of 18 entries in 12397–12414, fixed by hand, 2026-11-07); widen the detector to any header followed by a 'X (gloss) + Y (gloss)' line. 2026-12-18: 60 renamed FORMS→ETYMOLOGY (single breakdown line, no existing ETYMOLOGY; 00043–09080); 129 hits left, of which 22 have multi-line FORMS sections and 2 need a hand merge. 2026-12-19: remaining 129 fixed (106 header renames; 22 multi-line sections split into ETYMOLOGY plus FORMS or COMMON COLLOCATIONS; 05314 hand-merged); detect returns 0. The wider 'any header followed by X (gloss) + Y (gloss)' detector was not built.",
+      "scope_measured_at": "2026-12-19"
     },
     {
       "id": "furigana-doubled-okurigana",
