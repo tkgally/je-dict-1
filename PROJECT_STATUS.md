@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-19 (27 new candidates: brainstorm, two lenses)
+
+A candidates cycle queued 27 words. Internal closure again had nothing (no entry marks a missing word). Seeds lens (basic headwords 520–539): 20 words, such as 眠り込む, 滑り落ちる, 大事を取る, 盛り下がる, 親離れ, 子離れ, 親ばか, おしまい, 警察庁 and 警視庁. Entertainment field: 7 words (着ぐるみ, 聖地巡礼, 人形劇, 子役, 封切り, 腹話術, 興行収入); most proposals were existing entries.
+
 ### 2026-12-18 (8 new entries: school words and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34520–34527). School words: 学年末, 学童保育, 学級崩壊, 校章, 夏期講習. From ezFurigana lookups: コミカル, 小料理屋 (shows 小料理, the form looked up), 国花.
@@ -65,8 +69,4 @@ A new-entries cycle added 19 entries (34480–34499; 34496 unused). Closure: 地
 ### 2026-12-17 (45 new candidates: brainstorm, three lenses)
 
 A candidates cycle queued 45 words. The internal-closure stream had nothing left: no entry marks a missing word. Seeds lens (basic headwords 500–519): 6 words, such as 置き忘れる, ためになる, お手柔らかに and 受け答え; the basic seeds are now well covered, so most proposals were existing entries. Emotion field: 22 words, such as 心苦しい, いたたまれない, やりきれない, 気を揉む, 癪に障る, 胸を打つ, 鬱憤 and 解放感 (distinct from 開放感). Compound-verb gap: 17 words, such as 付け入る, 立ち塞がる, 舞い込む, 取り乱す, 差し控える and 落ち合う. The queue now holds 445 candidates.
-
-### 2026-12-16 (12 new entries: closure, brainstorm and ezFurigana words)
-
-A new-entries cycle added 12 entries (34468–34479). Closure: 陰ながら (used in the notes of 陰). Brainstorm: 三百 (note さんびゃく), 喉を潤す, 推薦入試, 教育実習. From ezFurigana lookups: 怪訝, 決起, 県境, ぐうぐう, 上方 (Kamigata), 切子 (cut glass), 機動. New kanji 訝 given an ID. Self-check: no content flags; one wrong link removed (ながら in 陰ながら).
 
