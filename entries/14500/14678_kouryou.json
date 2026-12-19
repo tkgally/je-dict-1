@@ -4,11 +4,11 @@
   "headword": "{香料|こうりょう}",
   "reading": "こうりょう",
   "part_of_speech": "noun",
-  "gloss": "spice; flavoring; fragrance",
+  "gloss": "flavoring; fragrance; spice",
   "definitions": [
     {
       "sense_number": 1,
-      "gloss": "spice; flavoring; seasoning",
+      "gloss": "flavoring; aroma; spice (historical)",
       "explanation": "Substances added to food or drink for flavor or aroma. Includes both natural spices and artificial flavorings."
     },
     {
@@ -20,10 +20,10 @@
   "examples": [
     {
       "id": "14678_kouryou_ex1",
-      "japanese": "⟦カレー→カレー：02898_karee⟧⟦に→に：00314_ni⟧⟦は→は：00079_ha⟧⟦{様々|さまざま}→様々：01559_samazama⟧な{香料|こうりょう}⟦が→が：00051_ga⟧⟦{使|つか}われている→使う：00473_tsukau⟧。",
-      "english": "Various spices are used in curry.",
+      "japanese": "⟦この→この：00962_kono⟧⟦ジュース→ジュース：01033_juusu⟧⟦に→に：00314_ni⟧⟦は→は：00079_ha⟧{香料|こうりょう}⟦が→が：00051_ga⟧⟦{使|つか}われている→使う：00473_tsukau⟧。",
+      "english": "This juice contains flavoring.",
       "notes": null,
-      "has_audio": true,
+      "has_audio": false,
       "sense_numbers": [
         1
       ]
@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "notes": "Covers both culinary spices/flavorings and aromatic substances. Context usually makes clear which sense is meant.\n\nCOMMON COLLOCATIONS:\n- ⟦{天然|てんねん}→天然：03560_tennen⟧{香料|こうりょう} (natural flavoring/fragrance)\n- ⟦{人工|じんこう}→人工：11573_jinkou⟧{香料|こうりょう} / ⟦{合成|ごうせい}→合成：12027_gousei⟧{香料|こうりょう} (artificial/synthetic flavoring or fragrance)\n- {香料|こうりょう}⟦{貿易|ぼうえき}→貿易：01727_boueki⟧ (spice trade)\n\nSIMILAR WORDS:\n- ⟦スパイス→スパイス：11054_supaisu⟧ is the common loanword for culinary spices\n- ⟦{調味料|ちょうみりょう}→調味料：04941_choumiryou⟧ means seasoning/condiment (broader, includes soy sauce, miso, etc.)\n- {香料|こうりょう} is a more formal/technical term that also covers non-food fragrances",
+  "notes": "Covers both culinary spices/flavorings and aromatic substances. Context usually makes clear which sense is meant.\n\nCOMMON COLLOCATIONS:\n- ⟦{天然|てんねん}→天然：03560_tennen⟧{香料|こうりょう} (natural flavoring/fragrance)\n- ⟦{人工|じんこう}→人工：11573_jinkou⟧{香料|こうりょう} / ⟦{合成|ごうせい}→合成：12027_gousei⟧{香料|こうりょう} (artificial/synthetic flavoring or fragrance)\n- {香料|こうりょう}⟦{貿易|ぼうえき}→貿易：01727_boueki⟧ (spice trade)\n\nSIMILAR WORDS:\n- ⟦{香辛料|こうしんりょう}→香辛料：04943_koushinryou⟧ (or ⟦スパイス→スパイス：11054_supaisu⟧) is the word for culinary spices such as pepper and chili; on a modern food label {香料|こうりょう} means added flavoring or aroma. The older sense \"spices\" survives in history ({香料|こうりょう}⟦{貿易|ぼうえき}→貿易：01727_boueki⟧)\n- ⟦{調味料|ちょうみりょう}→調味料：04941_choumiryou⟧ means seasoning/condiment (broader, includes soy sauce, miso, etc.)\n- {香料|こうりょう} is a more formal/technical term that also covers non-food fragrances",
   "cross_references": [
     {
       "type": "contrast",
@@ -115,11 +115,18 @@
       "reading": "おこう",
       "headword": "お{香|こう}",
       "label": "incense"
+    },
+    {
+      "type": "contrast",
+      "target_id": "04943_koushinryou",
+      "reading": "こうしんりょう",
+      "headword": "{香辛料|こうしんりょう}",
+      "label": "spice"
     }
   ],
   "metadata": {
     "created": "2026-03-02T11:01:05Z",
-    "modified": "2026-09-02T04:01:38Z",
+    "modified": "2026-12-19T02:17:28Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
