@@ -59,10 +59,10 @@
     },
     {
       "id": "03119_chikarazuyoi_ex5",
-      "japanese": "⟦{彼|かれ}→彼：01292_kare⟧⟦の→の：09472_no⟧⟦{存在|そんざい}→存在：03326_sonzai⟧⟦は→は：00079_ha⟧{力強|ちからづよ}い。",
-      "english": "His presence is reassuring.",
+      "japanese": "⟦{彼|かれ}→彼：01292_kare⟧⟦は→は：00079_ha⟧{力強|ちからづよ}い⟦{味方|みかた}→味方：03743_mikata⟧だ。",
+      "english": "He is a powerful ally.",
       "notes": null,
-      "has_audio": true,
+      "has_audio": false,
       "sense_numbers": [
         2
       ]
@@ -78,7 +78,7 @@
       ]
     }
   ],
-  "notes": "ETYMOLOGY:\n⟦{力|ちから}→力：01661_chikara⟧ (power, strength) + ⟦{強|つよ}い→強い：00820_tsuyoi⟧ (strong)\n\nNote the rendaku: つよい → づよい\n\nCOMMON COLLOCATIONS:\n- {力強|ちからづよ}い⟦{言葉|ことば}→言葉：02880_kotoba⟧ (powerful words)\n- {力強|ちからづよ}い⟦{味方|みかた}→味方：03743_mikata⟧ (reliable ally)\n- {力強|ちからづよ}い⟦{握手|あくしゅ}→握手：01683_akushu⟧ (firm handshake)\n- {力強|ちからづよ}い⟦{歩|あゆ}み→歩み：13195_ayumi⟧ (powerful stride)\n- {力強|ちからづよ}い⟦{支援|しえん}→支援：07778_shien⟧ (strong support)",
+  "notes": "ETYMOLOGY:\n⟦{力|ちから}→力：01661_chikara⟧ (power, strength) + ⟦{強|つよ}い→強い：00820_tsuyoi⟧ (strong)\n\nNote the rendaku: つよい → づよい\n\nCOMMON COLLOCATIONS:\n- {力強|ちからづよ}い⟦{言葉|ことば}→言葉：02880_kotoba⟧ (powerful words)\n- {力強|ちからづよ}い⟦{味方|みかた}→味方：03743_mikata⟧ (reliable ally)\n- {力強|ちからづよ}い⟦{握手|あくしゅ}→握手：01683_akushu⟧ (firm handshake)\n- {力強|ちからづよ}い⟦{歩|あゆ}み→歩み：13195_ayumi⟧ (powerful stride)\n- {力強|ちからづよ}い⟦{支援|しえん}→支援：07778_shien⟧ (strong support)\n\nSIMILAR WORDS:\n- ⟦{心強|こころづよ}い→心強い：16315_kokorozuyoi⟧: reassuring — the feeling of security someone gives you (⟦{君|きみ}→君：01384_kimi⟧⟦が→が：00051_ga⟧⟦いる→いる：00495_iru⟧⟦と→と：00512_to⟧⟦{心強|こころづよ}い→心強い：16315_kokorozuyoi⟧). {力強|ちからづよ}い describes the force or vigor of the person, voice or action itself.",
   "cross_references": [
     {
       "type": "related",
@@ -91,11 +91,18 @@
       "reading": "つよい",
       "headword": "{強|つよ}い",
       "target_id": "00820_tsuyoi"
+    },
+    {
+      "type": "contrast",
+      "target_id": "16315_kokorozuyoi",
+      "reading": "こころづよい",
+      "headword": "{心強|こころづよ}い",
+      "label": "reassuring"
     }
   ],
   "metadata": {
     "created": "2026-01-11T12:25:58Z",
-    "modified": "2026-11-08T02:05:19Z",
+    "modified": "2026-12-19T01:22:26Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "general",
     "tags": {
