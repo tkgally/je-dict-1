@@ -1589,3 +1589,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-16 Spelling duplicates found by the spellings sweep (pure spelling pairs, same reading and meaning; consolidate per §E): 07017 甘味 / 17244 甘み (あまみ), 07286 目処 / 17245 目途 (めど), 07305 顔馴染み / 17252 顔なじみ (かおなじみ).
 - [entry] 2026-12-16 Spelling duplicate found by the spellings sweep: 07372 物置き / 17243 物置 (ものおき); keep 物置 (the standard spelling) per §E.
 - [entry] 2026-12-18 Spellings sweep (08230–08531): 08480 少食 / 16900 小食 (しょうしょく) look like a pure spelling pair (consolidate per §E; both spellings are current). 08318 腹八分目 and 29937 腹八分 are the same expression in a longer and a shorter form; consider merging with the short form listed under WRITING.
+- [entry] 2026-12-19 Spelling duplicate found by the spellings sweep: 09054 喧噪 / 16870 喧騒 (けんそう); keep 喧騒 (the commoner spelling) per §E.
