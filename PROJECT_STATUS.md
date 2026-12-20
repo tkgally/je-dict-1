@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-20 (8 new entries: school words and ezFurigana words)
+
+A short new-entries cycle at the end of a run added 8 entries (34544–34551). Brainstorm (school words): 一般入試, オープンキャンパス. From ezFurigana lookups: 榊, 山河, 算術, 在京, 刺殺, 晒し者. New kanji 榊 added to the kanji index.
+
 ### 2026-12-20 (16 new entries: school words, formal verbs and ezFurigana words)
 
 A new-entries cycle added 16 entries (34528–34543). Brainstorm: 念じる, 擁する, 服する (formal one-kanji する verbs), 教員免許, 卒業アルバム, 給食当番, 受験戦争, 高専 (school words). From ezFurigana lookups: ことなく, 作中, 惨禍, 燦然, 刺客, しがない, 師事, 時化. New kanji 燦 added to the kanji index. Closure candidates: none queued.
@@ -65,8 +69,4 @@ A short new-entries cycle at the end of a run added 8 entries (34520–34527). S
 ### 2026-12-18 (20 new entries: school words, two verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34500–34519). Closure: 卑劣 (named in 下劣). School words: 教職, 飛び級, 合格発表, 学級閉鎖, 登校拒否, 修士課程, 博士課程. Brainstormed verbs: 免じる (〜に免じて), 律する. From ezFurigana lookups: ごった返す, 語弊, こよなく, こびりつく, 転げ落ちる, 今世紀, 懇切丁寧, 厳戒, これ見よがし, 再訪.
-
-### 2026-12-17 (19 new entries: affixes, school words and ezFurigana words)
-
-A new-entries cycle added 19 entries (34480–34499; 34496 unused). Closure: 地方公共団体 (named in 地方自治体). Brainstormed affixes: 真〜, 〜ぶる, 〜心, 多〜, 当〜. School words: 学級委員, シラバス, 学部生, 身体測定, 三者面談. From ezFurigana lookups: 活 (活を入れる; 就活, 婚活), クリエイティブ, ぐるり, 〜げ, 劇場版, 下劣, 減退, 紅潮. The candidate 激高 was already entry 09005 激昂, so 激高 is now listed there as another spelling.
 
