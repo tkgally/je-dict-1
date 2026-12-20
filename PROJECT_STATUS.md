@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-20 (16 new entries: school words, formal verbs and ezFurigana words)
+
+A new-entries cycle added 16 entries (34528–34543). Brainstorm: 念じる, 擁する, 服する (formal one-kanji する verbs), 教員免許, 卒業アルバム, 給食当番, 受験戦争, 高専 (school words). From ezFurigana lookups: ことなく, 作中, 惨禍, 燦然, 刺客, しがない, 師事, 時化. New kanji 燦 added to the kanji index. Closure candidates: none queued.
+
 ### 2026-12-19 (27 new candidates: brainstorm, two lenses)
 
 A candidates cycle queued 27 words. Internal closure again had nothing (no entry marks a missing word). Seeds lens (basic headwords 520–539): 20 words, such as 眠り込む, 滑り落ちる, 大事を取る, 盛り下がる, 親離れ, 子離れ, 親ばか, おしまい, 警察庁 and 警視庁. Entertainment field: 7 words (着ぐるみ, 聖地巡礼, 人形劇, 子役, 封切り, 腹話術, 興行収入); most proposals were existing entries.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34500–34519). Closure: 卑劣 (named in 
 ### 2026-12-17 (19 new entries: affixes, school words and ezFurigana words)
 
 A new-entries cycle added 19 entries (34480–34499; 34496 unused). Closure: 地方公共団体 (named in 地方自治体). Brainstormed affixes: 真〜, 〜ぶる, 〜心, 多〜, 当〜. School words: 学級委員, シラバス, 学部生, 身体測定, 三者面談. From ezFurigana lookups: 活 (活を入れる; 就活, 婚活), クリエイティブ, ぐるり, 〜げ, 劇場版, 下劣, 減退, 紅潮. The candidate 激高 was already entry 09005 激昂, so 激高 is now listed there as another spelling.
-
-### 2026-12-17 (45 new candidates: brainstorm, three lenses)
-
-A candidates cycle queued 45 words. The internal-closure stream had nothing left: no entry marks a missing word. Seeds lens (basic headwords 500–519): 6 words, such as 置き忘れる, ためになる, お手柔らかに and 受け答え; the basic seeds are now well covered, so most proposals were existing entries. Emotion field: 22 words, such as 心苦しい, いたたまれない, やりきれない, 気を揉む, 癪に障る, 胸を打つ, 鬱憤 and 解放感 (distinct from 開放感). Compound-verb gap: 17 words, such as 付け入る, 立ち塞がる, 舞い込む, 取り乱す, 差し控える and 落ち合う. The queue now holds 445 candidates.
 
