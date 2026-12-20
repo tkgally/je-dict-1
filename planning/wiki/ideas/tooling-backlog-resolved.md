@@ -1533,3 +1533,21 @@ against the 2026-10-23 ruling that a bare digit carries none. All readings were 
 stripped (00032, 03863, 04532, 04540, 04551, 23652, 24554, 25005, 26376, 26415, 28391, 28504, 28787,
 28928, 30876). `validate.py` now rejects a digit-only group (`find_digit_furigana_errors`, hard error,
 test `build/tests/test_validate_digit_furigana.py`); fused number-and-counter groups ({3日|みっか}) pass.
+
+### 136. `kanji_list.json` carries a second, stale count field
+
+The 2026-08-22 accuracy-review run reported that `kanji/kanji_list.json` holds two count fields
+in its metadata — `total_kanji`, which `build/update_kanji_index.py` keeps current, and a legacy
+`count`, which nothing updates — and that the gap widens every time a run assigns new kanji IDs.
+
+Verified in one read, and the numbers are exactly as reported: **`total_kanji: 2798`,
+`count: 2794`**, against an actual **2798** kanji records in the file. So `total_kanji` is right,
+`count` has been wrong since at least four kanji ago, and any consumer that picked the shorter
+name is reading a number that only ever drifts further out.
+
+Small and unambiguous: either have `update_kanji_index.py` write both fields, or drop `count`
+from the file. Dropping it is the better fix — two names for one quantity is how the drift
+started — but it needs a grep for readers first. **Scope**: one field, one script.
+
+**Resolved 2026-12-20 (Routine systemic-fix):** dropped `count` from `kanji/kanji_list.json` metadata (it read 2861 against 2893 records); `total_kanji` is the one count. No script or test read `count`.
+
