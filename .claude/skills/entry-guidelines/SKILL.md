@@ -406,6 +406,10 @@ sense. When senses differ in register (念: formal in 感謝の念, everyday in 
 husband", neutral as "owner"), keep the tag for the commonest sense and state the difference in the notes
 (curator ruling 2026-10-01; there is no per-sense register field).
 
+**Respectful family terms** (ruling 2026-12-20): the お/ご…さん words for someone else's family (お父さん, お母さん,
+お兄さん, 弟さん, 妹さん, 奥さん, 息子さん, ご主人, ご両親 …) are `neutral` / `polite`; the …様 forms and the formal
+terms (お父様, 奥様, ご子息) are `formal` / `honorific`.
+
 ### Politeness (Keigo Classification)
 
 - `honorific`: 尊敬語 - Elevates the subject (いらっしゃる, おっしゃる)
