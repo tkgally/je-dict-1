@@ -63,7 +63,7 @@
       ]
     }
   ],
-  "notes": "{親|おや} means 'parent' (can refer to one or both parents).\n\nFamily terms:\n- ⟦{父|ちち}→父：00566_chichi⟧/⟦{母|はは}→母：00549_haha⟧: father/mother (humble, about own)\n- ⟦お{父|とう}さん→お父さん：02855_otousan⟧/⟦お{母|かあ}さん→お母さん：02851_okaasan⟧: father/mother (polite, about others)\n- ⟦{両親|りょうしん}→両親：00806_ryoushin⟧: both parents (formal)\n\nCommon compounds:\n- ⟦{親|おや}{子|こ}→親子：10430_oyako⟧: parent and child\n- ⟦{親友|しんゆう}→親友：03266_shinyuu⟧: close friend\n- ⟦{親|おや}{会社|がいしゃ}→親会社：19734_oyagaisha⟧: parent company\n- ⟦{親|おや}{指|ゆび}→親指：04114_oyayubi⟧: thumb (parent finger)\n- ⟦{親切|しんせつ}→親切：01144_shinsetsu⟧: kindness\n\nNote: {親|おや} is the generic/casual term. In formal contexts or when referring to someone else's parents, use ご⟦{両親|りょうしん}→両親：00806_ryoushin⟧.",
+  "notes": "{親|おや} is the generic word for a parent; it can mean one parent or both.\n\nSIMILAR WORDS:\n- ⟦{両親|りょうしん}→両親：00806_ryoushin⟧: both parents (a little more formal)\n- ⟦{父|ちち}→父：00566_chichi⟧ / ⟦{母|はは}→母：00549_haha⟧: one's own father / mother, when talking to others\n- ⟦お{父|とう}さん→お父さん：02855_otousan⟧ / ⟦お{母|かあ}さん→お母さん：02851_okaasan⟧: someone else's father / mother, or one's own within the family\n- ⟦ご{両親|りょうしん}→ご両親：30840_goryoushin⟧: someone else's parents (polite); use it rather than {親|おや} for another person's parents in polite speech\n\nCOMPOUNDS:\n- ⟦{親子|おやこ}→親子：10430_oyako⟧: parent and child\n- ⟦{親会社|おやがいしゃ}→親会社：19734_oyagaisha⟧: parent company\n- ⟦{親指|おやゆび}→親指：04114_oyayubi⟧: thumb\n- ⟦{親孝行|おやこうこう}→親孝行：16323_oyakoukou⟧: being a good son or daughter\n- ⟦{親友|しんゆう}→親友：03266_shinyuu⟧, ⟦{親切|しんせつ}→親切：01144_shinsetsu⟧: close friend; kindness (here {親|しん} is read しん)",
   "cross_references": [
     {
       "type": "related",
@@ -99,11 +99,25 @@
       "reading": "ふぼ",
       "headword": "{父母|ふぼ}",
       "label": "parents"
+    },
+    {
+      "type": "contrast",
+      "target_id": "02855_otousan",
+      "reading": "おとうさん",
+      "headword": "お{父|とう}さん",
+      "label": "someone else's father / mother…"
+    },
+    {
+      "type": "contrast",
+      "target_id": "02851_okaasan",
+      "reading": "おかあさん",
+      "headword": "お{母|かあ}さん",
+      "label": "someone else's father / mother…"
     }
   ],
   "metadata": {
     "created": "2026-01-08T12:07:41Z",
-    "modified": "2026-09-02T03:02:30Z",
+    "modified": "2026-12-20T02:39:46Z",
     "ai_model": "claude-opus-4-5",
     "vocabulary_tier": "basic",
     "tags": {
