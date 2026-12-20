@@ -1591,3 +1591,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-18 Spellings sweep (08230–08531): 08480 少食 / 16900 小食 (しょうしょく) look like a pure spelling pair (consolidate per §E; both spellings are current). 08318 腹八分目 and 29937 腹八分 are the same expression in a longer and a shorter form; consider merging with the short form listed under WRITING.
 - [entry] 2026-12-19 Spelling duplicate found by the spellings sweep: 09054 喧噪 / 16870 喧騒 (けんそう); keep 喧騒 (the commoner spelling) per §E.
 - [entry] 2026-12-19 26415: audio checks heard にじゅっとん for 20トン (digit reading にじゅうとん) in 26415_keninsha_ex6; both are standard, so the stored digit reading could allow にじゅっ.
+- [entry] 2026-12-20 00735 直る has a sense 2 "to recover (written 治る)" while 19598 治る is its own entry: the healing sense is defined twice. Consider trimming 00735 sense 2 to a pointer to 19598 (basic tier; content question, not a headword change).
