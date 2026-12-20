@@ -1374,19 +1374,19 @@
     {
       "id": "kanji-list-legacy-count",
       "title": "kanji/kanji_list.json carries a second, stale count field",
-      "source": "ideas/tooling-backlog.md#136-kanji_listjson-carries-a-second-stale-count-field",
+      "source": "ideas/tooling-backlog-resolved.md#136-kanji_listjson-carries-a-second-stale-count-field",
       "detect": "python3 -c \"import json;d=json.load(open('kanji/kanji_list.json'));m=d['metadata'];print(m.get('total_kanji'), m.get('count'), len(d['kanji']))\"",
       "filter": "n/a -- single file, two fields",
       "fix_type": "mechanical",
       "verify": "spot-check",
       "priority": 40,
       "batch_ready": true,
-      "status": "open",
-      "scope_estimate": 1,
+      "status": "resolved",
+      "scope_estimate": 0,
       "scope_unit": "files",
       "scope_measured_at": "2026-08-23",
       "severity": "info",
-      "notes": "Reported by the 2026-08-22 accuracy-review run and verified in one read: metadata holds `total_kanji` (kept current by build/update_kanji_index.py, reads 2798) and a legacy `count` (updated by nothing, reads 2794), against an actual 2798 kanji records. The gap widens every time a run assigns new kanji IDs. Preferred fix is to DROP `count` -- two names for one quantity is how the drift started -- but grep for readers first; the fallback is to have update_kanji_index.py write both. One field, one script, no entry data touched."
+      "notes": "Reported by the 2026-08-22 accuracy-review run and verified in one read: metadata holds `total_kanji` (kept current by build/update_kanji_index.py, reads 2798) and a legacy `count` (updated by nothing, reads 2794), against an actual 2798 kanji records. The gap widens every time a run assigns new kanji IDs. Preferred fix is to DROP `count` -- two names for one quantity is how the drift started -- but grep for readers first; the fallback is to have update_kanji_index.py write both. One field, one script, no entry data touched. Resolved 2026-12-20: count dropped (read 2861 vs 2893 records)."
     },
     {
       "id": "screening-status-rebuild",

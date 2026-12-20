@@ -4281,21 +4281,6 @@ dimensions, whose residual (noise-family-stripped) apply rate is 78–80%.
 
 ## Updates 2026-08-23 (wiki harvest)
 
-### 136. `kanji_list.json` carries a second, stale count field
-
-The 2026-08-22 accuracy-review run reported that `kanji/kanji_list.json` holds two count fields
-in its metadata — `total_kanji`, which `build/update_kanji_index.py` keeps current, and a legacy
-`count`, which nothing updates — and that the gap widens every time a run assigns new kanji IDs.
-
-Verified in one read, and the numbers are exactly as reported: **`total_kanji: 2798`,
-`count: 2794`**, against an actual **2798** kanji records in the file. So `total_kanji` is right,
-`count` has been wrong since at least four kanji ago, and any consumer that picked the shorter
-name is reading a number that only ever drifts further out.
-
-Small and unambiguous: either have `update_kanji_index.py` write both fields, or drop `count`
-from the file. Dropping it is the better fix — two names for one quantity is how the drift
-started — but it needs a grep for readers first. **Scope**: one field, one script.
-
 ## Updates 2026-08-27 (wiki harvest)
 
 ### 137. `screening_status.json` is missing 12,016 of the 22,991 screening results on disk
