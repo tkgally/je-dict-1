@@ -10,6 +10,8 @@
 # rulings are in polishing/sessions/curator_2026-12-14.md. The old lines are in git history.
 # Cleared 2026-12-16 in an interactive curator session: Tom ruled on the 22055 最高値 reading (さいたかね only);
 # the ruling is in polishing/sessions/curator_2026-12-16.md. The old line is in git history.
+# Cleared 2026-12-21 through the main chat: Tom ruled on the 28963 七回忌 reading (しちかいき);
+# the ruling is in polishing/sessions/curator_2026-12-21.md. The old line is in git history.
 2026-10-26T02:32:25Z audio-drift — audio_maintenance.py drift warns: "left-for-human rate 3.1% is high" (this run 14 of 444 held, 3.2%; many are digit or Latin examples such as 1.5ボルト, 2.4ギガヘルツ, USB, IT).
 2026-10-27T13:46Z audio-drift — audio_maintenance.py drift warns: "left-for-human rate 2.8% is high" (this run held 1 of 475, 0.2%: 32299 異国情緒, where the TTS said いこくじょうじょう; the furigana is right).
 2026-10-29T14:38Z audio-drift — audio_maintenance.py drift warns: "left-for-human rate 2.2% is high" (this run held none; its 190 failures were the credit errors above and were kept off the left-for-human list).
@@ -25,4 +27,3 @@
 2026-11-27T01:21:02Z audio-spotcheck — please listen and rate: https://tkgally.github.io/je-dict-audio-3/review/spotcheck-2026-11-27.html (then upload the downloaded ratings file to audio/spotchecks/ in je-dict-1)
 2026-12-04T01:17Z prune-branch claude/brave-carson-9tn5y2 — absorbed
 2026-12-16T13:57Z duplicate-reading 内幕: 21968 内幕 (うちまく) and 20221 内幕 (ないまく) are one word; ないまく is the standard reading for 'inside story', and 21968's notes call it the less common one. Suggest retiring 21968 into 20221 (retire_entry.py retire 21968 --to 20221), moving anything useful first.
-2026-12-20T02:28Z 28963 七回忌 has reading ななかいき; the standard reading is しちかいき (ななかいき is a colloquial variant). Correcting it changes the entry ID (retire_entry.py rename to 28963 → shichikaiki), which is the curator's decision. Found in accuracy review of 17539 命日.
