@@ -87,3 +87,7 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | やかん | [File:Yakan_2.jpg](https://commons.wikimedia.org/wiki/File:Yakan_2.jpg) | Hykw-a4 | CC BY-SA 3.0; GFDL | 2026-12-19 | Round aluminium body, spout from the lower belly, black grip on wire arms |
 | 蚊取り線香 | [File:Katorisenkou1.jpg](https://commons.wikimedia.org/wiki/File:Katorisenkou1.jpg) | Modeha | CC BY-SA 3.0 | 2026-12-19 | Coil over a shallow metal dish |
 | 蚊取り線香 | [File:Mosquito_coil.JPG](https://commons.wikimedia.org/wiki/File:Mosquito_coil.JPG) | مانفی | CC BY-SA 3.0 | 2026-12-19 | Coil on a metal stand, held at its centre tab |
+| 瓢箪 | [File:Hyotan_of_Toyotomi_Brothers.jpg](https://commons.wikimedia.org/wiki/File:Hyotan_of_Toyotomi_Brothers.jpg) | Mr.ちゅらさん | CC BY 4.0 | 2026-12-21 | Two bulbs and waist, stopper in the neck, cord tied at the waist with hanging tasselled ends |
+| 桶 | [File:Wooden_Yuoke.JPG](https://commons.wikimedia.org/wiki/File:Wooden_Yuoke.JPG) | Soica2001 | Public domain | 2026-12-21 | Low bath tub of narrow staves, two hoops, staves running below the floor |
+| 桶 | [File:Rice_in_the_wooden_tub.jpg](https://commons.wikimedia.org/wiki/File:Rice_in_the_wooden_tub.jpg) | Toby Oxborrow | CC BY-SA 2.0 | 2026-12-21 | Proportions of a round tub, hoop placement near the foot and below the rim |
+| 桶 | [File:Wooden_Bucket_2.jpg](https://commons.wikimedia.org/wiki/File:Wooden_Bucket_2.jpg) | Timothy Takemoto | CC BY 2.0 | 2026-12-21 | Stave joints and the slight taper of a coopered tub |

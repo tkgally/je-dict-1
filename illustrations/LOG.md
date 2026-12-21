@@ -339,3 +339,11 @@ blind checks named it a mosquito coil (蚊取り線香). The coil first lay on a
 blob, then was raised on a thin pin through its inner end, and a dark ember was added at the lit tip;
 the checks still found the strand reads as wire or a spring (a round tube with even outlines) and the
 centre support unclear. Drafted after three rounds; it stays in the queue. Lesson 40.
+
+## 2026-12-21 — Routine illustrations cycle
+
+Chosen as simple turned forms after four cycles whose drawings stayed drafted; the words above them in the queue were not skipped.
+
+**瓢箪 (`hyoutan`, 13547) drawn and published.** A dried bottle gourd about 26 cm tall with a flat-sitting lower bulb, a narrow waist, a smaller upper bulb, a short neck with a lip and a wooden stopper, and a cord round the waist with a knot and two tasselled ends hanging over the lower bulb; az -20, el 14, tall canvas. All three blind checks named it a gourd (瓢箪). Round 1 found the knot a flat disc, the cord ends rod-like and the gourd floating: the knot was rebuilt as two beads facing the viewer, the ends spread apart, the tassels enlarged and the base flattened. Round 2 found the tassels rigid, like thimbles: fibre lines were painted down their skirts. Round 3 remarked on the short neck (as in the reference), the round knot (could pass for a button) and the shadow style, none a fault in the drawing. Possibly weak: the knot.
+
+**桶 (`oke`, 13135) drawn, left drafted.** A low round bath tub (湯桶) of 26 staves, about 26 cm across, with two hoops; az -25, el 32. All three blind checks named it a wooden tub (桶). Each found the hoops hard to read: first as a moulded rim and foot, then, after they were moved in from the rim and base, as stacked tiers with the staves stopping at each ring; and the floor does not show. Drafted after three rounds; it stays in the queue. Lesson 41.

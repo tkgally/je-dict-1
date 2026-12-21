@@ -269,6 +269,14 @@ From the Routine cycle of 19 December 2026:
     visible top face (a squashed or rectangular section, wider than tall) and the real holder (a metal
     stand gripping the centre tab) are probably what the eye needs.
 
+From the Routine cycle of 21 December 2026:
+
+41. **A hoop standing proud of the staves cuts them into tiers.** On the 桶, hoops built as bands 0.3 to
+    0.4 cm proud hid the stave lines across their height, and all three blind checks read the tub as
+    stacked rings or a moulded rim and foot. Try a hoop that is thin and dark (a narrow band, or two close
+    lines painted on the staves) so the stave joints visibly run under it, and a higher view (el 40 or
+    more) that shows the floor, which also settles the tub's depth.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
