@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -24528,6 +24528,18 @@
     "reviewed": 17,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "わだかまり": {
+   "target": "20384_wadakamari",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "わだかまり is always the noun 蟠り; its literal 'coiling' sense is the same word, not a competitor.",
+    "model": "claude:opus",
+    "date": "2026-12-21"
    }
   },
   "わよ": {
