@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-21 (11 new entries: formal one-kanji する verbs and ezFurigana words)
+
+A new-entries cycle added 11 entries (34552–34562). Brainstorm (one-kanji する verbs): 欲する, 略する, 託する, 際する, 奏する (with 功を奏する), 排する. From ezFurigana lookups: ゲテモノ, 棍棒, サステナビリティ, サンプリング, しこり. The candidate 黄金 (こがね) became another reading on the existing 黄金 (おうごん) entry instead of a new entry. New kanji 棍 added to the kanji index. Closure candidates: none queued.
+
 ### 2026-12-20 (8 new entries: school words and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34544–34551). Brainstorm (school words): 一般入試, オープンキャンパス. From ezFurigana lookups: 榊, 山河, 算術, 在京, 刺殺, 晒し者. New kanji 榊 added to the kanji index.
@@ -65,8 +69,3 @@ A candidates cycle queued 27 words. Internal closure again had nothing (no entry
 ### 2026-12-18 (8 new entries: school words and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34520–34527). School words: 学年末, 学童保育, 学級崩壊, 校章, 夏期講習. From ezFurigana lookups: コミカル, 小料理屋 (shows 小料理, the form looked up), 国花.
-
-### 2026-12-18 (20 new entries: school words, two verbs and ezFurigana words)
-
-A new-entries cycle added 20 entries (34500–34519). Closure: 卑劣 (named in 下劣). School words: 教職, 飛び級, 合格発表, 学級閉鎖, 登校拒否, 修士課程, 博士課程. Brainstormed verbs: 免じる (〜に免じて), 律する. From ezFurigana lookups: ごった返す, 語弊, こよなく, こびりつく, 転げ落ちる, 今世紀, 懇切丁寧, 厳戒, これ見よがし, 再訪.
-
