@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-21 (28 new candidates: stem nouns and basic-headword seeds)
+
+A candidates cycle queued 28 words. Internal closure had nothing to offer. Gap lens (verb-stem nouns with meanings of their own): 15 words, such as 受け, 凌ぎ, 取り決め, 埋め合わせ, 抜け駆け, 持ちきり, 見立て, 儲け, 張り and 緩み. Seeds lens (basic headwords 今回 to あんな): 13 words, such as 現住所, 話にならない, えっ, おっ, おや, 最後通牒, 目抜き通り, 〜殿, 〜ども, 今宵 and 通りすがり. 後れ went onto the existing 遅れ entry as another spelling. Most proposals were existing entries.
+
 ### 2026-12-21 (11 new entries: formal one-kanji する verbs and ezFurigana words)
 
 A new-entries cycle added 11 entries (34552–34562). Brainstorm (one-kanji する verbs): 欲する, 略する, 託する, 際する, 奏する (with 功を奏する), 排する. From ezFurigana lookups: ゲテモノ, 棍棒, サステナビリティ, サンプリング, しこり. The candidate 黄金 (こがね) became another reading on the existing 黄金 (おうごん) entry instead of a new entry. New kanji 棍 added to the kanji index. Closure candidates: none queued.
@@ -65,7 +69,3 @@ A new-entries cycle added 16 entries (34528–34543). Brainstorm: 念じる, 擁
 ### 2026-12-19 (27 new candidates: brainstorm, two lenses)
 
 A candidates cycle queued 27 words. Internal closure again had nothing (no entry marks a missing word). Seeds lens (basic headwords 520–539): 20 words, such as 眠り込む, 滑り落ちる, 大事を取る, 盛り下がる, 親離れ, 子離れ, 親ばか, おしまい, 警察庁 and 警視庁. Entertainment field: 7 words (着ぐるみ, 聖地巡礼, 人形劇, 子役, 封切り, 腹話術, 興行収入); most proposals were existing entries.
-
-### 2026-12-18 (8 new entries: school words and ezFurigana words)
-
-A short new-entries cycle at the end of a run added 8 entries (34520–34527). School words: 学年末, 学童保育, 学級崩壊, 校章, 夏期講習. From ezFurigana lookups: コミカル, 小料理屋 (shows 小料理, the form looked up), 国花.
