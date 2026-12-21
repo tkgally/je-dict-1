@@ -506,11 +506,11 @@
     },
     {
       "id": "tag-onomatopoeia-missing",
-      "status": "open",
-      "scope_estimate": 24,
-      "source": "cleanup-backlog.md#priority-33-mimetic-entries-whose-notes-announce-they-are-onomatopoeia-but-whose-tags-do-not-77-entries",
-      "detect": "python3 -c \"import json,glob; [print(json.load(open(f))['id']) for f in glob.glob('entries/*/*.json') if (lambda e: ('ONOMATOPOEIA' in json.dumps(e.get('notes',''),ensure_ascii=False) or 'オノマトペ' in json.dumps(e.get('notes',''),ensure_ascii=False)) and 'onomatopoeia' not in (e.get('tags',{}).get('semantic') or []))(json.load(open(f)))]\"",
-      "notes": "Entry notes assert the word is onomatopoeic but tags.semantic omits 'onomatopoeia'. Evidence is inside the entry being changed, so precision is near 1.0 and no external judgment is needed.",
+      "status": "resolved",
+      "scope_estimate": 0,
+      "source": "cleanup-backlog-resolved.md#priority-33-mimetic-entries-whose-notes-announce-they-are-onomatopoeia-but-whose-tags-do-not-77-entries",
+      "detect": "python3 -c \"import json,glob; [print(json.load(open(f))['id']) for f in glob.glob('entries/*/*.json') if (lambda e: ('ONOMATOPOEIA' in (e.get('notes') or '') or 'オノマトペ' in (e.get('notes') or '')) and 'onomatopoeia' not in (e['metadata']['tags'].get('semantic') or []))(json.load(open(f)))]\"",
+      "notes": "Entry notes assert the word is onomatopoeic but tags.semantic omits 'onomatopoeia'. Evidence is inside the entry being changed, so precision is near 1.0 and no external judgment is needed. 2026-12-21: resolved. The old detector read a top-level tags field that entries do not have, so it listed every entry mentioning onomatopoeia; now reads metadata.tags. Last 9 tagged; the 5 remaining hits (擬音, 擬態語, 擬音語, オノマトペ, 擬声語) are words about onomatopoeia, not onomatopoeic, and stay untagged.",
       "verify": "Confirm the note text is an assertion about the headword (not a contrast with another word); keep 'descriptive' alongside rather than replacing it.",
       "batch_ready": true,
       "scope_measured_at": "2026-10-12"

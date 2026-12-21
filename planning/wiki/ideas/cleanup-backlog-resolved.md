@@ -2560,3 +2560,41 @@ settle rather than something to keep deferring.
 ## link-baseform-kana-multivariant: kana links to the multi-variant headword 易しい／優しい (resolved 2026-12-17)
 
 The four links filed in 2026-09 (03643, 04419, 04595, 04598; base やさしい) pointed at 00475 易しい／優しい. That entry has since been retired into 00765 易しい and 02640 優しい, and each link now points at the right one: 環境にやさしい, 認知症にやさしい町 and やさしく揺する → 優しい; やさしい和語に言い換える → 易しい. Checked sentence by sentence; nothing to edit.
+
+## Priority 33: Mimetic entries whose notes announce they are onomatopoeia but whose tags do not (77 entries)
+
+**Source**: 2026-07-30 routine polish run (05xxx onomatopoeia block); scope measured by the 2026-07-30 wiki harvest
+
+Entries for mimetic and onomatopoeic words in the 05xxx band carry
+`semantic: ["descriptive"]` with **no `onomatopoeia` tag** — including entries whose own notes
+open with the literal heading `ONOMATOPOEIA:` or state outright that the word "is an
+onomatopoeic word (オノマトペ)". The entry text and the entry's tags disagree, in the same file.
+
+Four were fixed at the frontier this run (**05268 はらはら**, **05836 ひんやり**,
+**05837 しっとり**, **05893 がっくり**), with **05374 ひやひや** and **05267 そわそわ** showing the
+same shape untouched.
+
+**Scope: 77 entries dictionary-wide**, measured by the harvest with the detector rule below.
+The population is not confined to 05xxx as the observing run supposed — it reaches from
+**01047 レンジ** and **01161 揺れる** up through the 05xxx block — but the *cause* the run
+identified still holds, because **19924 ぱらぱら**, a much later entry, **does** carry
+`onomatopoeia`. So this is a creation-era default that was corrected at some point, leaving a
+bounded historical population rather than an ongoing leak.
+
+**Detector rule** (deterministic, no semantic judgment beyond confirming the note text):
+
+> the entry's `notes` contain `ONOMATOPOEIA` or `オノマトペ`, **and** `onomatopoeia` is absent
+> from `tags.semantic`.
+
+**Why this is a good `systemic-fix` candidate.** It is the rare tag-drift family where the
+evidence is *inside the entry being changed* — the fix does not require deciding what the word
+means, only reading what the entry already says about itself. That puts it at the mechanical end
+of §B's verification spectrum, unlike the sole-`general` and off-vocabulary families where the
+destination tag is a judgment. Precision should be near 1.0; the only checks needed are that the
+note text is an assertion about the headword rather than a contrast with some other word, and
+that `descriptive` is retained alongside rather than replaced.
+
+**Related**: [Tooling 44](tooling-backlog-resolved.md#44-consistency-check-non-neutral-formality-with-no-register-statement-in-the-notes) proposes the mirror check — an `onomatopoeia` entry tagged `formality: formal` is almost certainly wrong, since mimetics are characteristically colloquial. The two run over overlapping populations and would compose well in one pass. See also [research/onomatopoeia-mimetics.md](../research/onomatopoeia-mimetics.md) for why the tag matters to a learner: mimetics are a category learners systematically under-produce, and the tag is what makes them findable as a class.
+
+**Resolved 2026-12-21** (Routine systemic-fix): the last 9 entries tagged (01178 びっくりする, 05273 へとへと, 05368 よろよろ, 05371 おどおど, 06511 げっぷ, 19407 くっきり, 19420 すくすく, 20729 どろどろ, 21965 よろよろする). The five other detector hits are words about onomatopoeia (擬音, 擬態語, 擬音語, オノマトペ, 擬声語) and correctly stay untagged. The queue's detector read a top-level `tags` field that entries do not have; it now reads `metadata.tags`.
+
