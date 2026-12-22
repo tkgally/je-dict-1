@@ -52,7 +52,7 @@ diagrams in `src/`, built into `svg/`:
 | `tokkuri` | 徳利 (with お猪口) | 19495_tokkuri, 18478_ochoko (drawn by the Routine 2026-12-10; approved by Tom 2026-12-13) |
 | `chawan` | 茶碗 | 01019_chawan (published by the Routine 2026-12-12; Tom asked for a redraw 2026-12-13 and again 2026-12-14; redrawn and published again 2026-12-13 and 2026-12-15, see LOG.md) |
 | `kasa` | 傘 | 00639_kasa (drawn by the Routine 2026-12-12; approved by Tom 2026-12-13) |
-| `zabuton` | 座布団 | 06120_zabuton (drafted by the Routine, 2026-12-08: still reads as a flat board) |
+| `zabuton` | 座布団 | 06120_zabuton (drafted: redrawn 2026-12-22, recognised but still looks flat) |
 | `shoji` | 障子 | 04201_shouji (drafted by the Routine, 2026-12-15: the gap beside the slid panel is not clearly an opening) |
 | `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; waits for Tom's review) |
 | `suzu` | 鈴 | 03890_suzu (drafted by the Routine, 2026-12-16: the slit reads as a painted band, not an opening) |
@@ -60,6 +60,7 @@ diagrams in `src/`, built into `svg/`:
 | `yunomi` | 湯呑み | 04480_yunomi (drafted 2026-12-04; redrawn and published by the Routine 2026-12-22; waits for Tom's review) |
 | `noren` | 暖簾 | 05803_noren (published by the Routine 2026-12-22; waits for Tom's review) |
 | `juubako` | 重箱 | 22377_juubako (published by the Routine 2026-12-22; waits for Tom's review) |
+| `ema` | 絵馬 | 05957_ema (published by the Routine 2026-12-22; waits for Tom's review) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |

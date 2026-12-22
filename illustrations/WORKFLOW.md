@@ -290,6 +290,13 @@ From the second Routine cycle of 22 December 2026:
     boards with seams; one cloth with `s.boolean` slits from the hem read as a 暖簾 at once. A face-on
     view (az 0) keeps the pole level.
 
+From the third Routine cycle of 22 December 2026:
+
+44. **A painted emblem competes with the writing beside it.** A torii on the 絵馬 was read as the
+    character 开; the plain board with 合格 read at once. On the 座布団, small painted blossoms read as
+    paw prints. A cushion also needs its side thickness visible on more than the front edge, which is
+    still unsolved.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
