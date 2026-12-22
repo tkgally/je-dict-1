@@ -284,6 +284,12 @@ From the Routine cycle of 22 December 2026:
     cups. Place the character with lesson 31's test render (on this lathe at az -30, u about 230 faces
     the viewer) and convert centimetres to degrees (lesson 14).
 
+From the second Routine cycle of 22 December 2026:
+
+43. **Hanging cloth with slits is one solid with the slits cut out.** Three separate panels read as three
+    boards with seams; one cloth with `s.boolean` slits from the hem read as a 暖簾 at once. A face-on
+    view (az 0) keeps the pole level.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
