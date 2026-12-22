@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (20 new entries: electronics, age words and ezFurigana words)
+
+A new-entries cycle added 20 entries (34629–34648). Brainstorm: 愛妻, 新妻, 四十路, 不惑, 電気ケトル, SDカード, ルーター, ゲーム機, ドライブレコーダー, ボタン電池. From ezFurigana lookups: 食する, 捨て去る, スピリチュアル, 〜好き, ずんずん, 凄惨, 全粒粉, 大気圏, 滾る, 線画. New kanji 滾. Self-check: no flags.
+
 ### 2026-12-22 (57 new candidates: events, news vocabulary and basic-headword seeds)
 
 A candidates cycle queued 57 words. Field lens (event names): 32, such as 憲法記念日, 日露戦争, 天神祭 and 春節. Gap lens (formal two-kanji words): 16, such as 初動, 失脚, 敗訴 and 拮抗. Seeds lens (basic headwords): 9, such as 窓ガラス, そしたら and オセアニア. Internal closure had nothing to offer.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34589–34608). Closure: 襲名, エスカ
 ### 2026-12-22 (8 new entries: formal する verbs and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34581–34588). Brainstorm (one-kanji する verbs): 冠する, 抗する, 模する, 浴する. From ezFurigana lookups: 社会性, 殊勝, 所業 (also 所行), 神官. Self-check: 1 flag, applied.
-
-### 2026-12-22 (18 new entries: affixes, formal する verbs and ezFurigana words)
-
-A new-entries cycle added 18 entries (34563–34580). Brainstorm (affixes and one-kanji verbs): 真っ〜, 素〜, 被〜, 貴〜, 解する, 資する, 損じる, 先んじる, 窮する. From ezFurigana lookups: 汚れる (けがれる, also 穢れる), 頭 (こうべ), 〜祭, 〜産, 視聴覚 (its candidate had the typo しちようかく), 死に目, しぶき (also 飛沫), 染み出る, 誌面. Self-check: 2 flags, both applied.
