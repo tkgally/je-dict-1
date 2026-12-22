@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (20 new entries: words the dictionary uses, everyday compounds and ezFurigana words)
+
+A new-entries cycle added 20 entries (34589–34608). Closure: 襲名, エスカレーター式, 作り付け. Brainstorm: 隣町, 瓶ビール, 缶ビール, すまない, 鍋焼きうどん, 隣り合う, 腕が立つ. From ezFurigana lookups: じっとり, 実生活, 重点的, 常軌, 知れる, 弱冠, 時節, 人民元, 地鳴り, 若輩. 訳する and 準じる were dropped from the queue as spellings of 訳す and 準ずる.
+
 ### 2026-12-22 (8 new entries: formal する verbs and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34581–34588). Brainstorm (one-kanji する verbs): 冠する, 抗する, 模する, 浴する. From ezFurigana lookups: 社会性, 殊勝, 所業 (also 所行), 神官. Self-check: 1 flag, applied.
@@ -65,7 +69,3 @@ A candidates cycle queued 28 words. Internal closure had nothing to offer. Gap l
 ### 2026-12-21 (11 new entries: formal one-kanji する verbs and ezFurigana words)
 
 A new-entries cycle added 11 entries (34552–34562). Brainstorm (one-kanji する verbs): 欲する, 略する, 託する, 際する, 奏する (with 功を奏する), 排する. From ezFurigana lookups: ゲテモノ, 棍棒, サステナビリティ, サンプリング, しこり. The candidate 黄金 (こがね) became another reading on the existing 黄金 (おうごん) entry instead of a new entry. New kanji 棍 added to the kanji index. Closure candidates: none queued.
-
-### 2026-12-20 (8 new entries: school words and ezFurigana words)
-
-A short new-entries cycle at the end of a run added 8 entries (34544–34551). Brainstorm (school words): 一般入試, オープンキャンパス. From ezFurigana lookups: 榊, 山河, 算術, 在京, 刺殺, 晒し者. New kanji 榊 added to the kanji index.
