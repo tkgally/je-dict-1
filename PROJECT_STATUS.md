@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (20 new entries: formal verbs, mimetics and ezFurigana words)
+
+A new-entries cycle added 20 entries (34649–34668). Brainstorm: 任じる, 配する, 魅する, 文字化け, 電気スタンド, ずらり, ぽろぽろ, ぺこり, 心苦しい, いたたまれない. From ezFurigana lookups: 退室, 大麻, 太刀, 渚, どんでん返し, 能天気, 生え抜き, 鉛, 軟膏, 閉ざす. New kanji 渚. Self-check: 1 flag, applied.
+
 ### 2026-12-22 (20 new entries: electronics, age words and ezFurigana words)
 
 A new-entries cycle added 20 entries (34629–34648). Brainstorm: 愛妻, 新妻, 四十路, 不惑, 電気ケトル, SDカード, ルーター, ゲーム機, ドライブレコーダー, ボタン電池. From ezFurigana lookups: 食する, 捨て去る, スピリチュアル, 〜好き, ずんずん, 凄惨, 全粒粉, 大気圏, 滾る, 線画. New kanji 滾. Self-check: no flags.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34609–34628). Brainstorm: 薄口醤油, 
 ### 2026-12-22 (20 new entries: words the dictionary uses, everyday compounds and ezFurigana words)
 
 A new-entries cycle added 20 entries (34589–34608). Closure: 襲名, エスカレーター式, 作り付け. Brainstorm: 隣町, 瓶ビール, 缶ビール, すまない, 鍋焼きうどん, 隣り合う, 腕が立つ. From ezFurigana lookups: じっとり, 実生活, 重点的, 常軌, 知れる, 弱冠, 時節, 人民元, 地鳴り, 若輩. 訳する and 準じる were dropped from the queue as spellings of 訳す and 準ずる.
-
-### 2026-12-22 (8 new entries: formal する verbs and ezFurigana words)
-
-A short new-entries cycle at the end of a run added 8 entries (34581–34588). Brainstorm (one-kanji する verbs): 冠する, 抗する, 模する, 浴する. From ezFurigana lookups: 社会性, 殊勝, 所業 (also 所行), 神官. Self-check: 1 flag, applied.

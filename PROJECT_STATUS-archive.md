@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-22 (8 new entries: formal する verbs and ezFurigana words)
+
+A short new-entries cycle at the end of a run added 8 entries (34581–34588). Brainstorm (one-kanji する verbs): 冠する, 抗する, 模する, 浴する. From ezFurigana lookups: 社会性, 殊勝, 所業 (also 所行), 神官. Self-check: 1 flag, applied.
+
 ### 2026-12-22 (18 new entries: affixes, formal する verbs and ezFurigana words)
 
 A new-entries cycle added 18 entries (34563–34580). Brainstorm (affixes and one-kanji verbs): 真っ〜, 素〜, 被〜, 貴〜, 解する, 資する, 損じる, 先んじる, 窮する. From ezFurigana lookups: 汚れる (けがれる, also 穢れる), 頭 (こうべ), 〜祭, 〜産, 視聴覚 (its candidate had the typo しちようかく), 死に目, しぶき (also 飛沫), 染み出る, 誌面. Self-check: 2 flags, both applied.
