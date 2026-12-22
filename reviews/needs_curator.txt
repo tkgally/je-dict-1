@@ -27,3 +27,4 @@
 2026-11-27T01:21:02Z audio-spotcheck — please listen and rate: https://tkgally.github.io/je-dict-audio-3/review/spotcheck-2026-11-27.html (then upload the downloaded ratings file to audio/spotchecks/ in je-dict-1)
 2026-12-04T01:17Z prune-branch claude/brave-carson-9tn5y2 — absorbed
 2026-12-16T13:57Z duplicate-reading 内幕: 21968 内幕 (うちまく) and 20221 内幕 (ないまく) are one word; ないまく is the standard reading for 'inside story', and 21968's notes call it the less common one. Suggest retiring 21968 into 20221 (retire_entry.py retire 21968 --to 20221), moving anything useful first.
+2026-12-22T02:00Z 18990_monokanashii 物悲しい: the reviewer (Opus) says ものがなしい, with rendaku, is the standard reading and ものかなしい the minor one; I agree (major dictionaries list ものがなしい). Correcting it changes the entry's romaji and ID (retire_entry.py rename 18990_monokanashii 18990_monoganashii) — your call.
