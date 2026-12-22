@@ -47,6 +47,7 @@ to make the drawings look natural.
 - **2026-12-19:** the Routine drew やかん (`yakan`) and 蚊取り線香 (`katorisenkou`); both were identified by every blind check but left `drafted` after three rounds (the kettle's spout join and far handle mount; the coil read as wire and its centre support was unclear). Lesson 40.
 - **2026-12-21:** the Routine drew 瓢箪 (`hyoutan`, published; identified in all three blind checks) and 桶 (`oke`), which was identified each time but left `drafted` after three rounds: its hoops read as stacked tiers (lesson 41).
 - **2026-12-22:** the Routine redrew 湯呑み (`yunomi`, drafted since 2026-12-04) with a thick rim and 茶 on its side, and published it after the blind check named it a 湯呑み (lesson 42).
+- **2026-12-22 (second cycle):** the Routine drew and published 暖簾 (`noren`) and 重箱 (`juubako`); both wait for Tom's review.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).

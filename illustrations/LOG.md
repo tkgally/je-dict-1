@@ -357,3 +357,11 @@ the tall handleless green-tea cup, and mentioned the 茶 as typical of sushi-sho
 foot and shadow slightly uneven; I could not confirm these at 480 px (the far inner wall in perspective
 and the standard ground hatch). **Published.** Only one drawing this cycle: it started at 100 minutes
 into the run. References: the three photographs already in SOURCES.md (2026-12-04). Lesson 42.
+
+## 2026-12-22 — Routine illustrations cycle (04:23 UTC run, cycle 7)
+
+**暖簾 (`noren`, 05803) drawn and published.** A soba shop's curtain: one cloth about 118 cm wide, slit into three flaps, hung by loops from a bamboo pole, そば down the middle flap; az 0, el 10. The first version (three separate panels, turned view) was faulted by the blind check for slits that ran to the top and a tilted pole; the second, one cloth with slits cut from the hem, was identified at once with minor remarks (the loops look like clips at 240 px).
+
+**重箱 (`juubako`, 22377) drawn and published.** Two closed tiers and an open one holding rolled omelette, kamaboko and black beans, plum blossoms on the front, the lid beside it; az -20, el 34. Identified as a 重箱 by both checks. Possibly weak: the foods are hard to name at 240 px, and the lid could pass for a tray.
+
+The words above 暖簾 and between it and 重箱 in the queue were not skipped. Note for `ref.py`: its `--search` returned no files in this session (the media search page lists none without JavaScript); `index.php?title=Special:Search&ns6=1&fulltext=1` lists them. Lesson 43.
