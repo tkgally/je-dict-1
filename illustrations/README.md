@@ -57,6 +57,7 @@ diagrams in `src/`, built into `svg/`:
 | `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; waits for Tom's review) |
 | `suzu` | 鈴 | 03890_suzu (drafted by the Routine, 2026-12-16: the slit reads as a painted band, not an opening) |
 | `hyoutan` | 瓢箪 | 13547_hyoutan (published by the Routine 2026-12-21; waits for Tom's review) |
+| `yunomi` | 湯呑み | 04480_yunomi (drafted 2026-12-04; redrawn and published by the Routine 2026-12-22; waits for Tom's review) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |

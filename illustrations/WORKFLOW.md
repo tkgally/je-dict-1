@@ -277,6 +277,13 @@ From the Routine cycle of 21 December 2026:
     lines painted on the staves) so the stave joints visibly run under it, and a higher view (el 40 or
     more) that shows the floor, which also settles the tub's depth.
 
+From the Routine cycle of 22 December 2026:
+
+42. **A character that belongs to the object settles a plain shape.** The 湯呑み, read twice as a glass,
+    was identified at once when given a thick rounded rim and a large 茶 on its side, as on sushi-shop
+    cups. Place the character with lesson 31's test render (on this lathe at az -30, u about 230 faces
+    the viewer) and convert centimetres to degrees (lesson 14).
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

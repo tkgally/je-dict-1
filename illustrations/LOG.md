@@ -347,3 +347,13 @@ Chosen as simple turned forms after four cycles whose drawings stayed drafted; t
 **瓢箪 (`hyoutan`, 13547) drawn and published.** A dried bottle gourd about 26 cm tall with a flat-sitting lower bulb, a narrow waist, a smaller upper bulb, a short neck with a lip and a wooden stopper, and a cord round the waist with a knot and two tasselled ends hanging over the lower bulb; az -20, el 14, tall canvas. All three blind checks named it a gourd (瓢箪). Round 1 found the knot a flat disc, the cord ends rod-like and the gourd floating: the knot was rebuilt as two beads facing the viewer, the ends spread apart, the tassels enlarged and the base flattened. Round 2 found the tassels rigid, like thimbles: fibre lines were painted down their skirts. Round 3 remarked on the short neck (as in the reference), the round knot (could pass for a button) and the shadow style, none a fault in the drawing. Possibly weak: the knot.
 
 **桶 (`oke`, 13135) drawn, left drafted.** A low round bath tub (湯桶) of 26 staves, about 26 cm across, with two hoops; az -25, el 32. All three blind checks named it a wooden tub (桶). Each found the hoops hard to read: first as a moulded rim and foot, then, after they were moved in from the rim and base, as stacked tiers with the staves stopping at each ring; and the floor does not show. Drafted after three rounds; it stays in the queue. Lesson 41.
+
+## 2026-12-22 — Routine illustrations cycle (00:15 UTC run, cycle 6)
+
+Redrew 湯呑み (04480, `yunomi`), drafted on 2026-12-04 after two blind checks called it a glass. The
+wavy glaze line (read as a water level) is gone; the cup now has thick walls, a rounded rim, and a large
+茶 from the label font on the side facing the viewer. One blind check: a fresh agent named it a 湯呑み,
+the tall handleless green-tea cup, and mentioned the 茶 as typical of sushi-shop cups. It thought the rim,
+foot and shadow slightly uneven; I could not confirm these at 480 px (the far inner wall in perspective
+and the standard ground hatch). **Published.** Only one drawing this cycle: it started at 100 minutes
+into the run. References: the three photographs already in SOURCES.md (2026-12-04). Lesson 42.
