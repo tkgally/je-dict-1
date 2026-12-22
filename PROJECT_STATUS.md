@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (18 new entries: affixes, formal する verbs and ezFurigana words)
+
+A new-entries cycle added 18 entries (34563–34580). Brainstorm (affixes and one-kanji verbs): 真っ〜, 素〜, 被〜, 貴〜, 解する, 資する, 損じる, 先んじる, 窮する. From ezFurigana lookups: 汚れる (けがれる, also 穢れる), 頭 (こうべ), 〜祭, 〜産, 視聴覚 (its candidate had the typo しちようかく), 死に目, しぶき (also 飛沫), 染み出る, 誌面. Self-check: 2 flags, both applied.
+
 ### 2026-12-21 (28 new candidates: stem nouns and basic-headword seeds)
 
 A candidates cycle queued 28 words. Internal closure had nothing to offer. Gap lens (verb-stem nouns with meanings of their own): 15 words, such as 受け, 凌ぎ, 取り決め, 埋め合わせ, 抜け駆け, 持ちきり, 見立て, 儲け, 張り and 緩み. Seeds lens (basic headwords 今回 to あんな): 13 words, such as 現住所, 話にならない, えっ, おっ, おや, 最後通牒, 目抜き通り, 〜殿, 〜ども, 今宵 and 通りすがり. 後れ went onto the existing 遅れ entry as another spelling. Most proposals were existing entries.
@@ -65,7 +69,3 @@ A short new-entries cycle at the end of a run added 8 entries (34544–34551). B
 ### 2026-12-20 (16 new entries: school words, formal verbs and ezFurigana words)
 
 A new-entries cycle added 16 entries (34528–34543). Brainstorm: 念じる, 擁する, 服する (formal one-kanji する verbs), 教員免許, 卒業アルバム, 給食当番, 受験戦争, 高専 (school words). From ezFurigana lookups: ことなく, 作中, 惨禍, 燦然, 刺客, しがない, 師事, 時化. New kanji 燦 added to the kanji index. Closure candidates: none queued.
-
-### 2026-12-19 (27 new candidates: brainstorm, two lenses)
-
-A candidates cycle queued 27 words. Internal closure again had nothing (no entry marks a missing word). Seeds lens (basic headwords 520–539): 20 words, such as 眠り込む, 滑り落ちる, 大事を取る, 盛り下がる, 親離れ, 子離れ, 親ばか, おしまい, 警察庁 and 警視庁. Entertainment field: 7 words (着ぐるみ, 聖地巡礼, 人形劇, 子役, 封切り, 腹話術, 興行収入); most proposals were existing entries.
