@@ -365,3 +365,9 @@ into the run. References: the three photographs already in SOURCES.md (2026-12-0
 **重箱 (`juubako`, 22377) drawn and published.** Two closed tiers and an open one holding rolled omelette, kamaboko and black beans, plum blossoms on the front, the lid beside it; az -20, el 34. Identified as a 重箱 by both checks. Possibly weak: the foods are hard to name at 240 px, and the lid could pass for a tray.
 
 The words above 暖簾 and between it and 重箱 in the queue were not skipped. Note for `ref.py`: its `--search` returned no files in this session (the media search page lists none without JavaScript); `index.php?title=Special:Search&ns6=1&fulltext=1` lists them. Lesson 43.
+
+## 2026-12-22 — Routine illustrations cycle (09:23 UTC run, cycle 6)
+
+**絵馬 (`ema`, 05957) drawn and published.** Five-sided board with roof strips, red-cord loop (drawn black), 合格 in the middle. Three blind checks all named it; a painted torii was removed after it was read as the character 开. Possibly weak: the roof strips meet a little unevenly at the peak.
+
+**座布団 (`zabuton`, 06120) redrawn, left drafted.** A padded square with a bulging side, stitched tuft and corner tassels; az -24, el 34. Named 座布団 in all three blind checks, but the side still looks flat and the tuft can read as an insect. Small painted blossoms read as paw prints and were removed. References: the two 2026-12-08 photographs.
