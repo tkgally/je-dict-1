@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (8 new entries: formal する verbs and ezFurigana words)
+
+A short new-entries cycle at the end of a run added 8 entries (34581–34588). Brainstorm (one-kanji する verbs): 冠する, 抗する, 模する, 浴する. From ezFurigana lookups: 社会性, 殊勝, 所業 (also 所行), 神官. Self-check: 1 flag, applied.
+
 ### 2026-12-22 (18 new entries: affixes, formal する verbs and ezFurigana words)
 
 A new-entries cycle added 18 entries (34563–34580). Brainstorm (affixes and one-kanji verbs): 真っ〜, 素〜, 被〜, 貴〜, 解する, 資する, 損じる, 先んじる, 窮する. From ezFurigana lookups: 汚れる (けがれる, also 穢れる), 頭 (こうべ), 〜祭, 〜産, 視聴覚 (its candidate had the typo しちようかく), 死に目, しぶき (also 飛沫), 染み出る, 誌面. Self-check: 2 flags, both applied.
@@ -65,7 +69,3 @@ A new-entries cycle added 11 entries (34552–34562). Brainstorm (one-kanji す�
 ### 2026-12-20 (8 new entries: school words and ezFurigana words)
 
 A short new-entries cycle at the end of a run added 8 entries (34544–34551). Brainstorm (school words): 一般入試, オープンキャンパス. From ezFurigana lookups: 榊, 山河, 算術, 在京, 刺殺, 晒し者. New kanji 榊 added to the kanji index.
-
-### 2026-12-20 (16 new entries: school words, formal verbs and ezFurigana words)
-
-A new-entries cycle added 16 entries (34528–34543). Brainstorm: 念じる, 擁する, 服する (formal one-kanji する verbs), 教員免許, 卒業アルバム, 給食当番, 受験戦争, 高専 (school words). From ezFurigana lookups: ことなく, 作中, 惨禍, 燦然, 刺客, しがない, 師事, 時化. New kanji 燦 added to the kanji index. Closure candidates: none queued.
