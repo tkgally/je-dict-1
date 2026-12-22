@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-21 (28 new candidates: stem nouns and basic-headword seeds)
+
+A candidates cycle queued 28 words. Internal closure had nothing to offer. Gap lens (verb-stem nouns with meanings of their own): 15 words, such as 受け, 凌ぎ, 取り決め, 埋め合わせ, 抜け駆け, 持ちきり, 見立て, 儲け, 張り and 緩み. Seeds lens (basic headwords 今回 to あんな): 13 words, such as 現住所, 話にならない, えっ, おっ, おや, 最後通牒, 目抜き通り, 〜殿, 〜ども, 今宵 and 通りすがり. 後れ went onto the existing 遅れ entry as another spelling. Most proposals were existing entries.
+
 ### 2026-12-21 (11 new entries: formal one-kanji する verbs and ezFurigana words)
 
 A new-entries cycle added 11 entries (34552–34562). Brainstorm (one-kanji する verbs): 欲する, 略する, 託する, 際する, 奏する (with 功を奏する), 排する. From ezFurigana lookups: ゲテモノ, 棍棒, サステナビリティ, サンプリング, しこり. The candidate 黄金 (こがね) became another reading on the existing 黄金 (おうごん) entry instead of a new entry. New kanji 棍 added to the kanji index. Closure candidates: none queued.

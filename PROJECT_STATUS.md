@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-22 (57 new candidates: events, news vocabulary and basic-headword seeds)
+
+A candidates cycle queued 57 words. Field lens (event names): 32, such as 憲法記念日, 日露戦争, 天神祭 and 春節. Gap lens (formal two-kanji words): 16, such as 初動, 失脚, 敗訴 and 拮抗. Seeds lens (basic headwords): 9, such as 窓ガラス, そしたら and オセアニア. Internal closure had nothing to offer.
+
 ### 2026-12-22 (20 new entries: kitchen and household words, ezFurigana words)
 
 A new-entries cycle added 20 entries (34609–34628). Brainstorm: 薄口醤油, 洋食屋, 隣席, 腕利き, 地ビール, 鍋奉行, 酒癖, 電子辞書, ホットプレート, 電気毛布. From ezFurigana lookups: ずくめ, ずっしり, せっせと, すべからく, 携える, 早計, 端緒, 玉に瑕, 祟る, 手綱. New kanji 瑕 added to the kanji index. Self-check: 1 flag, applied.
@@ -65,7 +69,3 @@ A short new-entries cycle at the end of a run added 8 entries (34581–34588). B
 ### 2026-12-22 (18 new entries: affixes, formal する verbs and ezFurigana words)
 
 A new-entries cycle added 18 entries (34563–34580). Brainstorm (affixes and one-kanji verbs): 真っ〜, 素〜, 被〜, 貴〜, 解する, 資する, 損じる, 先んじる, 窮する. From ezFurigana lookups: 汚れる (けがれる, also 穢れる), 頭 (こうべ), 〜祭, 〜産, 視聴覚 (its candidate had the typo しちようかく), 死に目, しぶき (also 飛沫), 染み出る, 誌面. Self-check: 2 flags, both applied.
-
-### 2026-12-21 (28 new candidates: stem nouns and basic-headword seeds)
-
-A candidates cycle queued 28 words. Internal closure had nothing to offer. Gap lens (verb-stem nouns with meanings of their own): 15 words, such as 受け, 凌ぎ, 取り決め, 埋め合わせ, 抜け駆け, 持ちきり, 見立て, 儲け, 張り and 緩み. Seeds lens (basic headwords 今回 to あんな): 13 words, such as 現住所, 話にならない, えっ, おっ, おや, 最後通牒, 目抜き通り, 〜殿, 〜ども, 今宵 and 通りすがり. 後れ went onto the existing 遅れ entry as another spelling. Most proposals were existing entries.
