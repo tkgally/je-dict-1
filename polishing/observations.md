@@ -1595,3 +1595,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-21 Spellings sweep (09736–10039): 09983 足枷 / 17249 足かせ (あしかせ) are a pure spelling pair (consolidate per §E). 09753 三角形 (さんかっけい) and 05436 三角形 (さんかくけい) are one word under its two readings; merge, listing the other reading.
 - 2026-12-22 [tooling] The search finds nothing for a number written with digits (1週間, 3人, 9時) when the headword uses kanji numerals; a digits-to-kanji rule in build/templates/search.js would cover the whole class (the spellings sweep has added a few forms by hand).
 - 2026-12-22 [entry] 24197 本丸: gloss 'main enclosure of a castle; castle keep area' invites confusing 本丸 with the keep (天守); the explanation also places 'the main tower' inside without saying the tower is not 本丸 itself.
+- 2026-12-22 [entry] 34543: audio checks heard だせない for {出|で}せない in 34543_shike_ex2; the furigana should be {出|だ}せない.
