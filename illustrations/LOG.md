@@ -377,3 +377,7 @@ The words above 暖簾 and between it and 重箱 in the queue were not skipped. 
 **柄杓 (`hishaku`, 25493) drawn and published.** Wooden cup with the handle through its side and across to the far wall; az 35, el 30. A first blind check was discarded because the image's file name gave the word away; it did point out a handle that seemed to cross the rim, which was fixed by turning the view. The second, under a neutral name, identified it. Possibly weak: nothing says wood or bamboo, and the handle seen inside the cup may puzzle.
 
 **櫛 (`kushi`, 03882) drawn and published.** Rounded-back wooden comb lying flat; az -14, el 56. Identified both times. Possibly weak: the tooth tips crowd at 240 px. A groove along the back was removed (it read as a second layer).
+
+## 2026-12-23 — Tom's verdict
+
+Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重箱, 絵馬, 柄杓, 櫛): "good enough for now". All recorded as `approved`; he asked not to be reminded about them.
