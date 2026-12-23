@@ -54,13 +54,15 @@ diagrams in `src/`, built into `svg/`:
 | `kasa` | 傘 | 00639_kasa (drawn by the Routine 2026-12-12; approved by Tom 2026-12-13) |
 | `zabuton` | 座布団 | 06120_zabuton (drafted: redrawn 2026-12-22, recognised but still looks flat) |
 | `shoji` | 障子 | 04201_shouji (drafted by the Routine, 2026-12-15: the gap beside the slid panel is not clearly an opening) |
-| `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; waits for Tom's review) |
+| `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; approved by Tom 2026-12-23) |
 | `suzu` | 鈴 | 03890_suzu (drafted by the Routine, 2026-12-16: the slit reads as a painted band, not an opening) |
-| `hyoutan` | 瓢箪 | 13547_hyoutan (published by the Routine 2026-12-21; waits for Tom's review) |
-| `yunomi` | 湯呑み | 04480_yunomi (drafted 2026-12-04; redrawn and published by the Routine 2026-12-22; waits for Tom's review) |
-| `noren` | 暖簾 | 05803_noren (published by the Routine 2026-12-22; waits for Tom's review) |
-| `juubako` | 重箱 | 22377_juubako (published by the Routine 2026-12-22; waits for Tom's review) |
-| `ema` | 絵馬 | 05957_ema (published by the Routine 2026-12-22; waits for Tom's review) |
+| `hyoutan` | 瓢箪 | 13547_hyoutan (published by the Routine 2026-12-21; approved by Tom 2026-12-23) |
+| `yunomi` | 湯呑み | 04480_yunomi (drafted 2026-12-04; redrawn and published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
+| `noren` | 暖簾 | 05803_noren (published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
+| `juubako` | 重箱 | 22377_juubako (published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
+| `ema` | 絵馬 | 05957_ema (published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
+| `hishaku` | 柄杓 | 25493_hishaku (published by the Routine 2026-12-23; approved by Tom 2026-12-23) |
+| `kushi` | 櫛 | 03882_kushi (published by the Routine 2026-12-23; approved by Tom 2026-12-23) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
@@ -128,5 +130,3 @@ same on every device. Each label keeps its words in an `aria-label` for screen r
 | `Scene.surf_shapes` | Filled shapes with holes painted on a surface (characters from `glyphs`) |
 | `glyphs` | Outlines of characters from the label font, for writing that is part of an object |
 | `Scene.render` | Outlines, hatching and shadow for a chosen view, as a kit `Drawing` |
-| `hishaku` | 柄杓 | 25493_hishaku (published by the Routine 2026-12-23; waits for Tom's review) |
-| `kushi` | 櫛 | 03882_kushi (published by the Routine 2026-12-23; waits for Tom's review) |
