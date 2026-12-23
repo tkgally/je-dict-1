@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-23 (41 candidate words queued: family)
+
+A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
+
 ### 2026-12-22 (20 new entries: words the dictionary uses, everyday compounds and ezFurigana words)
 
 A new-entries cycle added 20 entries (34589–34608). Closure: 襲名, エスカレーター式, 作り付け. Brainstorm: 隣町, 瓶ビール, 缶ビール, すまない, 鍋焼きうどん, 隣り合う, 腕が立つ. From ezFurigana lookups: じっとり, 実生活, 重点的, 常軌, 知れる, 弱冠, 時節, 人民元, 地鳴り, 若輩. 訳する and 準じる were dropped from the queue as spellings of 訳す and 準ずる.

@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
+
+A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.
+
 ### 2026-12-23 (12 new entries: ezFurigana words and compound verbs)
 
 A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本件, 日ごと, 付け入る, 申し入れる, 呼び覚ます, 落ち合う, 手ひどい, フィールドワーク, 平手, ぶち壊す, ほやほや.
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (34729–34748). Brainstorm: おしまい, 
 
 A second new-entries cycle added 20 entries (34709–34728). From ezFurigana lookups: チャレンジャー, 打倒, 単体, 電信柱, 名指し, なおかつ, 難破, 独房, たなびく, 繋ぎ止める. Brainstorm: 気を揉む, 胸が躍る, 鬱憤, 感慨深い, 突っ走る, 染み渡る, ぽんと, ひらり, ちょこん, 妬み.
 
-### 2026-12-23 (41 candidate words queued: family)
-
-A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
