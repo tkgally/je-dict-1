@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (20 new entries: feelings, set phrases and ezFurigana words)
+
+A new-entries cycle added 20 entries (34669–34688). Brainstorm: ときめき, 気を落とす, 気を取り直す, 置き忘れる, ためになる, お手柔らかに, 受け答え, 居所, 微笑ましい, ありがたみ. From ezFurigana lookups: 詰め, とすると, ながらも, 何ら, 久しい, 延べ, 飲み込み, 登下校, 突き出る, 超能力. Self-check: 1 flag, applied.
+
 ### 2026-12-22 (20 new entries: formal verbs, mimetics and ezFurigana words)
 
 A new-entries cycle added 20 entries (34649–34668). Brainstorm: 任じる, 配する, 魅する, 文字化け, 電気スタンド, ずらり, ぽろぽろ, ぺこり, 心苦しい, いたたまれない. From ezFurigana lookups: 退室, 大麻, 太刀, 渚, どんでん返し, 能天気, 生え抜き, 鉛, 軟膏, 閉ざす. New kanji 渚. Self-check: 1 flag, applied.
@@ -66,6 +70,3 @@ A candidates cycle queued 57 words. Field lens (event names): 32, such as 憲法
 
 A new-entries cycle added 20 entries (34609–34628). Brainstorm: 薄口醤油, 洋食屋, 隣席, 腕利き, 地ビール, 鍋奉行, 酒癖, 電子辞書, ホットプレート, 電気毛布. From ezFurigana lookups: ずくめ, ずっしり, せっせと, すべからく, 携える, 早計, 端緒, 玉に瑕, 祟る, 手綱. New kanji 瑕 added to the kanji index. Self-check: 1 flag, applied.
 
-### 2026-12-22 (20 new entries: words the dictionary uses, everyday compounds and ezFurigana words)
-
-A new-entries cycle added 20 entries (34589–34608). Closure: 襲名, エスカレーター式, 作り付け. Brainstorm: 隣町, 瓶ビール, 缶ビール, すまない, 鍋焼きうどん, 隣り合う, 腕が立つ. From ezFurigana lookups: じっとり, 実生活, 重点的, 常軌, 知れる, 弱冠, 時節, 人民元, 地鳴り, 若輩. 訳する and 準じる were dropped from the queue as spellings of 訳す and 準ずる.
