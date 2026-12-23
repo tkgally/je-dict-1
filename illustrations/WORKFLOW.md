@@ -308,6 +308,11 @@ From the second Routine cycle of 23 December 2026:
     body, wings, neck and tail showed slivers and doubled edges wherever one passed through another.
     Let flaps share their edges with the body.
 
+From the third Routine cycle of 23 December 2026:
+
+47. **Line weights are `"l"`, `"d"` and `"f"` only.** `s.lines` or `surf_lines` given any other name
+    (such as `"c"`) is filled solid black: rings become discs and curves become half-moons.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

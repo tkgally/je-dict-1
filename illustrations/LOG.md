@@ -388,3 +388,9 @@ Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重
 
 **折り鶴 (`orizuru`, 12782) drawn, left drafted.** Closed flat solids; az -32, el 34. All checks named it; the last saw ragged slivers where the wing, neck and tail solids pass through the body. Build the body and flaps as one mesh sharing edges instead of overlapping solids.
 
+
+## 2026-12-23 (third Routine cycle of the day)
+
+**お守り (`omamori`, 05955) drawn and published.** Flat pouch with cut corners, double-loop cord knot, 御守; az -18, el 10. Named an omamori by both blind checks; a small bead on the loop, read as a stray mark, was removed. Possibly weak: the pouch looks rigid, like a card.
+
+**鯉のぼり (`koinobori`, 05711) drawn and published.** Pole with wheel, ribbon streamer and three carp with eyes, scales and forked tails. Named at once by both checks; the bridle cords were lengthened after the first. Possibly weak: the top wheel reads like a flower. Reference images beyond one toy set were refused by Commons rate limits (lesson 47 records a drawing-tool trap).
