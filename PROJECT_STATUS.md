@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (20 more new entries: ezFurigana words, feelings and mimetics)
+
+A second new-entries cycle added 20 entries (34709–34728). From ezFurigana lookups: チャレンジャー, 打倒, 単体, 電信柱, 名指し, なおかつ, 難破, 独房, たなびく, 繋ぎ止める. Brainstorm: 気を揉む, 胸が躍る, 鬱憤, 感慨深い, 突っ走る, 染み渡る, ぽんと, ひらり, ちょこん, 妬み.
+
 ### 2026-12-23 (41 candidate words queued: family)
 
 A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34669–34688). Brainstorm: ときめき, 
 ### 2026-12-22 (20 new entries: formal verbs, mimetics and ezFurigana words)
 
 A new-entries cycle added 20 entries (34649–34668). Brainstorm: 任じる, 配する, 魅する, 文字化け, 電気スタンド, ずらり, ぽろぽろ, ぺこり, 心苦しい, いたたまれない. From ezFurigana lookups: 退室, 大麻, 太刀, 渚, どんでん返し, 能天気, 生え抜き, 鉛, 軟膏, 閉ざす. New kanji 渚. Self-check: 1 flag, applied.
-
-### 2026-12-22 (20 new entries: electronics, age words and ezFurigana words)
-
-A new-entries cycle added 20 entries (34629–34648). Brainstorm: 愛妻, 新妻, 四十路, 不惑, 電気ケトル, SDカード, ルーター, ゲーム機, ドライブレコーダー, ボタン電池. From ezFurigana lookups: 食する, 捨て去る, スピリチュアル, 〜好き, ずんずん, 凄惨, 全粒粉, 大気圏, 滾る, 線画. New kanji 滾. Self-check: no flags.
 
