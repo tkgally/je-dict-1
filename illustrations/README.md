@@ -67,6 +67,8 @@ diagrams in `src/`, built into `svg/`:
 | `koinobori` | 鯉のぼり | 05711_koinobori (published by the Routine 2026-12-23) |
 | `hagoita` | 羽子板 | 18151_hagoita (published by the Routine 2026-12-23) |
 | `suzuri` | 硯 | 06124_suzuri (drafted by the Routine, 2026-12-23: the ink reads as a solid black shape, not liquid) |
+| `tako` | 凧 | 33686_tako (drafted by the Routine, 2026-12-23: the bridle lines read as scratches) |
+| `tsuzumi` | 鼓 | 25981_tsuzumi (drafted by the Routine, 2026-12-23: the lacing is hard to follow) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |

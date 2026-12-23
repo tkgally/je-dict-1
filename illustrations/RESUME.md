@@ -54,6 +54,7 @@ to make the drawings look natural.
 - **2026-12-23:** Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重箱, 絵馬, 柄杓, 櫛) and said they are good enough for now; all are `approved`. Do not raise them with him again. Earlier lines above saying one of them waits for review are history.
 - **2026-12-23 (third cycle):** the Routine drew and published お守り (`omamori`) and 鯉のぼり (`koinobori`); both wait for Tom's review.
 - **2026-12-23 (fourth cycle):** the Routine drew and published 羽子板 (`hagoita`, waits for Tom's review) and drew 硯 (`suzuri`), left `drafted`.
+- **2026-12-23 (fifth cycle):** the Routine drew 凧 (`tako`) and 鼓 (`tsuzumi`); both were named by every blind check but left `drafted` for confirmable faults (LOG.md).
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).
