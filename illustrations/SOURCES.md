@@ -102,3 +102,6 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 折り鶴 | [File:Cranes_made_by_Origami_paper.jpg](https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg) | Laitche | Public domain | 2026-12-23 | Wings held out, tall neck with bent head, tall tail |
 | お守り | [File:Variousomamori.jpg](https://commons.wikimedia.org/wiki/File:Variousomamori.jpg) | Leongboy1 | Public domain | 2026-12-23 | Flat pouch with cut corners, cord knot, vertical 御守 |
 | 鯉のぼり | [File:Koinobori_Baby_3a.jpg](https://commons.wikimedia.org/wiki/File:Koinobori_Baby_3a.jpg) | keitamiyoshi | CC BY 2.0 | 2026-12-23 | Open mouth ring on cords, scale pattern (a small toy set) |
+| 羽子板 | [File:Hagoita-1.jpg](https://commons.wikimedia.org/wiki/File:Hagoita-1.jpg) | 江戸村のとくぞう | CC BY-SA 4.0 | 2026-12-23 | Paddle outline and handle (market stall) |
+| 硯 | [File:Duan_Inkstone.JPG](https://commons.wikimedia.org/wiki/File:Duan_Inkstone.JPG) | 用心阁/Yongxinge | GFDL; CC BY-SA 3.0 | 2026-12-23 | Grinding floor sloping to a well |
+| 硯 | [File:Suzuri bako, Walters 6765, interior](https://commons.wikimedia.org/wiki/File:Japanese_-_Box_for_Inkstone_and_Writing_Implements_(suzuri_bako)_-_Walters_6765_-_Interior.jpg) | Unknown (Japan) | Public domain; PDM; CC BY-SA 3.0; GFDL | 2026-12-23 | Rectangular stone with rounded corners and raised rim |

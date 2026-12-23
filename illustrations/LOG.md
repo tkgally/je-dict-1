@@ -394,3 +394,11 @@ Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重
 **お守り (`omamori`, 05955) drawn and published.** Flat pouch with cut corners, double-loop cord knot, 御守; az -18, el 10. Named an omamori by both blind checks; a small bead on the loop, read as a stray mark, was removed. Possibly weak: the pouch looks rigid, like a card.
 
 **鯉のぼり (`koinobori`, 05711) drawn and published.** Pole with wheel, ribbon streamer and three carp with eyes, scales and forked tails. Named at once by both checks; the bridle cords were lengthened after the first. Possibly weak: the top wheel reads like a flower. Reference images beyond one toy set were refused by Commons rate limits (lesson 47 records a drawing-tool trap).
+
+## 2026-12-23 (fourth Routine cycle of the day)
+
+**羽子板 (`hagoita`, 18151) drawn and published.** Paddle with wrapped handle and two plum blossoms, shuttlecock beside it; az -14, el 9. Named by both blind checks. Possibly weak: the feathers look like leaves.
+
+**硯 (`suzuri`, 06124) drawn, left drafted.** Rectangular stone with rim, floor and well, ink stick beside it; az -24, el 50. Named in all three checks, but the ink read as a black pill or button (lesson 48).
+
+凧 was passed over: the freely licensed photograph found showed only a kite far off in the sky.
