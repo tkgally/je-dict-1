@@ -402,3 +402,14 @@ Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重
 **硯 (`suzuri`, 06124) drawn, left drafted.** Rectangular stone with rim, floor and well, ink stick beside it; az -24, el 50. Named in all three checks, but the ink read as a black pill or button (lesson 48).
 
 凧 was passed over: the freely licensed photograph found showed only a kite far off in the sky.
+
+## 2026-12-23 (Routine, fifth cycle)
+
+- 凧 (`tako`): drafted. All three blind checks named it (凧, 角凧), but the bridle lines across 龍 were
+  read as scratches and the reel as a box or tag.
+- 鼓 (`tsuzumi`): drafted. All three blind checks named it (鼓, probably 小鼓), but the lacing was hard to
+  follow and the rim knots read as pegs. A stiff hanging cord end added for the third check was
+  removed afterwards.
+- 筆 was not drawn: Commons refused the brush photographs (HTTP 429), so there was no reference to view.
+  It stays queued.
+

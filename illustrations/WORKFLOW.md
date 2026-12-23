@@ -319,6 +319,12 @@ From the fourth Routine cycle of 23 December 2026:
     called a pill, pad or button in all three blind checks. Try a water line with a highlight, or a
     view that shows the slope from the grinding floor down into the well.
 
+From the fifth Routine cycle of 23 December 2026:
+
+49. **Strings across a picture read as scratches.** The 凧's bridle, drawn as hairlines over the painted
+    character, was noted by all three blind checks. Lead the strings so they miss the painting, or show
+    the kite from the side far enough that the bridle stands clear of the face.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
