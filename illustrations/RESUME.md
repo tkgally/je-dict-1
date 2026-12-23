@@ -50,6 +50,7 @@ to make the drawings look natural.
 - **2026-12-22 (second cycle):** the Routine drew and published 暖簾 (`noren`) and 重箱 (`juubako`); both wait for Tom's review.
 - **2026-12-22 (third cycle):** the Routine drew and published 絵馬 (`ema`, waits for Tom's review) and redrew 座布団 (`zabuton`), left `drafted`.
 - **2026-12-23:** the Routine drew and published 柄杓 (`hishaku`) and 櫛 (`kushi`); both wait for Tom's review.
+- **2026-12-23 (later cycle):** the Routine drew 算盤 (`soroban`) and 折り鶴 (`orizuru`); both were named by every blind check but left `drafted` for small visible faults (LOG.md).
 - **2026-12-23:** Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重箱, 絵馬, 柄杓, 櫛) and said they are good enough for now; all are `approved`. Do not raise them with him again. Earlier lines above saying one of them waits for review are history.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the

@@ -66,6 +66,8 @@ diagrams in `src/`, built into `svg/`:
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
+| `soroban` | 算盤 | 04400_soroban (drafted by the Routine, 2026-12-23: bead tips and rod ends cross the top rail) |
+| `orizuru` | 折り鶴 | 12782_orizuru (drafted by the Routine, 2026-12-23: ragged slivers where wings, neck and body meet) |
 
 ## Tools
 
