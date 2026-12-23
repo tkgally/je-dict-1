@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (12 new entries: ezFurigana words and compound verbs)
+
+A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本件, 日ごと, 付け入る, 申し入れる, 呼び覚ます, 落ち合う, 手ひどい, フィールドワーク, 平手, ぶち壊す, ほやほや.
+
 ### 2026-12-23 (20 new entries: emotion words, compound verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34749–34768). Brainstorm: 高揚感, 解放感, 動転, むくれる, 澄み渡る, 寝静まる, 揺れ動く, 沸き起こる, 眠り込む, 言いよどむ. From ezFurigana lookups: 百姓, 肌身, 腹違い, 脳科学, 方眼紙, 掘り下げる, 踏みしめる, 振りかざす, 似ても似つかない, 星明かり.
@@ -65,7 +69,3 @@ A second new-entries cycle added 20 entries (34709–34728). From ezFurigana loo
 ### 2026-12-23 (41 candidate words queued: family)
 
 A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
-
-### 2026-12-23 (20 new entries: ezFurigana words, mimetics and feeling expressions)
-
-A new-entries cycle added 20 entries (34689–34708). From ezFurigana lookups: ディスカッション, 同一人物, 同日, 登山口, 断片的, 超越, つぎ込む, 動機づけ, ツキ, 血眼. Brainstorm: どきっと, にやり, ぴんと, ふわり, しんと, めげる, むしゃくしゃ, やりきれない, 胸を打つ, 癪に障る.
