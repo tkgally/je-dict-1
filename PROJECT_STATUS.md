@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (20 new entries: everyday words and suffixes)
+
+A new-entries cycle added 20 entries (34729–34748). Brainstorm: おしまい, 取り乱す, 舞い込む, 差し控える, 生き抜く, 親ばか, 毒親, 着ぐるみ, 子役, 乳母車. From ezFurigana lookups: 〜庁, 〜遣い, 〜丼, ど〜, 伸びやか, 乗り入れる, 卑下, 秘密裏, 評する, ひと手間.
+
 ### 2026-12-23 (20 more new entries: ezFurigana words, feelings and mimetics)
 
 A second new-entries cycle added 20 entries (34709–34728). From ezFurigana lookups: チャレンジャー, 打倒, 単体, 電信柱, 名指し, なおかつ, 難破, 独房, たなびく, 繋ぎ止める. Brainstorm: 気を揉む, 胸が躍る, 鬱憤, 感慨深い, 突っ走る, 染み渡る, ぽんと, ひらり, ちょこん, 妬み.
@@ -65,8 +69,3 @@ A new-entries cycle added 20 entries (34689–34708). From ezFurigana lookups: �
 ### 2026-12-23 (20 new entries: feelings, set phrases and ezFurigana words)
 
 A new-entries cycle added 20 entries (34669–34688). Brainstorm: ときめき, 気を落とす, 気を取り直す, 置き忘れる, ためになる, お手柔らかに, 受け答え, 居所, 微笑ましい, ありがたみ. From ezFurigana lookups: 詰め, とすると, ながらも, 何ら, 久しい, 延べ, 飲み込み, 登下校, 突き出る, 超能力. Self-check: 1 flag, applied.
-
-### 2026-12-22 (20 new entries: formal verbs, mimetics and ezFurigana words)
-
-A new-entries cycle added 20 entries (34649–34668). Brainstorm: 任じる, 配する, 魅する, 文字化け, 電気スタンド, ずらり, ぽろぽろ, ぺこり, 心苦しい, いたたまれない. From ezFurigana lookups: 退室, 大麻, 太刀, 渚, どんでん返し, 能天気, 生え抜き, 鉛, 軟膏, 閉ざす. New kanji 渚. Self-check: 1 flag, applied.
-
