@@ -1596,3 +1596,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - 2026-12-22 [tooling] The search finds nothing for a number written with digits (1週間, 3人, 9時) when the headword uses kanji numerals; a digits-to-kanji rule in build/templates/search.js would cover the whole class (the spellings sweep has added a few forms by hand).
 - 2026-12-22 [entry] 24197 本丸: gloss 'main enclosure of a castle; castle keep area' invites confusing 本丸 with the keep (天守); the explanation also places 'the main tower' inside without saying the tower is not 本丸 itself.
 - 2026-12-22 [entry] 34543: audio checks heard だせない for {出|で}せない in 34543_shike_ex2; the furigana should be {出|だ}せない.
+- 2026-12-23 [entry] 13399 替える and 13346 換える share a reading; the spellings sweep cannot list 換える on 替える. Both stay as separate entries (conventional kanji distinction), so no action.
