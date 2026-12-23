@@ -128,3 +128,5 @@ same on every device. Each label keeps its words in an `aria-label` for screen r
 | `Scene.surf_shapes` | Filled shapes with holes painted on a surface (characters from `glyphs`) |
 | `glyphs` | Outlines of characters from the label font, for writing that is part of an object |
 | `Scene.render` | Outlines, hatching and shadow for a chosen view, as a kit `Drawing` |
+| `hishaku` | 柄杓 | 25493_hishaku (published by the Routine 2026-12-23; waits for Tom's review) |
+| `kushi` | 櫛 | 03882_kushi (published by the Routine 2026-12-23; waits for Tom's review) |

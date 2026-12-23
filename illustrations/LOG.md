@@ -371,3 +371,9 @@ The words above 暖簾 and between it and 重箱 in the queue were not skipped. 
 **絵馬 (`ema`, 05957) drawn and published.** Five-sided board with roof strips, red-cord loop (drawn black), 合格 in the middle. Three blind checks all named it; a painted torii was removed after it was read as the character 开. Possibly weak: the roof strips meet a little unevenly at the peak.
 
 **座布団 (`zabuton`, 06120) redrawn, left drafted.** A padded square with a bulging side, stitched tuft and corner tassels; az -24, el 34. Named 座布団 in all three blind checks, but the side still looks flat and the tuft can read as an insect. Small painted blossoms read as paw prints and were removed. References: the two 2026-12-08 photographs.
+
+## 2026-12-23 — Routine illustrations cycle (01:15 UTC run, cycle 6)
+
+**柄杓 (`hishaku`, 25493) drawn and published.** Wooden cup with the handle through its side and across to the far wall; az 35, el 30. A first blind check was discarded because the image's file name gave the word away; it did point out a handle that seemed to cross the rim, which was fixed by turning the view. The second, under a neutral name, identified it. Possibly weak: nothing says wood or bamboo, and the handle seen inside the cup may puzzle.
+
+**櫛 (`kushi`, 03882) drawn and published.** Rounded-back wooden comb lying flat; az -14, el 56. Identified both times. Possibly weak: the tooth tips crowd at 240 px. A groove along the back was removed (it read as a second layer).
