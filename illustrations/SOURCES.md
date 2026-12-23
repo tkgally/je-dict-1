@@ -100,3 +100,5 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 櫛 | [File:Comb_-_Tokyo_National_Museum_-_DSC06299.JPG](https://commons.wikimedia.org/wiki/File:Comb_-_Tokyo_National_Museum_-_DSC06299.JPG) | Daderot | CC0 | 2026-12-23 | Rounded back, broad ends, row of fine teeth |
 | 算盤 | [File:Soroban.jpg](https://commons.wikimedia.org/wiki/File:Soroban.jpg) | Kowloonese | GFDL; CC BY-SA 3.0 | 2026-12-23 | Long shallow frame, beam near the top, one bead above and four below |
 | 折り鶴 | [File:Cranes_made_by_Origami_paper.jpg](https://commons.wikimedia.org/wiki/File:Cranes_made_by_Origami_paper.jpg) | Laitche | Public domain | 2026-12-23 | Wings held out, tall neck with bent head, tall tail |
+| お守り | [File:Variousomamori.jpg](https://commons.wikimedia.org/wiki/File:Variousomamori.jpg) | Leongboy1 | Public domain | 2026-12-23 | Flat pouch with cut corners, cord knot, vertical 御守 |
+| 鯉のぼり | [File:Koinobori_Baby_3a.jpg](https://commons.wikimedia.org/wiki/File:Koinobori_Baby_3a.jpg) | keitamiyoshi | CC BY 2.0 | 2026-12-23 | Open mouth ring on cords, scale pattern (a small toy set) |

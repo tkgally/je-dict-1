@@ -63,6 +63,8 @@ diagrams in `src/`, built into `svg/`:
 | `ema` | 絵馬 | 05957_ema (published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
 | `hishaku` | 柄杓 | 25493_hishaku (published by the Routine 2026-12-23; approved by Tom 2026-12-23) |
 | `kushi` | 櫛 | 03882_kushi (published by the Routine 2026-12-23; approved by Tom 2026-12-23) |
+| `omamori` | お守り | 05955_omamori (published by the Routine 2026-12-23) |
+| `koinobori` | 鯉のぼり | 05711_koinobori (published by the Routine 2026-12-23) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
