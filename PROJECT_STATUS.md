@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (20 new entries: ezFurigana words, mimetics and feeling expressions)
+
+A new-entries cycle added 20 entries (34689–34708). From ezFurigana lookups: ディスカッション, 同一人物, 同日, 登山口, 断片的, 超越, つぎ込む, 動機づけ, ツキ, 血眼. Brainstorm: どきっと, にやり, ぴんと, ふわり, しんと, めげる, むしゃくしゃ, やりきれない, 胸を打つ, 癪に障る.
+
 ### 2026-12-23 (20 new entries: feelings, set phrases and ezFurigana words)
 
 A new-entries cycle added 20 entries (34669–34688). Brainstorm: ときめき, 気を落とす, 気を取り直す, 置き忘れる, ためになる, お手柔らかに, 受け答え, 居所, 微笑ましい, ありがたみ. From ezFurigana lookups: 詰め, とすると, ながらも, 何ら, 久しい, 延べ, 飲み込み, 登下校, 突き出る, 超能力. Self-check: 1 flag, applied.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34629–34648). Brainstorm: 愛妻, 新妻
 ### 2026-12-22 (57 new candidates: events, news vocabulary and basic-headword seeds)
 
 A candidates cycle queued 57 words. Field lens (event names): 32, such as 憲法記念日, 日露戦争, 天神祭 and 春節. Gap lens (formal two-kanji words): 16, such as 初動, 失脚, 敗訴 and 拮抗. Seeds lens (basic headwords): 9, such as 窓ガラス, そしたら and オセアニア. Internal closure had nothing to offer.
-
-### 2026-12-22 (20 new entries: kitchen and household words, ezFurigana words)
-
-A new-entries cycle added 20 entries (34609–34628). Brainstorm: 薄口醤油, 洋食屋, 隣席, 腕利き, 地ビール, 鍋奉行, 酒癖, 電子辞書, ホットプレート, 電気毛布. From ezFurigana lookups: ずくめ, ずっしり, せっせと, すべからく, 携える, 早計, 端緒, 玉に瑕, 祟る, 手綱. New kanji 瑕 added to the kanji index. Self-check: 1 flag, applied.
 
