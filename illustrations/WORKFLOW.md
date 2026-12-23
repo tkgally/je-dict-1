@@ -313,6 +313,12 @@ From the third Routine cycle of 23 December 2026:
 47. **Line weights are `"l"`, `"d"` and `"f"` only.** `s.lines` or `surf_lines` given any other name
     (such as `"c"`) is filled solid black: rings become discs and curves become half-moons.
 
+From the fourth Routine cycle of 23 December 2026:
+
+48. **A solid black pool is read as an object lying on the stone.** The 硯's ink, painted solid, was
+    called a pill, pad or button in all three blind checks. Try a water line with a highlight, or a
+    view that shows the slope from the grinding floor down into the well.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
