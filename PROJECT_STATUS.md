@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (41 candidate words queued: family)
+
+A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
+
 ### 2026-12-23 (20 new entries: ezFurigana words, mimetics and feeling expressions)
 
 A new-entries cycle added 20 entries (34689–34708). From ezFurigana lookups: ディスカッション, 同一人物, 同日, 登山口, 断片的, 超越, つぎ込む, 動機づけ, ツキ, 血眼. Brainstorm: どきっと, にやり, ぴんと, ふわり, しんと, めげる, むしゃくしゃ, やりきれない, 胸を打つ, 癪に障る.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34649–34668). Brainstorm: 任じる, 配
 ### 2026-12-22 (20 new entries: electronics, age words and ezFurigana words)
 
 A new-entries cycle added 20 entries (34629–34648). Brainstorm: 愛妻, 新妻, 四十路, 不惑, 電気ケトル, SDカード, ルーター, ゲーム機, ドライブレコーダー, ボタン電池. From ezFurigana lookups: 食する, 捨て去る, スピリチュアル, 〜好き, ずんずん, 凄惨, 全粒粉, 大気圏, 滾る, 線画. New kanji 滾. Self-check: no flags.
-
-### 2026-12-22 (57 new candidates: events, news vocabulary and basic-headword seeds)
-
-A candidates cycle queued 57 words. Field lens (event names): 32, such as 憲法記念日, 日露戦争, 天神祭 and 春節. Gap lens (formal two-kanji words): 16, such as 初動, 失脚, 敗訴 and 拮抗. Seeds lens (basic headwords): 9, such as 窓ガラス, そしたら and オセアニア. Internal closure had nothing to offer.
 
