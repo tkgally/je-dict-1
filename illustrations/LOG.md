@@ -381,3 +381,10 @@ The words above 暖簾 and between it and 重箱 in the queue were not skipped. 
 ## 2026-12-23 — Tom's verdict
 
 Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重箱, 絵馬, 柄杓, 櫛): "good enough for now". All recorded as `approved`; he asked not to be reminded about them.
+
+## 2026-12-23 (later Routine cycle)
+
+**算盤 (`soroban`, 04400) drawn, left drafted.** Nine rods, bicone beads, az -7, el 74. All three blind checks named it a soroban; the last still saw bead tips and rod ends crossing the top rail. Try beads slightly smaller than the frame height.
+
+**折り鶴 (`orizuru`, 12782) drawn, left drafted.** Closed flat solids; az -32, el 34. All checks named it; the last saw ragged slivers where the wing, neck and tail solids pass through the body. Build the body and flaps as one mesh sharing edges instead of overlapping solids.
+

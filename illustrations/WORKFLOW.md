@@ -302,6 +302,12 @@ From the Routine cycle of 23 December 2026:
 45. **Give the blind check a file name that says nothing** (`drawing.png` in its own directory). A name
     such as `hishaku240.png` tells the agent the word.
 
+From the second Routine cycle of 23 December 2026:
+
+46. **Folded paper is one mesh, not overlapping solids.** The 折り鶴 built as separate closed solids for
+    body, wings, neck and tail showed slivers and doubled edges wherever one passed through another.
+    Let flaps share their edges with the body.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
