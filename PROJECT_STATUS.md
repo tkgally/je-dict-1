@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-23 (14 new entries: mimetic adverbs and ezFurigana words)
+
+A new-entries cycle added 14 entries (34801–34814): にやっと, がちゃん, きらっと, どんと, ぴかっと, ひょろひょろ, シェーバー; from ezFurigana lookups: 電機, たぶらかす, お台場, ぴくり, 深々, 踏んづける, ぽかん.
+
 ### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34749–34768). Brainstorm: 高揚感, 解
 ### 2026-12-23 (20 new entries: everyday words and suffixes)
 
 A new-entries cycle added 20 entries (34729–34748). Brainstorm: おしまい, 取り乱す, 舞い込む, 差し控える, 生き抜く, 親ばか, 毒親, 着ぐるみ, 子役, 乳母車. From ezFurigana lookups: 〜庁, 〜遣い, 〜丼, ど〜, 伸びやか, 乗り入れる, 卑下, 秘密裏, 評する, ひと手間.
-
-### 2026-12-23 (20 more new entries: ezFurigana words, feelings and mimetics)
-
-A second new-entries cycle added 20 entries (34709–34728). From ezFurigana lookups: チャレンジャー, 打倒, 単体, 電信柱, 名指し, なおかつ, 難破, 独房, たなびく, 繋ぎ止める. Brainstorm: 気を揉む, 胸が躍る, 鬱憤, 感慨深い, 突っ走る, 染み渡る, ぽんと, ひらり, ちょこん, 妬み.
 

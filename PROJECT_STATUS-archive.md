@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-23 (20 more new entries: ezFurigana words, feelings and mimetics)
+
+A second new-entries cycle added 20 entries (34709–34728). From ezFurigana lookups: チャレンジャー, 打倒, 単体, 電信柱, 名指し, なおかつ, 難破, 独房, たなびく, 繋ぎ止める. Brainstorm: 気を揉む, 胸が躍る, 鬱憤, 感慨深い, 突っ走る, 染み渡る, ぽんと, ひらり, ちょこん, 妬み.
+
 ### 2026-12-23 (41 candidate words queued: family)
 
 A candidates cycle brainstormed the family field and queued 41 words (queue: 369), among them 母子手帳, ひとり親, 養育費, 寝かしつける, 夜泣き, 臨月.
