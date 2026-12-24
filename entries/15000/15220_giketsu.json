@@ -3,7 +3,7 @@
   "id": "15220_giketsu",
   "headword": "{議決|ぎけつ}",
   "reading": "ぎけつ",
-  "part_of_speech": "noun",
+  "part_of_speech": "noun, suru verb",
   "gloss": "resolution; vote; decision by deliberation",
   "definitions": [
     {
@@ -48,19 +48,22 @@
   "cross_references": [],
   "metadata": {
     "created": "2026-03-05T09:40:07Z",
-    "modified": "2026-09-02T04:01:40Z",
+    "modified": "2026-12-24T16:12:00Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
       "pos": [
-        "noun"
+        "noun",
+        "verb-suru"
       ],
       "formality": "formal",
       "politeness": "plain",
       "semantic": [
         "politics",
         "law"
-      ]
+      ],
+      "transitivity": "transitive",
+      "verb_class": "suru"
     }
   },
   "prominent_see_also": [
@@ -70,5 +73,95 @@
       "headword": "{決議|けつぎ}",
       "note": "resolution (reversed kanji)"
     }
-  ]
+  ],
+  "conjugation": {
+    "type": "suru",
+    "forms": [
+      {
+        "label": "Present",
+        "affirmative": "{議決|ぎけつ}する",
+        "negative": "{議決|ぎけつ}しない"
+      },
+      {
+        "label": "Present polite",
+        "affirmative": "{議決|ぎけつ}します",
+        "negative": "{議決|ぎけつ}しません"
+      },
+      {
+        "label": "Past",
+        "affirmative": "{議決|ぎけつ}した",
+        "negative": "{議決|ぎけつ}しなかった"
+      },
+      {
+        "label": "Past polite",
+        "affirmative": "{議決|ぎけつ}しました",
+        "negative": "{議決|ぎけつ}しませんでした"
+      },
+      {
+        "label": "て form",
+        "affirmative": "{議決|ぎけつ}して",
+        "negative": "{議決|ぎけつ}しなくて"
+      },
+      {
+        "label": "ている present",
+        "affirmative": "{議決|ぎけつ}している",
+        "negative": "{議決|ぎけつ}していない"
+      },
+      {
+        "label": "ている polite",
+        "affirmative": "{議決|ぎけつ}しています",
+        "negative": "{議決|ぎけつ}していません"
+      },
+      {
+        "label": "ている past",
+        "affirmative": "{議決|ぎけつ}していた",
+        "negative": "{議決|ぎけつ}していなかった"
+      },
+      {
+        "label": "ている past polite",
+        "affirmative": "{議決|ぎけつ}していました",
+        "negative": "{議決|ぎけつ}していませんでした"
+      },
+      {
+        "label": "Conditional ば",
+        "affirmative": "{議決|ぎけつ}すれば",
+        "negative": "{議決|ぎけつ}しなければ"
+      },
+      {
+        "label": "Conditional たら",
+        "affirmative": "{議決|ぎけつ}したら",
+        "negative": "{議決|ぎけつ}しなかったら"
+      },
+      {
+        "label": "Volitional",
+        "affirmative": "{議決|ぎけつ}しよう",
+        "negative": null
+      },
+      {
+        "label": "Volitional polite",
+        "affirmative": "{議決|ぎけつ}しましょう",
+        "negative": null
+      },
+      {
+        "label": "Potential",
+        "affirmative": "{議決|ぎけつ}できる",
+        "negative": "{議決|ぎけつ}できない"
+      },
+      {
+        "label": "Passive",
+        "affirmative": "{議決|ぎけつ}される",
+        "negative": "{議決|ぎけつ}されない"
+      },
+      {
+        "label": "Causative",
+        "affirmative": "{議決|ぎけつ}させる",
+        "negative": "{議決|ぎけつ}させない"
+      },
+      {
+        "label": "Imperative",
+        "affirmative": "{議決|ぎけつ}しろ",
+        "negative": "{議決|ぎけつ}するな"
+      }
+    ]
+  }
 }

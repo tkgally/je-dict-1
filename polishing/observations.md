@@ -1599,3 +1599,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - 2026-12-23 [entry] 13399 替える and 13346 換える share a reading; the spellings sweep cannot list 換える on 替える. Both stay as separate entries (conventional kanji distinction), so no action.
 - 2026-12-23 [entry] 16906 修業 / 05522 修行 (しゅぎょう): not merged with the other spelling pairs: 修行 (ascetic training) and 修業 (learning a trade; also しゅうぎょう) differ in use.
 - 2026-12-23 [entry] Spellings sweep (16992–17313) found six likely pure spelling pairs for §E: 04004/17231 蘇る・甦る, 04482/17232 逆様・逆さま, 14385/17240 道標・道しるべ (check: 道標 may be read どうひょう), 09983/17249 足枷・足かせ, 07305/17252 顔馴染み・顔なじみ, 07064/17258 控え室・控室.
+- [entry] 2026-12-24: 15217 口を滑らす and 19678 口を滑らせる are variant forms of one expression with separate entries (different readings, so consolidation is a curator decision).
