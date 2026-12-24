@@ -9,7 +9,16 @@ R = 1.5
 
 def build():
     s = Scene()
-    s.ball("bell", (0, 0, 0), R, seg=96)
+    bell = s.ball("bell", (0, 0, 0), R, seg=96)
+    # hollow it, then cut the slit and its two round end holes through the shell (lesson 37)
+    s.boolean(bell, s.ball("core", (0, 0, 0), R - 0.2, seg=96))
+    s.boolean(bell, s.box("slab", (2.3, 0.32, R), center=(0, 0, -R)))
+    for side in (-1, 1):
+        hole = s.lathe("hole%d" % (side + 1), [(0, 0.6), (0.34, 0.6), (0.34, 2.2), (0, 2.2)], seg=48,
+                       M=rot("Y", side * 130))
+        s.boolean(bell, hole)
+    # the dark hollow, seen through the slit
+    s.ball("hollow", (0, 0, 0), R - 0.24, seg=96, style={"fill": "k", "shade": False, "shadow": False})
     # raised band round the middle, a closed ring profile (lesson 19)
     band = [(R - 0.05, -0.09), (R + 0.07, -0.07), (R + 0.09, 0.0), (R + 0.07, 0.07), (R - 0.05, 0.09), (R - 0.05, -0.09)]
     s.lathe("band", band, seg=128)
@@ -18,13 +27,6 @@ def build():
     loop = [(0.5 * math.cos(a), 0, R + 0.65 + 0.5 * math.sin(a)) for a in [math.radians(-70 + i * 10) for i in range(33)]]
     s.tube("loop", loop, 0.12, seg=20, caps=True, style={"shadow": False})
 
-    # the slit: a dark band across the lower half, from one round hole to the other. Painted on the
-    # ball through a sphere map turned so that its equator runs down through the bottom of the bell.
-    sph = ellipsoid((0, 0, 0), (R, R, R), M=rot("X", 90))
-    slit = [(u, -2.2) for u in range(-48, 49, 2)] + [(u, 2.2) for u in range(48, -49, -2)]
-    s.surf_patch("slit", sph, slit, rings=3, lift_by=0.05)
-    for side in (-1, 1):
-        s.surf_patch("hole%d" % (side + 1), sph, circle2d(side * 50, 0, 12, k=28), rings=3, lift_by=0.06)
     return s
 
 

@@ -423,3 +423,13 @@ real broom's.
 **門松 (`kadomatsu`, 14522) drawn, left drafted.** Three slant-cut bamboo, pine fans, bound base. Named in all
 three checks, but the cut ends read as rings or hand mirrors and the pine as starbursts. Try a slanted face with
 a pointed upper tip (view turned to show it in profile) and pine with visible twigs, plus a straw mat on the base.
+
+## 2026-12-24 (Routine): 鈴 and 筆, both left drafted
+
+- 鈴: the slit is now cut through a hollow shell with `s.boolean` (lesson 37). One blind check named
+  it at once, but said the slit is faint and reads as an inner band, and the middle band is heavy.
+  The black core meant to darken the slit does not show in the render (cause not found).
+- 筆: new scene. Named 筆 in all three blind checks. Faults: a hard line across the inked tip
+  (removed), then an angular tuft outline with mechanical hair lines. The outline was smoothed
+  after the third round and not re-checked, so it stays drafted.
+No reference photographs were consulted for these two drafts; do so before publishing either.
