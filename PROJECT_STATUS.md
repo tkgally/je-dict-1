@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
+
+A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
+
 ### 2026-12-24 (20 new entries: mimetic adverbs, stem nouns and ezFurigana words)
 
 A new-entries cycle added 20 entries (34815–34834). Brainstorm: ぷんぷん, ふらり, ひやり, ぷいっと, 立ち塞がる, 崩れ落ちる, 親離れ, 埋め合わせ, 儲け, 緩み. From ezFurigana lookups: プレミア, ほんわか, ぽつん, マイノリティ, まごつく, まっぴら, 見透かす, 満ち溢れる, めり込む, ヘドロ.
@@ -65,8 +69,4 @@ A new-entries cycle added 14 entries (34801–34814): にやっと, がちゃん
 ### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.
-
-### 2026-12-23 (12 new entries: ezFurigana words and compound verbs)
-
-A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本件, 日ごと, 付け入る, 申し入れる, 呼び覚ます, 落ち合う, 手ひどい, フィールドワーク, 平手, ぶち壊す, ほやほや.
 
