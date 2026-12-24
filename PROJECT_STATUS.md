@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-24 (63 set phrases queued)
+
+A candidates cycle brainstormed the gap "set phrases built on a word that hardly occurs outside them" (self plus two models, $0.06) and queued 63 phrases, such as 埒が明かない, うだつが上がらない, ぐうの音も出ない and こけら落とし.
+
 ### 2026-12-23 (14 new entries: mimetic adverbs and ezFurigana words)
 
 A new-entries cycle added 14 entries (34801–34814): にやっと, がちゃん, きらっと, どんと, ぴかっと, ひょろひょろ, シェーバー; from ezFurigana lookups: 電機, たぶらかす, お台場, ぴくり, 深々, 踏んづける, ぽかん.
@@ -65,8 +69,4 @@ A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本
 ### 2026-12-23 (20 new entries: emotion words, compound verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34749–34768). Brainstorm: 高揚感, 解放感, 動転, むくれる, 澄み渡る, 寝静まる, 揺れ動く, 沸き起こる, 眠り込む, 言いよどむ. From ezFurigana lookups: 百姓, 肌身, 腹違い, 脳科学, 方眼紙, 掘り下げる, 踏みしめる, 振りかざす, 似ても似つかない, 星明かり.
-
-### 2026-12-23 (20 new entries: everyday words and suffixes)
-
-A new-entries cycle added 20 entries (34729–34748). Brainstorm: おしまい, 取り乱す, 舞い込む, 差し控える, 生き抜く, 親ばか, 毒親, 着ぐるみ, 子役, 乳母車. From ezFurigana lookups: 〜庁, 〜遣い, 〜丼, ど〜, 伸びやか, 乗り入れる, 卑下, 秘密裏, 評する, ひと手間.
 
