@@ -55,7 +55,7 @@ diagrams in `src/`, built into `svg/`:
 | `zabuton` | 座布団 | 06120_zabuton (drafted: redrawn 2026-12-22, recognised but still looks flat) |
 | `shoji` | 障子 | 04201_shouji (drafted by the Routine, 2026-12-15: the gap beside the slid panel is not clearly an opening) |
 | `donabe` | 土鍋 | 07949_donabe (published by the Routine 2026-12-16; approved by Tom 2026-12-23) |
-| `suzu` | 鈴 | 03890_suzu (drafted by the Routine, 2026-12-16: the slit reads as a painted band, not an opening) |
+| `suzu` | 鈴 | 03890_suzu (drafted by the Routine, redrawn 2026-12-24: the slit is still faint) |
 | `hyoutan` | 瓢箪 | 13547_hyoutan (published by the Routine 2026-12-21; approved by Tom 2026-12-23) |
 | `yunomi` | 湯呑み | 04480_yunomi (drafted 2026-12-04; redrawn and published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
 | `noren` | 暖簾 | 05803_noren (published by the Routine 2026-12-22; approved by Tom 2026-12-23) |
@@ -67,6 +67,7 @@ diagrams in `src/`, built into `svg/`:
 | `koinobori` | 鯉のぼり | 05711_koinobori (published by the Routine 2026-12-23) |
 | `hagoita` | 羽子板 | 18151_hagoita (published by the Routine 2026-12-23) |
 | `takeboki` | 竹箒 | 34792_takebouki, 03910_houki (published by the Routine 2026-12-24) |
+| `fude` | 筆 | 03601_fude (drafted by the Routine, 2026-12-24: the tuft looks angular and mechanical) |
 | `kadomatsu` | 門松 | 14522_kadomatsu (drafted 2026-12-24) |
 | `suzuri` | 硯 | 06124_suzuri (drafted by the Routine, 2026-12-23: the ink reads as a solid black shape, not liquid) |
 | `tako` | 凧 | 33686_tako (drafted by the Routine, 2026-12-23: the bridle lines read as scratches) |
