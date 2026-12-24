@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-24 (20 new entries: police bodies, set words and ezFurigana words)
+
+A new-entries cycle added 20 entries (34855–34874). ezFurigana: 〜焼き, 毛頭, 連行, ユネスコ, レール, 三つ星, 分(ぶ), 門戸, ユダヤ人, メンバーシップ. Brainstorm: 現住所, 〜殿, 警察庁, 警視庁, 眠りこける, 盛り下がる, 子離れ, 聖地巡礼, 抜け駆け, 目抜き通り. The self-check found two errors in notes, fixed.
+
 ### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
@@ -65,8 +69,4 @@ A candidates cycle brainstormed the gap "set phrases built on a word that hardly
 ### 2026-12-23 (14 new entries: mimetic adverbs and ezFurigana words)
 
 A new-entries cycle added 14 entries (34801–34814): にやっと, がちゃん, きらっと, どんと, ぴかっと, ひょろひょろ, シェーバー; from ezFurigana lookups: 電機, たぶらかす, お台場, ぴくり, 深々, 踏んづける, ぽかん.
-
-### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
-
-A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.
 
