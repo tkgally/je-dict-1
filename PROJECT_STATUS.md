@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-24 (20 new entries: mimetic adverbs, stem nouns and ezFurigana words)
+
+A new-entries cycle added 20 entries (34815–34834). Brainstorm: ぷんぷん, ふらり, ひやり, ぷいっと, 立ち塞がる, 崩れ落ちる, 親離れ, 埋め合わせ, 儲け, 緩み. From ezFurigana lookups: プレミア, ほんわか, ぽつん, マイノリティ, まごつく, まっぴら, 見透かす, 満ち溢れる, めり込む, ヘドロ.
+
 ### 2026-12-24 (63 set phrases queued)
 
 A candidates cycle brainstormed the gap "set phrases built on a word that hardly occurs outside them" (self plus two models, $0.06) and queued 63 phrases, such as 埒が明かない, うだつが上がらない, ぐうの音も出ない and こけら落とし.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリー�
 ### 2026-12-23 (12 new entries: ezFurigana words and compound verbs)
 
 A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本件, 日ごと, 付け入る, 申し入れる, 呼び覚ます, 落ち合う, 手ひどい, フィールドワーク, 平手, ぶち壊す, ほやほや.
-
-### 2026-12-23 (20 new entries: emotion words, compound verbs and ezFurigana words)
-
-A new-entries cycle added 20 entries (34749–34768). Brainstorm: 高揚感, 解放感, 動転, むくれる, 澄み渡る, 寝静まる, 揺れ動く, 沸き起こる, 眠り込む, 言いよどむ. From ezFurigana lookups: 百姓, 肌身, 腹違い, 脳科学, 方眼紙, 掘り下げる, 踏みしめる, 振りかざす, 似ても似つかない, 星明かり.
 
