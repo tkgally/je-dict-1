@@ -2,6 +2,11 @@
   "id": "19349_shizuku",
   "headword": "{雫|しずく}",
   "reading": "しずく",
+  "alternate_forms": [
+    {
+      "form": "滴"
+    }
+  ],
   "romaji": "shizuku",
   "part_of_speech": "noun",
   "gloss": "drop; droplet; drip",
@@ -42,23 +47,33 @@
       ],
       "has_audio": true,
       "notes": null
+    },
+    {
+      "id": "19349_shizuku_ex4",
+      "japanese": "⟦{傘|かさ}→傘：00639_kasa⟧⟦の→の：09472_no⟧⟦{先|さき}→先：02883_saki⟧⟦から→から：00504_kara⟧{雫|しずく}⟦が→が：00051_ga⟧⟦ぽたぽた→ぽたぽた：05715_potapota⟧⟦{落|お}ちる→落ちる：01242_ochiru⟧。",
+      "english": "Drops are dripping from the tip of the umbrella.",
+      "sense_numbers": [
+        1
+      ],
+      "has_audio": false,
+      "notes": null
     }
   ],
-  "notes": "A poetic word for a drop of liquid. While ⟦{滴|しずく}→滴：18536_shizuku⟧ is the standard kanji, {雫|しずく} (which combines ⟦{雨|あめ}→雨：00583_ame⟧ and ⟦{下|した}→下：00670_shita⟧) is widely recognized and often preferred for its visual beauty, especially in names and titles.\n\nCOMMON COLLOCATIONS:\n- ⟦{雨|あめ}→雨：00583_ame⟧⟦の→の：09472_no⟧{雫|しずく} — raindrop\n- ⟦{涙|なみだ}→涙：02235_namida⟧⟦の→の：09472_no⟧{雫|しずく} — teardrop\n- ⟦{露|つゆ}→露：02233_tsuyu⟧⟦の→の：09472_no⟧{雫|しずく} — dewdrop\n- {雫|しずく}⟦が→が：00051_ga⟧⟦{落|お}ちる→落ちる：01242_ochiru⟧ — a drop falls\n- {雫|しずく}⟦が→が：00051_ga⟧⟦{垂|た}れる→垂れる：10075_tareru⟧ — a drop drips down\n\nWRITING:\nThe kanji {雫|しずく} is a Japanese-made character (kokuji) combining rain (⟦{雨|あめ}→雨：00583_ame⟧) and down (⟦{下|した}→下：00670_shita⟧). The alternative kanji ⟦{滴|しずく}→滴：18536_shizuku⟧ is more standard in dictionaries but {雫|しずく} is popular in creative contexts.\n\nCULTURAL NOTE:\n{雫|しずく} is a popular feminine given name in Japan, evoking purity and beauty. It gained wider recognition through the Studio Ghibli film \"Whisper of the Heart\" (⟦{耳|みみ}→耳：01513_mimi⟧⟦を→を：00422_wo⟧すませば), whose protagonist is named {雫|しずく}.\n\nSIMILAR WORDS:\n- ⟦{滴|しずく}→滴：18536_shizuku⟧ — drop (same word, different kanji, more standard)\n- ⟦{一滴|いってき}→一滴：08893_itteki⟧ — a single drop (more formal/measured)",
+  "notes": "A word for a single falling or clinging drop, with a poetic tone. It is often written in kana (しずく); {雫|しずく} is a kanji made in Japan from ⟦{雨|あめ}→雨：00583_ame⟧ and ⟦{下|した}→下：00670_shita⟧, and {滴|しずく} is also used.\n\nCOMMON COLLOCATIONS:\n- ⟦{雨|あめ}→雨：00583_ame⟧⟦の→の：09472_no⟧{雫|しずく}: raindrop\n- ⟦{涙|なみだ}→涙：02235_namida⟧⟦の→の：09472_no⟧{雫|しずく}: teardrop\n- ⟦{露|つゆ}→露：02233_tsuyu⟧⟦の→の：09472_no⟧{雫|しずく}: dewdrop\n- {雫|しずく}⟦が→が：00051_ga⟧⟦{落|お}ちる→落ちる：01242_ochiru⟧ / ⟦{垂|た}れる→垂れる：10075_tareru⟧: a drop falls / drips\n\nSIMILAR WORDS:\n- ⟦{水滴|すいてき}→水滴：04296_suiteki⟧: water droplet — the neutral, technical word\n- ⟦{一滴|いってき}→一滴：08893_itteki⟧: a single drop, as a measure\n\nCULTURAL NOTE:\n{雫|しずく} is also a girl's name; the heroine of the Studio Ghibli film \"Whisper of the Heart\" (⟦{耳|みみ}→耳：01513_mimi⟧⟦を→を：00422_wo⟧すませば) is called {雫|しずく}.",
   "cross_references": [
-    {
-      "type": "related",
-      "target_id": "18536_shizuku",
-      "reading": "しずく",
-      "headword": "{滴|しずく}",
-      "label": "same word, standard kanji"
-    },
     {
       "type": "contrast",
       "target_id": "08893_itteki",
       "reading": "いってき",
       "headword": "{一滴|いってき}",
       "label": "a single drop"
+    },
+    {
+      "type": "contrast",
+      "target_id": "04296_suiteki",
+      "reading": "すいてき",
+      "headword": "{水滴|すいてき}",
+      "label": "water droplet"
     }
   ],
   "schema_version": "2.0",
@@ -78,6 +93,6 @@
       ]
     },
     "created": "2026-03-25T10:11:42Z",
-    "modified": "2026-10-07T06:24:11Z"
+    "modified": "2026-12-24T17:22:37Z"
   }
 }
