@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
+
+A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.
+
 ### 2026-12-23 (12 new entries: ezFurigana words and compound verbs)
 
 A new-entries cycle added 12 entries (34769–34780): プラネタリウム, 本件, 日ごと, 付け入る, 申し入れる, 呼び覚ます, 落ち合う, 手ひどい, フィールドワーク, 平手, ぶち壊す, ほやほや.
