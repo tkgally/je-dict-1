@@ -413,3 +413,13 @@ Tom checked the eight published drawings (湯呑み, 土鍋, 瓢箪, 暖簾, 重
 - 筆 was not drawn: Commons refused the brush photographs (HTTP 429), so there was no reference to view.
   It stays queued.
 
+
+## 2026-12-24 (Routine)
+
+**竹箒 (`takeboki`, entries 34792 and 03910 箒) drawn and published.** Bamboo handle, sheaf tied twice, loose
+twigs. Named a takebouki by all three blind checks; possibly weak: the twigs are thinner and straighter than a
+real broom's.
+
+**門松 (`kadomatsu`, 14522) drawn, left drafted.** Three slant-cut bamboo, pine fans, bound base. Named in all
+three checks, but the cut ends read as rings or hand mirrors and the pine as starbursts. Try a slanted face with
+a pointed upper tip (view turned to show it in profile) and pine with visible twigs, plus a straw mat on the base.

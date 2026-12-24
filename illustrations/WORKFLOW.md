@@ -325,6 +325,11 @@ From the fifth Routine cycle of 23 December 2026:
     character, was noted by all three blind checks. Lead the strings so they miss the painting, or show
     the kite from the side far enough that the bridle stands clear of the face.
 
+From the Routine cycle of 24 December 2026:
+
+50. **A slant cut seen from the front reads as a ring.** On the 門松 the bamboo cut faces, facing the viewer,
+    were read as hoops or hand mirrors. Turn the cut so the slant shows in profile, with its pointed upper tip.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
