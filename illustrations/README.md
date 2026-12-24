@@ -66,6 +66,8 @@ diagrams in `src/`, built into `svg/`:
 | `omamori` | お守り | 05955_omamori (published by the Routine 2026-12-23) |
 | `koinobori` | 鯉のぼり | 05711_koinobori (published by the Routine 2026-12-23) |
 | `hagoita` | 羽子板 | 18151_hagoita (published by the Routine 2026-12-23) |
+| `takeboki` | 竹箒 | 34792_takebouki, 03910_houki (published by the Routine 2026-12-24) |
+| `kadomatsu` | 門松 | 14522_kadomatsu (drafted 2026-12-24) |
 | `suzuri` | 硯 | 06124_suzuri (drafted by the Routine, 2026-12-23: the ink reads as a solid black shape, not liquid) |
 | `tako` | 凧 | 33686_tako (drafted by the Routine, 2026-12-23: the bridle lines read as scratches) |
 | `tsuzumi` | 鼓 | 25981_tsuzumi (drafted by the Routine, 2026-12-23: the lacing is hard to follow) |
