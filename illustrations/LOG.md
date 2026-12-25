@@ -443,3 +443,14 @@ three blind checks; minor wishes left: the guard is small and the cord bow busy.
 round openings read as pipes, the こはぜ as a vent or ladder, and the two socks look like copies. Next try:
 show the back opening as an overlapping slit with hooks, and draw the pair from a view where the big toes
 mirror each other.
+
+## 2026-12-25 (Routine): 簾 published, 尺八 left drafted
+
+**簾 (`sudare`, 10511) drawn and published.** Hanging blind with cloth band, two hooks, lower end rolled and
+tied. Named すだれ in both blind checks; possibly weak: the spiral at the roll's end is small.
+
+**尺八 (`shakuhachi`, 04465) drawn, left drafted.** Named 尺八 in all three checks, but the slant-cut mouthpiece
+with its inlay reads as a dark blob. Next try: a larger top seen more from the front, or a separate enlarged view
+of the mouthpiece. Round marks for rootlets read as extra holes; do without them.
+
+お猪口 was skipped: the approved 徳利 drawing already shows it on 18478.
