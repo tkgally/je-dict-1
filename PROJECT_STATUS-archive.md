@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-24 (63 set phrases queued)
+
+A candidates cycle brainstormed the gap "set phrases built on a word that hardly occurs outside them" (self plus two models, $0.06) and queued 63 phrases, such as 埒が明かない, うだつが上がらない, ぐうの音も出ない and こけら落とし.
+
 ### 2026-12-23 (20 new entries: devices, mimetic adverbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34781–34800). Brainstorm: メモリーカード, ワイヤレスイヤホン, 予測変換, 電動歯ブラシ, 電光掲示板, ぽろり, くるり, にこっと, びくっと, ちかちか. From ezFurigana lookups: ストア, 竹箒, 地検, 電撃, 透視, 日韓, 脳内, 破壊力, ハンディキャップ, バッティング.

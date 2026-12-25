@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-25 (20 new entries: phone, shipping and set words)
+
+A new-entries cycle added 20 entries (34895–34914). ezFurigana: 有意, まさぐる, 待ち人, 仮名遣い, お宮, 海運, リンチ. Closure: 差し止める, 見立てる. Brainstorm: 待ち受け, ほろほろ, 思い余る, 乳飲み子, 今一度, 腹話術, 通い, 今宵, 電話口, 通りすがり, 飲み友達.
+
 ### 2026-12-25 (20 new entries: change, trade, transport and set words)
 
 A new-entries cycle added 20 entries (34875–34894). ezFurigana: 改まる, 埋め込む, 賢明, 運輸, 元首, 交易, 陸橋, 揺さぶり, 流動性, 砂上の楼閣. Own queue: ガールフレンド, 人形劇, 興行収入, 受け, 咎め, 差し止め, 見立て, 最後通牒, 米どころ, 旗艦店. The self-check found nothing.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜
 ### 2026-12-24 (20 new entries: mimetic adverbs, stem nouns and ezFurigana words)
 
 A new-entries cycle added 20 entries (34815–34834). Brainstorm: ぷんぷん, ふらり, ひやり, ぷいっと, 立ち塞がる, 崩れ落ちる, 親離れ, 埋め合わせ, 儲け, 緩み. From ezFurigana lookups: プレミア, ほんわか, ぽつん, マイノリティ, まごつく, まっぴら, 見透かす, 満ち溢れる, めり込む, ヘドロ.
-
-### 2026-12-24 (63 set phrases queued)
-
-A candidates cycle brainstormed the gap "set phrases built on a word that hardly occurs outside them" (self plus two models, $0.06) and queued 63 phrases, such as 埒が明かない, うだつが上がらない, ぐうの音も出ない and こけら落とし.
