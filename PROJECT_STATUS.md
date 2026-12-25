@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-25 (20 new entries: court, office and family words)
+
+A new-entries cycle added 20 entries (34915–34934). ezFurigana: 供する, 梢, 冴える, 失調, 称する, 親善, 蒸留. Brainstorm: 兼任, 勝訴, 敗訴, 失脚, 辞意, 窓ガラス, そしたら, 血が騒ぐ, ガラス張り, ひとり親, 子連れ, 扶養家族, あやす.
+
 ### 2026-12-25 (20 new entries: phone, shipping and set words)
 
 A new-entries cycle added 20 entries (34895–34914). ezFurigana: 有意, まさぐる, 待ち人, 仮名遣い, お宮, 海運, リンチ. Closure: 差し止める, 見立てる. Brainstorm: 待ち受け, ほろほろ, 思い余る, 乳飲み子, 今一度, 腹話術, 通い, 今宵, 電話口, 通りすがり, 飲み友達.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34855–34874). ezFurigana: 〜焼き, 毛
 ### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
-
-### 2026-12-24 (20 new entries: mimetic adverbs, stem nouns and ezFurigana words)
-
-A new-entries cycle added 20 entries (34815–34834). Brainstorm: ぷんぷん, ふらり, ひやり, ぷいっと, 立ち塞がる, 崩れ落ちる, 親離れ, 埋め合わせ, 儲け, 緩み. From ezFurigana lookups: プレミア, ほんわか, ぽつん, マイノリティ, まごつく, まっぴら, 見透かす, 満ち溢れる, めり込む, ヘドロ.
