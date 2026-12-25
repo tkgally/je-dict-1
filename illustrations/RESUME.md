@@ -57,6 +57,7 @@ to make the drawings look natural.
 - **2026-12-23 (fifth cycle):** the Routine drew 凧 (`tako`) and 鼓 (`tsuzumi`); both were named by every blind check but left `drafted` for confirmable faults (LOG.md).
 - **2026-12-24:** the Routine drew and published 竹箒 (`takeboki`, waits for Tom's review) and drew 門松 (`kadomatsu`), left `drafted`.
 - **2026-12-24 (later cycle):** the Routine reworked 鈴 (slit cut through the shell) and drew 筆; both were named by the blind check but left `drafted` (LOG.md).
+- **2026-12-25:** the Routine drew and published 刀 (`katana`, waits for Tom's review) and drew 足袋 (`tabi`), left `drafted`.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).
