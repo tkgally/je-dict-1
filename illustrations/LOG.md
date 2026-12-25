@@ -433,3 +433,13 @@ a pointed upper tip (view turned to show it in profile) and pine with visible tw
   (removed), then an angular tuft outline with mechanical hair lines. The outline was smoothed
   after the third round and not re-checked, so it stays drafted.
 No reference photographs were consulted for these two drafts; do so before publishing either.
+
+## 2026-12-25 (Routine)
+
+**刀 (`katana`, 02194) drawn and published.** Bare curved blade above its dark scabbard. Named a katana in all
+three blind checks; minor wishes left: the guard is small and the cord bow busy.
+
+**足袋 (`tabi`, 03730) drawn, left drafted.** A pair of split-toe socks, named in all three checks, but the
+round openings read as pipes, the こはぜ as a vent or ladder, and the two socks look like copies. Next try:
+show the back opening as an overlapping slit with hooks, and draw the pair from a view where the big toes
+mirror each other.
