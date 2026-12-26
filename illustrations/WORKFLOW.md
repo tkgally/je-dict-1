@@ -330,6 +330,13 @@ From the Routine cycle of 24 December 2026:
 50. **A slant cut seen from the front reads as a ring.** On the 門松 the bamboo cut faces, facing the viewer,
     were read as hoops or hand mirrors. Turn the cut so the slant shows in profile, with its pointed upper tip.
 
+From the Routine cycle of 26 December 2026:
+
+51. **Boxes joined face to face lose lines.** Where the 行灯's rails met its posts with faces in the same
+    plane, outlines broke into stray strokes. Make the joining member slightly thinner than the one it
+    meets (0.8 to 0.85 of its size), so one clearly stands proud of the other. Enlarge to 1200 px to look
+    at joints.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
