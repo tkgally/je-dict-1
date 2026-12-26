@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-26 (candidate queue restocked)
+
+A candidates cycle added 38 words to the queue, now 204: 17 found from 20 basic headwords (such as 最寄り駅, 深爪, 感じ取る) and 21 from the finance field (such as 住宅ローン, 為替介入, 損切り).
+
 ### 2026-12-26 (20 new entries: family, child-raising and technical words)
 
 A new-entries cycle added 20 entries (34955–34974). ezFurigana: 静的, 動的, 切開, 僧, 測量, 内陸, 取り調べる, 穂. Brainstorm: よだれかけ, 夜泣き, 孫娘, シングルマザー, 年子, 早産, 臨月, 水入らず, 嫁入り, 児童手当, 金婚式, 銀婚式.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (34915–34934). ezFurigana: 供する, 梢
 ### 2026-12-25 (20 new entries: phone, shipping and set words)
 
 A new-entries cycle added 20 entries (34895–34914). ezFurigana: 有意, まさぐる, 待ち人, 仮名遣い, お宮, 海運, リンチ. Closure: 差し止める, 見立てる. Brainstorm: 待ち受け, ほろほろ, 思い余る, 乳飲み子, 今一度, 腹話術, 通い, 今宵, 電話口, 通りすがり, 飲み友達.
-
-### 2026-12-25 (20 new entries: change, trade, transport and set words)
-
-A new-entries cycle added 20 entries (34875–34894). ezFurigana: 改まる, 埋め込む, 賢明, 運輸, 元首, 交易, 陸橋, 揺さぶり, 流動性, 砂上の楼閣. Own queue: ガールフレンド, 人形劇, 興行収入, 受け, 咎め, 差し止め, 見立て, 最後通牒, 米どころ, 旗艦店. The self-check found nothing.
 
