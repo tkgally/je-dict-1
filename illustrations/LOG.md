@@ -454,3 +454,12 @@ with its inlay reads as a dark blob. Next try: a larger top seen more from the f
 of the mouthpiece. Round marks for rootlets read as extra holes; do without them.
 
 お猪口 was skipped: the approved 徳利 drawing already shows it on 18478.
+
+## 2026-12-26, Routine
+
+- 七輪 (`shichirin`): published. Two blind checks named it a shichirin. The air door was given a track and
+  the handle's lugs moved into view after the first. The second still said the lumps could be stones and
+  the door a switch.
+- 行灯 (`andon`): drafted. All three checks named it an andon. After the third, an enlargement showed
+  broken lines where the top rails met the posts; fixed (lesson 51), but there was no check left.
+
