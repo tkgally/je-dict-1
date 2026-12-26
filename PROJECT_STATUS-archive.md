@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
+
+A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
+
 ### 2026-12-24 (20 new entries: mimetic adverbs, stem nouns and ezFurigana words)
 
 A new-entries cycle added 20 entries (34815–34834). Brainstorm: ぷんぷん, ふらり, ひやり, ぷいっと, 立ち塞がる, 崩れ落ちる, 親離れ, 埋め合わせ, 儲け, 緩み. From ezFurigana lookups: プレミア, ほんわか, ぽつん, マイノリティ, まごつく, まっぴら, 見透かす, 満ち溢れる, めり込む, ヘドロ.

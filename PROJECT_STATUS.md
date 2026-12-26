@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-26 (20 new entries: home, family and set words)
+
+A new-entries cycle added 20 entries (34935–34954). ezFurigana: セシウム, 歩(ふ), 法相, マインドフルネス, モーテル, 悪(わる), 膳, 備わる, 張り切る, 申し分ない. Brainstorm: 矢継ぎ早, 寝かしつける, 親御さん, 結婚記念日, 胎児, 預かり, もってこい, ままならない, 目くじらを立てる, 意表を突く. The queued word そうしたら was not given its own entry: it is the full form of そしたら, and is now listed there as another spelling.
+
 ### 2026-12-25 (20 new entries: court, office and family words)
 
 A new-entries cycle added 20 entries (34915–34934). ezFurigana: 供する, 梢, 冴える, 失調, 称する, 親善, 蒸留. Brainstorm: 兼任, 勝訴, 敗訴, 失脚, 辞意, 窓ガラス, そしたら, 血が騒ぐ, ガラス張り, ひとり親, 子連れ, 扶養家族, あやす.
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (34875–34894). ezFurigana: 改まる, 埋
 
 A new-entries cycle added 20 entries (34855–34874). ezFurigana: 〜焼き, 毛頭, 連行, ユネスコ, レール, 三つ星, 分(ぶ), 門戸, ユダヤ人, メンバーシップ. Brainstorm: 現住所, 〜殿, 警察庁, 警視庁, 眠りこける, 盛り下がる, 子離れ, 聖地巡礼, 抜け駆け, 目抜き通り. The self-check found two errors in notes, fixed.
 
-### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
-
-A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
