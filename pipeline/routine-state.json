@@ -1,22 +1,18 @@
 {
   "_doc": "Auto-managed by pipeline/routine_next.py. Do not hand-edit.",
   "debt": {
-    "polish": 0.074283,
+    "polish": 0.313866,
     "systemic-fix": -0.312079,
     "accuracy-review": -0.182781,
-    "new-entries": 0.251415,
-    "candidates": -0.099865,
+    "new-entries": 0.397248,
+    "candidates": -0.047782,
     "wiki": -0.268155,
-    "audio": 0.487751,
+    "audio": -0.033082,
     "conjugation-check": -0.228166,
     "explore-groups": 0.14,
-    "illustrations": 0.137417
+    "illustrations": 0.22075
   },
   "history": [
-    {
-      "at": "2026-11-20T14:13:46+00:00",
-      "mode": "systemic-fix"
-    },
     {
       "at": "2026-11-21T00:17:26+00:00",
       "mode": "explore-groups"
@@ -1612,9 +1608,13 @@
     {
       "at": "2026-12-26T17:23:08+00:00",
       "mode": "polish"
+    },
+    {
+      "at": "2026-12-26T17:34:17+00:00",
+      "mode": "audio"
     }
   ],
-  "last_run_mode": "polish",
+  "last_run_mode": "audio",
   "day_tally": {
     "date": "2026-12-26",
     "new-entries": 4,
@@ -1622,6 +1622,7 @@
     "conjugation-check": 1,
     "accuracy-review": 2,
     "illustrations": 2,
-    "candidates": 2
+    "candidates": 2,
+    "audio": 1
   }
 }

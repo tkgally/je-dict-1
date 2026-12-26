@@ -2,7 +2,7 @@
   "_doc": "Daily OpenRouter spend ledger for the accuracy-review mode. Auto-reset by date (UTC). The Routine appends each accuracy-review run's estimated spend to 'spent_usd' and 'calls'. 'daily_cap_usd' is kept in sync with routine-config.json openrouter.daily_cap_usd.",
   "date": "2026-12-26",
   "daily_cap_usd": 15.0,
-  "spent_usd": 11.1698,
+  "spent_usd": 12.4535,
   "calls": [
     {
       "ts": "2026-12-26T03:51:51Z",
@@ -115,6 +115,34 @@
       "phase": "self-check",
       "entries": 15,
       "est_usd": 0.0978
+    },
+    {
+      "ts": "2026-12-26T17:36:36Z",
+      "mode": "audio",
+      "phase": "regression",
+      "entries": 251,
+      "est_usd": 0.4149
+    },
+    {
+      "ts": "2026-12-26T17:36:58Z",
+      "mode": "audio",
+      "phase": "digit-readings generate",
+      "entries": 5,
+      "est_usd": 0.0068
+    },
+    {
+      "ts": "2026-12-26T17:37:08Z",
+      "mode": "audio",
+      "phase": "digit-readings confirm",
+      "entries": 4,
+      "est_usd": 0.0024
+    },
+    {
+      "ts": "2026-12-26T17:40:30Z",
+      "mode": "audio",
+      "phase": "production",
+      "entries": 260,
+      "est_usd": 0.8596
     }
   ]
 }
