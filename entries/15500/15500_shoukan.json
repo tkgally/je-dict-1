@@ -130,10 +130,9 @@
     },
     {
       "id": "15500_shoukan_ex3",
-      "japanese": "⟦{国会|こっかい}→国会：02761_kokkai⟧⟦は→は：00079_ha⟧⟦{大臣|だいじん}→大臣：03417_daijin⟧⟦の→の：09472_no⟧⟦{証人|しょうにん}→証人：18845_shounin⟧{召喚|しょうかん}⟦を→を：00422_wo⟧⟦{決定|けってい}した→決定する：21022_ketteisuru⟧。",
-      "english": "The Diet decided to summon the minister as a witness.",
+      "japanese": "⟦{裁判所|さいばんしょ}→裁判所：09665_saibansho⟧⟦は→は：00079_ha⟧⟦{被告人|ひこくにん}→被告人：20130_hikokunin⟧⟦を→を：00422_wo⟧⟦{法廷|ほうてい}→法廷：15113_houtei⟧⟦に→に：00314_ni⟧{召喚|しょうかん}⟦した→する：00392_suru⟧。",
+      "english": "The court summoned the defendant to appear.",
       "notes": null,
-      "has_audio": true,
       "sense_numbers": [
         1
       ]
@@ -169,7 +168,7 @@
       ]
     }
   ],
-  "notes": "USAGE:\nSense 1 is the original legal meaning, used in formal and judicial contexts. Sense 2 has become widely popular through games, anime, and fantasy fiction, where {召喚|しょうかん} refers to calling forth creatures or beings.\n\nCOMMON COLLOCATIONS:\n- ⟦{証人|しょうにん}→証人：18845_shounin⟧{召喚|しょうかん} (witness summons)\n- {召喚状|しょうかんじょう} (summons, subpoena)\n- {召喚|しょうかん}{獣|じゅう} (summoned beast)\n- {召喚|しょうかん}⟦する→する：00392_suru⟧ (to summon)\n\nSIMILAR WORDS:\n- {招集|しょうしゅう}: convening, calling together (a meeting or assembly)\n- {喚問|かんもん}: questioning, interrogation (in a formal hearing)",
+  "notes": "USAGE:\nSense 1 is the original legal meaning, used in formal and judicial contexts. Sense 2 has become widely popular through games, anime, and fantasy fiction, where {召喚|しょうかん} refers to calling forth creatures or beings.\n\nCOMMON COLLOCATIONS:\n- ⟦{証人|しょうにん}→証人：18845_shounin⟧{召喚|しょうかん} (witness summons)\n- {召喚状|しょうかんじょう} (summons, subpoena)\n- {召喚|しょうかん}{獣|じゅう} (summoned beast)\n- {召喚|しょうかん}⟦する→する：00392_suru⟧ (to summon)\n\nSIMILAR WORDS:\n- ⟦{招集|しょうしゅう}→招集：32182_shoushuu⟧: convening, calling together (a meeting or assembly)\n- {喚問|かんもん}: summoning someone to be questioned. A witness hearing in the Diet is called ⟦{証人|しょうにん}→証人：18845_shounin⟧{喚問|かんもん}, not ⟦{証人|しょうにん}→証人：18845_shounin⟧{召喚|しょうかん}.",
   "cross_references": [
     {
       "type": "related",
@@ -177,11 +176,18 @@
       "reading": "しょうしゅう",
       "headword": "{召集|しょうしゅう}",
       "label": "convening, calling together"
+    },
+    {
+      "type": "contrast",
+      "target_id": "32182_shoushuu",
+      "reading": "しょうしゅう",
+      "headword": "{招集|しょうしゅう}",
+      "label": "convening, calling together"
     }
   ],
   "metadata": {
     "created": "2026-03-07T09:34:07Z",
-    "modified": "2026-09-19T00:47:06Z",
+    "modified": "2026-12-26T15:49:21Z",
     "ai_model": "claude-opus-4-6",
     "vocabulary_tier": "general",
     "tags": {
