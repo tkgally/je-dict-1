@@ -386,3 +386,9 @@ python3 build/illustrations.py validate                  # the CI gate
 - **To see the page:** `python3 build/build_flat.py` builds the site into `docs/` (untracked; it
   also rewrites `kanji/`, so run `git checkout -- kanji` afterwards), then open
   `docs/entries/<range>/<id>.html` with Playwright and take a screenshot at 1100 px and at 390 px.
+
+From the second Routine cycle of 26 December 2026:
+
+52. **Draped cloth needs no hatching, but it needs an edge and creases.** The 炬燵's quilt read well with
+    `style={"shade": False}`, a few crease lines and a tube round the hem for padded thickness; the
+    renderer's shading lay on the folds as an odd grey patch.
