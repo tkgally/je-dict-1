@@ -6,10 +6,10 @@ Quick-reference for AI assistants at session start. For full history, see [PROJE
 
 | Metric | Value |
 |--------|-------|
-| Total entries | 34,701 |
+| Total entries | 34,700 |
 | Basic tier | 800 (closed) |
 | Core tier | 1,978 (closed) |
-| General tier | 31,923 (open — all new entries here) |
+| General tier | 31,922 (open — all new entries here) |
 | Next entry ID | 34975 |
 | Candidate words | 204 |
 | Cross-references | ~92,900 |
@@ -48,7 +48,7 @@ make report                # Dictionary health dashboard
 
 - **Basic** (800): Foundational words. Closed — do not add or modify.
 - **Core** (1,978): Essential adult communication. Closed — do not add or modify.
-- **General** (31,923+): All other vocabulary. All new entries go here.
+- **General** (31,922+): All other vocabulary. All new entries go here.
 
 ## Skills
 

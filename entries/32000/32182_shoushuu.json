@@ -46,7 +46,15 @@
   ],
   "notes": "COMMON COLLOCATIONS:\n- ⟦{会議|かいぎ}→会議：00710_kaigi⟧⟦を→を：00422_wo⟧{招集|しょうしゅう}⟦する→する：00392_suru⟧: to call a meeting\n- ⟦{株主|かぶぬし}{総会|そうかい}→株主総会：31621_kabunushisoukai⟧⟦を→を：00422_wo⟧{招集|しょうしゅう}⟦する→する：00392_suru⟧: to convene a shareholders' meeting\n- {招集|しょうしゅう}⟦を→を：00422_wo⟧かける: to call people together\n\nWATCH OUT:\nThe homophone ⟦{召集|しょうしゅう}→召集：11951_shoushuu⟧ is used for the Diet, which is convoked by the Emperor (⟦{国会|こっかい}→国会：02761_kokkai⟧⟦を→を：00422_wo⟧⟦{召集|しょうしゅう}→召集：11951_shoushuu⟧⟦する→する：00392_suru⟧), and historically for military call-ups. Meetings, local assemblies and sports teams take {招集|しょうしゅう}: ⟦{議会|ぎかい}→議会：02661_gikai⟧⟦を→を：00422_wo⟧{招集|しょうしゅう}⟦する→する：00392_suru⟧, ⟦{代表|だいひょう}→代表：03419_daihyou⟧⟦に→に：00314_ni⟧{招集|しょうしゅう}⟦される→する：00392_suru⟧.",
   "schema_version": "2.0",
-  "cross_references": [],
+  "cross_references": [
+    {
+      "type": "contrast",
+      "target_id": "15500_shoukan",
+      "reading": "しょうかん",
+      "headword": "{召喚|しょうかん}",
+      "label": "summons"
+    }
+  ],
   "metadata": {
     "vocabulary_tier": "general",
     "tags": {
@@ -65,7 +73,7 @@
       "verb_class": "suru"
     },
     "created": "2026-10-21T13:14:09Z",
-    "modified": "2026-10-21T13:16:19Z"
+    "modified": "2026-12-26T15:49:21Z"
   },
   "conjugation": {
     "type": "suru",
