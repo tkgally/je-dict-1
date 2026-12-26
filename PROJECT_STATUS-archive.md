@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-25 (20 new entries: change, trade, transport and set words)
+
+A new-entries cycle added 20 entries (34875–34894). ezFurigana: 改まる, 埋め込む, 賢明, 運輸, 元首, 交易, 陸橋, 揺さぶり, 流動性, 砂上の楼閣. Own queue: ガールフレンド, 人形劇, 興行収入, 受け, 咎め, 差し止め, 見立て, 最後通牒, 米どころ, 旗艦店. The self-check found nothing.
+
 ### 2026-12-24 (20 new entries: police bodies, set words and ezFurigana words)
 
 A new-entries cycle added 20 entries (34855–34874). ezFurigana: 〜焼き, 毛頭, 連行, ユネスコ, レール, 三つ星, 分(ぶ), 門戸, ユダヤ人, メンバーシップ. Brainstorm: 現住所, 〜殿, 警察庁, 警視庁, 眠りこける, 盛り下がる, 子離れ, 聖地巡礼, 抜け駆け, 目抜き通り. The self-check found two errors in notes, fixed.
