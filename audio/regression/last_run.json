@@ -1,5 +1,5 @@
 {
- "at": "2026-11-05T12:47:46+00:00",
+ "at": "2026-12-26T17:36:36+00:00",
  "config": {
   "checkers": [
    {
@@ -35,14 +35,14 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007935
+     "cost": 0.00024225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "かれのほうがいちまいうわてだ",
+     "text": "かれのほうが いちまいうわてだ",
      "diff": [],
      "cost": 0.0001305
     },
@@ -58,7 +58,7 @@
      "verdict": "match",
      "text": "かれのほうがいちまいうわてだ",
      "diff": [],
-     "cost": 0.00052285
+     "cost": 0.0006498
     }
    ],
    "accepted": true,
@@ -76,7 +76,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"みょうにち\", \"heard\": \"あした\"}], \"match\": false}\n```",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"みょうにち\",\n      \"heard\": \"あした\"\n    }\n  ],\n  \"match\": false\n}\n```",
      "diff": [
       [
        "replace",
@@ -84,12 +84,12 @@
        "あした"
       ]
      ],
-     "cost": 0.0007425
+     "cost": 0.00054375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "あした の かいぎ は じゅう じ から です",
+     "text": "あしたのかいぎはじゅうじからです",
      "diff": [
       [
        "replace",
@@ -97,12 +97,12 @@
        "あした"
       ]
      ],
-     "cost": 0.00014175
+     "cost": 0.000123
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "あしたの かいぎは じゅうじ から です。",
+     "text": "あしたの かいぎは じゅうじ から です",
      "diff": [
       [
        "replace",
@@ -110,12 +110,12 @@
        "あした"
       ]
      ],
-     "cost": 9.84e-05
+     "cost": 9.6e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "あしたのかいぎはじゅうじからです。",
+     "text": "あしたのかいぎはじゅうじからです",
      "diff": [
       [
        "replace",
@@ -123,7 +123,7 @@
        "あした"
       ]
      ],
-     "cost": 0.00053505
+     "cost": 0.00094
     }
    ],
    "accepted": false,
@@ -149,25 +149,20 @@
        "あした"
       ]
      ],
-     "cost": 0.0005505
+     "cost": 0.00101925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "こんやからあしたのあさにかけで　あめがつよまるでしょう",
+     "text": "こんやからあしたのあさにかけてあめがつよまるでしょう",
      "diff": [
       [
        "replace",
        "す",
        "した"
-      ],
-      [
-       "replace",
-       "て",
-       "で"
       ]
      ],
-     "cost": 0.00020925
+     "cost": 0.00019425
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -198,7 +193,7 @@
        "した"
       ]
      ],
-     "cost": 0.00041295
+     "cost": 0.0004026
     }
    ],
    "accepted": false,
@@ -224,7 +219,7 @@
        "きょう"
       ]
      ],
-     "cost": 0.00098625
+     "cost": 0.00094875
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -263,7 +258,7 @@
        "きょう"
       ]
      ],
-     "cost": 0.00040005
+     "cost": 0.0003824
     }
    ],
    "accepted": false,
@@ -283,14 +278,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00101925
+     "cost": 0.000723
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "いちがつ ついたちは がんじつ です",
+     "text": "いちがつ ついたち は がんじつ です",
      "diff": [],
-     "cost": 0.00013875
+     "cost": 0.0001425
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -304,7 +299,7 @@
      "verdict": "match",
      "text": "いちがつついたちはがんじつです。",
      "diff": [],
-     "cost": 0.00056425
+     "cost": 0.0009156
     }
    ],
    "accepted": true,
@@ -330,17 +325,17 @@
        "さくや"
       ]
      ],
-     "cost": 0.000717
+     "cost": 0.000492
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "さくやわともだちとはしござけをした",
+     "text": "さくやはともだちとはしござけをした",
      "diff": [
       [
        "replace",
-       "ゆうべは",
-       "さくやわ"
+       "ゆうべ",
+       "さくや"
       ]
      ],
      "cost": 0.0001425
@@ -369,7 +364,7 @@
        "さくや"
       ]
      ],
-     "cost": 0.000378
+     "cost": 0.0004658
     }
    ],
    "accepted": false,
@@ -395,7 +390,7 @@
        "きのう"
       ]
      ],
-     "cost": 0.00091875
+     "cost": 0.00033
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -434,7 +429,7 @@
        "きのう"
       ]
      ],
-     "cost": 0.00043345
+     "cost": 0.0005136
     }
    ],
    "accepted": false,
@@ -452,22 +447,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00053175
+     "cost": 0.0007605
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "ちち は まいしゅう さかな を かい に いちば え いきます",
-     "diff": [
-      [
-       "replace",
-       "へ",
-       "え"
-      ]
-     ],
-     "cost": 0.00019125
+     "text": "ちちはまいしゅうさかなをかいにいちばへいきます",
+     "diff": [],
+     "cost": 0.0001725
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -481,7 +470,7 @@
      "verdict": "match",
      "text": "ちちはまいしゅう、さかなをかいにいちばへいきます。",
      "diff": [],
-     "cost": 0.00065715
+     "cost": 0.0007346
     }
    ],
    "accepted": true,
@@ -499,7 +488,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"おおごと\", \"heard\": \"だいじ\"}], \"match\": false}\n```",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"おおごと\",\n      \"heard\": \"だいじ\"\n    }\n  ],\n  \"match\": false\n}\n```",
      "diff": [
       [
        "replace",
@@ -507,12 +496,12 @@
        "だいじ"
       ]
      ],
-     "cost": 0.00121725
+     "cost": 0.00115725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "あのばめんで きてんをきかせて うそをついたおかげで だいじにならずにすんだ",
+     "text": "あのばめんできてんをきかせてうそをついたおかげでだいじにならずにすんだ",
      "diff": [
       [
        "replace",
@@ -520,7 +509,7 @@
        "だいじ"
       ]
      ],
-     "cost": 0.0002505
+     "cost": 0.000243
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -546,7 +535,7 @@
        "だいじ"
       ]
      ],
-     "cost": 0.0004046
+     "cost": 0.0005916
     }
    ],
    "accepted": false,
@@ -572,7 +561,7 @@
        "こきょう"
       ]
      ],
-     "cost": 0.0006255
+     "cost": 0.00072675
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -603,7 +592,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "こきょうをはなれて、よりどころのないきもちになった。",
+     "text": "こきょうをはなれてよりどころのないきもちになった",
      "diff": [
       [
        "replace",
@@ -611,7 +600,7 @@
        "こきょう"
       ]
      ],
-     "cost": 0.0005539
+     "cost": 0.0003722
     }
    ],
    "accepted": false,
@@ -637,7 +626,7 @@
        "かんき"
       ]
      ],
-     "cost": 0.00075
+     "cost": 0.0008625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -670,7 +659,7 @@
      "verdict": "match",
      "text": "ねつがでるまえにさむけをかんじた",
      "diff": [],
-     "cost": 0.00084265
+     "cost": 0.0006842
     }
    ],
    "accepted": false,
@@ -696,12 +685,12 @@
        "こうよう"
       ]
      ],
-     "cost": 0.000534
+     "cost": 0.00058275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "じゅういちがつはこうようがきれいですね",
+     "text": "じゅういちがつはこうようがれいです",
      "diff": [
       [
        "replace",
@@ -709,9 +698,9 @@
        "こうよう"
       ],
       [
-       "insert",
-       "",
-       "ね"
+       "delete",
+       "き",
+       ""
       ]
      ],
      "cost": 0.00014775
@@ -719,7 +708,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "じゅういちがつは こうようが きれいです。",
+     "text": "じゅういちがつは こうよう が きれい です",
      "diff": [
       [
        "replace",
@@ -740,7 +729,7 @@
        "こうよう"
       ]
      ],
-     "cost": 0.0003677
+     "cost": 0.0005276
     }
    ],
    "accepted": false,
@@ -758,7 +747,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"しきし\",\n      \"heard\": \"いろはら\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"しきし\", \"heard\": \"いろはら\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
@@ -766,7 +755,7 @@
        "いろはら"
       ]
      ],
-     "cost": 0.00142425
+     "cost": 0.0017055
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -797,15 +786,15 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "たいしょくするせんぱいにいろがみをかいた",
+     "text": "たいしょくするせんぱいにいろはらをかいた",
      "diff": [
       [
        "replace",
        "しきし",
-       "いろがみ"
+       "いろはら"
       ]
      ],
-     "cost": 0.0008022
+     "cost": 0.0004244
     }
    ],
    "accepted": false,
@@ -831,7 +820,7 @@
        "さいちゅう"
       ]
      ],
-     "cost": 0.00062775
+     "cost": 0.00086025
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -870,7 +859,7 @@
        "さいちゅう"
       ]
      ],
-     "cost": 0.0003738
+     "cost": 0.0003652
     }
    ],
    "accepted": false,
@@ -888,7 +877,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ふんべつ\", \"heard\": \"ぶんべつ\"}], \"match\": false}\n```",
+     "text": "{\"differences\": [{\"expected\": \"ふんべつ\", \"heard\": \"ぶんべつ\"}], \"match\": false}",
      "diff": [
       [
        "replace",
@@ -896,7 +885,7 @@
        "ぶんべつ"
       ]
      ],
-     "cost": 0.0003015
+     "cost": 0.000849
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -935,7 +924,7 @@
        "ぶ"
       ]
      ],
-     "cost": 0.0004986
+     "cost": 0.000445
     }
    ],
    "accepted": false,
@@ -961,7 +950,7 @@
        "にじゅう"
       ]
      ],
-     "cost": 0.0010545
+     "cost": 0.00094575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -979,7 +968,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "かのじょ　は　うまれつき　にじゅう　まぶた　だ",
+     "text": "かのじょ は うまれつき にじゅう まぶた だ",
      "diff": [
       [
        "replace",
@@ -987,12 +976,12 @@
        "にじゅう"
       ]
      ],
-     "cost": 0.0001116
+     "cost": 0.0001068
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "かのじょはうまれつきにじゅうまぶただ。",
+     "text": "かのじょはうまれつきにじゅうまぶただ",
      "diff": [
       [
        "replace",
@@ -1000,7 +989,7 @@
        "にじゅう"
       ]
      ],
-     "cost": 0.00063625
+     "cost": 0.0005998
     }
    ],
    "accepted": false,
@@ -1026,7 +1015,7 @@
        "めした"
       ]
      ],
-     "cost": 0.0011205
+     "cost": 0.000798
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1057,7 +1046,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "めしたのかだいはひとでぶそくだ",
+     "text": "めしたのかだいはひとでぶそくだ。",
      "diff": [
       [
        "replace",
@@ -1065,7 +1054,7 @@
        "めした"
       ]
      ],
-     "cost": 0.00035675
+     "cost": 0.0004446
     }
    ],
    "accepted": false,
@@ -1091,7 +1080,7 @@
        "よろん"
       ]
      ],
-     "cost": 0.00057975
+     "cost": 0.000846
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1135,7 +1124,7 @@
        "よ"
       ]
      ],
-     "cost": 0.00080025
+     "cost": 0.0010722
     }
    ],
    "accepted": false,
@@ -1161,7 +1150,7 @@
        "ふうしゃ"
       ]
      ],
-     "cost": 0.00087525
+     "cost": 0.000894
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1200,7 +1189,7 @@
        "ふうしゃ"
       ]
      ],
-     "cost": 0.0004164
+     "cost": 0.000758
     }
    ],
    "accepted": false,
@@ -1220,20 +1209,35 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0008235
+     "cost": 0.000276
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "このじんじゃわしょうばいはんじょうのごりやくでゆうめいだ",
+     "text": "このじんじゃわしょおばいはんじょおのごりやくでゆーめーだ",
      "diff": [
       [
        "replace",
        "は",
        "わ"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ],
+      [
+       "replace",
+       "い",
+       "え"
       ]
      ],
-     "cost": 0.00018525
+     "cost": 0.00020025
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -1253,7 +1257,7 @@
      "verdict": "match",
      "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ",
      "diff": [],
-     "cost": 0.000404
+     "cost": 0.000507
     }
    ],
    "accepted": true,
@@ -1273,12 +1277,12 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00053175
+     "cost": 0.000393
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "がんばれにっぽん",
+     "text": "がんばれ にっぽん",
      "diff": [],
      "cost": 8.85e-05
     },
@@ -1292,9 +1296,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "がんばれにっぽん！",
+     "text": "がんばれにっぽん",
      "diff": [],
-     "cost": 0.00056775
+     "cost": 0.0005562
     }
    ],
    "accepted": true,
@@ -1320,12 +1324,12 @@
        "しんたい"
       ]
      ],
-     "cost": 0.00077775
+     "cost": 0.00079275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "あの こ わ しんたい が たっしゃ で すぽーつ なら なん で も こなす",
+     "text": "あのこわしんたいがたっしゃでスポーツならなんでもこなす",
      "diff": [
       [
        "replace",
@@ -1333,12 +1337,12 @@
        "わしんたい"
       ]
      ],
-     "cost": 0.00019725
+     "cost": 0.0001785
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "あのこは しんたいが たっしゃで スポーツ なら なんでも こなす",
+     "text": "あのこは しんたいが たっしゃで、スポーツ なら なんでも こなす。",
      "diff": [
       [
        "replace",
@@ -1346,7 +1350,7 @@
        "しんたい"
       ]
      ],
-     "cost": 0.0001266
+     "cost": 0.000129
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -1359,7 +1363,7 @@
        "しんたい"
       ]
      ],
-     "cost": 0.0004253
+     "cost": 0.0004984
     }
    ],
    "accepted": false,
@@ -1385,7 +1389,7 @@
        "さんじゅうにち"
       ]
      ],
-     "cost": 0.001035
+     "cost": 0.0005925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1429,7 +1433,7 @@
        "さんじゅうにち"
       ]
      ],
-     "cost": 0.00083465
+     "cost": 0.0010346
     }
    ],
    "accepted": false,
@@ -1455,14 +1459,20 @@
        "じゅうぶん"
       ]
      ],
-     "cost": 0.00125475
+     "cost": 0.0010335
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "みちをまちがえてえきとははんたいほうこうにじゅっぷんもあるいてしまった",
-     "diff": [],
-     "cost": 0.00022575
+     "verdict": "mismatch",
+     "text": "みちをまちがえてえきとははんたいほうこうにじゅうぶんもあるいてしまった",
+     "diff": [
+      [
+       "replace",
+       "っぷ",
+       "うぶ"
+      ]
+     ],
+     "cost": 0.000222
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -1488,7 +1498,7 @@
        "うぶ"
       ]
      ],
-     "cost": 0.00046745
+     "cost": 0.0005594
     }
    ],
    "accepted": false,
@@ -1506,7 +1516,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"つらい\", \"heard\": \"からい\"}], \"match\": false}\n```",
+     "text": "{\"differences\": [{\"expected\": \"つらい\", \"heard\": \"からい\"}], \"match\": false}",
      "diff": [
       [
        "replace",
@@ -1514,19 +1524,13 @@
        "からい"
       ]
      ],
-     "cost": 0.000615
+     "cost": 0.0006975
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "からいときによりそってくれるひとがいるのはほんとうにありがたい",
-     "diff": [
-      [
-       "replace",
-       "つ",
-       "か"
-      ]
-     ],
+     "verdict": "match",
+     "text": "つらいときによりそってくれるひとがいるのはほんとうにありがたい",
+     "diff": [],
      "cost": 0.00019125
     },
     {
@@ -1545,15 +1549,15 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "からいときによりそってくれるひとがいるのはほんとうにありがたい",
+     "text": "かだいときによりそってくれるひとがいるのはほんとうにありがたい",
      "diff": [
       [
        "replace",
-       "つ",
-       "か"
+       "つら",
+       "かだ"
       ]
      ],
-     "cost": 0.00043015
+     "cost": 0.0005338
     }
    ],
    "accepted": false,
@@ -1571,7 +1575,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"わたくし\",\n      \"heard\": \"わたし\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"わたくし\", \"heard\": \"わたし\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
@@ -1579,7 +1583,7 @@
        "わたし"
       ]
      ],
-     "cost": 0.000672
+     "cost": 0.00064575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1618,7 +1622,7 @@
        ""
       ]
      ],
-     "cost": 0.00043385
+     "cost": 0.0005752
     }
    ],
    "accepted": false,
@@ -1644,7 +1648,7 @@
        "にじゅっさい"
       ]
      ],
-     "cost": 0.00089175
+     "cost": 0.00068175
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1662,7 +1666,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "にじゅっさい になったら おさけ が のめる よう に なる",
+     "text": "にじゅっさいになったら　おさけが　のめるようになる",
      "diff": [
       [
        "replace",
@@ -1670,12 +1674,12 @@
        "にじゅっさい"
       ]
      ],
-     "cost": 0.0001122
+     "cost": 0.0001074
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "にじゅっさいになったらおさけがのめるようになる",
+     "text": "にじゅっさいになったら、おさけがのめるようになる。",
      "diff": [
       [
        "replace",
@@ -1683,7 +1687,7 @@
        "にじゅっさい"
       ]
      ],
-     "cost": 0.00042945
+     "cost": 0.0006738
     }
    ],
    "accepted": false,
@@ -1709,7 +1713,7 @@
        "にじゅうにち"
       ]
      ],
-     "cost": 0.000612
+     "cost": 0.0006345
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1727,7 +1731,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "にじゅうにちまでに おとどけします",
+     "text": "にじゅうにちまでにおとどけします",
      "diff": [
       [
        "replace",
@@ -1739,16 +1743,10 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "mismatch",
-     "text": "にじゅうにちまでにおとどけします",
-     "diff": [
-      [
-       "replace",
-       "はつか",
-       "にじゅうにち"
-      ]
-     ],
-     "cost": 0.00070515
+     "verdict": "match",
+     "text": "はつかまでにおとどけします。",
+     "diff": [],
+     "cost": 0.00086
     }
    ],
    "accepted": false,
@@ -1774,7 +1772,7 @@
        "ねんげつ"
       ]
      ],
-     "cost": 0.00048525
+     "cost": 0.00065025
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -1828,7 +1826,7 @@
        ""
       ]
      ],
-     "cost": 0.00046835
+     "cost": 0.000568
     }
    ],
    "accepted": false,
@@ -1854,12 +1852,12 @@
        "がく"
       ]
      ],
-     "cost": 0.00065325
+     "cost": 0.000732
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "がくに あせが にじみだす",
+     "text": "がくに あせ が にじみだす",
      "diff": [
       [
        "replace",
@@ -1893,7 +1891,7 @@
        "がく"
       ]
      ],
-     "cost": 0.00042885
+     "cost": 0.0006692
     }
    ],
    "accepted": false,
@@ -1919,20 +1917,30 @@
        ""
       ]
      ],
-     "cost": 0.00115425
+     "cost": 0.001578
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "さんにんしまいのすえっことしてそだったかのじょはあねたちのあとをおいかけていたそうだいまではおたがいにささえあうかんけいになっている",
+     "text": "さんにんしまい の すえっこ と して そだった かのじょ わ あねたち の あと お おいかけていた そうだ いま でわ おたがいに ささえあう かんけい に なっている",
      "diff": [
       [
-       "delete",
-       "いつも",
-       ""
+       "replace",
+       "はいつも",
+       "わ"
+      ],
+      [
+       "replace",
+       "を",
+       "お"
+      ],
+      [
+       "replace",
+       "は",
+       "わ"
       ]
      ],
-     "cost": 0.00038475
+     "cost": 0.00042225
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -1958,7 +1966,7 @@
        ""
       ]
      ],
-     "cost": 0.0006626
+     "cost": 0.0008118
     }
    ],
    "accepted": false,
@@ -1976,15 +1984,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"まえのくるまに\", \"heard\": \"\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"まえのくるまについとつじこおおこしてしまった\", \"heard\": \"ついとつじこおおこしてしまった\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "まえのくるまに",
-       ""
+       "まえのくるまについとつじこおおこしてしまった",
+       "ついとつじこおおこしてしまった"
       ]
      ],
-     "cost": 0.00142725
+     "cost": 0.000471
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2015,7 +2023,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "あめでぶれーきがききにくくなり、ついとつじこをおこしてしまったうんてんしゅがけいさつにじじょうせつめいしている",
+     "text": "あめでぶれーきがききにくくなりついとつじこをおこしてしまったうんてんしゅがけいさつにじじょうせつめいしている",
      "diff": [
       [
        "delete",
@@ -2028,7 +2036,7 @@
        ""
       ]
      ],
-     "cost": 0.0005734
+     "cost": 0.0006992
     }
    ],
    "accepted": false,
@@ -2093,7 +2101,7 @@
        ""
       ]
      ],
-     "cost": 0.00040905
+     "cost": 0.0005232
     }
    ],
    "accepted": false,
@@ -2111,15 +2119,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"とてもおいしそうだった\", \"heard\": \"おいしそうだった\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"とても\", \"heard\": \"\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "とてもおいしそうだった",
-       "おいしそうだった"
+       "とても",
+       ""
       ]
      ],
-     "cost": 0.0003375
+     "cost": 0.00093375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2158,7 +2166,7 @@
        ""
       ]
      ],
-     "cost": 0.0003069
+     "cost": 0.0004674
     }
    ],
    "accepted": false,
@@ -2184,7 +2192,7 @@
        ""
       ]
      ],
-     "cost": 0.0006375
+     "cost": 0.000345
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2202,20 +2210,15 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "こうばん に けいさつかん が ふたり いた の で、さいふ を おとした こと を とどけ だ。",
+     "text": "こうばん に けいさつかん が ふたり いた の で さいふ を おとした こと を とどけでた",
      "diff": [
       [
        "delete",
        "えきまえの",
        ""
-      ],
-      [
-       "replace",
-       "でた",
-       "だ"
       ]
      ],
-     "cost": 0.000153
+     "cost": 0.0001506
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -2228,7 +2231,7 @@
        ""
       ]
      ],
-     "cost": 0.00036335
+     "cost": 0.0005414
     }
    ],
    "accepted": false,
@@ -2254,12 +2257,12 @@
        ""
       ]
      ],
-     "cost": 0.000405
+     "cost": 0.00133875
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "らいぶはうすで えんそうを つづけながら じさくの きょくを みがいてきた しんがーそんぐらいたーが めじゃーでびゅーを はたした",
+     "text": "らいぶはうすでえんそうをつづけながらじさくのきょくをみがいてきたしんがーそんぐらいたーがめじゃーでびゅーをはたした",
      "diff": [
       [
        "delete",
@@ -2267,12 +2270,12 @@
        ""
       ]
      ],
-     "cost": 0.00037275
+     "cost": 0.0003615
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "だいぶはうすで　えんそうを　つづけながら　じさくの　きょくを　みがいてきた　しんがーそんぐらいたーが　めじゃー　でびゅーを　はたした",
+     "text": "だいぶはうすで えんそうを つづけながら じさくの きょくを みがいてきた シンガーソングライターが メジャーデビューを はたした",
      "diff": [
       [
        "replace",
@@ -2285,7 +2288,7 @@
        ""
       ]
      ],
-     "cost": 0.0002322
+     "cost": 0.0002106
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -2298,7 +2301,7 @@
        ""
       ]
      ],
-     "cost": 0.0006015
+     "cost": 0.0007282
     }
    ],
    "accepted": false,
@@ -2316,15 +2319,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"しゅうのうおじょうずにつかうのがたいせつです\", \"heard\": \"\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"しゅうのうおじょうずにつかうのがたいせつです。\", \"heard\": \"\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "しゅうのうおじょうずにつかうのがたいせつです",
+       "しゅうのうおじょうずにつかうのがたいせつです。",
        ""
       ]
      ],
-     "cost": 0.000402
+     "cost": 0.00092325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2342,7 +2345,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "にほんの あぱーと は せまい と いわれています が くふう すれば かいてき に くらせます",
+     "text": "にほんの あぱーと は せまい と いわれています が くふう すれ ば かいてき に くらせ ます",
      "diff": [
       [
        "delete",
@@ -2350,7 +2353,7 @@
        ""
       ]
      ],
-     "cost": 0.0001536
+     "cost": 0.0001608
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -2363,7 +2366,7 @@
        ""
       ]
      ],
-     "cost": 0.00047155
+     "cost": 0.0008196
     }
    ],
    "accepted": false,
@@ -2389,12 +2392,12 @@
        "あつい"
       ]
      ],
-     "cost": 0.00056175
+     "cost": 0.0004755
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "そとはあついです",
+     "text": "そと は あつい です",
      "diff": [
       [
        "replace",
@@ -2402,12 +2405,12 @@
        "あつ"
       ]
      ],
-     "cost": 9.675e-05
+     "cost": 0.0001005
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "そとは あつい です",
+     "text": "そとは あつい です。",
      "diff": [
       [
        "replace",
@@ -2415,7 +2418,7 @@
        "あつ"
       ]
      ],
-     "cost": 6.84e-05
+     "cost": 7.08e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -2428,7 +2431,7 @@
        "あつ"
       ]
      ],
-     "cost": 0.00033675
+     "cost": 0.0003906
     }
    ],
    "accepted": false,
@@ -2446,7 +2449,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"あなからさきがみとおせることから\",\n      \"heard\": \"\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"あなからさきがみとおせることから\", \"heard\": \"\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
@@ -2454,7 +2457,7 @@
        ""
       ]
      ],
-     "cost": 0.001347
+     "cost": 0.0011145
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2493,7 +2496,7 @@
        ""
       ]
      ],
-     "cost": 0.00050375
+     "cost": 0.0008738
     }
    ],
    "accepted": false,
@@ -2519,12 +2522,12 @@
        "きた"
       ]
      ],
-     "cost": 0.00055875
+     "cost": 0.00060375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "きたとにしどっちにまがる",
+     "text": "きた と にし どっち に まがる",
      "diff": [
       [
        "replace",
@@ -2532,7 +2535,7 @@
        "きた"
       ]
      ],
-     "cost": 0.00012
+     "cost": 0.0001275
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -2558,7 +2561,7 @@
        "きた"
       ]
      ],
-     "cost": 0.00042265
+     "cost": 0.0007812
     }
    ],
    "accepted": false,
@@ -2584,7 +2587,7 @@
        "くらく"
       ]
      ],
-     "cost": 0.00050175
+     "cost": 0.0005055
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2623,7 +2626,7 @@
        "くら"
       ]
      ],
-     "cost": 0.0004822
+     "cost": 0.0006392
     }
    ],
    "accepted": false,
@@ -2649,12 +2652,12 @@
        "よじ"
       ]
      ],
-     "cost": 0.0004695
+     "cost": 0.00058575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "きっかり よじ に きて ください",
+     "text": "きっかりよじにきてください",
      "diff": [
       [
        "replace",
@@ -2662,7 +2665,7 @@
        "よ"
       ]
      ],
-     "cost": 0.0001125
+     "cost": 0.00010875
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -2688,7 +2691,7 @@
        "よ"
       ]
      ],
-     "cost": 0.000443
+     "cost": 0.0005316
     }
    ],
    "accepted": false,
@@ -2714,7 +2717,7 @@
        "そうじ"
       ]
      ],
-     "cost": 0.00067125
+     "cost": 0.00064875
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2768,7 +2771,7 @@
        "じ"
       ]
      ],
-     "cost": 0.00052495
+     "cost": 0.0006126
     }
    ],
    "accepted": false,
@@ -2786,7 +2789,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"さんまい\", \"heard\": \"にまい\"}], \"match\": false}\n```",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"さんまい\",\n      \"heard\": \"にまい\"\n    }\n  ],\n  \"match\": false\n}\n```",
      "diff": [
       [
        "replace",
@@ -2794,7 +2797,7 @@
        "にまい"
       ]
      ],
-     "cost": 0.0003135
+     "cost": 0.00072225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2833,7 +2836,7 @@
        "に"
       ]
      ],
-     "cost": 0.000392
+     "cost": 0.0005026
     }
    ],
    "accepted": false,
@@ -2859,7 +2862,7 @@
        "ずっと"
       ]
      ],
-     "cost": 0.00093825
+     "cost": 0.000522
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2890,7 +2893,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "かれはわたしよりずっとせがたかい。",
+     "text": "かれはわたしよりずっとせがたかい",
      "diff": [
       [
        "insert",
@@ -2898,7 +2901,7 @@
        "ずっと"
       ]
      ],
-     "cost": 0.0004661
+     "cost": 0.0006796
     }
    ],
    "accepted": false,
@@ -2916,15 +2919,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"\", \"heard\": \"たくさん\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"いれる\", \"heard\": \"たくさんいれる\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "",
-       "たくさん"
+       "いれる",
+       "たくさんいれる"
       ]
      ],
-     "cost": 0.00083175
+     "cost": 0.00097425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -2968,7 +2971,7 @@
        "たくさん"
       ]
      ],
-     "cost": 0.0004498
+     "cost": 0.0005892
     }
    ],
    "accepted": false,
@@ -2986,7 +2989,7 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ごけんしょうのことと\", \"heard\": \"ごけんちょうとごかつやくのことと\"}], \"match\": false}\n```",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"ごけんしょうのことと\",\n      \"heard\": \"ごけんちょうとごかつやくのことと\"\n    }\n  ],\n  \"match\": false\n}\n```",
      "diff": [
       [
        "replace",
@@ -2994,7 +2997,7 @@
        "ごけんちょうとごかつやくのことと"
       ]
      ],
-     "cost": 0.00176625
+     "cost": 0.00223125
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3048,7 +3051,7 @@
        "とごかつやく"
       ]
      ],
-     "cost": 0.00043275
+     "cost": 0.0006508
     }
    ],
    "accepted": false,
@@ -3066,20 +3069,20 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"\", \"heard\": \"まいつき\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"おもたせている\", \"heard\": \"おまいつきもたせている\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "",
-       "まいつき"
+       "おもたせている",
+       "おまいつきもたせている"
       ]
      ],
-     "cost": 0.0012015
+     "cost": 0.001479
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "こどもにつかいすぎさせたくないのでくれじっとかーどではなくぷりぺいどかーどをまいつきもたせている",
+     "text": "こどもにつかいすぎさせたくないのでクレジットカードではなくプリペイドカードをまいつきもたせている",
      "diff": [
       [
        "insert",
@@ -3087,7 +3090,7 @@
        "まいつき"
       ]
      ],
-     "cost": 0.000282
+     "cost": 0.00024825
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -3105,7 +3108,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "こどもにつかいすぎさせたくないので、くれじっとかーどではなく、ぷりぺいどかーどをまいつきもたせている。",
+     "text": "こどもにつかいすぎさせたくないのでくれじっとかーどではなくぷりぺいどかーどをまいつきもたせている",
      "diff": [
       [
        "insert",
@@ -3113,7 +3116,7 @@
        "まいつき"
       ]
      ],
-     "cost": 0.00054415
+     "cost": 0.0006534
     }
    ],
    "accepted": false,
@@ -3139,7 +3142,7 @@
        "とうちゃくした"
       ]
      ],
-     "cost": 0.00032175
+     "cost": 0.000513
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3157,7 +3160,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "しゃちょう いっこう が とうちゃく した。 とうちゃく した。",
+     "text": "しゃちょう いっこう が とうちゃく した  \nとうちゃく した",
      "diff": [
       [
        "insert",
@@ -3165,7 +3168,7 @@
        "とうちゃくした"
       ]
      ],
-     "cost": 0.0001188
+     "cost": 0.000114
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -3178,7 +3181,7 @@
        "とうちゃくした"
       ]
      ],
-     "cost": 0.0006085
+     "cost": 0.0007394
     }
    ],
    "accepted": false,
@@ -3209,7 +3212,7 @@
        "きょう"
       ]
      ],
-     "cost": 0.0007545
+     "cost": 0.0014145
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3248,7 +3251,7 @@
        "かいしゃがきょう"
       ]
      ],
-     "cost": 0.00042905
+     "cost": 0.0005122
     }
    ],
    "accepted": false,
@@ -3266,9 +3269,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00095325
+     "cost": 0.00102075
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3280,16 +3283,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "かいしゃが こんにちまで つづいたのは しゃいんの おかげだ",
+     "text": "かいしゃ が こんにち まで つづいた の は しゃいん の おかげ だ",
      "diff": [],
-     "cost": 0.000117
+     "cost": 0.0001218
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00059145
+     "cost": 0.0004638
     }
    ],
    "accepted": true
@@ -3308,7 +3311,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00139725
+     "cost": 0.000711
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3329,7 +3332,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.0010299
+     "cost": 0.0004852
     }
    ],
    "accepted": true
@@ -3348,14 +3351,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00026925
+     "cost": 0.00088425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
+     "text": "こんやからあすのあさにかけ てあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.00017625
+     "cost": 0.00017925
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -3369,7 +3372,7 @@
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.0004213
+     "cost": 0.0006636
     }
    ],
    "accepted": true
@@ -3388,7 +3391,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007935
+     "cost": 0.000606
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3409,7 +3412,7 @@
      "verdict": "match",
      "text": "かぶきのくろこはぜんしんくろいいしょうをきている",
      "diff": [],
-     "cost": 0.000638
+     "cost": 0.0008212
     }
    ],
    "accepted": true
@@ -3428,7 +3431,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00072225
+     "cost": 0.001014
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3440,16 +3443,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "かぶきのくろこは ぜんしんくろい いしょうを きている",
+     "text": "かぶきのくろこは ぜんしん くろい いしょうを きている",
      "diff": [],
-     "cost": 0.0001212
+     "cost": 0.0001236
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "かぶきのくろこはぜんしんくろいいしょうをきている",
      "diff": [],
-     "cost": 0.00065315
+     "cost": 0.0012598
     }
    ],
    "accepted": true
@@ -3465,16 +3468,10 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"くろこ\", \"heard\": \"くろご\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "くろこ",
-       "くろご"
-      ]
-     ],
-     "cost": 0.00032925
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000873
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3495,10 +3492,10 @@
      "verdict": "match",
      "text": "かぶきのくろこはぜんしんくろいいしょうをきている",
      "diff": [],
-     "cost": 0.0005985
+     "cost": 0.0006424
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "flash/plain/female/092_10293_taguzuke_ex3",
@@ -3533,9 +3530,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "インスタでおみせのアカウントをタグづけしてとうこうしたらリポストされた",
+     "text": "いんすたでおみせのあかうんとをたぐづけしてとうこうしたらりぽすとされた",
      "diff": [],
-     "cost": 0.00118355
+     "cost": 0.0005592
     }
    ],
    "accepted": true
@@ -3551,17 +3548,23 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.00028125
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"こんにち\", \"heard\": \"こんにちは\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "こんにち",
+       "こんにちは"
+      ]
+     ],
+     "cost": 0.00033375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.0001935
+     "cost": 0.00019275
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -3575,10 +3578,10 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00041205
+     "cost": 0.0005068
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/kanadict/male/001_11695_konnichi_ex2",
@@ -3594,7 +3597,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.0011775
+     "cost": 0.00097125
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3615,7 +3618,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00039605
+     "cost": 0.0004726
     }
    ],
    "accepted": true
@@ -3632,9 +3635,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.001008
+     "cost": 0.0008055
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3655,7 +3658,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00040305
+     "cost": 0.000496
     }
    ],
    "accepted": true
@@ -3680,7 +3683,7 @@
        "きょう"
       ]
      ],
-     "cost": 0.00061875
+     "cost": 0.0009075
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3719,7 +3722,7 @@
        "きょう"
       ]
      ],
-     "cost": 0.00041625
+     "cost": 0.0007874
     }
    ],
    "accepted": false
@@ -3738,7 +3741,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00122775
+     "cost": 0.00028275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3759,7 +3762,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.0006358
+     "cost": 0.000398
     }
    ],
    "accepted": true
@@ -3776,9 +3779,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.001044
+     "cost": 0.00028275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3799,7 +3802,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00031585
+     "cost": 0.000508
     }
    ],
    "accepted": true
@@ -3824,7 +3827,7 @@
        "あした"
       ]
      ],
-     "cost": 0.00075825
+     "cost": 0.000822
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3860,7 +3863,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "こんやからあしたのあさにかけてあめがつよまるでしょう",
+     "text": "こんやからあしたのあさにかけて、あめがつよまるでしょう。",
      "diff": [
       [
        "replace",
@@ -3868,7 +3871,7 @@
        "した"
       ]
      ],
-     "cost": 0.0004031
+     "cost": 0.0011912
     }
    ],
    "accepted": false
@@ -3887,45 +3890,45 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00078525
+     "cost": 0.00060525
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "こんやからあすのあさにかけで あめがつよまるでしょう",
+     "text": "こにゃからあすのあさにかけで、あめがつよまるでしょう",
      "diff": [
+      [
+       "replace",
+       "んや",
+       "にゃ"
+      ],
       [
        "replace",
        "て",
        "で"
       ]
      ],
-     "cost": 0.00020025
+     "cost": 0.000204
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "こんばんからあさにかけてあめがつよまるでしょう",
+     "text": "こんばんわ、あめがつよまるでしょう。",
      "diff": [
       [
        "replace",
-       "や",
-       "ばん"
-      ],
-      [
-       "delete",
-       "あすの",
-       ""
+       "やからあすのあさにかけて",
+       "ばんわ"
       ]
      ],
-     "cost": 0.0001086
+     "cost": 9.9e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.0004443
+     "cost": 0.0005112
     }
    ],
    "accepted": false
@@ -3942,9 +3945,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.0002745
+     "cost": 0.00063825
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -3956,22 +3959,27 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "こんやから あさにかけて あめが つよまる でしょう。",
+     "text": "こんばんからあさにかけてあめがつよまるでしょう。",
      "diff": [
+      [
+       "replace",
+       "や",
+       "ばん"
+      ],
       [
        "delete",
        "あすの",
        ""
       ]
      ],
-     "cost": 0.0001128
+     "cost": 0.0001056
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
+     "text": "こんやからあすのあさにかけて、あめがつよまるでしょう",
      "diff": [],
-     "cost": 0.00039895
+     "cost": 0.0007358
     }
    ],
    "accepted": true
@@ -3990,28 +3998,28 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027675
+     "cost": 0.000603
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "こんやから あすの あさに かけて あめが つよまるでしょう",
+     "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.0001905
+     "cost": 0.000183
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "こんやから あすの あさに かけて あめが つよまる でしょう。",
+     "text": "こんやから あすの あさに かけて あめが つよまる でしょう",
      "diff": [],
-     "cost": 0.0001236
+     "cost": 0.0001212
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.00039285
+     "cost": 0.0005082
     }
    ],
    "accepted": true
@@ -4034,30 +4042,30 @@
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "こんや から あす の あさ に かけて あめ が つよまる でしょう",
-     "diff": [],
-     "cost": 0.00019725
-    },
-    {
-     "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "こんばんわ、あすのあさにかけて、あめがつよまるでしょう。",
+     "text": "こんやからあすのあさにかけとあめがつよまるでしょう",
      "diff": [
       [
        "replace",
-       "やから",
-       "ばんわ"
+       "て",
+       "と"
       ]
      ],
-     "cost": 0.0001194
+     "cost": 0.00018975
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "こんやから あすの あさに かけて あめが つよまる でしょう",
+     "diff": [],
+     "cost": 0.0001218
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.0004171
+     "cost": 0.000498
     }
    ],
    "accepted": true
@@ -4076,14 +4084,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000606
+     "cost": 0.000276
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "しょうかいがないと いちげんでは はいれないりょうていだ",
+     "text": "しょうかいがないといちげんでははいれないりょうていだ",
      "diff": [],
-     "cost": 0.00018
+     "cost": 0.00017625
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -4097,7 +4105,7 @@
      "verdict": "match",
      "text": "しょうかいがないといちげんでははいれないりょうていだ",
      "diff": [],
-     "cost": 0.0003979
+     "cost": 0.0004894
     }
    ],
    "accepted": true
@@ -4116,7 +4124,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00059475
+     "cost": 0.0006135
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4156,9 +4164,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "なにぶんよろしくおねがいします",
+     "text": "なにぶんよろしくおねがいします。",
      "diff": [],
-     "cost": 0.0003396
+     "cost": 0.0008336
     }
    ],
    "accepted": true
@@ -4177,7 +4185,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00078675
+     "cost": 0.0002655
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4196,9 +4204,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "みせのあるじがみずからりょうりをはこんできた",
+     "text": "みせのあるじがみずからりょうりをはこんできた。",
      "diff": [],
-     "cost": 0.00038895
+     "cost": 0.0008888
     }
    ],
    "accepted": true
@@ -4217,19 +4225,19 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002325
+     "cost": 0.00070875
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "わたくしのいけんをのべます",
+     "text": "わたくし の いけん を のべます",
      "diff": [],
-     "cost": 0.00011775
+     "cost": 0.0001215
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "わたしの いけんを のべます。",
+     "text": "わたしの いけんを のべます",
      "diff": [
       [
        "delete",
@@ -4237,14 +4245,14 @@
        ""
       ]
      ],
-     "cost": 8.46e-05
+     "cost": 8.22e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "わたくしのいけんをのべます",
      "diff": [],
-     "cost": 0.00043285
+     "cost": 0.000589
     }
    ],
    "accepted": true
@@ -4263,19 +4271,19 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002325
+     "cost": 0.00041625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
      "text": "はつかまでにおとどけします",
      "diff": [],
-     "cost": 0.0001185
+     "cost": 0.00011775
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "はっかまでにおとどけします",
+     "text": "はっか まで に おとどけ します",
      "diff": [
       [
        "replace",
@@ -4283,14 +4291,14 @@
        "っ"
       ]
      ],
-     "cost": 7.74e-05
+     "cost": 8.22e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "はつかまでにおとどけします。",
      "diff": [],
-     "cost": 0.00049765
+     "cost": 0.000594
     }
    ],
    "accepted": true
@@ -4316,27 +4324,21 @@
      "verdict": "match",
      "text": "はつかまでにおとどけします",
      "diff": [],
-     "cost": 0.00011475
+     "cost": 0.000114
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "はっかまでに　おとどけします",
-     "diff": [
-      [
-       "replace",
-       "つ",
-       "っ"
-      ]
-     ],
-     "cost": 7.86e-05
+     "verdict": "match",
+     "text": "はつかまでに おとどけします",
+     "diff": [],
+     "cost": 7.62e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "はつかまでにおとどけします",
+     "text": "はつかまでにおとどけします。",
      "diff": [],
-     "cost": 0.0006354
+     "cost": 0.0005742
     }
    ],
    "accepted": true
@@ -4355,7 +4357,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000294
+     "cost": 0.001674
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4376,7 +4378,7 @@
      "verdict": "match",
      "text": "このけんきゅうしゃはかがくのはってんにおおきなそくせきをのこした",
      "diff": [],
-     "cost": 0.0004352
+     "cost": 0.000545
     }
    ],
    "accepted": true
@@ -4395,7 +4397,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00023625
+     "cost": 0.00054
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4407,7 +4409,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "すきにめ ちゅうしゃじょう を かりた",
+     "text": "すきいみえ ちゅうしゃじょう を かりた",
      "diff": [
       [
        "replace",
@@ -4416,18 +4418,18 @@
       ],
       [
        "replace",
-       "ぎ",
-       "に"
+       "ぎめ",
+       "いみえ"
       ]
      ],
-     "cost": 9.24e-05
+     "cost": 9.48e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "つきぎめちゅうしゃじょうをかりた",
      "diff": [],
-     "cost": 0.0005442
+     "cost": 0.0005914
     }
    ],
    "accepted": true
@@ -4446,7 +4448,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00042075
+     "cost": 0.0006495
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4473,7 +4475,7 @@
      "verdict": "match",
      "text": "ひたいにあせがにじみだす",
      "diff": [],
-     "cost": 0.0004571
+     "cost": 0.0005438
     }
    ],
    "accepted": true
@@ -4492,7 +4494,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000666
+     "cost": 0.00042975
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4519,7 +4521,7 @@
      "verdict": "match",
      "text": "きっかりさんじにきてください",
      "diff": [],
-     "cost": 0.00049355
+     "cost": 0.0009138
     }
    ],
    "accepted": true
@@ -4535,16 +4537,10 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"いいえ\", \"heard\": \"いえ\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "いいえ",
-       "いえ"
-      ]
-     ],
-     "cost": 0.00084525
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.002559
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4571,10 +4567,10 @@
      "verdict": "match",
      "text": "すみません。いいえ、だいじょうぶです。",
      "diff": [],
-     "cost": 0.00046295
+     "cost": 0.0005704
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "flash/kanadict~r1/female/099_03991_yuge_ex4",
@@ -4587,17 +4583,23 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.0002925
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ゆげ\", \"heard\": \"よげ\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ゆげ",
+       "よげ"
+      ]
+     ],
+     "cost": 0.00102375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
+     "text": "ラーメンからゆげがたちのぼってとてもおいしそうだった",
      "diff": [],
-     "cost": 0.0001965
+     "cost": 0.000189
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -4611,10 +4613,10 @@
      "verdict": "match",
      "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
      "diff": [],
-     "cost": 0.00041995
+     "cost": 0.000531
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "lite/kanadict/female/003_27453_myounichi_ex2",
@@ -4630,14 +4632,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00080325
+     "cost": 0.0007845
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
      "text": "みょうにちのかいぎはじゅうじからです",
      "diff": [],
-     "cost": 0.0001395
+     "cost": 0.00013875
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -4648,10 +4650,16 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "みょうにちのかいぎはじゅうじからです。",
-     "diff": [],
-     "cost": 0.00052785
+     "verdict": "mismatch",
+     "text": "あしたのかいぎはじゅうじからです。",
+     "diff": [
+      [
+       "replace",
+       "みょうにち",
+       "あした"
+      ]
+     ],
+     "cost": 0.0010158
     }
    ],
    "accepted": true
@@ -4668,9 +4676,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00069825
+     "cost": 0.00085575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4695,9 +4703,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ。",
+     "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ",
      "diff": [],
-     "cost": 0.0004423
+     "cost": 0.0005238
     }
    ],
    "accepted": true
@@ -4716,7 +4724,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000966
+     "cost": 0.0002835
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4743,7 +4751,7 @@
      "verdict": "match",
      "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ",
      "diff": [],
-     "cost": 0.00043225
+     "cost": 0.0004616
     }
    ],
    "accepted": true
@@ -4762,7 +4770,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00087975
+     "cost": 0.00088725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4783,7 +4791,7 @@
      "verdict": "match",
      "text": "せんぱいたちもかのじょのじつりょくにはいちもくおいている",
      "diff": [],
-     "cost": 0.0004413
+     "cost": 0.0006576
     }
    ],
    "accepted": true
@@ -4802,7 +4810,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0008805
+     "cost": 0.00027675
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4814,16 +4822,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "かぶきのくろこは ぜんしんくろいいしょうをきている",
+     "text": "かぶきのくろこは ぜんしんくろい いしょうを きている",
      "diff": [],
-     "cost": 0.0001158
+     "cost": 0.000123
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "かぶきのくろこはぜんしんくろいいしょうをきている",
      "diff": [],
-     "cost": 0.00065915
+     "cost": 0.000807
     }
    ],
    "accepted": true
@@ -4842,7 +4850,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00024675
+     "cost": 0.0006855
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4861,9 +4869,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "わたくしのいけんをのべます",
+     "text": "わたくしのいけんをのべます。",
      "diff": [],
-     "cost": 0.0004924
+     "cost": 0.000557
     }
    ],
    "accepted": true
@@ -4880,9 +4888,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00058875
+     "cost": 0.0002325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4893,17 +4901,17 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "n/a",
-     "text": "わかりました。音声を聞いて、発音された内容をそのままひらがなで書き起こします。以下がその文字起こしです。\n\nひたいに あせが にじみだす",
+     "verdict": "match",
+     "text": "ひたいに あせが にじみだす",
      "diff": [],
-     "cost": 0.0001704
+     "cost": 7.92e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "ひたいにあせがにじみだす",
      "diff": [],
-     "cost": 0.0005412
+     "cost": 0.0007678
     }
    ],
    "accepted": true
@@ -4920,9 +4928,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00060225
+     "cost": 0.0006885
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4934,7 +4942,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "いいこと　おしえて　あげる　なになに　はやく　おしえて",
+     "text": "いいこと　おしえて　あげる  \nなになに　はやく　おしえて",
      "diff": [],
      "cost": 0.0001212
     },
@@ -4949,7 +4957,7 @@
        "を"
       ]
      ],
-     "cost": 0.00042615
+     "cost": 0.000509
     }
    ],
    "accepted": true
@@ -4966,9 +4974,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00074925
+     "cost": 0.00029925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -4979,23 +4987,23 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "match",
-     "text": "いいこと　おしえて　あげる  \nなになに？　はやく　おしえて？",
-     "diff": [],
-     "cost": 0.0001296
+     "verdict": "mismatch",
+     "text": "いいことをおしえてあげる  \nなになに？　はやくおしえて",
+     "diff": [
+      [
+       "insert",
+       "",
+       "を"
+      ]
+     ],
+     "cost": 0.0001224
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "mismatch",
-     "text": "いいことおしえてあげる。なに？はやくおしえて。",
-     "diff": [
-      [
-       "delete",
-       "なに",
-       ""
-      ]
-     ],
-     "cost": 0.00043105
+     "verdict": "match",
+     "text": "いいことおしえてあげる。なに？なに？はやくおしえて！",
+     "diff": [],
+     "cost": 0.0005446
     }
    ],
    "accepted": true
@@ -5014,12 +5022,12 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00026925
+     "cost": 0.0005955
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "すみませんいいえだいじょうぶです",
+     "text": "すみません。 いいえ、大丈夫です。",
      "diff": [],
      "cost": 0.0001515
     },
@@ -5041,7 +5049,7 @@
        ""
       ]
      ],
-     "cost": 0.0004972
+     "cost": 0.0004472
     }
    ],
    "accepted": true
@@ -5058,27 +5066,21 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00066525
+     "cost": 0.00026775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "すみませんいえだいじょうぶです",
-     "diff": [
-      [
-       "delete",
-       "い",
-       ""
-      ]
-     ],
-     "cost": 0.00014625
+     "verdict": "match",
+     "text": "すみませんいいえだいじょうぶです",
+     "diff": [],
+     "cost": 0.00015
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "すみません いえ だいじょうぶ です",
+     "text": "すみません、いえ、だいじょうぶです。",
      "diff": [
       [
        "delete",
@@ -5093,10 +5095,10 @@
      "verdict": "match",
      "text": "すみません。いいえ、だいじょうぶです。",
      "diff": [],
-     "cost": 0.00047495
+     "cost": 0.0005648
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "lite/kanadict~r1/female/081_23425_eeto_ex2",
@@ -5110,30 +5112,30 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00064275
+     "cost": 0.00067275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "ええとつぎはなんでしたっけ",
+     "text": "えーとつぎはなんでしたっけ",
      "diff": [],
      "cost": 0.00015525
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "えーと、つぎはなんでしたっけ",
+     "text": "えーと　つぎは　なんでしたっけ",
      "diff": [],
-     "cost": 9.06e-05
+     "cost": 9.3e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "えーと、つぎはなんでしたっけ？",
+     "text": "えーと、つぎはなんでしたっけ",
      "diff": [],
-     "cost": 0.000481
+     "cost": 0.0004472
     }
    ],
    "accepted": true
@@ -5149,23 +5151,28 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ええと\", \"heard\": \"えっとー\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "ええと",
-       "えっとー"
-      ]
-     ],
-     "cost": 0.0012315
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000699
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "えーとつぎはなんでしたっけ",
-     "diff": [],
-     "cost": 0.00014025
+     "verdict": "mismatch",
+     "text": "えっとつぎわなんでしたっけ",
+     "diff": [
+      [
+       "replace",
+       "え",
+       "っ"
+      ],
+      [
+       "replace",
+       "は",
+       "わ"
+      ]
+     ],
+     "cost": 0.0001365
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -5177,15 +5184,15 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "えっと、つぎはなんでしたっけ？",
+     "text": "えと、つぎはなんでしたっけ？",
      "diff": [
       [
-       "replace",
+       "delete",
        "え",
-       "っ"
+       ""
       ]
      ],
-     "cost": 0.00044475
+     "cost": 0.000503
     }
    ],
    "accepted": false
@@ -5202,9 +5209,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007785
+     "cost": 0.00123225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5225,7 +5232,7 @@
      "verdict": "match",
      "text": "かいしゃがこんにちまでつづいたのはしゃいんのおかげだ",
      "diff": [],
-     "cost": 0.00041425
+     "cost": 0.00049
     }
    ],
    "accepted": true
@@ -5244,20 +5251,25 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00090825
+     "cost": 0.0006645
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "こんやからあすのあさにかけで あめがつよまるでしょう",
+     "text": "こんやからあすのあさににかけであめがつよまるでしょう",
      "diff": [
+      [
+       "insert",
+       "",
+       "に"
+      ],
       [
        "replace",
        "て",
        "で"
       ]
      ],
-     "cost": 0.000192
+     "cost": 0.00019575
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -5271,7 +5283,7 @@
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.00040695
+     "cost": 0.0005354
     }
    ],
    "accepted": true
@@ -5290,7 +5302,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027225
+     "cost": 0.000936
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5302,16 +5314,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
+     "text": "こんやからあすのあさにかけてあめがつよまるでしょう。",
      "diff": [],
-     "cost": 0.0001122
+     "cost": 0.0001146
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "こんやからあすのあさにかけてあめがつよまるでしょう",
      "diff": [],
-     "cost": 0.0004091
+     "cost": 0.0004884
     }
    ],
    "accepted": true
@@ -5330,7 +5342,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00116925
+     "cost": 0.00026925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5349,9 +5361,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このみせのもなかは、かわがぱりぱりでおいしい。",
+     "text": "このみせのもなかはかわがぱりぱりでおいしい",
      "diff": [],
-     "cost": 0.00166765
+     "cost": 0.0004922
     }
    ],
    "accepted": true
@@ -5370,7 +5382,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027975
+     "cost": 0.0008685
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5397,7 +5409,7 @@
      "verdict": "match",
      "text": "このじんじゃは、しょうばいはんじょうのごりやくでゆうめいだ。",
      "diff": [],
-     "cost": 0.0004161
+     "cost": 0.0005568
     }
    ],
    "accepted": true
@@ -5416,14 +5428,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00023475
+     "cost": 0.0004335
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "なにぶんよろしくおねがいします",
-     "diff": [],
-     "cost": 0.000114
+     "verdict": "mismatch",
+     "text": "なにとぞよろしくおねがいします",
+     "diff": [
+      [
+       "replace",
+       "ぶん",
+       "とぞ"
+      ]
+     ],
+     "cost": 0.00011775
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -5437,10 +5455,10 @@
      "verdict": "match",
      "text": "なにぶんよろしくおねがいします",
      "diff": [],
-     "cost": 0.0004328
+     "cost": 0.0006888
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/allkana/male/029_08809_nanibun_ex4",
@@ -5456,7 +5474,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000531
+     "cost": 0.00039225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5467,38 +5485,17 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "I'm sorry, but I can't assist with that. Let me know if there's something else I can help you with.",
-     "diff": [
-      [
-       "replace",
-       "なにぶんよろしく",
-       "あいえむえす"
-      ],
-      [
-       "replace",
-       "ねが",
-       "おああるああるわいびいゆうてぃいあ"
-      ],
-      [
-       "replace",
-       "ま",
-       "いえええぬてぃいえええ"
-      ],
-      [
-       "insert",
-       "",
-       "えすあいえすてぃいだぶりゅうあいてぃいえいちてぃいえいちええてぃいえるいいてぃいえむいいけええぬおおだぶりゅうあいえふてぃいえいちいいああるいいえすえすおおえむいいてぃいえいちあいえぬじいいいえるえすいいあいしいえええぬえいちいいえるぴいわいおおゆうだぶりゅうあいてぃいえいち"
-      ]
-     ],
-     "cost": 0.0001086
+     "verdict": "n/a",
+     "text": "かしこまりました。では、音声を再生してください。",
+     "diff": [],
+     "cost": 8.94e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "なにぶんよろしくおねがいします。",
      "diff": [],
-     "cost": 0.0004855
+     "cost": 0.000599
     }
    ],
    "accepted": true
@@ -5517,7 +5514,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00068175
+     "cost": 0.0002355
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5542,9 +5539,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "わたくしのいけんをのべます。",
+     "text": "わたくしのいけんをのべます",
      "diff": [],
-     "cost": 0.0004399
+     "cost": 0.0005926
     }
    ],
    "accepted": true
@@ -5561,16 +5558,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00081225
+     "cost": 0.0006435
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "わたくし の いけん を のべます",
+     "text": "わたくしのいけんをのべます",
      "diff": [],
-     "cost": 0.00012375
+     "cost": 0.00012
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -5590,7 +5587,7 @@
      "verdict": "match",
      "text": "わたくしのいけんをのべます",
      "diff": [],
-     "cost": 0.00047535
+     "cost": 0.0005814
     }
    ],
    "accepted": true
@@ -5609,7 +5606,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0005955
+     "cost": 0.00072675
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5636,7 +5633,7 @@
      "verdict": "match",
      "text": "はつかまでにおとどけします",
      "diff": [],
-     "cost": 0.0006627
+     "cost": 0.0007228
     }
    ],
    "accepted": true
@@ -5655,14 +5652,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00053775
+     "cost": 0.00023775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "つきぎめ ちゅうしゃじょう を かりた",
+     "text": "つきぎめちゅうしゃじょうをかりた",
      "diff": [],
-     "cost": 0.00013275
+     "cost": 0.000129
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -5687,7 +5684,7 @@
      "verdict": "match",
      "text": "つきぎめちゅうしゃじょうをかりた",
      "diff": [],
-     "cost": 0.0005462
+     "cost": 0.0008838
     }
    ],
    "accepted": true
@@ -5706,7 +5703,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0005085
+     "cost": 0.000606
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5718,16 +5715,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "n/a",
-     "text": "わかりました。音声を再生していただけますか？",
+     "text": "わかりました。音声を聞いて、そのままの発音でひらがなで書き起こします。以下がその文字起こしです。\n\nひたいに あせが にじみだす",
      "diff": [],
-     "cost": 9.12e-05
+     "cost": 0.000168
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "ひたいにあせがにじみだす",
      "diff": [],
-     "cost": 0.0004824
+     "cost": 0.000545
     }
    ],
    "accepted": true
@@ -5744,15 +5741,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"わやく\", \"heard\": \"はやく\"}], \"match\": false}\n```",
+     "text": "```json\n{\"differences\": [{\"expected\": \"わ\", \"heard\": \"は\"}], \"match\": false}\n```",
      "diff": [
       [
        "replace",
-       "わやく",
-       "はやく"
+       "わ",
+       "は"
       ]
      ],
-     "cost": 0.00159
+     "cost": 0.001695
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5771,9 +5768,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "まんようしゅうに、はやく、よんせんごひゃくしゅのうたがある",
+     "text": "まんようしゅうに、はやくよんせんごひゃくしゅのうたがある。",
      "diff": [],
-     "cost": 0.00105895
+     "cost": 0.0009802
     }
    ],
    "accepted": false
@@ -5819,7 +5816,7 @@
      "verdict": "match",
      "text": "えーと、つぎはなんでしたっけ？",
      "diff": [],
-     "cost": 0.00035455
+     "cost": 0.0004364
     }
    ],
    "accepted": true
@@ -5843,14 +5840,8 @@
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "えーとつぎわなんでしたっけ",
-     "diff": [
-      [
-       "replace",
-       "は",
-       "わ"
-      ]
-     ],
+     "text": "えーとつぎはなんでしたっけ",
+     "diff": [],
      "cost": 0.00013575
     },
     {
@@ -5865,7 +5856,7 @@
      "verdict": "match",
      "text": "えーと、つぎはなんでしたっけ？",
      "diff": [],
-     "cost": 0.00034255
+     "cost": 0.000462
     }
    ],
    "accepted": true
@@ -5882,9 +5873,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00067575
+     "cost": 0.00074325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5911,7 +5902,7 @@
        "あした"
       ]
      ],
-     "cost": 0.00091665
+     "cost": 0.0009858
     }
    ],
    "accepted": true
@@ -5930,7 +5921,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0006795
+     "cost": 0.000777
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5951,7 +5942,7 @@
      "verdict": "match",
      "text": "さくじつ、そうりだいじんはきしゃかいけんをおこなった。",
      "diff": [],
-     "cost": 0.0004343
+     "cost": 0.0005342
     }
    ],
    "accepted": true
@@ -5970,7 +5961,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002475
+     "cost": 0.0007275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -5997,7 +5988,7 @@
      "verdict": "match",
      "text": "ゆうべはともだちとはしござけをした",
      "diff": [],
-     "cost": 0.00037295
+     "cost": 0.0009146
     }
    ],
    "accepted": true
@@ -6016,17 +6007,22 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000546
+     "cost": 0.00025725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "じゅういちがつはもみじがきれいですね",
+     "text": "じゅういちがつわもみじがきれいdes",
      "diff": [
+      [
+       "replace",
+       "は",
+       "わ"
+      ],
       [
        "insert",
        "",
-       "ね"
+       "ぃいいいえ"
       ]
      ],
      "cost": 0.0001485
@@ -6041,9 +6037,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "じゅういちがつはもみじがきれいです。",
+     "text": "じゅういちがつはもみじがきれいです",
      "diff": [],
-     "cost": 0.0007535
+     "cost": 0.000669
     }
    ],
    "accepted": true
@@ -6060,14 +6056,14 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00056775
+     "cost": 0.000474
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "なつのさなかに ていでんがおきた",
+     "text": "なつのさなかにていでんがおきた",
      "diff": [],
      "cost": 0.0001455
     },
@@ -6087,9 +6083,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "なつのさなかにていでんがおきた。",
+     "text": "なつのさなかに、ていでんがおきた。",
      "diff": [],
-     "cost": 0.0006239
+     "cost": 0.000679
     }
    ],
    "accepted": true
@@ -6108,14 +6104,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000777
+     "cost": 0.00024825
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "もっかの かだいは ひとでぶそくだ",
+     "text": "もっかの　かだいは　ひとでぶそくだ",
      "diff": [],
-     "cost": 0.00014325
+     "cost": 0.000162
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6126,10 +6122,16 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "もっかのかだいはひとでぶそくだ",
-     "diff": [],
-     "cost": 0.00034255
+     "verdict": "mismatch",
+     "text": "きのしたのかだいはひとでぶそくだ。",
+     "diff": [
+      [
+       "replace",
+       "もっか",
+       "きのした"
+      ]
+     ],
+     "cost": 0.000687
     }
    ],
    "accepted": true
@@ -6148,7 +6150,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00057825
+     "cost": 0.00051825
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6175,7 +6177,7 @@
        "きのした"
       ]
      ],
-     "cost": 0.0005815
+     "cost": 0.001112
     }
    ],
    "accepted": true
@@ -6194,7 +6196,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00025875
+     "cost": 0.0008775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6227,7 +6229,7 @@
      "verdict": "match",
      "text": "せろんはひがいしゃにどうじょうてきだった",
      "diff": [],
-     "cost": 0.0003728
+     "cost": 0.000459
     }
    ],
    "accepted": true
@@ -6246,14 +6248,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00099525
+     "cost": 0.00028275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ",
+     "text": "この じんじゃ は しょうばい はんじょう の ご りやく で ゆうめい だ",
      "diff": [],
-     "cost": 0.000192
+     "cost": 0.0002145
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6271,9 +6273,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ。",
+     "text": "このじんじゃはしょうばいはんじょうのごりやくでゆうめいだ",
      "diff": [],
-     "cost": 0.0004353
+     "cost": 0.0005154
     }
    ],
    "accepted": true
@@ -6292,7 +6294,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027075
+     "cost": 0.00027
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6313,7 +6315,7 @@
      "verdict": "match",
      "text": "せんぱいたちもかのじょのじつりょくにはいちもくおいている",
      "diff": [],
-     "cost": 0.0004193
+     "cost": 0.0004912
     }
    ],
    "accepted": true
@@ -6329,10 +6331,16 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.00080325
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"りょうていだ\", \"heard\": \"りょていだ\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "りょうていだ",
+       "りょていだ"
+      ]
+     ],
+     "cost": 0.0003345
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6359,10 +6367,10 @@
        "よ"
       ]
      ],
-     "cost": 0.000397
+     "cost": 0.0004886
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/kanadict/female/032_30278_hantaihoukou_ex3",
@@ -6375,23 +6383,17 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"じゅっぷん\", \"heard\": \"じっぷん\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "じゅっぷん",
-       "じっぷん"
-      ]
-     ],
-     "cost": 0.001281
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.0006285
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "みちをまちがえて えきとははんたいほうこうに じゅっぷんもあるいてしまった",
+     "text": "みちをまちがえてえきとははんたいほうこうにじゅっぷんもあるいてしまった",
      "diff": [],
-     "cost": 0.00023325
+     "cost": 0.0002295
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6411,10 +6413,10 @@
        ""
       ]
      ],
-     "cost": 0.00047955
+     "cost": 0.0005892
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "flash/kanadict/male/032_30278_hantaihoukou_ex3",
@@ -6430,7 +6432,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00158775
+     "cost": 0.000864
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6448,10 +6450,16 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "みちをまちがえて、えきとははんたいほうこうにじゅっぷんもあるいてしまった。",
-     "diff": [],
-     "cost": 0.0004867
+     "verdict": "mismatch",
+     "text": "みちをまちがえてえきとはんたいほうこうにじゅっぷんもあるいてしまった",
+     "diff": [
+      [
+       "delete",
+       "は",
+       ""
+      ]
+     ],
+     "cost": 0.0005482
     }
    ],
    "accepted": true
@@ -6467,16 +6475,10 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ぎんなんおちゃわんむしにいれる\", \"heard\": \"ぎんなんをちゃわんむしにいれる\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "ぎんなんおちゃわんむしにいれる",
-       "ぎんなんをちゃわんむしにいれる"
-      ]
-     ],
-     "cost": 0.00037275
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.0008865
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6488,11 +6490,11 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "ぎんなんを ちゃばんむしに いれる",
+     "text": "ぎんなんを ちゃばむしに いれる",
      "diff": [
       [
        "replace",
-       "わ",
+       "わん",
        "ば"
       ]
      ],
@@ -6503,10 +6505,10 @@
      "verdict": "match",
      "text": "ぎんなんをちゃわんむしにいれる",
      "diff": [],
-     "cost": 0.00041235
+     "cost": 0.000428
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "flash/kanadict/male/037_26231_kagerou_ex1",
@@ -6520,9 +6522,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00066975
+     "cost": 0.0002535
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6534,27 +6536,22 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "かんえろう　わ　いちにち　しか　いきられない",
+     "text": "かんえろう は いちにち しか いきられない",
      "diff": [
       [
        "replace",
        "げ",
        "んえ"
-      ],
-      [
-       "replace",
-       "は",
-       "わ"
       ]
      ],
-     "cost": 0.000108
+     "cost": 0.0001056
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "かげろうは、いちにちしかいきられない。",
+     "text": "かげろうはいちにちしかいきられない",
      "diff": [],
-     "cost": 0.0005227
+     "cost": 0.0009542
     }
    ],
    "accepted": true
@@ -6578,14 +6575,14 @@
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "つらいときに よりそってくれるひとがいるのは ほんとうに ありがたい",
+     "text": "つらいときに よりそってくれるひとがいるのは ほんとうにありがたい",
      "diff": [],
-     "cost": 0.0002085
+     "cost": 0.00020475
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "つらい とき に より とって くれる ひと が いる の は ほんとう に ありがたい",
+     "text": "つらいときに よりとってくれる ひとが いるのは ほんとうに ありがたい",
      "diff": [
       [
        "replace",
@@ -6593,14 +6590,14 @@
        "と"
       ]
      ],
-     "cost": 0.0001398
+     "cost": 0.0001374
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "つらいときによりそってくれるひとがいるのはほんとうにありがたい",
      "diff": [],
-     "cost": 0.0004452
+     "cost": 0.000542
     }
    ],
    "accepted": true
@@ -6617,9 +6614,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000534
+     "cost": 0.00068775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6644,9 +6641,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "つきがみなもにうつって、うつくしかった。",
+     "text": "つきがみなもにうつってうつくしかった",
      "diff": [],
-     "cost": 0.00058245
+     "cost": 0.000458
     }
    ],
    "accepted": true
@@ -6663,9 +6660,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00070575
+     "cost": 0.000657
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6677,7 +6674,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "ながい じかん が たった",
+     "text": "ながい じかんが たった",
      "diff": [
       [
        "replace",
@@ -6692,7 +6689,7 @@
      "verdict": "match",
      "text": "ながいとしつきがたった",
      "diff": [],
-     "cost": 0.00047125
+     "cost": 0.0006512
     }
    ],
    "accepted": true
@@ -6709,14 +6706,14 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0018375
+     "cost": 0.00023625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "むすこは とうに なった",
+     "text": "むすこはとうになった",
      "diff": [
       [
        "replace",
@@ -6724,7 +6721,7 @@
        "う"
       ]
      ],
-     "cost": 0.00012375
+     "cost": 0.0001125
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6750,7 +6747,7 @@
        "う"
       ]
      ],
-     "cost": 0.0006778
+     "cost": 0.0006012
     }
    ],
    "accepted": true
@@ -6767,9 +6764,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0011655
+     "cost": 0.0002805
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6794,9 +6791,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "まんようしゅうには、やくよんせんごひゃくしゅのうたがある。",
+     "text": "まんようしゅうにはやくよんせんごひゃくしゅのうたがある",
      "diff": [],
-     "cost": 0.0009406
+     "cost": 0.0005494
     }
    ],
    "accepted": true
@@ -6812,17 +6809,23 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.00030975
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"にじゅっパーセント / にじっパーセント\", \"heard\": \"にじゅっパーセント\"}], \"match\": true}\n```",
+     "diff": [
+      [
+       "replace",
+       "にじゅっパーセント / にじっパーセント",
+       "にじゅっパーセント"
+      ]
+     ],
+     "cost": 0.00041475
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "うりあげが ぜんねんより にじゅっパーセント アップした",
+     "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした",
      "diff": [],
-     "cost": 0.00020175
+     "cost": 0.0002055
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6836,10 +6839,10 @@
      "verdict": "match",
      "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした",
      "diff": [],
-     "cost": 0.0011784
+     "cost": 0.0009126
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/kanadict/male/066_00005_appu_ex4",
@@ -6853,16 +6856,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00063225
+     "cost": 0.000291
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした",
+     "text": "うりあげが ぜんねんより にじゅっ ぱーせんと あっぷ した",
      "diff": [],
-     "cost": 0.00018675
+     "cost": 0.000198
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6873,10 +6876,16 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした",
-     "diff": [],
-     "cost": 0.0008668
+     "verdict": "mismatch",
+     "text": "うりあげがぜんねんよりにじゅうぱーせんとあっぷした",
+     "diff": [
+      [
+       "replace",
+       "っ",
+       "う"
+      ]
+     ],
+     "cost": 0.0013336
     }
    ],
    "accepted": true
@@ -6893,9 +6902,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\n  \"differences\": [],\n  \"match\": true\n}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.001185
+     "cost": 0.0005625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -6907,7 +6916,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "しんてんしのばあいは　すぐに　えーいーでぃーを　しよう　してください",
+     "text": "しんてんしのばあいは　すぐに　えーいーでぃーを　しようしてください",
      "diff": [
       [
        "replace",
@@ -6915,14 +6924,14 @@
        "ん"
       ]
      ],
-     "cost": 0.0001428
+     "cost": 0.0001404
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "しんていしのばあいは、すぐにえーいーでぃーをしようしてください。",
      "diff": [],
-     "cost": 0.0011185
+     "cost": 0.0011432
     }
    ],
    "accepted": true
@@ -6939,16 +6948,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00044775
+     "cost": 0.000249
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "TPOをかんがえてこうどうしなさい",
+     "text": "てぃーぴーおーをかんがえてこうどうしなさい",
      "diff": [],
-     "cost": 0.0001395
+     "cost": 0.00015825
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -6973,7 +6982,7 @@
      "verdict": "match",
      "text": "ティーピーオーをかんがえてこうどうしなさい",
      "diff": [],
-     "cost": 0.0006706
+     "cost": 0.001052
     }
    ],
    "accepted": true
@@ -6996,10 +7005,16 @@
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "それたかいじゃんかえないよ",
-     "diff": [],
-     "cost": 0.00012975
+     "verdict": "mismatch",
+     "text": "それたかいじゃんかえないよー",
+     "diff": [
+      [
+       "insert",
+       "",
+       "お"
+      ]
+     ],
+     "cost": 0.0001335
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -7013,7 +7028,7 @@
      "verdict": "match",
      "text": "それたかいじゃん、かえないよ",
      "diff": [],
-     "cost": 0.00043365
+     "cost": 0.0004544
     }
    ],
    "accepted": true
@@ -7030,22 +7045,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00028575
+     "cost": 0.00069525
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "おもしろかったていうかかんどうしたっていったほうがいいかな",
-     "diff": [
-      [
-       "delete",
-       "っ",
-       ""
-      ]
-     ],
-     "cost": 0.000189
+     "verdict": "match",
+     "text": "おもしろかったっていうかかんどうしたっていったほうがいいかな",
+     "diff": [],
+     "cost": 0.00018525
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -7059,7 +7068,7 @@
      "verdict": "match",
      "text": "おもしろかったっていうかかんどうしたっていったほうがいいかな",
      "diff": [],
-     "cost": 0.00042005
+     "cost": 0.0005164
     }
    ],
    "accepted": true
@@ -7078,7 +7087,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000999
+     "cost": 0.001089
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7090,7 +7099,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "ないぶはうすでえんそうをつづけながら　じたくのきょくをみがいてきた　しんがーそんぐらいたーが　ついにめじゃーでびゅーをはたした",
+     "text": "ないぶはうすで　えんそうを　つづけながら　じたくの　きょくを　みがいてきた　しんがーそんぐらいたーが　ついに　めじゃーでびゅーを　はたした",
      "diff": [
       [
        "replace",
@@ -7103,17 +7112,23 @@
        "た"
       ]
      ],
-     "cost": 0.0002328
+     "cost": 0.0002472
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "らいぶはうすでえんそうをつづけながらじさくのきょくをみがいてきたしんがーそんぐらいたーがついにめじゃーでびゅーをはたした",
-     "diff": [],
-     "cost": 0.00064665
+     "verdict": "mismatch",
+     "text": "だいぶはうすでえんそうをつづけながらじさくのきょくをみがいてきたしんがーそんぐらいたーがついにめじゃーでびゅーをはたした",
+     "diff": [
+      [
+       "replace",
+       "ら",
+       "だ"
+      ]
+     ],
+     "cost": 0.0007828
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/kanadict/male/088_24064_tsuitotsujiko_ex4",
@@ -7127,28 +7142,28 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ききにくくなり\", \"heard\": \"ききにくくなり\"}], \"match\": true}\n```",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00043875
+     "cost": 0.00104625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "あめでぶれーきがききにくくなりまえのくるまについとつじこをおこしてしまったうんてんしゅがけいさつにじじょうをせつめいしている",
+     "text": "あめでブレーキがききにくくなりまえのくるまについとつじこをおこしてしまったうんてんしゅがけいさつにじじょうをせつめいしている",
      "diff": [],
-     "cost": 0.000363
+     "cost": 0.00035175
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "あめで ぶれーきが ききにくくなり、まえの くるまに ついとつじこを おこしてしまった うんてんしゅが けいさつに じじょうを せつめいしている",
+     "text": "あめで ぶれーきが ききにくくなり まえの くるまに ついとつじこを おこしてしまった うんてんしゅが けいさつに じじょうを せつめいしている",
      "diff": [],
      "cost": 0.000246
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "あめでぶれーきがききにくくなり、まえのくるまについとつじこをおこしてしまったうんてんしが、けいさつにじじょうをせつめいしている。",
+     "text": "あめでぶれーきがききにくくなり、まえのくるまについとつじこをおこしてしまったうんてんしが、けいさつにじじょうをせつめいしている",
      "diff": [
       [
        "delete",
@@ -7156,7 +7171,7 @@
        ""
       ]
      ],
-     "cost": 0.0006308
+     "cost": 0.0007592
     }
    ],
    "accepted": true
@@ -7175,14 +7190,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00096225
+     "cost": 0.0005985
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "いんすたでおみせのあかうんとをたぐづけしてとうこうしたらりぽすとされた",
-     "diff": [],
-     "cost": 0.000222
+     "verdict": "mismatch",
+     "text": "いんすたでおみせのあかうんとたぐずけしてとうこうしたらりぽすとされた",
+     "diff": [
+      [
+       "delete",
+       "を",
+       ""
+      ]
+     ],
+     "cost": 0.00021825
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -7202,10 +7223,10 @@
      "verdict": "match",
      "text": "いんすたでおみせのあかうんとをたぐづけしてとうこうしたらりぽすとされた",
      "diff": [],
-     "cost": 0.00045955
+     "cost": 0.0005502
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "flash/kanadict~r2/female/099_03991_yuge_ex4",
@@ -7219,9 +7240,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.0005985
+     "cost": 0.00072225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7253,7 +7274,7 @@
      "verdict": "match",
      "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
      "diff": [],
-     "cost": 0.00041395
+     "cost": 0.0005088
     }
    ],
    "accepted": true
@@ -7272,7 +7293,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027525
+     "cost": 0.0008565
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7304,7 +7325,7 @@
      "verdict": "match",
      "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
      "diff": [],
-     "cost": 0.0004131
+     "cost": 0.0004932
     }
    ],
    "accepted": true
@@ -7321,9 +7342,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00075825
+     "cost": 0.0006645
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7342,15 +7363,15 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "あしたのかいぎは、じゅうじからです。",
+     "text": "みょうにちあんのかいぎはじゅうじからです。",
      "diff": [
       [
-       "replace",
-       "みょうにち",
-       "あした"
+       "insert",
+       "",
+       "あん"
       ]
      ],
-     "cost": 0.00085985
+     "cost": 0.0011054
     }
    ],
    "accepted": true
@@ -7369,7 +7390,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0010335
+     "cost": 0.00058725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7390,7 +7411,7 @@
      "verdict": "match",
      "text": "ゆうべはともだちとはしござけをした",
      "diff": [],
-     "cost": 0.00036355
+     "cost": 0.0004422
     }
    ],
    "accepted": true
@@ -7409,17 +7430,17 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00024825
+     "cost": 0.00080325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "じゅういちがつはもみじがれいです",
+     "text": "じゅういちがつはもみじがきれいですね",
      "diff": [
       [
-       "delete",
-       "き",
-       ""
+       "insert",
+       "",
+       "ね"
       ]
      ],
      "cost": 0.0001395
@@ -7436,7 +7457,7 @@
      "verdict": "match",
      "text": "じゅういちがつはもみじがきれいです。",
      "diff": [],
-     "cost": 0.0008164
+     "cost": 0.000972
     }
    ],
    "accepted": true
@@ -7455,19 +7476,13 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00086175
+     "cost": 0.00026175
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "じゅういちがつはもみじがれいです",
-     "diff": [
-      [
-       "delete",
-       "き",
-       ""
-      ]
-     ],
+     "verdict": "match",
+     "text": "じゅういちがつはもみじがきれいです",
+     "diff": [],
      "cost": 0.000153
     },
     {
@@ -7480,9 +7495,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "じゅういちがつはもみじがきれいです",
+     "text": "じゅういちがつはもみじがきれいです。",
      "diff": [],
-     "cost": 0.0007818
+     "cost": 0.0010438
     }
    ],
    "accepted": true
@@ -7501,7 +7516,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00097725
+     "cost": 0.00024975
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7533,7 +7548,7 @@
        "ば"
       ]
      ],
-     "cost": 0.0005653
+     "cost": 0.000612
     }
    ],
    "accepted": true
@@ -7552,7 +7567,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002505
+     "cost": 0.00049425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7579,7 +7594,7 @@
      "verdict": "match",
      "text": "なつのさなかにていでんがおきた",
      "diff": [],
-     "cost": 0.0005369
+     "cost": 0.0006818
     }
    ],
    "accepted": true
@@ -7596,9 +7611,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00028725
+     "cost": 0.00087225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7619,7 +7634,7 @@
      "verdict": "match",
      "text": "せんぱいたちもかのじょのじつりょくにはいちもくおいている",
      "diff": [],
-     "cost": 0.0004373
+     "cost": 0.0004278
     }
    ],
    "accepted": true
@@ -7636,16 +7651,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.0003195
+     "cost": 0.000927
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "みちをまちがえてえきとははんたいほうこうにじゅっぷんもあるいてしまった",
+     "text": "みちをまちがえて えきとははんたいほうこうに じゅっぷんもあるいてしまった",
      "diff": [],
-     "cost": 0.00023925
+     "cost": 0.000243
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -7659,7 +7674,7 @@
      "verdict": "match",
      "text": "みちをまちがえて、えきとははんたいほうこうにじゅっぷんもあるいてしまった。",
      "diff": [],
-     "cost": 0.00047335
+     "cost": 0.0005812
     }
    ],
    "accepted": true
@@ -7678,14 +7693,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002385
+     "cost": 0.00044475
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "かれはなかなか の つわもの だ",
+     "text": "かれはなかなかのつわものだ",
      "diff": [],
-     "cost": 0.00012
+     "cost": 0.00012375
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -7699,7 +7714,7 @@
      "verdict": "match",
      "text": "かれはなかなかのつわものだ",
      "diff": [],
-     "cost": 0.0004915
+     "cost": 0.0006312
     }
    ],
    "accepted": true
@@ -7729,23 +7744,17 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "かぶきのくろこは ぜんしん くろいしょうを きている",
-     "diff": [
-      [
-       "delete",
-       "い",
-       ""
-      ]
-     ],
-     "cost": 0.0001254
+     "verdict": "match",
+     "text": "かぶきのくろこは ぜんしんくろいいしょうをきている",
+     "diff": [],
+     "cost": 0.0001206
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "かぶきのくろこはぜんしんくろいいしょうをきている",
      "diff": [],
-     "cost": 0.0004281
+     "cost": 0.0005462
     }
    ],
    "accepted": true
@@ -7764,12 +7773,12 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000693
+     "cost": 0.00023175
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "きょうはいいひよりだ",
+     "text": "きょうはいーひよりだ",
      "diff": [],
      "cost": 0.000111
     },
@@ -7785,7 +7794,7 @@
      "verdict": "match",
      "text": "きょうはいいひよりだ",
      "diff": [],
-     "cost": 0.00040955
+     "cost": 0.0004502
     }
    ],
    "accepted": true
@@ -7802,9 +7811,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00068025
+     "cost": 0.000699
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7822,16 +7831,10 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "mismatch",
-     "text": "きょうはいいしおりだ",
-     "diff": [
-      [
-       "replace",
-       "ひよ",
-       "しお"
-      ]
-     ],
-     "cost": 0.0003954
+     "verdict": "match",
+     "text": "きょうはいいひよりだ",
+     "diff": [],
+     "cost": 0.0005178
     }
    ],
    "accepted": true
@@ -7848,9 +7851,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00072525
+     "cost": 0.00064275
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7877,7 +7880,7 @@
      "verdict": "match",
      "text": "こばらがすいたときにたべられるようにかばんにおかしをいれている",
      "diff": [],
-     "cost": 0.0004312
+     "cost": 0.0005452
     }
    ],
    "accepted": true
@@ -7894,9 +7897,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00059175
+     "cost": 0.00028725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -7923,7 +7926,7 @@
        ""
       ]
      ],
-     "cost": 0.00042915
+     "cost": 0.0005126
     }
    ],
    "accepted": true
@@ -7947,14 +7950,14 @@
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "つらいときに よりそってくれるひとがいるのは ほんとうに ありがたい",
+     "text": "つらいときによりそってくれるひとがいるのはほんとうにありがたい",
      "diff": [],
-     "cost": 0.00020775
+     "cost": 0.00020025
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "つらいときに よりとってくれる ひとが いるのは ほんとうに ありがたい",
+     "text": "つらいときに よりとってくれる ひとがいるのは ほんとうに ありがたい",
      "diff": [
       [
        "replace",
@@ -7962,14 +7965,14 @@
        "と"
       ]
      ],
-     "cost": 0.0001374
+     "cost": 0.000135
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "つらいときによりそってくれるひとがいるのはほんとうにありがたい",
      "diff": [],
-     "cost": 0.0004604
+     "cost": 0.0005458
     }
    ],
    "accepted": true
@@ -7988,53 +7991,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00023625
-    },
-    {
-     "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "はつかまでにおとどけします",
-     "diff": [],
-     "cost": 0.0001215
-    },
-    {
-     "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "はっかまでに おとどけします",
-     "diff": [
-      [
-       "replace",
-       "つ",
-       "っ"
-      ]
-     ],
-     "cost": 7.86e-05
-    },
-    {
-     "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "はつかまでにおとどけします。",
-     "diff": [],
-     "cost": 0.0007082
-    }
-   ],
-   "accepted": true
-  },
-  {
-   "key": "lite/kanadict/male/047_02934_hatsuka_ex8",
-   "truth": "human: ok",
-   "truth_parsed": [
-    "human",
-    "ok",
-    ""
-   ],
-   "checks": [
-    {
-     "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
-     "diff": [],
-     "cost": 0.0004725
+     "cost": 0.00045375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8061,7 +8018,53 @@
      "verdict": "match",
      "text": "はつかまでにおとどけします",
      "diff": [],
-     "cost": 0.0006434
+     "cost": 0.0006138
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "lite/kanadict/male/047_02934_hatsuka_ex8",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.00043125
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "はつかまでにおとどけします",
+     "diff": [],
+     "cost": 0.0001215
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "はっかまでにおとどけします",
+     "diff": [
+      [
+       "replace",
+       "つ",
+       "っ"
+      ]
+     ],
+     "cost": 7.86e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "はつかまでにおとどけします",
+     "diff": [],
+     "cost": 0.0007988
     }
    ],
    "accepted": true
@@ -8080,20 +8083,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000516
+     "cost": 0.00022725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "ようかぶりにおうた",
-     "diff": [
-      [
-       "replace",
-       "あっ",
-       "おう"
-      ]
-     ],
-     "cost": 0.000105
+     "verdict": "match",
+     "text": "ようかぶりにあった",
+     "diff": [],
+     "cost": 9.75e-05
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8107,7 +8104,7 @@
      "verdict": "match",
      "text": "ようかぶりにあった",
      "diff": [],
-     "cost": 0.00043085
+     "cost": 0.0004966
     }
    ],
    "accepted": true
@@ -8126,7 +8123,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00024975
+     "cost": 0.00054225
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8153,7 +8150,7 @@
      "verdict": "match",
      "text": "つきがみなもにうつってうつくしかった",
      "diff": [],
-     "cost": 0.00053085
+     "cost": 0.0004194
     }
    ],
    "accepted": true
@@ -8172,7 +8169,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00099825
+     "cost": 0.00061575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8199,7 +8196,7 @@
      "verdict": "match",
      "text": "つきぎめちゅうしゃじょうをかりた",
      "diff": [],
-     "cost": 0.0007516
+     "cost": 0.000607
     }
    ],
    "accepted": true
@@ -8218,17 +8215,17 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00033225
+     "cost": 0.000876
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "にせんきゅうねんにかぶけんのでんしかがかんりょうしかみのかぶけんはげんそくとしてはいいしされた",
+     "text": "にせんきゅうねんにかぶけんのでんしかがかんりょうしかみのかぶけんはげんそくとしてはんしされた",
      "diff": [
       [
-       "insert",
-       "",
-       "い"
+       "replace",
+       "い",
+       "ん"
       ]
      ],
      "cost": 0.000279
@@ -8245,7 +8242,7 @@
      "verdict": "match",
      "text": "にせんきゅうねんにかぶけんのでんしかがかんりょうし、かみのかぶけんはげんそくとしてはいしされた。",
      "diff": [],
-     "cost": 0.00051275
+     "cost": 0.0006246
     }
    ],
    "accepted": true
@@ -8264,7 +8261,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007755
+     "cost": 0.000783
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8283,9 +8280,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした",
+     "text": "うりあげがぜんねんよりにじゅっぱーせんとあっぷした。",
      "diff": [],
-     "cost": 0.00101765
+     "cost": 0.0009448
     }
    ],
    "accepted": true
@@ -8302,16 +8299,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0015255
+     "cost": 0.000408
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "さんにんしまい の すえっこ と して そだった かのじょ は いつも あね たち の あと を おいかけていた そう だ いま で は おたがい に ささえあう かんけい に なっている",
+     "text": "さんにんしまいのすえっことしてそだったかのじょはいつもあねたちのあとをおいかけていたそうだいまではおたがいにささえあうかんけいになっている",
      "diff": [],
-     "cost": 0.00042225
+     "cost": 0.000381
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8325,7 +8322,7 @@
      "verdict": "match",
      "text": "さんにんしまいのすえっことしてそだったかのじょはいつもあねたちのあとをおいかけていたそうだ。いまではおたがいにささえあうかんけいになっている。",
      "diff": [],
-     "cost": 0.0006627
+     "cost": 0.0008222
     }
    ],
    "accepted": true
@@ -8344,24 +8341,13 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00027525
+     "cost": 0.00065025
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "らーめんからゆげたちがのぼってとてもおいしそうだった",
-     "diff": [
-      [
-       "delete",
-       "が",
-       ""
-      ],
-      [
-       "insert",
-       "",
-       "が"
-      ]
-     ],
+     "verdict": "match",
+     "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
+     "diff": [],
      "cost": 0.00017925
     },
     {
@@ -8382,10 +8368,10 @@
      "verdict": "match",
      "text": "らーめんからゆげがたちのぼってとてもおいしそうだった",
      "diff": [],
-     "cost": 0.0004131
+     "cost": 0.0004932
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "production/12000/12334_hai_ex1.405c060b.mp3",
@@ -8401,7 +8387,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000228
+     "cost": 0.0005955
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8422,7 +8408,7 @@
      "verdict": "match",
      "text": "はいでこきゅうする",
      "diff": [],
-     "cost": 0.0003529
+     "cost": 0.0004654
     }
    ],
    "accepted": true
@@ -8439,27 +8425,22 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007215
+     "cost": 0.00026775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "らがんしりょくはさいゆうともれえてんさんです",
+     "text": "らがんしりょくはさゆーともれーてんさんです",
      "diff": [
-      [
-       "insert",
-       "",
-       "い"
-      ],
       [
        "replace",
        "03",
        "れえてんさん"
       ]
      ],
-     "cost": 0.00017175
+     "cost": 0.00017925
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8490,7 +8471,7 @@
        "れいてんさん"
       ]
      ],
-     "cost": 0.00094375
+     "cost": 0.0007486
     }
    ],
    "accepted": false
@@ -8509,7 +8490,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00047475
+     "cost": 0.00062475
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8527,16 +8508,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "このけしきは　なんど　みても　あきない",
+     "text": "このけしきは　なんどみても　あきない",
      "diff": [],
-     "cost": 9.78e-05
+     "cost": 9.54e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このけしきは、なんどみてもあきない。",
+     "text": "このけしきはなんどみてもあきない。",
      "diff": [],
-     "cost": 0.0005054
+     "cost": 0.0005776
     }
    ],
    "accepted": true
@@ -8553,16 +8534,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00071925
+     "cost": 0.00067425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "らいげつのパーティーにでるよていですがじかんがあるかどうかわかりません",
+     "text": "らいげつのぱーてぃーにでるよていですがじかんがあるかどうか分かりません",
      "diff": [],
-     "cost": 0.00021
+     "cost": 0.0002175
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8576,7 +8557,7 @@
      "verdict": "match",
      "text": "らいげつのぱーてぃーにでるよていですが、じかんがあるかどうかわかりません。",
      "diff": [],
-     "cost": 0.00047465
+     "cost": 0.0004736
     }
    ],
    "accepted": true
@@ -8593,9 +8574,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0008055
+     "cost": 0.00053175
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8614,9 +8595,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このこうじょうではえいせいかんりがきびしい。",
+     "text": "このこうじょうではえいせいかんりがきびしい",
      "diff": [],
-     "cost": 0.00061785
+     "cost": 0.0004666
     }
    ],
    "accepted": true
@@ -8635,7 +8616,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002715
+     "cost": 0.000669
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8656,7 +8637,7 @@
      "verdict": "match",
      "text": "ふじさんはべつめいふようほうともよばれる",
      "diff": [],
-     "cost": 0.00037065
+     "cost": 0.000441
     }
    ],
    "accepted": true
@@ -8673,9 +8654,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00045675
+     "cost": 0.0002205
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8687,16 +8668,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "たとえば なに",
+     "text": "たとえば なに？",
      "diff": [],
-     "cost": 6.3e-05
+     "cost": 6.54e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "たとえばなに？",
      "diff": [],
-     "cost": 0.0003398
+     "cost": 0.0004944
     }
    ],
    "accepted": true
@@ -8712,40 +8693,34 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "verdict": "n/a",
+     "text": "```json\n{\"differences\": [{\"expected\": \"しろうお\", \"heard\": \"しろ魚 (しろうお / しろうお)\"}], \"match\": false, \"differences\": [{\"expected\": \"しろうお\", \"heard\": \"しろうお (actually pronounced しろうお with small pause / said しろうおー)\"}]}\n```\n\nWait, let's re-listen carefully:\nThe speaker says: \"しろうおは (shirouowa) はるがしゅんだ (harugashunda)\"\nWait, did she say \"しろうおは\"?\nAudio: \"しろうおは　はるがしゅんだ\" -> [si ɾo ɯ o wa ha ɾɯ ɡa ɕɯɴ da]\nWait, did she say \"しろうお\"? \"si ro u o wa\"\nWait, does it sound like \"しろうお\"?\n00:00: しろうおは (shi-ro-u-o-wa)\nWait, let's listen closely to the first word:\n\"しろうおは\" -> [ɕi ɾoː o wa]? Or [ɕi ɾo ɯ o wa]?\nWait: \"しろうおは\" -> Sounds completely normal: \"しろうおは、春が旬だ。\"\nWait, is there any difference?\nIntended: しろうおわはるがしゅんだ。\nSpeaker: しろうおわはるがしゅんだ。\nEverything matches.\n\nLet's double-check:\n{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00095625
+     "cost": 0.00148875
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "しろ魚は春がしゅんだ",
-     "diff": [
-      [
-       "replace",
-       "素魚",
-       "しろ魚"
-      ]
-     ],
-     "cost": 0.00012825
+     "verdict": "match",
+     "text": "しろうおははるがしゅんだ",
+     "diff": [],
+     "cost": 0.00013575
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "しろうおは　はるが　しゅんだ",
+     "text": "しろうおは　はるが　しゅん　だ",
      "diff": [],
-     "cost": 9.12e-05
+     "cost": 9.36e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "しろうおははるがしゅんだ",
+     "text": "しろうおははるがしゅんだ。",
      "diff": [],
-     "cost": 0.00074755
+     "cost": 0.000927
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/32000/32456_kabaaryoku_ex3.501a7e37.mp3",
@@ -8759,16 +8734,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00201225
+     "cost": 0.0025035
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "うすづきなのにかばーりょくがあるのでまいにちのけしょうにつかいやすい",
+     "text": "うすづきなのにカバーりょくがあるのでまいにちのけしょうにつかいやすい",
      "diff": [],
-     "cost": 0.0002205
+     "cost": 0.000213
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8782,7 +8757,7 @@
      "verdict": "match",
      "text": "うすづきなのにかばーりょくがあるのでまいにちのけしょうにつかいやすい",
      "diff": [],
-     "cost": 0.00046145
+     "cost": 0.0005672
     }
    ],
    "accepted": true
@@ -8814,7 +8789,7 @@
        "わ"
       ]
      ],
-     "cost": 0.00025725
+     "cost": 0.000261
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -8828,7 +8803,7 @@
      "verdict": "match",
      "text": "このきょくはもともとぴあのきょくだったが、のちにかんげんがくにへんきょくされた。",
      "diff": [],
-     "cost": 0.0004937
+     "cost": 0.0006216
     }
    ],
    "accepted": true
@@ -8845,21 +8820,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00062625
+     "cost": 0.00069
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "あたらしいちじわけんみんのきたいをあつめている",
-     "diff": [
-      [
-       "replace",
-       "は",
-       "わ"
-      ]
-     ],
+     "text": "あたらしいちじはけんみんのきたいをあつめている",
+     "diff": [],
      "cost": 0.000174
     },
     {
@@ -8874,7 +8843,7 @@
      "verdict": "match",
      "text": "あたらしいちじはけんみんのきたいをあつめている",
      "diff": [],
-     "cost": 0.00057005
+     "cost": 0.000527
     }
    ],
    "accepted": true
@@ -8890,16 +8859,10 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "```json\n{\"differences\": [{\"expected\": \"ばりぞうごん\", \"heard\": \"ばりぞんごん\"}], \"match\": false}\n```",
-     "diff": [
-      [
-       "replace",
-       "ばりぞうごん",
-       "ばりぞんごん"
-      ]
-     ],
-     "cost": 0.001665
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.00026625
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8917,24 +8880,13 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "mismatch",
-     "text": "ねっとじょうには、わるいぞうごがあふれている。",
-     "diff": [
-      [
-       "replace",
-       "ばり",
-       "わるい"
-      ],
-      [
-       "delete",
-       "ん",
-       ""
-      ]
-     ],
-     "cost": 0.0008648
+     "verdict": "match",
+     "text": "ねっとじょうには、ばりぞうごんがあふれている。",
+     "diff": [],
+     "cost": 0.0010112
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "production/24000/24009_yuiitsusei_ex3.23140276.mp3",
@@ -8947,10 +8899,16 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.00029925
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ゆいいつせい\", \"heard\": \"ゆいつせい\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ゆいいつせい",
+       "ゆいつせい"
+      ]
+     ],
+     "cost": 0.0014655
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -8968,7 +8926,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "でーたべーす では あいでぃー の ゆういつせい を ほしょう する ひつよう が ある",
+     "text": "でーたべーすでは　あいでぃーの　ゆういつせいを　ほしょうする　ひつようが　ある",
      "diff": [
       [
        "replace",
@@ -8981,7 +8939,7 @@
        "う"
       ]
      ],
-     "cost": 0.0001542
+     "cost": 0.0001518
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -8994,7 +8952,7 @@
        "あいでぃい"
       ]
      ],
-     "cost": 0.0004685
+     "cost": 0.0006008
     }
    ],
    "accepted": false
@@ -9013,14 +8971,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00095625
+     "cost": 0.000285
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "にんげんの こっかくは にひゃっこ いじょうの ほねから なる",
-     "diff": [],
-     "cost": 0.00021075
+     "verdict": "mismatch",
+     "text": "にんげんのこっかくはにひゃっかいじょうのほねからなる",
+     "diff": [
+      [
+       "replace",
+       "こ",
+       "か"
+      ]
+     ],
+     "cost": 0.00020325
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9034,7 +8998,7 @@
      "verdict": "match",
      "text": "にんげんのこっかくはにひゃっこいじょうのほねからなる",
      "diff": [],
-     "cost": 0.00069045
+     "cost": 0.0005304
     }
    ],
    "accepted": true
@@ -9051,22 +9015,22 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00138375
+     "cost": 0.00138
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "はじめてのかいがいりょこうだ",
+     "verdict": "match",
+     "text": "しょめての かいがい りょこおだ",
      "diff": [
       [
        "replace",
-       "しょ",
-       "はじ"
+       "う",
+       "お"
       ]
      ],
-     "cost": 0.0001215
+     "cost": 0.000129
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9086,10 +9050,10 @@
        "はじ"
       ]
      ],
-     "cost": 0.00048545
+     "cost": 0.0008638
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "production/32000/32362_kouansha_ex1.83566831.mp3",
@@ -9103,15 +9067,21 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0005715
+     "cost": 0.000249
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "このげーむのこうあんしゃはだれですか",
-     "diff": [],
+     "text": "このげーむのこうあんしゃわだれですか",
+     "diff": [
+      [
+       "replace",
+       "は",
+       "わ"
+      ]
+     ],
      "cost": 0.00014475
     },
     {
@@ -9126,7 +9096,7 @@
      "verdict": "match",
      "text": "このげーむのこうあんしゃはだれですか？",
      "diff": [],
-     "cost": 0.00046505
+     "cost": 0.0010382
     }
    ],
    "accepted": true
@@ -9145,7 +9115,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00053325
+     "cost": 0.00055575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9163,16 +9133,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "じれったい はなしかた だな",
+     "text": "じれったい はなしかただな",
      "diff": [],
-     "cost": 8.1e-05
+     "cost": 7.86e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "じれったいはなしかただな",
      "diff": [],
-     "cost": 0.0004338
+     "cost": 0.000545
     }
    ],
    "accepted": true
@@ -9197,34 +9167,28 @@
        "かんれんがいしゃ"
       ]
      ],
-     "cost": 0.00031425
+     "cost": 0.00097425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "かんれんがいしゃではたらいている",
-     "diff": [
-      [
-       "replace",
-       "か",
-       "が"
-      ]
-     ],
+     "verdict": "match",
+     "text": "かんれんかいしゃではたらいている",
+     "diff": [],
      "cost": 0.0001215
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "かんれんかいしゃで はたらいている",
+     "text": "かんれんかいしゃで　はたらいている",
      "diff": [],
-     "cost": 8.7e-05
+     "cost": 8.94e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "かんれんかいしゃではたらいている",
      "diff": [],
-     "cost": 0.00070005
+     "cost": 0.0008636
     }
    ],
    "accepted": false
@@ -9241,15 +9205,21 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.000234
+     "cost": 0.00050025
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "わかりやすいだいやぐらむ",
-     "diff": [],
+     "verdict": "mismatch",
+     "text": "わかりやすいだいあぐらむ",
+     "diff": [
+      [
+       "replace",
+       "や",
+       "あ"
+      ]
+     ],
      "cost": 0.0001155
     },
     {
@@ -9270,10 +9240,10 @@
        "あ"
       ]
      ],
-     "cost": 0.0005634
+     "cost": 0.000875
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/04000/04128_tatoe_ex10.c92535cf.mp3",
@@ -9289,7 +9259,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0006225
+     "cost": 0.00084375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9310,7 +9280,7 @@
      "verdict": "match",
      "text": "たとえじかんがかかってもさいごまでじぶんのちからでやりたい",
      "diff": [],
-     "cost": 0.00042815
+     "cost": 0.0005414
     }
    ],
    "accepted": true
@@ -9327,22 +9297,22 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00102675
+     "cost": 0.00026925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "びんめいはJLさんまるごです",
+     "text": "びんめいは じぇいえーる さんまるご です",
      "diff": [
       [
        "replace",
        "JL305",
-       "じぇええるさんまるご"
+       "じぇいええるさんまるご"
       ]
      ],
-     "cost": 0.0001545
+     "cost": 0.00017325
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9365,7 +9335,7 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "びんめいはジェイエルさんまるごです。",
+     "text": "びんめいは じぇいえる さんまるごです。",
      "diff": [
       [
        "replace",
@@ -9373,7 +9343,7 @@
        "じぇいえるさんまるご"
       ]
      ],
-     "cost": 0.00073915
+     "cost": 0.0011958
     }
    ],
    "accepted": false
@@ -9389,10 +9359,16 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
-     "diff": [],
-     "cost": 0.0009105
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"あとさんじゅっぷんでおわる。\", \"heard\": \"あとさんじっぷんでおわる。\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "あとさんじゅっぷんでおわる。",
+       "あとさんじっぷんでおわる。"
+      ]
+     ],
+     "cost": 0.00098925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9413,10 +9389,10 @@
      "verdict": "match",
      "text": "あとさんじゅっぷんでおわる。",
      "diff": [],
-     "cost": 0.00060705
+     "cost": 0.0007992
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/26000/26068_gaiaku_ex3.28b23bc5.mp3",
@@ -9430,9 +9406,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0006195
+     "cost": 0.0003345
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9450,7 +9426,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "えすえぬえすの ひぼうちゅうしょうは しゃかいにとって おおきながいやくである と してきされている",
+     "text": "えすえぬえすの ひぼうちゅうしょうは しゃかいにとって おおきながいやくであると してきされている",
      "diff": [
       [
        "replace",
@@ -9467,10 +9443,21 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "SNSの誹謗中傷は、社会にとって大きな害悪であると指摘されている。",
-     "diff": [],
-     "cost": 0.0005035
+     "verdict": "mismatch",
+     "text": "えすえぬえすのひぼうちゅうしょうはしゃかいにとっておおきながいやくであるとしてきされている",
+     "diff": [
+      [
+       "replace",
+       "SNS",
+       "えすえぬえす"
+      ],
+      [
+       "replace",
+       "あ",
+       "や"
+      ]
+     ],
+     "cost": 0.0006478
     }
    ],
    "accepted": false
@@ -9487,9 +9474,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000396
+     "cost": 0.0002235
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9507,10 +9494,16 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "match",
-     "text": "すずきがつれた",
-     "diff": [],
-     "cost": 0.000438
+     "verdict": "mismatch",
+     "text": "すずきなつれた",
+     "diff": [
+      [
+       "replace",
+       "が",
+       "な"
+      ]
+     ],
+     "cost": 0.0007206
     }
    ],
    "accepted": true
@@ -9527,16 +9520,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00048075
+     "cost": 0.00044325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
      "text": "もうすこしまってください",
      "diff": [],
-     "cost": 0.00011025
+     "cost": 0.000114
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9550,7 +9543,7 @@
      "verdict": "match",
      "text": "もうすこしまってください",
      "diff": [],
-     "cost": 0.00041655
+     "cost": 0.0003636
     }
    ],
    "accepted": true
@@ -9569,7 +9562,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.000567
+     "cost": 0.000657
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9590,7 +9583,7 @@
      "verdict": "match",
      "text": "バスをおりる",
      "diff": [],
-     "cost": 0.00047345
+     "cost": 0.0005394
     }
    ],
    "accepted": true
@@ -9607,9 +9600,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00058575
+     "cost": 0.000432
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9630,7 +9623,7 @@
      "verdict": "match",
      "text": "こくちぎむがある",
      "diff": [],
-     "cost": 0.0003388
+     "cost": 0.0005982
     }
    ],
    "accepted": true
@@ -9649,14 +9642,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00051375
+     "cost": 0.00039
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "さあはじめましょう",
-     "diff": [],
-     "cost": 9.825e-05
+     "verdict": "mismatch",
+     "text": "さはじめましょう",
+     "diff": [
+      [
+       "delete",
+       "あ",
+       ""
+      ]
+     ],
+     "cost": 9.45e-05
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9696,10 +9695,10 @@
      "verdict": "match",
      "text": "さあ、はじめましょう。",
      "diff": [],
-     "cost": 0.00041565
+     "cost": 0.0005328
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/32000/32334_hiyodori_ex3.3f86ebc5.mp3",
@@ -9713,27 +9712,22 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.000333
+     "cost": 0.000723
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "ひよどりわぴーよとおおきなこえでなくのですかたがみえなくてもすぐわかる",
+     "verdict": "match",
+     "text": "ひよどりわ ぴーよ と おおきな こえ で なく ので すがた が みえなく て も すぐ わかる",
      "diff": [
       [
        "replace",
        "は",
        "わ"
-      ],
-      [
-       "replace",
-       "が",
-       "か"
       ]
      ],
-     "cost": 0.00026325
+     "cost": 0.0002895
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -9747,7 +9741,7 @@
      "verdict": "match",
      "text": "ひよどりはぴいよとおおきなこえでなくので、すがたがみえなくてもすぐわかる。",
      "diff": [],
-     "cost": 0.00051165
+     "cost": 0.000643
     }
    ],
    "accepted": true
@@ -9766,7 +9760,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00023775
+     "cost": 0.00050775
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9787,7 +9781,7 @@
      "verdict": "match",
      "text": "せきたんをさいくつする",
      "diff": [],
-     "cost": 0.0004105
+     "cost": 0.0004962
     }
    ],
    "accepted": true
@@ -9806,19 +9800,12 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00081825
+     "cost": 0.00027825
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "しゅうにゅう と ししゅつ の バランス を かんがえて せいかつ して いる",
-     "diff": [],
-     "cost": 0.00021075
-    },
-    {
-     "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "しゅうにゅう と ししつ の ばらんす を かんがえて せいかつ している",
+     "text": "しゅうにゅうとししつのバランスをかんがえてせいかつしている",
      "diff": [
       [
        "delete",
@@ -9826,7 +9813,20 @@
        ""
       ]
      ],
-     "cost": 0.0001404
+     "cost": 0.00018075
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "しゅうにゅうとししつのばらんすをかんがえてせいかつしている",
+     "diff": [
+      [
+       "delete",
+       "ゅ",
+       ""
+      ]
+     ],
+     "cost": 0.0001284
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -9839,7 +9839,7 @@
        ""
       ]
      ],
-     "cost": 0.0004556
+     "cost": 0.0007856
     }
    ],
    "accepted": false
@@ -9856,9 +9856,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00023625
+     "cost": 0.00042
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9877,9 +9877,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "ちゃいろいいぬがいる",
+     "text": "ちゃいろいいぬがいる。",
      "diff": [],
-     "cost": 0.0008165
+     "cost": 0.0005674
     }
    ],
    "accepted": true
@@ -9903,23 +9903,29 @@
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "にじますをつった",
-     "diff": [],
-     "cost": 0.00010425
+     "text": "にじますおつった",
+     "diff": [
+      [
+       "replace",
+       "を",
+       "お"
+      ]
+     ],
+     "cost": 0.000108
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "にじますをつった",
+     "text": "にじますを つった",
      "diff": [],
-     "cost": 6.78e-05
+     "cost": 7.02e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "にじますをつった",
      "diff": [],
-     "cost": 0.0003245
+     "cost": 0.0005102
     }
    ],
    "accepted": true
@@ -9938,7 +9944,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00041325
+     "cost": 0.00022575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -9949,17 +9955,17 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "match",
-     "text": "あちらに きいて ください",
+     "verdict": "n/a",
+     "text": "わかりました。音声を再生してください。",
      "diff": [],
-     "cost": 7.08e-05
+     "cost": 7.8e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "あちらにきいてください",
      "diff": [],
-     "cost": 0.00041165
+     "cost": 0.000503
     }
    ],
    "accepted": true
@@ -9978,20 +9984,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002595
+     "cost": 0.00054825
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "かれわなにもしらないかのよう にわらった",
+     "verdict": "mismatch",
+     "text": "かれはなにもしらないかのようによらった",
      "diff": [
       [
        "replace",
-       "は",
-       "わ"
+       "わ",
+       "よ"
       ]
      ],
-     "cost": 0.0001515
+     "cost": 0.00014775
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10005,7 +10011,7 @@
      "verdict": "match",
      "text": "かれはなにもしらないかのようにわらった。",
      "diff": [],
-     "cost": 0.0005621
+     "cost": 0.0007826
     }
    ],
    "accepted": true
@@ -10021,10 +10027,16 @@
    "checks": [
     {
      "name": "pcompare:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
-     "diff": [],
-     "cost": 0.0040665
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"OR\", \"heard\": \"おーあー\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "OR",
+       "おーあー"
+      ]
+     ],
+     "cost": 0.002559
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10041,29 +10053,28 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "おわかいろは　ろんりわ　を　しゅつりょく　する",
-     "diff": [
-      [
-       "replace",
-       "OR",
-       "おわ"
-      ]
-     ],
-     "cost": 0.000111
+     "verdict": "n/a",
+     "text": "わかりました。音声を聞いて、そのままひらがなで書き起こします。音声を再生してください。",
+     "diff": [],
+     "cost": 0.0001326
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "おわかいろはろんりわをしゅつりょくする",
+     "text": "おわかいろはろんりわをしつりょくする",
      "diff": [
       [
        "replace",
        "OR",
        "おわ"
+      ],
+      [
+       "delete",
+       "ゅ",
+       ""
       ]
      ],
-     "cost": 0.00099245
+     "cost": 0.001114
     }
    ],
    "accepted": false
@@ -10080,16 +10091,16 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00107625
+     "cost": 0.00063
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "きせいによってメディアがきょせいされてはならない",
+     "text": "きせいに　よって　メディアが　きょせいされては　ならない",
      "diff": [],
-     "cost": 0.00015825
+     "cost": 0.0002145
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10100,16 +10111,10 @@
     },
     {
      "name": "kana:thinkingmachines/inkling",
-     "verdict": "mismatch",
-     "text": "きせいによってメディアがきょうせいされてはならない。",
-     "diff": [
-      [
-       "insert",
-       "",
-       "う"
-      ]
-     ],
-     "cost": 0.00093355
+     "verdict": "match",
+     "text": "きせいによってめでぃあがきょせいされてはならない",
+     "diff": [],
+     "cost": 0.0005258
     }
    ],
    "accepted": true
@@ -10128,17 +10133,17 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00029775
+     "cost": 0.000924
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "mismatch",
-     "text": "かんきょうしょうはねっちゅうしょうへのちゅういをとびかけている",
+     "text": "かんきょうしょうはねっちゅうしょうへのちゅういをおよびかけている",
      "diff": [
       [
-       "replace",
-       "よ",
-       "と"
+       "insert",
+       "",
+       "お"
       ]
      ],
      "cost": 0.00020625
@@ -10155,7 +10160,7 @@
      "verdict": "match",
      "text": "かんきょうしょうはねっちゅうしょうへのちゅういをよびかけている",
      "diff": [],
-     "cost": 0.00043815
+     "cost": 0.0004434
     }
    ],
    "accepted": true
@@ -10174,7 +10179,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00065925
+     "cost": 0.00046425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10207,7 +10212,7 @@
      "verdict": "match",
      "text": "てがひやっこいね",
      "diff": [],
-     "cost": 0.0003317
+     "cost": 0.0005194
     }
    ],
    "accepted": false
@@ -10230,27 +10235,33 @@
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "このぶんのしゅうしょくかんけいをせつめいしてください",
-     "diff": [],
-     "cost": 0.0001755
+     "verdict": "mismatch",
+     "text": "このぶんのしゅうしょくかんけいをおせつめいしてください",
+     "diff": [
+      [
+       "insert",
+       "",
+       "お"
+      ]
+     ],
+     "cost": 0.00017925
     },
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "n/a",
-     "text": "申し訳ありませんが、音声を聞くことはできません。音声の内容を文字に起こすことはできないため、別の方法でお手伝いできることがあれば教えてください。",
+     "text": "かしこまりました。音声を再生していただければ、その内容をひらがなで正確に書き起こします。準備ができましたら、音声をお聞かせください。",
      "diff": [],
-     "cost": 0.0001818
+     "cost": 0.0001794
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "このぶんのしゅうしょくかんけいをせつめいしてください。",
+     "text": "このぶんのしゅうしょくかんけいをせつめいしてください",
      "diff": [],
-     "cost": 0.00045365
+     "cost": 0.0003834
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/00500/00568_oriru_ex7.3dc65cba.mp3",
@@ -10266,19 +10277,13 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.000432
+     "cost": 0.00058575
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "やまをおおりました",
-     "diff": [
-      [
-       "insert",
-       "",
-       "お"
-      ]
-     ],
+     "verdict": "match",
+     "text": "やまをおりました",
+     "diff": [],
      "cost": 9.6e-05
     },
     {
@@ -10293,7 +10298,7 @@
      "verdict": "match",
      "text": "やまをおりました",
      "diff": [],
-     "cost": 0.00033165
+     "cost": 0.0006542
     }
    ],
    "accepted": true
@@ -10310,9 +10315,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0007755
+     "cost": 0.000948
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10339,7 +10344,7 @@
      "verdict": "match",
      "text": "ますせきのちけっとはたかい",
      "diff": [],
-     "cost": 0.0007497
+     "cost": 0.00131
     }
    ],
    "accepted": true
@@ -10358,7 +10363,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000231
+     "cost": 0.000666
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10379,7 +10384,7 @@
      "verdict": "match",
      "text": "しゃいんにしゅうちする",
      "diff": [],
-     "cost": 0.000525
+     "cost": 0.0004828
     }
    ],
    "accepted": true
@@ -10398,20 +10403,20 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000243
+     "cost": 0.00056925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "match",
-     "text": "わたしわおよぐのがだめです",
+     "verdict": "mismatch",
+     "text": "わたしはおよぐのがためです",
      "diff": [
       [
        "replace",
-       "は",
-       "わ"
+       "だ",
+       "た"
       ]
      ],
-     "cost": 0.00012825
+     "cost": 0.00012075
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10425,7 +10430,7 @@
      "verdict": "match",
      "text": "わたしはおよぐのがだめです",
      "diff": [],
-     "cost": 0.00046815
+     "cost": 0.0005822
     }
    ],
    "accepted": true
@@ -10444,14 +10449,14 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0005955
+     "cost": 0.00082425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "しょうなんに いったら しらすどんを たべたい",
+     "text": "しょうなんにいったらしらすどんをたべたい",
      "diff": [],
-     "cost": 0.0001485
+     "cost": 0.00014475
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10463,9 +10468,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "しょうなんにいったら、しらすどんをたべたい",
+     "text": "しょうなんにいったら、しらすどんをたべたい。",
      "diff": [],
-     "cost": 0.00045285
+     "cost": 0.000763
     }
    ],
    "accepted": true
@@ -10484,7 +10489,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00072975
+     "cost": 0.00071475
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10502,20 +10507,15 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "しーおーつーの はいしつりょうを さくげんする ひつようが ある",
+     "text": "しーおーつー の はいしゅつりょう を さくげん する ひつよう が ある",
      "diff": [
       [
        "replace",
        "CO2",
        "しいおおつう"
-      ],
-      [
-       "delete",
-       "ゅ",
-       ""
       ]
      ],
-     "cost": 0.0001296
+     "cost": 0.0001344
     },
     {
      "name": "kana:thinkingmachines/inkling",
@@ -10528,7 +10528,7 @@
        "しいおおつう"
       ]
      ],
-     "cost": 0.0015927
+     "cost": 0.0012046
     }
    ],
    "accepted": false
@@ -10545,9 +10545,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000567
+     "cost": 0.00056325
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10568,7 +10568,7 @@
      "verdict": "match",
      "text": "てんどんにあなごのてんぷらがのっている",
      "diff": [],
-     "cost": 0.00039295
+     "cost": 0.0011736
     }
    ],
    "accepted": true
@@ -10587,7 +10587,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0010485
+     "cost": 0.00081975
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10599,16 +10599,16 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "くらす に じゅうろく にん の がくせい が います",
+     "text": "くらす に じゅうろくにん の がくせい が います",
      "diff": [],
      "cost": 0.0001098
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "くらすにじゅうろくにんのがくせいがいます",
+     "text": "くらすにじゅうろくにんのがくせいがいます。",
      "diff": [],
-     "cost": 0.00039595
+     "cost": 0.0006972
     }
    ],
    "accepted": true
@@ -10632,25 +10632,9 @@
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "らいげつかいしゃにぜーむちょーさがくるよてーだ",
-     "diff": [
-      [
-       "replace",
-       "い",
-       "え"
-      ],
-      [
-       "replace",
-       "う",
-       "お"
-      ],
-      [
-       "replace",
-       "い",
-       "え"
-      ]
-     ],
-     "cost": 0.0001845
+     "text": "らいげつかいしゃにぜいむちょうさがくるよていだ",
+     "diff": [],
+     "cost": 0.00017625
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10670,7 +10654,7 @@
      "verdict": "match",
      "text": "らいげつ、かいしゃにぜいむちょうさがくるよていだ。",
      "diff": [],
-     "cost": 0.00042225
+     "cost": 0.0005046
     }
    ],
    "accepted": true
@@ -10689,7 +10673,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.000366
+     "cost": 0.0011385
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10701,14 +10685,14 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "かのじょのしゅちょうには せっとくりょくが ある データにもとづいて ろんりてきにはなすので はんろんするのが むずかしい",
+     "text": "かのじょの しゅちょうには せっとくりょくが ある データに もとづいて ろんりてきに はなすので はんろん するのが むずかしい",
      "diff": [],
-     "cost": 0.0002022
+     "cost": 0.0002142
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "mismatch",
-     "text": "かのじょのしちょうにはせっとくりょくがある。でーたにもとづいてろんりてきにはなすので、はんろんするのがむずかしい。",
+     "text": "かのじょのしちょうにはせっとくりょくがある。でーたにもとづいてろんりてきにはなすのではんろんするのがむずかしい。",
      "diff": [
       [
        "delete",
@@ -10716,7 +10700,7 @@
        ""
       ]
      ],
-     "cost": 0.0005822
+     "cost": 0.0006992
     }
    ],
    "accepted": true
@@ -10735,14 +10719,14 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00037875
+     "cost": 0.00045
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "あたらしいみずぎをかった",
+     "text": "あたらしい みずぎ を かった",
      "diff": [],
-     "cost": 0.00011175
+     "cost": 0.0001155
     },
     {
      "name": "kana:openai/gpt-audio-mini",
@@ -10754,9 +10738,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "あたらしいみずぎをかった。",
+     "text": "あたらしいみずぎをかった",
      "diff": [],
-     "cost": 0.0003974
+     "cost": 0.0004302
     }
    ],
    "accepted": true
@@ -10773,30 +10757,30 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00022725
+     "cost": 0.000246
     },
     {
      "name": "kana:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "ただしいこたえをえらんでください",
+     "text": "ただしい こたえ を えらんで ください",
      "diff": [],
      "cost": 0.00013425
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "match",
-     "text": "ただしい こたえ を えらんで ください",
+     "verdict": "n/a",
+     "text": "わかりました。音声を再生してください。",
      "diff": [],
-     "cost": 9.3e-05
+     "cost": 8.34e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "ただしいこたえをえらんでください。",
+     "text": "ただしいこたえをえらんでください",
      "diff": [],
-     "cost": 0.00052685
+     "cost": 0.0005896
     }
    ],
    "accepted": true
@@ -10815,7 +10799,7 @@
      "verdict": "match",
      "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00072675
+     "cost": 0.00074175
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10842,7 +10826,7 @@
      "verdict": "match",
      "text": "あさはくもがおおかったですが、ごごからはれてとてもきもちがいいてんきになりました。",
      "diff": [],
-     "cost": 0.00046825
+     "cost": 0.0005948
     }
    ],
    "accepted": true
@@ -10861,7 +10845,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0005205
+     "cost": 0.00024675
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10872,23 +10856,17 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "mismatch",
-     "text": "すたまちのふんいきがすきだ",
-     "diff": [
-      [
-       "replace",
-       "し",
-       "す"
-      ]
-     ],
-     "cost": 8.88e-05
+     "verdict": "n/a",
+     "text": "すみませんが、音声を聞くことはできません。もし内容をテキストで教えていただければ、そのテキストをひらがなで書き起こすことができます。",
+     "diff": [],
+     "cost": 0.000168
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "したまちのふんいきがすきだ",
      "diff": [],
-     "cost": 0.0005319
+     "cost": 0.0006458
     }
    ],
    "accepted": true
@@ -10905,9 +10883,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00054225
+     "cost": 0.00052725
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10919,7 +10897,7 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "mismatch",
-     "text": "ばいすぽっとを　さがす",
+     "text": "ばいすぽっとをさがす",
      "diff": [
       [
        "replace",
@@ -10927,14 +10905,14 @@
        "い"
       ]
      ],
-     "cost": 7.86e-05
+     "cost": 7.62e-05
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "バエスポットをさがす",
+     "text": "ばえすぽっとをさがす",
      "diff": [],
-     "cost": 0.00053
+     "cost": 0.0004638
     }
    ],
    "accepted": true
@@ -10951,9 +10929,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.00022425
+     "cost": 0.00061425
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -10964,9 +10942,15 @@
     },
     {
      "name": "kana:openai/gpt-audio-mini",
-     "verdict": "match",
-     "text": "ぎゃくこうかに なった",
-     "diff": [],
+     "verdict": "mismatch",
+     "text": "ぎゃっこうかに なった",
+     "diff": [
+      [
+       "replace",
+       "く",
+       "っ"
+      ]
+     ],
      "cost": 7.02e-05
     },
     {
@@ -10980,10 +10964,10 @@
        "っ"
       ]
      ],
-     "cost": 0.00042585
+     "cost": 0.0005506
     }
    ],
-   "accepted": true
+   "accepted": false
   },
   {
    "key": "production/11500/11842_fukitobu_ex5.ee059670.mp3",
@@ -10999,7 +10983,7 @@
      "verdict": "match",
      "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.0002655
+     "cost": 0.00083925
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -11018,9 +11002,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "こどものえがおをみたらつかれがふきとんだ",
+     "text": "こどものえがおをみたら、つかれがふきとんだ。",
      "diff": [],
-     "cost": 0.00038285
+     "cost": 0.0012212
     }
    ],
    "accepted": true
@@ -11037,9 +11021,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "text": "{\"differences\": [], \"match\": true}",
      "diff": [],
-     "cost": 0.000483
+     "cost": 0.0004455
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -11058,9 +11042,9 @@
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
-     "text": "ごごいちじにあいましょう",
+     "text": "ごごいちじにあいましょう。",
      "diff": [],
-     "cost": 0.00081365
+     "cost": 0.0005044
     }
    ],
    "accepted": true
@@ -11077,21 +11061,15 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
      "cost": 0.0005955
     },
     {
      "name": "kana:google/gemini-3.8-flash",
-     "verdict": "mismatch",
-     "text": "ししゃもをやっ",
-     "diff": [
-      [
-       "replace",
-       "く",
-       "っ"
-      ]
-     ],
+     "verdict": "match",
+     "text": "ししゃもをやく",
+     "diff": [],
      "cost": 0.00010125
     },
     {
@@ -11112,10 +11090,10 @@
        "おお"
       ]
      ],
-     "cost": 0.00037415
+     "cost": 0.0005266
     }
    ],
-   "accepted": false
+   "accepted": true
   },
   {
    "key": "production/04000/04128_tatoe_ex9.8d1582ef.mp3",
@@ -11129,9 +11107,9 @@
     {
      "name": "pcompare:google/gemini-3.8-flash",
      "verdict": "match",
-     "text": "{\"differences\": [], \"match\": true}",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
      "diff": [],
-     "cost": 0.00056625
+     "cost": 0.00027375
     },
     {
      "name": "kana:google/gemini-3.8-flash",
@@ -11143,19 +11121,1672 @@
     {
      "name": "kana:openai/gpt-audio-mini",
      "verdict": "match",
-     "text": "たとえ むずかしくても ちょうせん する かちは ある",
+     "text": "たとえ むずかしくても ちょうせん する かち は ある",
      "diff": [],
-     "cost": 0.0001158
+     "cost": 0.0001182
     },
     {
      "name": "kana:thinkingmachines/inkling",
      "verdict": "match",
      "text": "たとえむずかしくてもちょうせんするかちはある",
      "diff": [],
-     "cost": 0.00052145
+     "cost": 0.000707
     }
    ],
    "accepted": true
+  },
+  {
+   "key": "production/05000/05308_mendokusai_ex1.4f948b54.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"めんどうくさい\", \"heard\": \"めんどうくさ\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "めんどうくさい",
+       "めんどうくさ"
+      ]
+     ],
+     "cost": 0.0003075
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "りょうりするのがめんどくさい",
+     "diff": [
+      [
+       "delete",
+       "う",
+       ""
+      ]
+     ],
+     "cost": 0.00012225
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "りょうり する の が めんどくさい",
+     "diff": [
+      [
+       "delete",
+       "う",
+       ""
+      ]
+     ],
+     "cost": 8.7e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "りょうりするのがめんどくさい",
+     "diff": [
+      [
+       "delete",
+       "う",
+       ""
+      ]
+     ],
+     "cost": 0.0004436
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/12000/12464_komoji_ex5.d1a2e1bf.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"「っ」\",\n      \"heard\": \"ちいさいつ\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "diff": [
+      [
+       "replace",
+       "「っ」",
+       "ちいさいつ"
+      ]
+     ],
+     "cost": 0.0017235
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "ちいさいつはこもじのつでそくおんをあらわす",
+     "diff": [
+      [
+       "replace",
+       "っ",
+       "ちいさいつ"
+      ]
+     ],
+     "cost": 0.00019725
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "n/a",
+     "text": "申し訳ありませんが、音声を聞くことはできません。音声の内容を文字に起こすことはできないため、別の方法でお手伝いできることがあれば教えてください。",
+     "diff": [],
+     "cost": 0.0001842
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "ちいさいつはこもじのつでそくおんをあらわす",
+     "diff": [
+      [
+       "replace",
+       "っ",
+       "ちいさいつ"
+      ]
+     ],
+     "cost": 0.0005118
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/13000/13428_enmoku_ex3.5a40bbf9.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"ベートーヴェン\",\n      \"heard\": \"ベートーベン\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.001605
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "こんさーとのえんもくにはべーとーべんのこうきょうきょくがふくまれていた",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0002505
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "こんさーとの えんもくには べーとーべんの こうきょうきょくが ふくまれていた",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0001494
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "コンサートの演目にはベートーベンの交響曲が含まれていた",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.000422
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/18000/18025_koukyoukyoku_ex1.e36b9895.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ベートーヴェン\", \"heard\": \"ベートーベン\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.00032025
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんのこうきょうきょくだいきゅうばん",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "9",
+       "きゅう"
+      ]
+     ],
+     "cost": 0.000165
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべん の こうきょうきょく だい きゅうばん",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "9",
+       "きゅう"
+      ]
+     ],
+     "cost": 0.0001128
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べーとーべんのこうきょうきょくだいきゅうばん",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "9",
+       "きゅう"
+      ]
+     ],
+     "cost": 0.0007704
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/15000/15254_fumetsu_ex3.3b091126.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ベートーヴェン\", \"heard\": \"ベートーベン\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.00191775
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんのおんがくはじだいおこえてひとびとにあいされるふめつのげいじゅつだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "を",
+       "お"
+      ]
+     ],
+     "cost": 0.0002775
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべんの おんがくは じだいを こえて ひとびとに あいされる ふめつの げいじゅつだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0001812
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "めいとうべんのおんがくはじだいをこえてひとびとにあいされるふめつのげいじゅつだ",
+     "diff": [
+      [
+       "insert",
+       "",
+       "めいとう"
+      ],
+      [
+       "delete",
+       "えとおゔぇ",
+       ""
+      ]
+     ],
+     "cost": 0.000662
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/22000/22214_reikan_ex6.1aacff5e.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"ベートーヴェン\",\n      \"heard\": \"ベートーベン\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.001926
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんはしぜんのなかからおんがくのれいかんをうけたといわれている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.00024525
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべん は しぜん の なか から おんがく の れいかん を うけた と いわれて いる",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0001674
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べーとーべんはしぜんのなかからおんがくのれいかんをうけたといわれている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0004902
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/23000/23111_denen_ex5.607b789c.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"べーとーゔぇん\", \"heard\": \"べーとーべん\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "べーとーゔぇん",
+       "べーとーべん"
+      ]
+     ],
+     "cost": 0.0003615
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんの田園（でんえん）は有名な（ゆうめいな）交響曲（こうきょうきょく）だ\n\nベートーベン の でんえん は ゆうめい な こーきょーきょく だ / こうきょうきょく だ\nべーとーべんの でんえんは ゆうめいな こうきょうきょくだべーとーべんのでんえんはゆうめいなこうきょうきょくだ",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "べーとーべんの田園でんえんは有名なゆうめいな交響曲こうきょうきょくだベートーベン"
+      ],
+      [
+       "replace",
+       "交響曲",
+       "こーきょーきょく"
+      ],
+      [
+       "replace",
+       "",
+       "こうきょうきょくだべーとーべんのでんえんはゆうめいなこうきょうきょくだべーとーべんのでんえんはゆうめいなこうきょうきょくだ"
+      ]
+     ],
+     "cost": 0.00053025
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべん の でんえん は ゆうめい な こうきょうきょくだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0001266
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べーとーべんのでんえんはゆうめいなこうきょうきょくだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0008222
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/23500/23847_sanjuusou_ex3.9605da13.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ベートーヴェン\", \"heard\": \"ベートーベン\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.00307125
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "ベートーベン が わかい ころ に かい た さんじゅうそう は いま で も よく えんそう されて いる",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0002655
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべん が わかい ころ に かいた さんじゅうそう は いま でも よく えんそう されて いる",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.000171
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べーとーべんがわかいころにかいたさんじゅうそうは、いまでもよくえんそうされている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0006012
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/24500/24854_chitei_ex3.3715b105.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.00329475
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "じゅーるべるぬのちていりょこうはいまでもおおくのどくしゃにあいされている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.00025425
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "じゅるべるぐの ちてい りょこう は いまでも おおくの どくしゃに あいされている",
+     "diff": [
+      [
+       "delete",
+       "う",
+       ""
+      ],
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "ぬ",
+       "ぐ"
+      ]
+     ],
+     "cost": 0.0001602
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "じゅーるべるぬのちていりょこうは、いまでもおおくのどくしゃにあいされている。",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.000586
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/28500/28900_rokkakukei_ex3.d0a543ab.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"せいろっかくけい\", \"heard\": \"せいろっかっけい\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "せいろっかくけい",
+       "せいろっかっけい"
+      ]
+     ],
+     "cost": 0.0015555
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "せいろっかっけーのないかくのわわななひゃくにじゅうどになる",
+     "diff": [
+      [
+       "replace",
+       "く",
+       "っ"
+      ],
+      [
+       "replace",
+       "い",
+       "え"
+      ],
+      [
+       "replace",
+       "は",
+       "わ"
+      ]
+     ],
+     "cost": 0.00021
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "せいろっかっけいの　ないかくの　わは　ななひゃくにじゅうど　になる",
+     "diff": [
+      [
+       "replace",
+       "く",
+       "っ"
+      ]
+     ],
+     "cost": 0.0001416
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "せいろっかっけいのないかくのわはななひゃくにじゅうどになる",
+     "diff": [
+      [
+       "replace",
+       "く",
+       "っ"
+      ]
+     ],
+     "cost": 0.0005538
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/30000/30107_kishouchou_ex3.b832087b.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\n  \"differences\": [\n    {\n      \"expected\": \"ろく・に\",\n      \"heard\": \"ろくてんに\"\n    }\n  ],\n  \"match\": false\n}\n```",
+     "diff": [
+      [
+       "replace",
+       "ろく・に",
+       "ろくてんに"
+      ]
+     ],
+     "cost": 0.001377
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "きしょうちょうはじしんのきぼをまぐにちゅーどろくてんにとはっぴょうした",
+     "diff": [
+      [
+       "insert",
+       "",
+       "てん"
+      ]
+     ],
+     "cost": 0.00024225
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "きしょうちょうは　じしんの　きぼを　まぐにちゅーど　ろくてんに　とはっぴょう　した",
+     "diff": [
+      [
+       "insert",
+       "",
+       "てん"
+      ]
+     ],
+     "cost": 0.0001602
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "きしょうちょうはじしんのきぼをまぐにちゅーどろくてんにとはっぴょうした",
+     "diff": [
+      [
+       "insert",
+       "",
+       "てん"
+      ]
+     ],
+     "cost": 0.0004806
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/32000/32173_netsujou_ex3.be465769.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ベートーヴェン\", \"heard\": \"ベートーベン\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.00175725
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんのぴあのそなたねつじょーはにほんでのよくしられている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ],
+      [
+       "replace",
+       "も",
+       "の"
+      ]
+     ],
+     "cost": 0.000234
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべん の ぴあの そなーた ねつじょう は にほん でも よく しられて いる",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "insert",
+       "",
+       "あ"
+      ]
+     ],
+     "cost": 0.0001566
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べーとーべんのぴあのそなたねつじょうはにほんでもよくしられている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0005708
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/32000/32201_gengakushijuusou_ex3.43e4ce8f.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ベートーヴェン\", \"heard\": \"ベートーベン\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ベートーヴェン",
+       "ベートーベン"
+      ]
+     ],
+     "cost": 0.0015735
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "べーとーべんのこうきのげんがくしじゅーそーきょくはいまもおおくのえんそーかをおみりょーしている",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ],
+      [
+       "insert",
+       "",
+       "お"
+      ],
+      [
+       "replace",
+       "う",
+       "お"
+      ]
+     ],
+     "cost": 0.00031275
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "べーとーべんの こうきの げんがく しじゅうそうきょく は いまも おおくの えんそうか を みりょう して いる",
+     "diff": [
+      [
+       "replace",
+       "ゔぇ",
+       "べ"
+      ]
+     ],
+     "cost": 0.0001956
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "べいとうべんのこうきのげんがくしじゅうそうきょくは、いまもおおくのえんそうかをみりょうしている",
+     "diff": [
+      [
+       "replace",
+       "え",
+       "い"
+      ],
+      [
+       "replace",
+       "おゔぇ",
+       "うべ"
+      ]
+     ],
+     "cost": 0.0006532
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/12000/12464_komoji_ex4.3c530a92.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.0015375
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "きゃのやわこもじだ",
+     "diff": [
+      [
+       "replace",
+       "ゃは",
+       "やわ"
+      ]
+     ],
+     "cost": 0.0001155
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "n/a",
+     "text": "かしこまりました。音声を再生していただければ、その内容をひらがなで正確に書き起こします。準備ができましたら、音声をお聞かせください。",
+     "diff": [],
+     "cost": 0.0001686
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "きゃのやはこもじだ",
+     "diff": [
+      [
+       "replace",
+       "ゃ",
+       "や"
+      ]
+     ],
+     "cost": 0.0005202
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/14500/14868_onin_ex4.5373acbd.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000549
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "んわひとつのいんだ",
+     "diff": [
+      [
+       "replace",
+       "は",
+       "わ"
+      ],
+      [
+       "delete",
+       "おん",
+       ""
+      ]
+     ],
+     "cost": 0.00011925
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "うんは　ひとつの　おんいん　だ",
+     "diff": [
+      [
+       "insert",
+       "",
+       "う"
+      ]
+     ],
+     "cost": 9.3e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "うんはひとつのおんいんだ",
+     "diff": [
+      [
+       "insert",
+       "",
+       "う"
+      ]
+     ],
+     "cost": 0.0005546
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/17000/17023_hasshamerodi_ex3.c4d3bd58.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000282
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "はっしゃめろでぃーがながれはじめたのでいそいでほーむにむかった",
+     "diff": [
+      [
+       "insert",
+       "",
+       "い"
+      ]
+     ],
+     "cost": 0.0002085
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "はっしゃ めろでぃー が ながれ はじめた の で、いそいで ほーむ に むかった。",
+     "diff": [
+      [
+       "insert",
+       "",
+       "い"
+      ]
+     ],
+     "cost": 0.0001482
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "はっしゃめろでぃーがながれはじめたので、いそいでほーむにむかった。",
+     "diff": [
+      [
+       "insert",
+       "",
+       "い"
+      ]
+     ],
+     "cost": 0.0005368
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/23000/23466_youon_ex2.9449f124.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.0051735
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "ようおんわちいさいやゆようをつかってかく",
+     "diff": [
+      [
+       "replace",
+       "は",
+       "わ"
+      ],
+      [
+       "replace",
+       "ゃゅょ",
+       "やゆよう"
+      ]
+     ],
+     "cost": 0.000192
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "n/a",
+     "text": "わかりました。音声を再生していただければ、その内容をひらがなで正確に書き起こします。準備ができたら再生してください。",
+     "diff": [],
+     "cost": 0.000168
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "ようはちいさいやゆようをつかってかく",
+     "diff": [
+      [
+       "delete",
+       "おん",
+       ""
+      ],
+      [
+       "replace",
+       "ゃゅょ",
+       "やゆよう"
+      ]
+     ],
+     "cost": 0.0005096
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/25000/25142_kaikinbi_ex2.d9519bd5.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "```json\n{\"differences\": [{\"expected\": \"ヌーヴォー\", \"heard\": \"ヌーボー\"}], \"match\": false}\n```",
+     "diff": [
+      [
+       "replace",
+       "ヌーヴォー",
+       "ヌーボー"
+      ]
+     ],
+     "cost": 0.001695
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "ぼじょれーぬーぼーのかいきんびはまいとしじゅういちがつのだいさんもくようびだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぉ",
+       "ぼ"
+      ]
+     ],
+     "cost": 0.000255
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "ぼじょれえぬーぼーのかいきんびは　まいとし　じゅういちがつの　だいさんもくようびだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぉ",
+       "ぼ"
+      ]
+     ],
+     "cost": 0.0001716
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "ぼじょれーぬーぼーのかいきんびはまいとしじゅういちがつのだいさんもくようびだ",
+     "diff": [
+      [
+       "replace",
+       "ゔぉ",
+       "ぼ"
+      ]
+     ],
+     "cost": 0.0005928
+    }
+   ],
+   "accepted": false
+  },
+  {
+   "key": "production/32500/32519_izon_ex1.3018b023.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.00067125
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "いぞんはありまへん",
+     "diff": [
+      [
+       "replace",
+       "せ",
+       "へ"
+      ]
+     ],
+     "cost": 9.825e-05
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "いぞんは　ありません。",
+     "diff": [],
+     "cost": 6.6e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "いぞんはありません",
+     "diff": [],
+     "cost": 0.0005234
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/32500/32760_kyuubureeki_ex1.f74f5d0a.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.001266
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "きゅうぶれーきをかけた",
+     "diff": [],
+     "cost": 0.00011175
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "きゅうぶれーきをかけた",
+     "diff": [],
+     "cost": 7.62e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "きゅうブレーキをかけた",
+     "diff": [],
+     "cost": 0.0008204
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/32500/32533_namamono_ex4.4b408533.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000774
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "かいがいへのにもつにはにくやくだものなどのなまものをいれることができない",
+     "diff": [],
+     "cost": 0.000234
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "かいがい への にもつ には にく や くだもの など の なまもの を いれる こと が できない",
+     "diff": [],
+     "cost": 0.0001614
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "かいがいへのにもつには、にくやくだものなどのなまものをいれることができない。",
+     "diff": [],
+     "cost": 0.0006196
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/32500/32716_kachigumi_ex1.93fc76df.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.000228
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "かちぐみになりたい",
+     "diff": [],
+     "cost": 0.00010425
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "かちぐみになりたい",
+     "diff": [],
+     "cost": 6.9e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "かちぐみになりたい",
+     "diff": [],
+     "cost": 0.0004054
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/33500/33584_fukuen_ex1.4724f019.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.00073125
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "もと彼と復縁した",
+     "diff": [],
+     "cost": 0.00012525
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "もとかれと ふくえん した",
+     "diff": [],
+     "cost": 8.46e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "もとかれとふくえんした",
+     "diff": [],
+     "cost": 0.0006132
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/33500/33911_kaburimono_ex1.0a81a9b2.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.0004935
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "かぶりものをとる",
+     "diff": [],
+     "cost": 9.6e-05
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "かぶりものをとる",
+     "diff": [],
+     "cost": 6.78e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "かぶりものをとる",
+     "diff": [],
+     "cost": 0.0003994
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/33500/33724_mindo_ex2.5cdced24.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.0003075
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "しあいのあとにごみをひろうかんきゃくをみてみんどのたかさにおどろいた",
+     "diff": [],
+     "cost": 0.00023625
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "しあいの あとに ごみを ひろう かんきゃくを みて、みんどの たかさに おどろいた。",
+     "diff": [],
+     "cost": 0.0001668
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "しあいのあとにごみをひろうかんきゃくをみてみんどのたかさにおどろいた",
+     "diff": [],
+     "cost": 0.0005732
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/33000/33009_chouhatsu_ex1.5ebdf407.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.0002265
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "ちょうはつのだんせい",
+     "diff": [],
+     "cost": 0.00010275
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "ちょうはつの だんせい",
+     "diff": [],
+     "cost": 7.62e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "ちょうはつのだんせい",
+     "diff": [],
+     "cost": 0.0004442
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/33000/33301_choutouha_ex2.c27362b9.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "{\"differences\": [], \"match\": true}",
+     "diff": [],
+     "cost": 0.00054825
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "ちょうとうはでほうあんをまとめた",
+     "diff": [],
+     "cost": 0.00012975
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "match",
+     "text": "ちょうとうはで ほうあんを まとめた",
+     "diff": [],
+     "cost": 9.06e-05
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "match",
+     "text": "ちょうとうはでほうあんをまとめた",
+     "diff": [],
+     "cost": 0.0003246
+    }
+   ],
+   "accepted": true
+  },
+  {
+   "key": "production/23500/23586_enzanshi_ex3.2d20fae1.mp3",
+   "truth": "human: ok",
+   "truth_parsed": [
+    "human",
+    "ok",
+    ""
+   ],
+   "checks": [
+    {
+     "name": "pcompare:google/gemini-3.8-flash",
+     "verdict": "match",
+     "text": "```json\n{\"differences\": [], \"match\": true}\n```",
+     "diff": [],
+     "cost": 0.0008895
+    },
+    {
+     "name": "kana:google/gemini-3.8-flash",
+     "verdict": "mismatch",
+     "text": "ろんりえんざんしのあんどとおあはふくすうのじょうけんをくみあわせるときにつかわれる",
+     "diff": [
+      [
+       "replace",
+       "AND",
+       "あんど"
+      ],
+      [
+       "replace",
+       "OR",
+       "おあ"
+      ]
+     ],
+     "cost": 0.0002805
+    },
+    {
+     "name": "kana:openai/gpt-audio-mini",
+     "verdict": "mismatch",
+     "text": "ろんりえんざんしの あんど と おあ は ふくすうの じょうけん を くみあわせる とき に つかわれる",
+     "diff": [
+      [
+       "replace",
+       "AND",
+       "あんど"
+      ],
+      [
+       "replace",
+       "OR",
+       "おあ"
+      ]
+     ],
+     "cost": 0.000177
+    },
+    {
+     "name": "kana:thinkingmachines/inkling",
+     "verdict": "mismatch",
+     "text": "ろんりえんざんしのあんどとおあはふくすうのじょうけんをくみあわせるときにつかわれる",
+     "diff": [
+      [
+       "replace",
+       "AND",
+       "あんど"
+      ],
+      [
+       "replace",
+       "OR",
+       "おあ"
+      ]
+     ],
+     "cost": 0.0006306
+    }
+   ],
+   "accepted": false
   }
  ]
 }

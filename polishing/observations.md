@@ -1602,3 +1602,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [entry] 2026-12-24: 15217 口を滑らす and 19678 口を滑らせる are variant forms of one expression with separate entries (different readings, so consolidation is a curator decision).
 - [pattern] Notes written for entries around 23300–24100 often call Sino-Japanese words "native Japanese" (衣装, 素描, 愛嬌, 粉末, 授業計画).
 - 2026-12-26 [pattern] Many general entries around 15500-15580 list the headword itself as the first SIMILAR WORDS bullet (13 of 18 in 15562-15579); worth a detector.
+- 2026-12-26 [entry] 34935, 34936, 35013: audio checks did not accept one example each (セシウム, 歩/と金, 舌鼓 したつづみ); no sign the furigana is wrong. Left to the needs-human triage item.
