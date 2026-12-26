@@ -463,3 +463,12 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
 - 行灯 (`andon`): drafted. All three checks named it an andon. After the third, an enlargement showed
   broken lines where the top rails met the posts; fixed (lesson 51), but there was no check left.
 
+
+## 2026-12-26, Routine (later cycle)
+
+- 炬燵 (`kotatsu`): published. All three blind checks named it. After them: a padded hem, stems on the
+  oranges, and no hatching on the quilt. The checkers still found the quilt could pass for a tablecloth.
+- 熊手 (`kumade`): published (the bamboo rake, the first sense; not the festival charm). All three checks
+  named it. After them: shadow strip removed, 11 tines instead of 13, deeper hooks. The last check still
+  found the neck busy.
+- One freely licensed photograph each (Commons refused the further downloads).
