@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-24 (20 new entries: police bodies, set words and ezFurigana words)
+
+A new-entries cycle added 20 entries (34855–34874). ezFurigana: 〜焼き, 毛頭, 連行, ユネスコ, レール, 三つ星, 分(ぶ), 門戸, ユダヤ人, メンバーシップ. Brainstorm: 現住所, 〜殿, 警察庁, 警視庁, 眠りこける, 盛り下がる, 子離れ, 聖地巡礼, 抜け駆け, 目抜き通り. The self-check found two errors in notes, fixed.
+
 ### 2026-12-24 (20 new entries: interjections, verbs and ezFurigana words)
 
 A new-entries cycle added 20 entries (34835–34854). ezFurigana: もので, 〜ら, もとより, 予定日, 求め, 持ち去る, 燃え広がる, よちよち, 野次, 妖精. Brainstorm: えっ, おっ, おや, 大事を取る, 話にならない, 滑り落ちる, 抜け落ちる, 持ちきり, 持ち合わせ, 取り決め. The self-check found one mistranslation, fixed.
