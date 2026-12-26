@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-26 (20 new entries: idioms, family and money)
+
+A new-entries cycle added 20 entries (34995–35014). ezFurigana: リーディング, 女史, 年鑑, 分間. Brainstorm: 養育費, 実母, 親譲り, 親の脛をかじる, 矢面に立つ, しのぎを削る, 藪から棒, 深爪, 鼻声, おいで, 食事制限, 金融危機, 納税者, 損切り, 舌鼓を打つ, 逆鱗に触れる.
+
 ### 2026-12-26 (20 new entries: home, money, set phrases)
 
 A new-entries cycle added 20 entries (34975–34994). ezFurigana: 途上, 泊, 論議, 隔たる, 布告, 紡績. Brainstorm: 最寄り駅, 汗だく, 住宅ローン, 株式市場, 相続税, 家庭内暴力, 母子手帳, 固唾をのむ, 身も蓋もない, 棒に振る, 感じ取る, 引けを取らない, 太刀打ちできない, すりガラス. 詫び was not made an entry: it is listed as a spelling on お詫び.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34955–34974). ezFurigana: 静的, 動的
 ### 2026-12-26 (20 new entries: home, family and set words)
 
 A new-entries cycle added 20 entries (34935–34954). ezFurigana: セシウム, 歩(ふ), 法相, マインドフルネス, モーテル, 悪(わる), 膳, 備わる, 張り切る, 申し分ない. Brainstorm: 矢継ぎ早, 寝かしつける, 親御さん, 結婚記念日, 胎児, 預かり, もってこい, ままならない, 目くじらを立てる, 意表を突く. The queued word そうしたら was not given its own entry: it is the full form of そしたら, and is now listed there as another spelling.
-
-### 2026-12-25 (20 new entries: court, office and family words)
-
-A new-entries cycle added 20 entries (34915–34934). ezFurigana: 供する, 梢, 冴える, 失調, 称する, 親善, 蒸留. Brainstorm: 兼任, 勝訴, 敗訴, 失脚, 辞意, 窓ガラス, そしたら, 血が騒ぐ, ガラス張り, ひとり親, 子連れ, 扶養家族, あやす.
