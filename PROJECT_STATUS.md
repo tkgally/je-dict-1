@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-26 (candidate queue: 32 katakana words)
+
+A candidates cycle added 32 katakana words for abstract and business notions (such as コンセンサス, ボトルネック, レジリエンス); the queue now holds 195.
+
 ### 2026-12-26 (20 new entries: idioms, family and money)
 
 A new-entries cycle added 20 entries (34995–35014). ezFurigana: リーディング, 女史, 年鑑, 分間. Brainstorm: 養育費, 実母, 親譲り, 親の脛をかじる, 矢面に立つ, しのぎを削る, 藪から棒, 深爪, 鼻声, おいで, 食事制限, 金融危機, 納税者, 損切り, 舌鼓を打つ, 逆鱗に触れる.
@@ -65,7 +69,3 @@ A candidates cycle added 38 words to the queue, now 204: 17 found from 20 basic 
 ### 2026-12-26 (20 new entries: family, child-raising and technical words)
 
 A new-entries cycle added 20 entries (34955–34974). ezFurigana: 静的, 動的, 切開, 僧, 測量, 内陸, 取り調べる, 穂. Brainstorm: よだれかけ, 夜泣き, 孫娘, シングルマザー, 年子, 早産, 臨月, 水入らず, 嫁入り, 児童手当, 金婚式, 銀婚式.
-
-### 2026-12-26 (20 new entries: home, family and set words)
-
-A new-entries cycle added 20 entries (34935–34954). ezFurigana: セシウム, 歩(ふ), 法相, マインドフルネス, モーテル, 悪(わる), 膳, 備わる, 張り切る, 申し分ない. Brainstorm: 矢継ぎ早, 寝かしつける, 親御さん, 結婚記念日, 胎児, 預かり, もってこい, ままならない, 目くじらを立てる, 意表を突く. The queued word そうしたら was not given its own entry: it is the full form of そしたら, and is now listed there as another spelling.
