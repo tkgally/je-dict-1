@@ -74,6 +74,8 @@ diagrams in `src/`, built into `svg/`:
 | `andon` | 行灯 | 20055_andon (drafted 2026-12-26) |
 | `kotatsu` | 炬燵 | 05070_kotatsu (published by the Routine 2026-12-26) |
 | `kumade` | 熊手 | 13513_kumade (published by the Routine 2026-12-26) |
+| `shinai` | 竹刀 | 27833_shinai (drafted by the Routine 2026-12-27) |
+| `furoshiki` | 風呂敷 | 05798_furoshiki (drafted by the Routine 2026-12-27) |
 | `tabi` | 足袋 | 03730_tabi (drafted 2026-12-25: rigid-looking openings, unclear clasps) |
 | `fude` | 筆 | 03601_fude (drafted by the Routine, 2026-12-24: the tuft looks angular and mechanical) |
 | `kadomatsu` | 門松 | 14522_kadomatsu (drafted 2026-12-24) |

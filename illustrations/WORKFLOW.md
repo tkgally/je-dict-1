@@ -337,6 +337,13 @@ From the Routine cycle of 26 December 2026:
     meets (0.8 to 0.85 of its size), so one clearly stands proud of the other. Enlarge to 1200 px to look
     at joints.
 
+From the Routine cycle of 27 December 2026:
+
+53. **A cord drawn well clear of a blade reads as a second arm.** The 竹刀 with its string standing off the
+    shaft was read as tweezers or a syringe. Keep the cord close along the back.
+54. **Knotted cloth ends made from squashed tubes read as wings or a propeller.** The 風呂敷 was named each
+    time, but its ends stayed stiff. Draped, creased cloth probably needs a mesh of its own.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing
