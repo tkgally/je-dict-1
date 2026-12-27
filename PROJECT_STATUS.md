@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-27 (18 new entries: family words and set phrases)
+
+A new-entries cycle added 18 entries (35075–35092): 愛妻家, 義父母, こけら落とし, and phrases such as おくびにも出さない, 手ぐすねを引く and 御多分に漏れず.
+
 ### 2026-12-27 (20 new entries: news words, family words and set phrases)
 
 A new-entries cycle added 20 entries (35055–35074): 初動, 拮抗, 検挙, 父子家庭, 里子, and phrases such as 二の句が継げない, 水泡に帰する and 言わずもがな.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (35035–35054): ドル安, ドル高, コ�
 ### 2026-12-27 (20 new entries: idioms, holidays and events)
 
 A new-entries cycle added 20 entries (35015–35034): ホットカーペット, 春節, パラリンピック, 〜ども, 張り, and idioms such as 埒が明かない, なしのつぶて and 取り付く島もない.
-
-### 2026-12-26 (candidate queue: 32 katakana words)
-
-A candidates cycle added 32 katakana words for abstract and business notions (such as コンセンサス, ボトルネック, レジリエンス); the queue now holds 195.
