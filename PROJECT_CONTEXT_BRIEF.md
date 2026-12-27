@@ -11,7 +11,7 @@ Quick-reference for AI assistants at session start. For full history, see [PROJE
 | Core tier | 1,978 (closed) |
 | General tier | 32,002 (open — all new entries here) |
 | Next entry ID | 35055 |
-| Candidate words | 156 |
+| Candidate words | 251 |
 | Cross-references | ~93,100 |
 | Example sentences | ~133,000 |
 
