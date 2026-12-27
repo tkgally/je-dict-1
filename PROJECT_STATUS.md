@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-27 (20 new entries: idioms, holidays and events)
+
+A new-entries cycle added 20 entries (35015–35034): ホットカーペット, 春節, パラリンピック, 〜ども, 張り, and idioms such as 埒が明かない, なしのつぶて and 取り付く島もない.
+
 ### 2026-12-26 (candidate queue: 32 katakana words)
 
 A candidates cycle added 32 katakana words for abstract and business notions (such as コンセンサス, ボトルネック, レジリエンス); the queue now holds 195.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (34975–34994). ezFurigana: 途上, 泊, �
 ### 2026-12-26 (candidate queue restocked)
 
 A candidates cycle added 38 words to the queue, now 204: 17 found from 20 basic headwords (such as 最寄り駅, 深爪, 感じ取る) and 21 from the finance field (such as 住宅ローン, 為替介入, 損切り).
-
-### 2026-12-26 (20 new entries: family, child-raising and technical words)
-
-A new-entries cycle added 20 entries (34955–34974). ezFurigana: 静的, 動的, 切開, 僧, 測量, 内陸, 取り調べる, 穂. Brainstorm: よだれかけ, 夜泣き, 孫娘, シングルマザー, 年子, 早産, 臨月, 水入らず, 嫁入り, 児童手当, 金婚式, 銀婚式.
