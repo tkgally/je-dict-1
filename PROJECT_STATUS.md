@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-27 (20 new entries: news words, family words and set phrases)
+
+A new-entries cycle added 20 entries (35055–35074): 初動, 拮抗, 検挙, 父子家庭, 里子, and phrases such as 二の句が継げない, 水泡に帰する and 言わずもがな.
+
 ### 2026-12-27 (candidate queue: 95 words and grammar patterns)
 
 A candidates cycle added 95 brainstormed candidates: words around basic nouns such as 風邪, 腰 and 猫, food words, and 49 written-Japanese patterns (にかかわらず, を余儀なくされる, ざるを得ない); the queue now holds 251.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (35015–35034): ホットカーペット, 
 ### 2026-12-26 (candidate queue: 32 katakana words)
 
 A candidates cycle added 32 katakana words for abstract and business notions (such as コンセンサス, ボトルネック, レジリエンス); the queue now holds 195.
-
-### 2026-12-26 (20 new entries: idioms, family and money)
-
-A new-entries cycle added 20 entries (34995–35014). ezFurigana: リーディング, 女史, 年鑑, 分間. Brainstorm: 養育費, 実母, 親譲り, 親の脛をかじる, 矢面に立つ, しのぎを削る, 藪から棒, 深爪, 鼻声, おいで, 食事制限, 金融危機, 納税者, 損切り, 舌鼓を打つ, 逆鱗に触れる.
