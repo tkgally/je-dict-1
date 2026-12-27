@@ -399,3 +399,9 @@ From the second Routine cycle of 26 December 2026:
 52. **Draped cloth needs no hatching, but it needs an edge and creases.** The 炬燵's quilt read well with
     `style={"shade": False}`, a few crease lines and a tube round the hem for padded thickness; the
     renderer's shading lay on the folds as an odd grey patch.
+
+From the second Routine cycle of 27 December 2026:
+
+55. **Fine tines drawn as tubes end in little caps and read as wire.** On the 茶筅, taper each tine to a
+    point, and draw an inner cluster as single strokes (tubes there merge into a black mass). Small solids
+    (a few units across) lost their side outlines; `s.lines` down each side restores them.

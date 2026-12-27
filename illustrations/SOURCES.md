@@ -125,3 +125,5 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 竹刀 | [File:Shinai_english_labelling.jpg](https://commons.wikimedia.org/wiki/File:Shinai_english_labelling.jpg) | Pacifier; derivative by Eistreter | GFDL; CC BY-SA 3.0 | 2026-12-27 | Names and places of the parts |
 | 風呂敷 | [File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg](https://commons.wikimedia.org/wiki/File:Furoshiki,_traditional_japanese_wrapping_technique_with_cloths_(1).jpg) | Culture Japon | CC BY-SA 4.0 | 2026-12-27 | Wrapped boxes with the knot on top |
 | 風呂敷 | [File:Furoshiki-wrapped_Christmas_gift.jpg](https://commons.wikimedia.org/wiki/File:Furoshiki-wrapped_Christmas_gift.jpg) | "me!" (as given on the page) | CC BY-SA 3.0 | 2026-12-27 | Ends of the knot and how they fall |
+| 注連縄 | [File:Shimenawa10023.JPG](https://commons.wikimedia.org/wiki/File:Shimenawa10023.JPG) | Wicki | CC0 | 2026-12-27 | Twisted rope, paper streamers and tassels in alternation |
+| 茶筅 | [File:Chasen.jpg](https://commons.wikimedia.org/wiki/File:Chasen.jpg) | Not read from the file page | GFDL; CC BY-SA 3.0 | 2026-12-27 | Handle node, binding thread, fine tines |

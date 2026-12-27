@@ -479,3 +479,10 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   well away from the shaft, read it as tweezers. The cord was moved back afterwards, unchecked (lesson 53).
 - 風呂敷 (`furoshiki`): drafted. All three checks named it a furoshiki bundle, but each found the knot's ends
   stiff, like wings, which is true of the drawing (lesson 54).
+
+## 2026-12-27, Routine (later cycle)
+
+- 注連縄 (`shimenawa`): drafted. All three blind checks named it. Still open after the third: the two hanging
+  cords end in mid-air (run them off the canvas or to a beam), and the tassels can read as small brooms.
+- 茶筅 (`chasen`): drafted. All three checks named it. Still open: the tine tips look like capped tubes
+  (taper them to points), and the inner cluster is not clearly separate from the outer ring (lesson 55).
