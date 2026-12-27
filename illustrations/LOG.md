@@ -472,3 +472,10 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   named it. After them: shadow strip removed, 11 tines instead of 13, deeper hooks. The last check still
   found the neck busy.
 - One freely licensed photograph each (Commons refused the further downloads).
+
+## 2026-12-27, Routine
+
+- 竹刀 (`shinai`): drafted. The first two blind checks named it a shinai; the third, after the cord was moved
+  well away from the shaft, read it as tweezers. The cord was moved back afterwards, unchecked (lesson 53).
+- 風呂敷 (`furoshiki`): drafted. All three checks named it a furoshiki bundle, but each found the knot's ends
+  stiff, like wings, which is true of the drawing (lesson 54).
