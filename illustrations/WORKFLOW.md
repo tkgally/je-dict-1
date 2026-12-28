@@ -411,3 +411,12 @@ From the Routine cycle of 28 December 2026:
 56. **A symmetrical object with flared sides reads best face-on.** At az -24 the 兜's neck guard looked
     lopsided, one side a fan and the other a strap; at az 0, el 24 both sides and every tier showed.
     Small needle strokes standing out past a foliage pad's outline turn a cloud shape into pine (盆栽).
+
+From the second Routine cycle of 28 December 2026:
+
+57. **Painted writing on a curved body needs more lift than lines do.** 酒 on the 樽 showed white slits
+    at `lift_by=0.08`; 0.3 with `step=0.25` gave solid strokes.
+58. **Crossing cords seen from above read as a tangle.** The 草鞋 was named every time, but its straps
+    could not be followed. A knot made of a ball read as a face or button. Try a view from the side,
+    or one sandal lacing only, with fewer crossings.
+

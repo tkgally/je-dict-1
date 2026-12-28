@@ -494,3 +494,10 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   wider neck guard of four tiers. Still weak: the chin cord can read as a ribbon tied under the brim.
 - 盆栽 (`bonsai`): published. Named a pine bonsai in all three checks. After them: needle tips on the pad
   edges, bark marks, thicker branches. Still weak: the side branches look thin, little root flare.
+
+## 2026-12-28, Routine (second cycle)
+
+- 樽 (`taru`): published (the straw-wrapped sake cask). Two blind checks named it. After the first: cord
+  ends that showed as bumps removed, ground shadow dropped. Still weak: little straw texture; the ropes
+  over the top can look like a handle.
+- 草鞋 (`waraji`): drafted. All three checks named it, but the cord routing stayed confusing (lesson 58).
