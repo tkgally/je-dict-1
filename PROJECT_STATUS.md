@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-29 (candidate queue: 56 words)
+
+A candidates cycle added 56 brainstormed candidates, mostly furniture words (衝立, 二段ベッド, 折りたたみ椅子) and words around basic nouns (愛娘, 水増し, 里山).
+
 ### 2026-12-29 (16 more new entries: set phrases and history)
 
 A second new-entries cycle added 16 entries (35153–35168): set phrases such as にべもない, 箍が外れる and 憂さを晴らす, and 元寇, 大化の改新, 戊辰戦争 and ねぶた祭.
@@ -65,7 +69,3 @@ A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns su
 ### 2026-12-28 (20 new entries: connecting patterns and everyday words)
 
 A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
-
-### 2026-12-27 (18 new entries: family words and set phrases)
-
-A new-entries cycle added 18 entries (35075–35092): 愛妻家, 義父母, こけら落とし, and phrases such as おくびにも出さない, 手ぐすねを引く and 御多分に漏れず.
