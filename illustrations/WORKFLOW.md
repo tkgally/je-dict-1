@@ -405,3 +405,9 @@ From the second Routine cycle of 27 December 2026:
 55. **Fine tines drawn as tubes end in little caps and read as wire.** On the 茶筅, taper each tine to a
     point, and draw an inner cluster as single strokes (tubes there merge into a black mass). Small solids
     (a few units across) lost their side outlines; `s.lines` down each side restores them.
+
+From the Routine cycle of 28 December 2026:
+
+56. **A symmetrical object with flared sides reads best face-on.** At az -24 the 兜's neck guard looked
+    lopsided, one side a fan and the other a strap; at az 0, el 24 both sides and every tier showed.
+    Small needle strokes standing out past a foliage pad's outline turn a cloud shape into pine (盆栽).

@@ -63,6 +63,7 @@ to make the drawings look natural.
 - **2026-12-26 (later cycle):** the Routine drew and published 炬燵 (`kotatsu`) and 熊手 (`kumade`); both wait for Tom's review.
 - **2026-12-27:** the Routine drew 竹刀 (`shinai`) and 風呂敷 (`furoshiki`); both left `drafted` (LOG.md).
 - **2026-12-27 (later cycle):** the Routine drew 注連縄 (`shimenawa`) and 茶筅 (`chasen`); both left `drafted` (LOG.md).
+- **2026-12-28:** the Routine drew and published 兜 (`kabuto`) and 盆栽 (`bonsai`); both wait for Tom's review.
 - **Points Fable still thinks weak in the drawings, which Tom did not raise:** けん玉 (the string
   on the ground), 三味線 (strings barely visible at 240 px), 風鈴 (glass drawn opaque), 独楽 (the
   cord lies flat and is seen edge-on).

@@ -486,3 +486,11 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   cords end in mid-air (run them off the canvas or to a beam), and the tassels can read as small brooms.
 - 茶筅 (`chasen`): drafted. All three checks named it. Still open: the tine tips look like capped tubes
   (taper them to points), and the inner cluster is not clearly separate from the outer ring (lesson 55).
+
+## 2026-12-28, Routine
+
+- 兜 (`kabuto`): published. Named a kabuto in all three checks (the first check's file path held the word,
+  so it was not blind; later ones used neutral folders). After them: face-on view, horn mount, chin cord,
+  wider neck guard of four tiers. Still weak: the chin cord can read as a ribbon tied under the brim.
+- 盆栽 (`bonsai`): published. Named a pine bonsai in all three checks. After them: needle tips on the pad
+  edges, bark marks, thicker branches. Still weak: the side branches look thin, little root flare.
