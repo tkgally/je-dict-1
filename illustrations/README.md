@@ -89,6 +89,8 @@ diagrams in `src/`, built into `svg/`:
 | `orizuru` | 折り鶴 | 12782_orizuru (drafted by the Routine, 2026-12-23: ragged slivers where wings, neck and body meet) |
 | `kabuto` | 兜 | 11625_kabuto (published by the Routine 2026-12-28) |
 | `bonsai` | 盆栽 | 06985_bonsai (published by the Routine 2026-12-28) |
+| `taru` | 樽 | 33216_taru (published by the Routine 2026-12-28) |
+| `waraji` | 草鞋 | 29127_waraji (drafted 2026-12-28) |
 
 ## Tools
 
