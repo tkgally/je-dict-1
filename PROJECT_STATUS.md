@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-28 (20 new entries: connecting patterns and everyday words)
+
+A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
+
 ### 2026-12-27 (18 new entries: family words and set phrases)
 
 A new-entries cycle added 18 entries (35075–35092): 愛妻家, 義父母, こけら落とし, and phrases such as おくびにも出さない, 手ぐすねを引く and 御多分に漏れず.
@@ -66,6 +70,3 @@ A candidates cycle added 95 brainstormed candidates: words around basic nouns su
 
 A new-entries cycle added 20 entries (35035–35054): ドル安, ドル高, コンセンサス, ボトルネック, 株主優待, ネグレクト, 立役 (たちやく), and idioms such as 琴線に触れる and ぐうの音も出ない.
 
-### 2026-12-27 (20 new entries: idioms, holidays and events)
-
-A new-entries cycle added 20 entries (35015–35034): ホットカーペット, 春節, パラリンピック, 〜ども, 張り, and idioms such as 埒が明かない, なしのつぶて and 取り付く島もない.
