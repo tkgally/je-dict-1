@@ -44,7 +44,7 @@
       "notes": null
     }
   ],
-  "notes": "Composed of ⟦{全|ぜん}→全〜：28337_zen⟧ (complete) + {治|ち} (cure). Typically paired with a time estimate to express how long full recovery will take.\n\nCOMMON COLLOCATIONS:\n- {全治|ぜんち}{二週間|にしゅうかん}: two weeks to fully recover\n- {全治|ぜんち}⟦する→する：00392_suru⟧: to heal completely\n- {全治|ぜんち}⟦まで→まで：00490_made⟧⟦かかる→かかる：00711_kakaru⟧: to take (a period) until full recovery\n\nSIMILAR WORDS:\n- {完治|かんじ}: complete cure — emphasizes the cured state itself; {全治|ぜんち} is more often used with a time estimate\n- ⟦{治療|ちりょう}→治療：03503_chiryou⟧: treatment — the process of treating, not the recovery",
+  "notes": "Composed of ⟦{全|ぜん}→全〜：28337_zen⟧ (complete) + {治|ち} (cure). Typically paired with a time estimate to express how long full recovery will take.\n\nCOMMON COLLOCATIONS:\n- {全治|ぜんち}{二週間|にしゅうかん}: two weeks to fully recover\n- {全治|ぜんち}⟦する→する：00392_suru⟧: to heal completely\n- {全治|ぜんち}⟦まで→まで：00490_made⟧⟦かかる→かかる：00711_kakaru⟧: to take (a period) until full recovery\n\nSIMILAR WORDS:\n- ⟦{完治|かんち}→完治：12268_kanchi⟧: complete cure — emphasizes the cured state itself; {全治|ぜんち} is more often used with a time estimate\n- ⟦{治療|ちりょう}→治療：03503_chiryou⟧: treatment — the process of treating, not the recovery",
   "schema_version": "2.0",
   "cross_references": [
     {
@@ -53,6 +53,13 @@
       "reading": "ちりょう",
       "headword": "{治療|ちりょう}",
       "label": "treatment"
+    },
+    {
+      "type": "contrast",
+      "target_id": "12268_kanchi",
+      "reading": "かんち",
+      "headword": "{完治|かんち}",
+      "label": "complete cure"
     }
   ],
   "metadata": {
@@ -72,7 +79,7 @@
       "transitivity": "intransitive"
     },
     "created": "2026-05-24T03:09:30Z",
-    "modified": "2026-10-02T20:04:13Z"
+    "modified": "2026-12-28T04:36:41Z"
   },
   "conjugation": {
     "type": "suru",
