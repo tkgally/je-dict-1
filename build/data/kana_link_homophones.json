@@ -10941,6 +10941,18 @@
     "date": "2026-09-08"
    }
   },
+  "ずくめ": {
+   "target": "34619_zukume",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "The string is in practice always the suffix meaning 'entirely; nothing but' (also spelled づくめ), as in 黒ずくめ and いいことずくめ.",
+    "model": "claude:opus",
+    "date": "2026-12-28"
+   }
+  },
   "ずけずけ": {
    "target": "30751_zukezuke",
    "tier": "unique",
@@ -24810,6 +24822,21 @@
     "reviewed": 8,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "をはじめ": {
+   "target": "32290_wohajime",
+   "tier": "verify",
+   "competitors": [
+    "を + 始め (object particle + stem of 始める, 'begin/start something', as in 仕事をはじめた)",
+    "を + 初め(て) (object particle + part of 初めて, 'for the first time', as in 彼女をはじめて見た)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The same string often occurs when を is followed by kana-written forms of 始める or by はじめて, so context is needed to confirm the 'including; starting with' expression.",
+    "model": "claude:opus",
+    "date": "2026-12-28"
    }
   },
   "をもちまして": {
