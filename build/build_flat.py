@@ -623,7 +623,8 @@ def build_flat(project_root: Path, quick: bool = False) -> int:
     # Generate sitemap and robots.txt
     phase_start = time.time()
     from build_sitemap import build_sitemap
-    sitemap_result = build_sitemap(project_root)
+    sitemap_result = build_sitemap(
+        project_root, {e["id"]: e.get("metadata", {}).get("modified") for e in entries})
     if sitemap_result != 0:
         print("  WARNING: Sitemap generation had issues")
 
