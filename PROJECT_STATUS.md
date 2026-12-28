@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-28 (20 more new entries: patterns and everyday words)
+
+A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
+
 ### 2026-12-28 (20 new entries: connecting patterns and everyday words)
 
 A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (35055–35074): 初動, 拮抗, 検挙, �
 ### 2026-12-27 (candidate queue: 95 words and grammar patterns)
 
 A candidates cycle added 95 brainstormed candidates: words around basic nouns such as 風邪, 腰 and 猫, food words, and 49 written-Japanese patterns (にかかわらず, を余儀なくされる, ざるを得ない); the queue now holds 251.
-
-### 2026-12-27 (20 more new entries: money, business words and idioms)
-
-A new-entries cycle added 20 entries (35035–35054): ドル安, ドル高, コンセンサス, ボトルネック, 株主優待, ネグレクト, 立役 (たちやく), and idioms such as 琴線に触れる and ぐうの音も出ない.
 
