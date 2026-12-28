@@ -127,3 +127,6 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 風呂敷 | [File:Furoshiki-wrapped_Christmas_gift.jpg](https://commons.wikimedia.org/wiki/File:Furoshiki-wrapped_Christmas_gift.jpg) | "me!" (as given on the page) | CC BY-SA 3.0 | 2026-12-27 | Ends of the knot and how they fall |
 | 注連縄 | [File:Shimenawa10023.JPG](https://commons.wikimedia.org/wiki/File:Shimenawa10023.JPG) | Wicki | CC0 | 2026-12-27 | Twisted rope, paper streamers and tassels in alternation |
 | 茶筅 | [File:Chasen.jpg](https://commons.wikimedia.org/wiki/File:Chasen.jpg) | Not read from the file page | GFDL; CC BY-SA 3.0 | 2026-12-27 | Handle node, binding thread, fine tines |
+| 兜 | [File:Antique_samurai_zunari_style_kabuto_(helmet)_with_varoius_crests.jpg](https://commons.wikimedia.org/wiki/File:Antique_samurai_zunari_style_kabuto_(helmet)_with_varoius_crests.jpg) | greyloch | CC BY-SA 2.0 | 2026-12-28 | Bowl, brim, neck-guard plates, crest at the front |
+| 兜 | [File:A_hachi_of_hoshi_kabuto.JPG](https://commons.wikimedia.org/wiki/File:A_hachi_of_hoshi_kabuto.JPG) | Ihimutefu | CC BY-SA 3.0 | 2026-12-28 | Ribs of the bowl and brim |
+| 盆栽 | [File:Japanese_Black_Pine_bonsai,_2011-05-29.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Black_Pine_bonsai,_2011-05-29.jpg) | Sage Ross | CC BY-SA 3.0 | 2026-12-28 | Bent trunk, needle clusters, shallow oval pot |
