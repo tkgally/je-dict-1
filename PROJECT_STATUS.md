@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-29 (20 new entries: history, holidays and written words)
+
+A new-entries cycle added 20 entries (35133–35152): holidays and historical events such as 憲法記念日 and 関ヶ原の戦い, written words such as 漸増 and 英断, and 送話器, 運気, オセアニア.
+
 ### 2026-12-28 (20 more new entries: patterns and everyday words)
 
 A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
@@ -65,8 +69,3 @@ A new-entries cycle added 18 entries (35075–35092): 愛妻家, 義父母, こ�
 ### 2026-12-27 (20 new entries: news words, family words and set phrases)
 
 A new-entries cycle added 20 entries (35055–35074): 初動, 拮抗, 検挙, 父子家庭, 里子, and phrases such as 二の句が継げない, 水泡に帰する and 言わずもがな.
-
-### 2026-12-27 (candidate queue: 95 words and grammar patterns)
-
-A candidates cycle added 95 brainstormed candidates: words around basic nouns such as 風邪, 腰 and 猫, food words, and 49 written-Japanese patterns (にかかわらず, を余儀なくされる, ざるを得ない); the queue now holds 251.
-
