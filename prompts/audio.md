@@ -152,6 +152,11 @@ to do by hand):
 
 ## 4. Publish and verify
 
+**Push straight to `main` of the audio repository** (Tom, 2026-12-29). `publish` does this by
+design. It is explicit permission to push to that branch, and only for the recordings, their logs
+and spot-check pages in the active audio store, even when the session was given another working
+branch for that repository. Do not edit the script or route the files through a pull request.
+
 ```bash
 python3 build/audio_pipeline.py publish      # push MP3s (and any spot-check page) to the audio repo, then write the manifest
 python3 build/audio_pipeline.py verify       # waits up to 9 minutes for GitHub Pages to serve them
