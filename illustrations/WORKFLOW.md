@@ -420,3 +420,13 @@ From the second Routine cycle of 28 December 2026:
     could not be followed. A knot made of a ball read as a face or button. Try a view from the side,
     or one sandal lacing only, with fewer crossings.
 
+
+From the Routine cycle of 29 December 2026:
+
+59. **Very small repeated parts read as pegs.** The 琴 was named in all three checks, but its thirteen
+    inverted-Y bridges, about 10 px tall at 240 px, were read as pegs, pins or teeth, and the strings as
+    too faint. Try bridges about half as large again, or a closer view of one end that runs off the canvas.
+    A ground shadow under a long thin object read as a stray second outline; it is off.
+60. **A soft bag needs its cloth, not only its shape.** Smooth pieced お手玉 with hatched panels and small
+    flowers were taken for buns or sweets. Try creases at the seams, a print that covers each piece, and
+    two or three bags of the same kind rather than two different kinds side by side.

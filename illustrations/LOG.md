@@ -501,3 +501,10 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   ends that showed as bumps removed, ground shadow dropped. Still weak: little straw texture; the ropes
   over the top can look like a handle.
 - 草鞋 (`waraji`): drafted. All three checks named it, but the cord routing stayed confusing (lesson 58).
+
+## 2026-12-29, Routine
+
+- 琴 (`koto`): drafted. All three blind checks named it a koto. Still open: the bridges read as pegs at
+  240 px, the strings are faint, the end saddles can read as straps (lesson 59).
+- お手玉 (`otedama`): drafted. Named in the first two checks; the third guessed sweets or buns first. The
+  round pouch reads as a bun or onion beside the pieced bags (lesson 60).
