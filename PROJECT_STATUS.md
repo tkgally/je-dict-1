@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-29 (13 new entries: household and everyday words)
+
+A second new-entries cycle of the run added 13 entries (35189–35201): words such as 土いじり, へっぴり腰, 猫も杓子も, 温野菜, 二段ベッド, 羽毛布団 and 衝立.
+
 ### 2026-12-29 (20 new entries: weather, health, set phrases and patterns)
 
 A new-entries cycle added 20 entries (35169–35188): words such as つゆ, 夏風邪, うろこ雲, 里山 and 水増し, and the patterns としたら, ずじまい, に越したことはない and や否や.
@@ -65,8 +69,4 @@ A second new-entries cycle added 16 entries (35153–35168): set phrases such as
 ### 2026-12-29 (20 new entries: history, holidays and written words)
 
 A new-entries cycle added 20 entries (35133–35152): holidays and historical events such as 憲法記念日 and 関ヶ原の戦い, written words such as 漸増 and 英断, and 送話器, 運気, オセアニア.
-
-### 2026-12-28 (20 more new entries: patterns and everyday words)
-
-A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
 
