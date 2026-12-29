@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-28 (20 new entries: connecting patterns and everyday words)
+
+A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
+
 ### 2026-12-25 (20 new entries: change, trade, transport and set words)
 
 A new-entries cycle added 20 entries (34875–34894). ezFurigana: 改まる, 埋め込む, 賢明, 運輸, 元首, 交易, 陸橋, 揺さぶり, 流動性, 砂上の楼閣. Own queue: ガールフレンド, 人形劇, 興行収入, 受け, 咎め, 差し止め, 見立て, 最後通牒, 米どころ, 旗艦店. The self-check found nothing.
