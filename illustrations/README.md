@@ -91,6 +91,8 @@ diagrams in `src/`, built into `svg/`:
 | `bonsai` | 盆栽 | 06985_bonsai (published by the Routine 2026-12-28) |
 | `taru` | 樽 | 33216_taru (published by the Routine 2026-12-28) |
 | `waraji` | 草鞋 | 29127_waraji (drafted 2026-12-28) |
+| `koto` | 琴 | 02152_koto (drafted by the Routine 2026-12-29) |
+| `otedama` | お手玉 | 06556_otedama (drafted 2026-12-29) |
 
 ## Tools
 
