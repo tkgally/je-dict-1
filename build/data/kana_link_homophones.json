@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -15327,6 +15327,22 @@
     "note": "The string often arises when a と-adverb or comitative と is followed by する, so context is needed to confirm the 'regard as / try to' expression.",
     "model": "claude:opus",
     "date": "2026-11-12"
+   }
+  },
+  "とすると": {
+   "target": "34670_tosuruto",
+   "tier": "verify",
+   "competitors": [
+    "(よ)う + とする + と (when one tries to do / is about to do, as in 出かけようとすると)",
+    "と + する + と (when one regards or treats A as B, as in 1ドルを150円とすると)",
+    "part of a と-adverb + する + と (when one feels or acts so, as in ほっとすると)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The string is very often the conditional of とする after a volitional verb (〜ようとすると, \"when one tries to\"), not the expression meaning \"if that's so\".",
+    "model": "claude:opus",
+    "date": "2026-12-29"
    }
   },
   "とっておき": {

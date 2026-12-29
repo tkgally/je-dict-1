@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-29 (20 new entries: weather, health, set phrases and patterns)
+
+A new-entries cycle added 20 entries (35169–35188): words such as つゆ, 夏風邪, うろこ雲, 里山 and 水増し, and the patterns としたら, ずじまい, に越したことはない and や否や.
+
 ### 2026-12-29 (candidate queue: 56 words)
 
 A candidates cycle added 56 brainstormed candidates, mostly furniture words (衝立, 二段ベッド, 折りたたみ椅子) and words around basic nouns (愛娘, 水増し, 里山).
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (35133–35152): holidays and historical ev
 
 A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
 
-### 2026-12-28 (20 new entries: connecting patterns and everyday words)
-
-A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
