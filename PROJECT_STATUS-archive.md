@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-28 (20 more new entries: patterns and everyday words)
+
+A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
+
 ### 2026-12-28 (20 new entries: connecting patterns and everyday words)
 
 A new-entries cycle added 20 entries (35093–35112): ten connecting patterns such as にかかわらず, ざるを得ない and を踏まえて, and words such as 風邪気味, オムライス, 肉声 and 特等席.
