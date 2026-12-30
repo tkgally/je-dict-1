@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-30 (20 new entries: idioms, finance and everyday words)
+
+A new-entries cycle added 20 entries (35202–35221): words such as ご愁傷様, 屋根裏部屋, 軍配が上がる, 三途の川, 焦げ付き, 地銀 and 追徴課税.
+
 ### 2026-12-30 (candidate restock: 44 newspaper abbreviations)
 
 A candidates cycle queued 44 clipped names newspapers use as ordinary words, such as 米中, 経産省, 府警, 簡裁 and 選管.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (35169–35188): words such as つゆ, 夏�
 ### 2026-12-29 (candidate queue: 56 words)
 
 A candidates cycle added 56 brainstormed candidates, mostly furniture words (衝立, 二段ベッド, 折りたたみ椅子) and words around basic nouns (愛娘, 水増し, 里山).
-
-### 2026-12-29 (16 more new entries: set phrases and history)
-
-A second new-entries cycle added 16 entries (35153–35168): set phrases such as にべもない, 箍が外れる and 憂さを晴らす, and 元寇, 大化の改新, 戊辰戦争 and ねぶた祭.
 
