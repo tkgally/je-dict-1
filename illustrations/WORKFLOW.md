@@ -430,3 +430,9 @@ From the Routine cycle of 29 December 2026:
 60. **A soft bag needs its cloth, not only its shape.** Smooth pieced お手玉 with hatched panels and small
     flowers were taken for buns or sweets. Try creases at the seams, a print that covers each piece, and
     two or three bags of the same kind rather than two different kinds side by side.
+
+From the Routine cycle of 30 December 2026:
+
+61. **A plain dish needs a neighbour that says what it is for.** A 盃 alone was taken for a footed bowl;
+    with a 徳利 behind it, it was named at once. Where the edge finder leaves part of a lathed outline
+    broken, draw that arc with `s.lines`.

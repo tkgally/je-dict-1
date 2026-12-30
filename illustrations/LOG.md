@@ -508,3 +508,11 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   240 px, the strings are faint, the end saddles can read as straps (lesson 59).
 - お手玉 (`otedama`): drafted. Named in the first two checks; the third guessed sweets or buns first. The
   round pouch reads as a bun or onion beside the pieced bags (lesson 60).
+
+## 2026-12-30, Routine
+
+- 盃 (`sakazuki`): published. Drawn with a 徳利 beside it; alone it was read as a footed fruit bowl. The
+  second blind check named a sake cup and flask.
+- 杓文字 (`shamoji`): drafted. All three blind checks named a rice paddle, but the heap on it does not
+  read as rice grains at 240 px (beans, then mashed food or cauliflower).
+- Restocked: the queued words left are nearly all ones already drawn and left drafted; only 神輿 is untried.

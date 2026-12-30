@@ -74,6 +74,7 @@ to make the drawings look natural.
   model to follow.
 - **Open points:** none blocking. The reading sizes used in the two diagrams are approved for
   those diagrams (`label-decisions.md`); principles for all diagrams are still to be drawn out.
+- **2026-12-30:** the Routine drew and published 盃 (`sakazuki`, waits for Tom's review) and drew 杓文字 (`shamoji`), left `drafted`.
 
 ## Before working
 

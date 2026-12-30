@@ -93,6 +93,8 @@ diagrams in `src/`, built into `svg/`:
 | `waraji` | 草鞋 | 29127_waraji (drafted 2026-12-28) |
 | `koto` | 琴 | 02152_koto (drafted by the Routine 2026-12-29) |
 | `otedama` | お手玉 | 06556_otedama (drafted 2026-12-29) |
+| `sakazuki` | 盃 | 13677_sakazuki (published by the Routine 2026-12-30) |
+| `shamoji` | 杓文字 | 05288_shamoji (drafted 2026-12-30, not on the site) |
 
 ## Tools
 
