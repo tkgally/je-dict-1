@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-30 (candidate restock: 44 newspaper abbreviations)
+
+A candidates cycle queued 44 clipped names newspapers use as ordinary words, such as 米中, 経産省, 府警, 簡裁 and 選管.
+
 ### 2026-12-29 (13 new entries: household and everyday words)
 
 A second new-entries cycle of the run added 13 entries (35189–35201): words such as 土いじり, へっぴり腰, 猫も杓子も, 温野菜, 二段ベッド, 羽毛布団 and 衝立.
@@ -65,8 +69,4 @@ A candidates cycle added 56 brainstormed candidates, mostly furniture words (衝
 ### 2026-12-29 (16 more new entries: set phrases and history)
 
 A second new-entries cycle added 16 entries (35153–35168): set phrases such as にべもない, 箍が外れる and 憂さを晴らす, and 元寇, 大化の改新, 戊辰戦争 and ねぶた祭.
-
-### 2026-12-29 (20 new entries: history, holidays and written words)
-
-A new-entries cycle added 20 entries (35133–35152): holidays and historical events such as 憲法記念日 and 関ヶ原の戦い, written words such as 漸増 and 英断, and 送話器, 運気, オセアニア.
 
