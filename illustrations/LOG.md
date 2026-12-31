@@ -516,3 +516,12 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
 - 杓文字 (`shamoji`): drafted. All three blind checks named a rice paddle, but the heap on it does not
   read as rice grains at 240 px (beans, then mashed food or cauliflower).
 - Restocked: the queued words left are nearly all ones already drawn and left drafted; only 神輿 is untried.
+
+## 2026-12-31, Routine
+
+- 巾着 (`kinchaku`): published. Named a drawstring pouch in all three checks. Fixed along the way: a squashed
+  flower at the edge, a ground shadow read as a mat. Still weak: the bow can look laid on the neck; flat print.
+- 金魚鉢 (`kingyobachi`): published. Named a goldfish bowl in all three checks. Fixed: pebbles running into the
+  foot, crowded fish. Still weak: pebbles in one row; the weed is barely rooted.
+- Commons searches and downloads were rate-limited, so each drawing rests on one reference photograph.
+
