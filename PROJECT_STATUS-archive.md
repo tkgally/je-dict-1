@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-30 (20 new entries: idioms, finance and everyday words)
+
+A new-entries cycle added 20 entries (35202–35221): words such as ご愁傷様, 屋根裏部屋, 軍配が上がる, 三途の川, 焦げ付き, 地銀 and 追徴課税.
+
 ### 2026-12-30 (candidate restock: 44 newspaper abbreviations)
 
 A candidates cycle queued 44 clipped names newspapers use as ordinary words, such as 米中, 経産省, 府警, 簡裁 and 選管.
