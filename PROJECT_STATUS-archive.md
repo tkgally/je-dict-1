@@ -3,22 +3,6 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
-### 2026-12-31 (20 new entries: patterns, home furnishings and news words)
-
-A new-entries cycle added 20 entries (35252–35271): words such as アンバランス, 言葉の端々, B級グルメ, ともなく, ものを, ベビーベッド, 間接照明 and 為替介入.
-
-### 2026-12-31 (10 new entries: patterns and news words)
-
-A second new-entries cycle added 10 entries (35242–35251), among them ともなると, を余儀なくされる, ものともせず, パラドックス, 選管 and 月面.
-
-### 2026-12-31 (20 new entries: advanced grammar patterns and everyday words)
-
-A new-entries cycle added 20 entries (35222–35241): patterns such as あっての, とあって, にかけては, が早いか and てやまない, and words such as 森林浴, 県警, 都庁, 丸椅子 and 上戸. 有休 was added to 有給 as another spelling.
-
-### 2026-12-30 (20 new entries: idioms, finance and everyday words)
-
-A new-entries cycle added 20 entries (35202–35221): words such as ご愁傷様, 屋根裏部屋, 軍配が上がる, 三途の川, 焦げ付き, 地銀 and 追徴課税.
-
 ### 2026-12-30 (candidate restock: 44 newspaper abbreviations)
 
 A candidates cycle queued 44 clipped names newspapers use as ordinary words, such as 米中, 経産省, 府警, 簡裁 and 選管.

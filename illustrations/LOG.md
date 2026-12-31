@@ -525,3 +525,11 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   foot, crowded fish. Still weak: pebbles in one row; the weed is barely rooted.
 - Commons searches and downloads were rate-limited, so each drawing rests on one reference photograph.
 
+
+## 2026-12-31, Routine (second cycle of the day's later run)
+
+- 手裏剣 (`shuriken`): published. Named at once; remarks only on edge thickness and perspective.
+- 釜 (`kama`): drafted. All blind checks named a flanged rice pot, but the ring stand it sits on was
+  found odd twice, and iron does not look different from wood. Tried first on a round stove with firewood;
+  the sticks read as rods, so the stove was dropped.
+- Commons file search returned nothing; category pages worked, with some image downloads refused (429).

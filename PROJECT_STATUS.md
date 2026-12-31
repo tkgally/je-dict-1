@@ -54,3 +54,18 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 A candidates cycle queued 59 brainstormed words: related words of basic headwords, geography terms such as 扇状地 and 海流, and one-kanji する verbs such as 与する and 御する.
 
+### 2026-12-31 (20 new entries: patterns, home furnishings and news words)
+
+A new-entries cycle added 20 entries (35252–35271): words such as アンバランス, 言葉の端々, B級グルメ, ともなく, ものを, ベビーベッド, 間接照明 and 為替介入.
+
+### 2026-12-31 (10 new entries: patterns and news words)
+
+A second new-entries cycle added 10 entries (35242–35251), among them ともなると, を余儀なくされる, ものともせず, パラドックス, 選管 and 月面.
+
+### 2026-12-31 (20 new entries: advanced grammar patterns and everyday words)
+
+A new-entries cycle added 20 entries (35222–35241): patterns such as あっての, とあって, にかけては, が早いか and てやまない, and words such as 森林浴, 県警, 都庁, 丸椅子 and 上戸. 有休 was added to 有給 as another spelling.
+
+### 2026-12-30 (20 new entries: idioms, finance and everyday words)
+
+A new-entries cycle added 20 entries (35202–35221): words such as ご愁傷様, 屋根裏部屋, 軍配が上がる, 三途の川, 焦げ付き, 地銀 and 追徴課税.
