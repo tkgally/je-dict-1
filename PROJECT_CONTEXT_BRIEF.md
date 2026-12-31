@@ -6,14 +6,14 @@ Quick-reference for AI assistants at session start. For full history, see [PROJE
 
 | Metric | Value |
 |--------|-------|
-| Total entries | 34,995 |
+| Total entries | 35,010 |
 | Basic tier | 800 (closed) |
 | Core tier | 1,978 (closed) |
-| General tier | 32,217 (open — all new entries here) |
-| Next entry ID | 35272 |
-| Candidate words | 198 |
+| General tier | 32,232 (open — all new entries here) |
+| Next entry ID | 35287 |
+| Candidate words | 183 |
 | Cross-references | ~93,500 |
-| Example sentences | ~133,600 |
+| Example sentences | ~133,700 |
 
 ## Critical Rules
 
@@ -41,14 +41,14 @@ make report                # Dictionary health dashboard
 ## File Placement
 
 - Path: `entries/{range}/{id}_{romaji}.json`
-- Range = ID rounded down to nearest 500 (e.g., 35272 → `entries/35000/`)
+- Range = ID rounded down to nearest 500 (e.g., 35287 → `entries/35000/`)
 - Use `python3 build/get_entry_path.py <id> <romaji>` to confirm
 
 ## Vocabulary Tier Policy
 
 - **Basic** (800): Foundational words. Closed — do not add or modify.
 - **Core** (1,978): Essential adult communication. Closed — do not add or modify.
-- **General** (32,217+): All other vocabulary. All new entries go here.
+- **General** (32,232+): All other vocabulary. All new entries go here.
 
 ## Skills
 
