@@ -344,6 +344,11 @@ From the Routine cycle of 27 December 2026:
 54. **Knotted cloth ends made from squashed tubes read as wings or a propeller.** The 風呂敷 was named each
     time, but its ends stayed stiff. Draped, creased cloth probably needs a mesh of its own.
 
+From the Routine cycle of 31 December 2026:
+
+62. **Draw clear glass as lines only.** A goldfish bowl with no solid body (silhouette, rim and water
+    rings as `s.lines`) shows its contents and was named at once in every check.
+
 ## Technical notes
 
 - Blender is used as a Python module (`pip install bpy`), headless, about five seconds a drawing

@@ -140,3 +140,5 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | お手玉 | [File:Otedama_pile_-_Nagano_-_2026_Jan_4.jpeg](https://commons.wikimedia.org/wiki/File:Otedama_pile_-_Nagano_-_2026_Jan_4.jpeg) | Nesnad | CC BY 4.0 | 2026-12-29 | Four-piece bags and gathered pouches |
 | 盃 | [File:Japanese_sake_glass_(sakazuki).jpg](https://commons.wikimedia.org/wiki/File:Japanese_sake_glass_(sakazuki).jpg) | Culture Japon | CC BY-SA 4.0 | 2026-12-30 | Wide shallow bowl on a small foot |
 | 杓文字 | [File:Zojirushi_NS-JSS10_with_scoop_20050801.jpg](https://commons.wikimedia.org/wiki/File:Zojirushi_NS-JSS10_with_scoop_20050801.jpg) | Jeremy Kemp | Public domain | 2026-12-30 | Broad oval blade, short handle, rice |
+| 巾着 | [File:Kinchaku_Sack.jpg](https://commons.wikimedia.org/wiki/File:Kinchaku_Sack.jpg) | Ozizo | Public domain | 2026-12-31 | Gathered mouth, cord, flared body |
+| 金魚鉢 | [File:Fish_bowl2.jpg](https://commons.wikimedia.org/wiki/File:Fish_bowl2.jpg) | Miyuki Kobayashi | CC BY-SA 2.0 | 2026-12-31 | Frilled rim, neck, round body, water weed |
