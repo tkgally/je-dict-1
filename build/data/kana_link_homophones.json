@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -4973,6 +4973,18 @@
     "reviewed": 5,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "からすると": {
+   "target": "34433_karasuruto",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "Literal から + する + と (\"if one does it from ...\") is possible but too rare to matter, so the string practically always means \"judging from; from the standpoint of\".",
+    "model": "claude:opus",
+    "date": "2026-12-31"
    }
   },
   "からっと": {
@@ -15138,6 +15150,22 @@
     "date": "2026-09-08"
    }
   },
+  "といっても": {
+   "target": "17199_toittemo",
+   "tier": "verify",
+   "competitors": [
+    "と + 言っても in といってもいい / といっても過言ではない (one may say that; it is no exaggeration to say)",
+    "と + 言っても (even if someone says that, literal quotation)",
+    "と + 行っても (even if one goes with someone)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The literal quotative と + 言っても, especially in といってもいい and といっても過言ではない, is common and differs from the concessive expression \"although I say\".",
+    "model": "claude:opus",
+    "date": "2026-12-31"
+   }
+  },
   "とうとう": {
    "target": "00900_toutou",
    "tier": "unique",
@@ -15291,6 +15319,20 @@
     "note": "とさか (鶏冠) is effectively the only common word with this reading; figurative uses like とさかに来る are the same word.",
     "model": "claude:opus",
     "date": "2026-11-01"
+   }
+  },
+  "としたら": {
+   "target": "35185_toshitara",
+   "tier": "verify",
+   "competitors": [
+    "〜(よ)うとしたら, たら-form of 〜(よ)うとする (when one tried to; when one was about to)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The string often occurs in volitional + としたら, as in 出かけようとしたら (\"when I was about to go out\"), which is not the suppositional expression.",
+    "model": "claude:opus",
+    "date": "2026-12-31"
    }
   },
   "として": {
@@ -23337,6 +23379,21 @@
     "date": "2026-09-08"
    }
   },
+  "ものを": {
+   "target": "35260_monowo",
+   "tier": "block",
+   "tier_locked": true,
+   "competitors": [
+    "{物|もの}を (the noun もの + を)"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "In most sentences ものを is the noun thing(s) plus the object particle, not the regretful particle.",
+    "model": "claude",
+    "date": "2026-12-31"
+   }
+  },
   "もふもふ": {
    "target": "05645_mofumofu",
    "tier": "unique",
@@ -24911,6 +24968,18 @@
     "reviewed": 20,
     "wrong": 0,
     "date": "2026-09-08"
+   }
+  },
+  "をよそに": {
+   "target": "35121_woyosoni",
+   "tier": "unique",
+   "competitors": [],
+   "screen": {
+    "verdict": "unique",
+    "risk": "none",
+    "note": "Literal を + よそに (\"to another place\"), as in 子をよそに預ける, is rare enough to ignore beside the set expression \"ignoring; paying no heed to\".",
+    "model": "claude:opus",
+    "date": "2026-12-31"
    }
   },
   "ガリ": {

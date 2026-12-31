@@ -3,6 +3,10 @@
 This file contains the historical change log entries that have been moved from PROJECT_STATUS.md.
 For current status, see [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
+### 2026-12-29 (13 new entries: household and everyday words)
+
+A second new-entries cycle of the run added 13 entries (35189–35201): words such as 土いじり, へっぴり腰, 猫も杓子も, 温野菜, 二段ベッド, 羽毛布団 and 衝立.
+
 ### 2026-12-28 (20 more new entries: patterns and everyday words)
 
 A second new-entries cycle added 20 entries (35113–35132): 皇嗣, patterns such as にしろ, と思いきや and をよそに, and words such as 酵母, 下座 and インフル.
