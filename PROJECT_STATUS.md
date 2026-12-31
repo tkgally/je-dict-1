@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-31 (10 new entries: patterns and news words)
+
+A second new-entries cycle added 10 entries (35242–35251), among them ともなると, を余儀なくされる, ものともせず, パラドックス, 選管 and 月面.
+
 ### 2026-12-31 (20 new entries: advanced grammar patterns and everyday words)
 
 A new-entries cycle added 20 entries (35222–35241): patterns such as あっての, とあって, にかけては, が早いか and てやまない, and words such as 森林浴, 県警, 都庁, 丸椅子 and 上戸. 有休 was added to 有給 as another spelling.
@@ -65,7 +69,3 @@ A candidates cycle queued 44 clipped names newspapers use as ordinary words, suc
 ### 2026-12-29 (13 new entries: household and everyday words)
 
 A second new-entries cycle of the run added 13 entries (35189–35201): words such as 土いじり, へっぴり腰, 猫も杓子も, 温野菜, 二段ベッド, 羽毛布団 and 衝立.
-
-### 2026-12-29 (20 new entries: weather, health, set phrases and patterns)
-
-A new-entries cycle added 20 entries (35169–35188): words such as つゆ, 夏風邪, うろこ雲, 里山 and 水増し, and the patterns としたら, ずじまい, に越したことはない and や否や.
