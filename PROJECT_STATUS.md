@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2026-12-31 (20 new entries: advanced grammar patterns and everyday words)
+
+A new-entries cycle added 20 entries (35222–35241): patterns such as あっての, とあって, にかけては, が早いか and てやまない, and words such as 森林浴, 県警, 都庁, 丸椅子 and 上戸. 有休 was added to 有給 as another spelling.
+
 ### 2026-12-30 (20 new entries: idioms, finance and everyday words)
 
 A new-entries cycle added 20 entries (35202–35221): words such as ご愁傷様, 屋根裏部屋, 軍配が上がる, 三途の川, 焦げ付き, 地銀 and 追徴課税.
@@ -65,8 +69,3 @@ A second new-entries cycle of the run added 13 entries (35189–35201): words su
 ### 2026-12-29 (20 new entries: weather, health, set phrases and patterns)
 
 A new-entries cycle added 20 entries (35169–35188): words such as つゆ, 夏風邪, うろこ雲, 里山 and 水増し, and the patterns としたら, ずじまい, に越したことはない and や否や.
-
-### 2026-12-29 (candidate queue: 56 words)
-
-A candidates cycle added 56 brainstormed candidates, mostly furniture words (衝立, 二段ベッド, 折りたたみ椅子) and words around basic nouns (愛娘, 水増し, 里山).
-
