@@ -1606,3 +1606,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - [tooling] 2026-12-29: the candidate 賭する (and other one-kanji する verbs not yet entries) would get wrong forms (賭しない, 賭できる) from add_conjugations.py; check the generator before creating one.
 - [pattern] 2026-12-29: cross-reference labels copied from RELATED WORDS bullets as cut-off sentences ("is the …", "means …") are common around 15800; a detector for labels starting with is/means/refers or ending in … would find them.
 - 2026-12-31 [pattern] many notes around 15900 have a SIMILAR WORDS bullet that glosses the entry itself; a detector (bullet base equals the headword) could queue them.
+- 2026-12-31 [entry] 35195, 35200, 35211: audio checks did not accept four examples (ベッド, 故国, 糊口 ×2); likely pronunciation, not furigana. Left to needs-human triage.
