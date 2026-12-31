@@ -142,3 +142,6 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 杓文字 | [File:Zojirushi_NS-JSS10_with_scoop_20050801.jpg](https://commons.wikimedia.org/wiki/File:Zojirushi_NS-JSS10_with_scoop_20050801.jpg) | Jeremy Kemp | Public domain | 2026-12-30 | Broad oval blade, short handle, rice |
 | 巾着 | [File:Kinchaku_Sack.jpg](https://commons.wikimedia.org/wiki/File:Kinchaku_Sack.jpg) | Ozizo | Public domain | 2026-12-31 | Gathered mouth, cord, flared body |
 | 金魚鉢 | [File:Fish_bowl2.jpg](https://commons.wikimedia.org/wiki/File:Fish_bowl2.jpg) | Miyuki Kobayashi | CC BY-SA 2.0 | 2026-12-31 | Frilled rim, neck, round body, water weed |
+| 手裏剣 | [File:Edo_period_shuriken.jpg](https://commons.wikimedia.org/wiki/File:Edo_period_shuriken.jpg) | Mkill (assumed by Commons) | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2026-12-31 | Four-pointed flat type, ridged blades |
+| 手裏剣 | [File:Happo.JPG](https://commons.wikimedia.org/wiki/File:Happo.JPG) | not stated | Public domain | 2026-12-31 | Flat plate with ground edges |
+| 釜 | [File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG](https://commons.wikimedia.org/wiki/File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG) | katorisi | GFDL; CC BY-SA 3.0 | 2026-12-31 | Flange, neck, wooden lid with two bars |

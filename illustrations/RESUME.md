@@ -77,6 +77,8 @@ to make the drawings look natural.
   those diagrams (`label-decisions.md`); principles for all diagrams are still to be drawn out.
 - **2026-12-30:** the Routine drew and published 盃 (`sakazuki`, waits for Tom's review) and drew 杓文字 (`shamoji`), left `drafted`.
 
+- **2026-12-31 (later cycle):** the Routine drew and published 手裏剣 (`shuriken`, waits for Tom's review) and drew 釜 (`kama`), left `drafted`.
+
 ## Before working
 
 - Check the tools: `rsvg-convert --version`; `python3 -c "import bpy, skimage, fontTools"`;
