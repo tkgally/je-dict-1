@@ -79,6 +79,8 @@ to make the drawings look natural.
 
 - **2026-12-31 (later cycle):** the Routine drew and published 手裏剣 (`shuriken`, waits for Tom's review) and drew 釜 (`kama`), left `drafted`.
 
+- **2027-01-01:** the Routine drew and published 鎌 (`kusakarigama`), which waits for Tom's review.
+
 ## Before working
 
 - Check the tools: `rsvg-convert --version`; `python3 -c "import bpy, skimage, fontTools"`;

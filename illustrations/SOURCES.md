@@ -145,3 +145,4 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 手裏剣 | [File:Edo_period_shuriken.jpg](https://commons.wikimedia.org/wiki/File:Edo_period_shuriken.jpg) | Mkill (assumed by Commons) | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2026-12-31 | Four-pointed flat type, ridged blades |
 | 手裏剣 | [File:Happo.JPG](https://commons.wikimedia.org/wiki/File:Happo.JPG) | not stated | Public domain | 2026-12-31 | Flat plate with ground edges |
 | 釜 | [File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG](https://commons.wikimedia.org/wiki/File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG) | katorisi | GFDL; CC BY-SA 3.0 | 2026-12-31 | Flange, neck, wooden lid with two bars |
+| 鎌 | [File:.Jjapanese-sickle-kama,katori-city,japan.JPG](https://commons.wikimedia.org/wiki/File:.Jjapanese-sickle-kama,katori-city,japan.JPG) | katorisi | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2027-01-01 | Blade shape, ferrule, angle of blade to handle |

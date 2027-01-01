@@ -533,3 +533,9 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   found odd twice, and iron does not look different from wood. Tried first on a round stove with firewood;
   the sticks read as rods, so the stove was dropped.
 - Commons file search returned nothing; category pages worked, with some image downloads refused (429).
+
+## 2027-01-01, Routine
+
+- 鎌 (`kusakarigama`): published. All three blind checks named a sickle. Fixed along the way: a broad blunt blade, then a
+  blade that ran on from the handle like a hook. Still weak: how the blade is fixed into the handle is not shown.
+- 鍬 was chosen as well but not drawn: Commons refused the category pages (429) and no reference could be had.
