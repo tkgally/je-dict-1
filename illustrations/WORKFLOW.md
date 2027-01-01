@@ -441,3 +441,10 @@ From the Routine cycle of 30 December 2026:
 61. **A plain dish needs a neighbour that says what it is for.** A 盃 alone was taken for a footed bowl;
     with a 徳利 behind it, it was named at once. Where the edge finder leaves part of a lathed outline
     broken, draw that arc with `s.lines`.
+
+From the Routine cycle of 1 January 2027:
+
+63. **A hoop can be a narrow solid-dark band barely proud of the staves** (`fill: "k"`, 0.14 proud); the stave
+    joints then run visibly up to it and the tub no longer reads as stacked tiers (桶, answers lesson 41).
+64. **A light hatch fill (`fill: "hl"`) makes a strip of material stand out from what lies under it.** The
+    蚊取り線香 as a flat hatched strip was never again taken for a wire (answers lesson 40).
