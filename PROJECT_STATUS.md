@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-01 (20 new entries: character, cards, landforms)
+
+A new-entries cycle added 20 entries (35327–35346), among them {揺|ゆ}らぎ, {触|ふ}れ{込|こ}み, {腕白|わんぱく}, {藪医者|やぶいしゃ}, {喪中|もちゅう}はがき, {流氷|りゅうひょう}, {扇状地|せんじょうち} and ポピュリズム.
+
 ### 2027-01-01 (20 new entries: greetings, household words, two ministries)
 
 A new-entries cycle added 20 entries (35307–35326), among them まとまり, {兼|か}ね{合|あ}い, お{構|かま}いなく, いえいえ, ご{自愛|じあい}ください, こたつ{布団|ぶとん}, {綻|ほころ}び, {厚生労働省|こうせいろうどうしょう} and {総務省|そうむしょう}.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (35287–35306): words such as 天神祭, �
 ### 2026-12-31 (15 new entries: everyday, geography and abstract words)
 
 A new-entries cycle added 15 entries (35272–35286): words such as どこかしら, 挨拶回り, 金回り, 海流, 県庁所在地, 家財道具 and イデオロギー.
-
-### 2026-12-31 (candidate restock: 59 words)
-
-A candidates cycle queued 59 brainstormed words: related words of basic headwords, geography terms such as 扇状地 and 海流, and one-kanji する verbs such as 与する and 御する.
