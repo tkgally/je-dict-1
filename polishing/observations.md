@@ -1608,3 +1608,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - 2026-12-31 [pattern] many notes around 15900 have a SIMILAR WORDS bullet that glosses the entry itself; a detector (bullet base equals the headword) could queue them.
 - 2026-12-31 [entry] 35195, 35200, 35211: audio checks did not accept four examples (ベッド, 故国, 糊口 ×2); likely pronunciation, not furigana. Left to needs-human triage.
 - 2026-12-31 [tooling] new one-kanji する candidates (与する, 御する, 堕する, 労する, 画する, 列する, 遇する): check add_conjugations.py forms before creating them (see 12-29 note).
+- [entry] 35287: audio checks heard かけ for と in 35287_tosuru_ex2 (命運を賭した); the furigana is right, the voice reads the commoner かける.
