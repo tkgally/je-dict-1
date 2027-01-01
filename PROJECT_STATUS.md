@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-01 (20 new entries: greetings, household words, two ministries)
+
+A new-entries cycle added 20 entries (35307–35326), among them まとまり, {兼|か}ね{合|あ}い, お{構|かま}いなく, いえいえ, ご{自愛|じあい}ください, こたつ{布団|ぶとん}, {綻|ほころ}び, {厚生労働省|こうせいろうどうしょう} and {総務省|そうむしょう}.
+
 ### 2027-01-01 (candidate restock: 55 words)
 
 A candidates cycle queued 55 brainstormed words: compounds on basic headwords (赤字覚悟, 大人買い), greetings and letter phrases (ご自愛ください, 拝復) and verb-stem nouns (兼ね合い, 綻び). Queue: 217.
@@ -65,8 +69,3 @@ A new-entries cycle added 15 entries (35272–35286): words such as どこかし
 ### 2026-12-31 (candidate restock: 59 words)
 
 A candidates cycle queued 59 brainstormed words: related words of basic headwords, geography terms such as 扇状地 and 海流, and one-kanji する verbs such as 与する and 御する.
-
-### 2026-12-31 (20 new entries: patterns, home furnishings and news words)
-
-A new-entries cycle added 20 entries (35252–35271): words such as アンバランス, 言葉の端々, B級グルメ, ともなく, ものを, ベビーベッド, 間接照明 and 為替介入.
-
