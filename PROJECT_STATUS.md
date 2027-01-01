@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-01 (candidate restock: 55 words)
+
+A candidates cycle queued 55 brainstormed words: compounds on basic headwords (赤字覚悟, 大人買い), greetings and letter phrases (ご自愛ください, 拝復) and verb-stem nouns (兼ね合い, 綻び). Queue: 217.
+
 ### 2027-01-01 (20 new entries: history, places, business and formal patterns)
 
 A new-entries cycle added 20 entries (35287–35306): words such as 天神祭, 朝鮮戦争, 金融庁, コミットメント, サクラ, を禁じ得ない and 食欲の秋.
@@ -65,8 +69,4 @@ A candidates cycle queued 59 brainstormed words: related words of basic headword
 ### 2026-12-31 (20 new entries: patterns, home furnishings and news words)
 
 A new-entries cycle added 20 entries (35252–35271): words such as アンバランス, 言葉の端々, B級グルメ, ともなく, ものを, ベビーベッド, 間接照明 and 為替介入.
-
-### 2026-12-31 (10 new entries: patterns and news words)
-
-A second new-entries cycle added 10 entries (35242–35251), among them ともなると, を余儀なくされる, ものともせず, パラドックス, 選管 and 月面.
 
