@@ -1,134 +1,15 @@
 {
   "_doc": "Daily OpenRouter spend ledger for the accuracy-review mode. Auto-reset by date (UTC). The Routine appends each accuracy-review run's estimated spend to 'spent_usd' and 'calls'. 'daily_cap_usd' is kept in sync with routine-config.json openrouter.daily_cap_usd.",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "daily_cap_usd": 15.0,
-  "spent_usd": 12.0845,
+  "spent_usd": 0.1285,
   "calls": [
     {
-      "ts": "2026-12-31T03:50:24Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 40,
-      "est_usd": 0.2623
-    },
-    {
-      "ts": "2026-12-31T04:04:16Z",
+      "ts": "2027-01-01T03:51:51Z",
       "mode": "self-check",
       "phase": "self-check",
       "entries": 20,
-      "est_usd": 0.1281
-    },
-    {
-      "ts": "2026-12-31T04:17:36Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 34,
-      "est_usd": 0.2247
-    },
-    {
-      "ts": "2026-12-31T04:38:07Z",
-      "mode": "accuracy-review",
-      "phase": "sweep",
-      "entries": 770,
-      "est_usd": 4.9892
-    },
-    {
-      "ts": "2026-12-31T05:13:45Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 27,
-      "est_usd": 0.1771
-    },
-    {
-      "ts": "2026-12-31T05:34:16Z",
-      "mode": "accuracy-review",
-      "phase": "sweep",
-      "entries": 600,
-      "est_usd": 3.8936
-    },
-    {
-      "ts": "2026-12-31T05:46:06Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 10,
-      "est_usd": 0.0636
-    },
-    {
-      "ts": "2026-12-31T15:49:13Z",
-      "mode": "audio",
-      "phase": "digit-readings generate",
-      "entries": 1,
-      "est_usd": 0.0035
-    },
-    {
-      "ts": "2026-12-31T15:51:56Z",
-      "mode": "audio",
-      "phase": "production",
-      "entries": 203,
-      "est_usd": 0.6971
-    },
-    {
-      "ts": "2026-12-31T16:04:49Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 9,
-      "est_usd": 0.0598
-    },
-    {
-      "ts": "2026-12-31T16:18:09Z",
-      "mode": "accuracy-review",
-      "phase": "sweep",
-      "entries": 172,
-      "est_usd": 1.1108
-    },
-    {
-      "ts": "2026-12-31T16:31:33Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 20,
-      "est_usd": 0.1281
-    },
-    {
-      "ts": "2026-12-31T16:43:18Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 4,
-      "est_usd": 0.0271
-    },
-    {
-      "ts": "2026-12-31T16:54:27Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 188,
-      "est_usd": 0.0745
-    },
-    {
-      "ts": "2026-12-31T16:56:34Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 100,
-      "est_usd": 0.0765
-    },
-    {
-      "ts": "2026-12-31T16:58:17Z",
-      "mode": "candidates",
-      "phase": "brainstorm",
-      "entries": 100,
-      "est_usd": 0.0538
-    },
-    {
-      "ts": "2026-12-31T17:26:32Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 3,
-      "est_usd": 0.0194
-    },
-    {
-      "ts": "2026-12-31T17:36:51Z",
-      "mode": "self-check",
-      "phase": "self-check",
-      "entries": 15,
-      "est_usd": 0.0953
+      "est_usd": 0.1285
     }
   ]
 }

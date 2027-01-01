@@ -11,7 +11,7 @@
   "screen": "the model's type-level verdict (unique | ambiguous), risk (none | rare | common), model and date",
   "review": "adjudicated occurrences from the ledger: reviewed, wrong, date (written by --retier)"
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "bases": {
   "あ": {
    "target": "01572_a",
@@ -17498,6 +17498,21 @@
     "date": "2026-11-12"
    },
    "tier_locked": true
+  },
+  "にしても": {
+   "target": "33474_nishitemo",
+   "tier": "verify",
+   "competitors": [
+    "に + しても (particle に + て-form of する + も: \"even if one makes it / decides on / treats as\", as in 気にしても仕方がない, 明日にしてもいい)",
+    "に + して + もらう (part of 〜にしてもらう: \"have someone make it ...\")"
+   ],
+   "screen": {
+    "verdict": "ambiguous",
+    "risk": "common",
+    "note": "The concessive expression is the usual meaning and the one cited in these notes, but literal に + する forms such as 気にしても and 〜にしてもいい are ordinary in learner-level sentences, so context is needed.",
+    "model": "claude:opus",
+    "date": "2027-01-01"
+   }
   },
   "にすぎない": {
    "target": "34077_nisuginai",

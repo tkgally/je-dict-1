@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-01 (20 new entries: history, places, business and formal patterns)
+
+A new-entries cycle added 20 entries (35287–35306): words such as 天神祭, 朝鮮戦争, 金融庁, コミットメント, サクラ, を禁じ得ない and 食欲の秋.
+
 ### 2026-12-31 (15 new entries: everyday, geography and abstract words)
 
 A new-entries cycle added 15 entries (35272–35286): words such as どこかしら, 挨拶回り, 金回り, 海流, 県庁所在地, 家財道具 and イデオロギー.
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (35252–35271): words such as アンバラ
 
 A second new-entries cycle added 10 entries (35242–35251), among them ともなると, を余儀なくされる, ものともせず, パラドックス, 選管 and 月面.
 
-### 2026-12-31 (20 new entries: advanced grammar patterns and everyday words)
-
-A new-entries cycle added 20 entries (35222–35241): patterns such as あっての, とあって, にかけては, が早いか and てやまない, and words such as 森林浴, 県警, 都庁, 丸椅子 and 上戸. 有休 was added to 有給 as another spelling.
