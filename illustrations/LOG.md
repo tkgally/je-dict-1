@@ -539,3 +539,11 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
 - 鎌 (`kusakarigama`): published. All three blind checks named a sickle. Fixed along the way: a broad blunt blade, then a
   blade that ran on from the handle like a hook. Still weak: how the blade is fixed into the handle is not shown.
 - 鍬 was chosen as well but not drawn: Commons refused the category pages (429) and no reference could be had.
+
+## 2027-01-01, Routine (second illustrations cycle of the day)
+
+- 桶 (`oke`): published. Thin solid-dark hoops instead of proud bands (answers lesson 41), floor boards, higher
+  view. Named a wooden tub in three blind checks. Still weak: two checks said たらい is the closer word for
+  so wide a tub; floor seams are faint.
+- 蚊取り線香 (`katorisenkou`): redrawn, left drafted. The flat hatched strip now reads as a coil at once
+  (all three checks), but the centre stand was still read as a key, knob or wick.
