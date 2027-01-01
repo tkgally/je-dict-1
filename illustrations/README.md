@@ -98,6 +98,7 @@ diagrams in `src/`, built into `svg/`:
 | `kinchaku` | 巾着 | 32666_kinchaku (published by the Routine 2026-12-31) |
 | `kingyobachi` | 金魚鉢 | 27379_kingyobachi (published by the Routine 2026-12-31) |
 | `shuriken` | 手裏剣 | 12851_shuriken (published by the Routine 2026-12-31) |
+| `kusakarigama` | 鎌 | 16402_kama (published by the Routine 2027-01-01) |
 | `kama` | 釜 | 03880_kama (drafted) |
 
 ## Tools
