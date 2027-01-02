@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-02 (20 new entries: furniture, regions, loanwords)
+
+A new-entries cycle added 20 entries (35390–35409), among them {調度品|ちょうどひん}, {飾|かざ}り{棚|だな}, お{邪魔虫|じゃまむし}, {拝復|はいふく}, {西欧|せいおう}, {東日本|ひがしにほん}, {等高線|とうこうせん} and ヒエラルキー.
+
 ### 2027-01-02 (23 new entries: greetings, formal する verbs, everyday nouns)
 
 A new-entries cycle added 23 entries (35367–35389), among them お{邪魔|じゃま}, お{元気|げんき}ですか, やあ, お{気|き}の{毒|どく}に, {走|はし}り, {玄関口|げんかんぐち}, {類|るい}する and {同|おな}じ{穴|あな}の{狢|むじな}.
@@ -65,7 +69,3 @@ A new-entries cycle added 20 entries (35327–35346), among them {揺|ゆ}らぎ
 ### 2027-01-01 (20 new entries: greetings, household words, two ministries)
 
 A new-entries cycle added 20 entries (35307–35326), among them まとまり, {兼|か}ね{合|あ}い, お{構|かま}いなく, いえいえ, ご{自愛|じあい}ください, こたつ{布団|ぶとん}, {綻|ほころ}び, {厚生労働省|こうせいろうどうしょう} and {総務省|そうむしょう}.
-
-### 2027-01-01 (candidate restock: 55 words)
-
-A candidates cycle queued 55 brainstormed words: compounds on basic headwords (赤字覚悟, 大人買い), greetings and letter phrases (ご自愛ください, 拝復) and verb-stem nouns (兼ね合い, 綻び). Queue: 217.
