@@ -1609,3 +1609,4 @@ _(The 206 observation lines from 2026-10-12 to 2026-11-30 (137 [entry], 59 [tool
 - 2026-12-31 [entry] 35195, 35200, 35211: audio checks did not accept four examples (ベッド, 故国, 糊口 ×2); likely pronunciation, not furigana. Left to needs-human triage.
 - 2026-12-31 [tooling] new one-kanji する candidates (与する, 御する, 堕する, 労する, 画する, 列する, 遇する): check add_conjugations.py forms before creating them (see 12-29 note).
 - [entry] 35287: audio checks heard かけ for と in 35287_tosuru_ex2 (命運を賭した); the furigana is right, the voice reads the commoner かける.
+- [entry] 2027-01-02: audio checks did not accept 11 examples (35387 意を決して ×3, dropping っ; 35388, 35392, 35397 おっす ×3, 35402, 35418); 意を決して is read いをけっして, so likely TTS pronunciation. Left to needs-human triage.
