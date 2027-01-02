@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-02 (103 words queued: closure, health, loanwords)
+
+A candidates cycle queued 103 words for future entries: 26 already used in examples but never defined, and 77 from brainstorming (everyday basics, health words such as {口内炎|こうないえん} and はしか, and abstract loanwords such as スタンス and カリスマ).
+
 ### 2027-01-02 (20 new entries: furniture, regions, loanwords)
 
 A new-entries cycle added 20 entries (35390–35409), among them {調度品|ちょうどひん}, {飾|かざ}り{棚|だな}, お{邪魔虫|じゃまむし}, {拝復|はいふく}, {西欧|せいおう}, {東日本|ひがしにほん}, {等高線|とうこうせん} and ヒエラルキー.
@@ -66,6 +70,3 @@ A new-entries cycle added 20 entries (35347–35366), among them {台地|だい�
 
 A new-entries cycle added 20 entries (35327–35346), among them {揺|ゆ}らぎ, {触|ふ}れ{込|こ}み, {腕白|わんぱく}, {藪医者|やぶいしゃ}, {喪中|もちゅう}はがき, {流氷|りゅうひょう}, {扇状地|せんじょうち} and ポピュリズム.
 
-### 2027-01-01 (20 new entries: greetings, household words, two ministries)
-
-A new-entries cycle added 20 entries (35307–35326), among them まとまり, {兼|か}ね{合|あ}い, お{構|かま}いなく, いえいえ, ご{自愛|じあい}ください, こたつ{布団|ぶとん}, {綻|ほころ}び, {厚生労働省|こうせいろうどうしょう} and {総務省|そうむしょう}.
