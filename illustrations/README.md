@@ -83,6 +83,7 @@ diagrams in `src/`, built into `svg/`:
 | `tako` | 凧 | 33686_tako (drafted by the Routine, 2026-12-23: the bridle lines read as scratches) |
 | `tsuzumi` | 鼓 | 25981_tsuzumi (drafted by the Routine, 2026-12-23: the lacing is hard to follow) |
 | `oke` | 桶 | 13135_oke (drafted by the Routine, 2026-12-21: the proud hoops read as stacked tiers) |
+| `shogiban` | 将棋盤 | 24835_shougiban (drafted 2027-01-02: pieces too small to read at page size) |
 | `kimono` (diagram) | 着物 and 襟, 袖, 袖口, 袂, 帯, 裾 | 01309_kimono and the six parts' entries |
 | `ojioba` (diagram) | おじ, おば and 祖父, 祖母, 父, 母, 私 | 00979_oji, 00978_oba and the five other labelled words' entries |
 | `soroban` | 算盤 | 04400_soroban (drafted by the Routine, 2026-12-23: bead tips and rod ends cross the top rail) |
@@ -167,3 +168,4 @@ same on every device. Each label keeps its words in an `aria-label` for screen r
 | `glyphs` | Outlines of characters from the label font, for writing that is part of an object |
 | `Scene.render` | Outlines, hatching and shadow for a chosen view, as a kit `Drawing` |
 | `oke` | 桶 | 13135_oke (published by the Routine 2027-01-01) |
+| `shogiban` | 将棋盤 | 24835_shougiban (drafted 2027-01-02: pieces too small to read at page size) |

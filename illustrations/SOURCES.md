@@ -150,3 +150,4 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | こけし | [File:Kokeshi_1.JPG](https://commons.wikimedia.org/wiki/File:Kokeshi_1.JPG) | Boberger | CC BY-SA 3.0 | 2027-01-02 | Side locks, fringe, painted flowers |
 | 鋸 | [File:Japanese_Saw_Ryoba.jpeg](https://commons.wikimedia.org/wiki/File:Japanese_Saw_Ryoba.jpeg) | Simon A. Eugster | GFDL; CC BY-SA 3.0 | 2027-01-02 | Two toothed edges, neck, wound handle |
 | 鋸 | [File:Jap_saw_Katabi_P2100028.JPG](https://commons.wikimedia.org/wiki/File:Jap_saw_Katabi_P2100028.JPG) | Joachim Müllerchen | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2027-01-02 | Blade joint, rattan winding |
+| 将棋盤 | [File:Shogi_Ban_Koma.jpg](https://commons.wikimedia.org/wiki/File:Shogi_Ban_Koma.jpg) | not stated | GFDL; CC BY-SA 3.0; CC BY-SA 2.0 | 2027-01-02 | Nine by nine grid, star dots, piece shapes and opening positions |
