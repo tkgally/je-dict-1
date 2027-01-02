@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-02 (20 new entries: history, plants, compound verbs)
+
+A new-entries cycle added 20 entries (35410–35429), among them {道管|どうかん}, {敵|かな}う, {吹|ふ}き{返|かえ}す, {端々|はしばし}, ベトナム{戦争|せんそう}, {満州事変|まんしゅうじへん} and メガバンク.
+
 ### 2027-01-02 (103 words queued: closure, health, loanwords)
 
 A candidates cycle queued 103 words for future entries: 26 already used in examples but never defined, and 77 from brainstorming (everyday basics, health words such as {口内炎|こうないえん} and はしか, and abstract loanwords such as スタンス and カリスマ).
@@ -65,8 +69,4 @@ A new-entries cycle added 23 entries (35367–35389), among them お{邪魔|じ�
 ### 2027-01-01 (20 new entries: geography, furniture, New Year)
 
 A new-entries cycle added 20 entries (35347–35366), among them {台地|だいち}, {大陸棚|たいりくだな}, {海溝|かいこう}, ローテーブル, ワードローブ, {年始回|ねんしまわ}り, {大人買|おとなが}い and お{袋|ふくろ}の{味|あじ}.
-
-### 2027-01-01 (20 new entries: character, cards, landforms)
-
-A new-entries cycle added 20 entries (35327–35346), among them {揺|ゆ}らぎ, {触|ふ}れ{込|こ}み, {腕白|わんぱく}, {藪医者|やぶいしゃ}, {喪中|もちゅう}はがき, {流氷|りゅうひょう}, {扇状地|せんじょうち} and ポピュリズム.
 
