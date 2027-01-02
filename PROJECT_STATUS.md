@@ -50,6 +50,10 @@ Based on multi-model LLM evaluation (Claude Haiku 4.5, GPT-5.2, Gemini 3 Flash),
 
 ## Recent Changes
 
+### 2027-01-02 (20 more entries: formal nouns, furniture, business words)
+
+A new-entries cycle added 20 entries (35430–35449), among them {物心|ものごころ}, {寸暇|すんか}, {往生際|おうじょうぎわ}, {紫綬褒章|しじゅほうしょう}, {文机|ふづくえ}, {米中|べいちゅう} and レースカーテン.
+
 ### 2027-01-02 (20 new entries: history, plants, compound verbs)
 
 A new-entries cycle added 20 entries (35410–35429), among them {道管|どうかん}, {敵|かな}う, {吹|ふ}き{返|かえ}す, {端々|はしばし}, ベトナム{戦争|せんそう}, {満州事変|まんしゅうじへん} and メガバンク.
@@ -65,8 +69,4 @@ A new-entries cycle added 20 entries (35390–35409), among them {調度品|ち�
 ### 2027-01-02 (23 new entries: greetings, formal する verbs, everyday nouns)
 
 A new-entries cycle added 23 entries (35367–35389), among them お{邪魔|じゃま}, お{元気|げんき}ですか, やあ, お{気|き}の{毒|どく}に, {走|はし}り, {玄関口|げんかんぐち}, {類|るい}する and {同|おな}じ{穴|あな}の{狢|むじな}.
-
-### 2027-01-01 (20 new entries: geography, furniture, New Year)
-
-A new-entries cycle added 20 entries (35347–35366), among them {台地|だいち}, {大陸棚|たいりくだな}, {海溝|かいこう}, ローテーブル, ワードローブ, {年始回|ねんしまわ}り, {大人買|おとなが}い and お{袋|ふくろ}の{味|あじ}.
 
