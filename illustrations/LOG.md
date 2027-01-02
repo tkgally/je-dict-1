@@ -547,3 +547,9 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
   so wide a tub; floor seams are faint.
 - 蚊取り線香 (`katorisenkou`): redrawn, left drafted. The flat hatched strip now reads as a coil at once
   (all three checks), but the centre stand was still read as a key, knob or wick.
+
+## 2027-01-02, Routine
+
+- こけし (`kokeshi`): published. Named at once. A ground shadow that read as a scrap of netting was removed.
+  Still weak: the flower could pass for a fan or insect; the hair is in hard black patches.
+- 鋸 (`nokogiri`): published. Named a ryoba saw twice. Still weak: the winding can look like a threaded rod; the neck looks stubby.

@@ -146,3 +146,7 @@ The first trial's references are in `trial-2026-12-02/SOURCES.md`.
 | 手裏剣 | [File:Happo.JPG](https://commons.wikimedia.org/wiki/File:Happo.JPG) | not stated | Public domain | 2026-12-31 | Flat plate with ground edges |
 | 釜 | [File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG](https://commons.wikimedia.org/wiki/File:Simple_japanese_hearth,Kamado,Katori-city,Japan.JPG) | katorisi | GFDL; CC BY-SA 3.0 | 2026-12-31 | Flange, neck, wooden lid with two bars |
 | 鎌 | [File:.Jjapanese-sickle-kama,katori-city,japan.JPG](https://commons.wikimedia.org/wiki/File:.Jjapanese-sickle-kama,katori-city,japan.JPG) | katorisi | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2027-01-01 | Blade shape, ferrule, angle of blade to handle |
+| こけし | [File:Kokeshi_20101105.jpg](https://commons.wikimedia.org/wiki/File:Kokeshi_20101105.jpg) | Batholith | Public domain | 2027-01-02 | Round head, waisted body, face strokes, bands |
+| こけし | [File:Kokeshi_1.JPG](https://commons.wikimedia.org/wiki/File:Kokeshi_1.JPG) | Boberger | CC BY-SA 3.0 | 2027-01-02 | Side locks, fringe, painted flowers |
+| 鋸 | [File:Japanese_Saw_Ryoba.jpeg](https://commons.wikimedia.org/wiki/File:Japanese_Saw_Ryoba.jpeg) | Simon A. Eugster | GFDL; CC BY-SA 3.0 | 2027-01-02 | Two toothed edges, neck, wound handle |
+| 鋸 | [File:Jap_saw_Katabi_P2100028.JPG](https://commons.wikimedia.org/wiki/File:Jap_saw_Katabi_P2100028.JPG) | Joachim Müllerchen | GFDL; CC BY-SA 3.0; CC BY 2.5 | 2027-01-02 | Blade joint, rattan winding |
