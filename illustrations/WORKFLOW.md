@@ -448,3 +448,8 @@ From the Routine cycle of 1 January 2027:
     joints then run visibly up to it and the tub no longer reads as stacked tiers (桶, answers lesson 41).
 64. **A light hatch fill (`fill: "hl"`) makes a strip of material stand out from what lies under it.** The
     蚊取り線香 as a flat hatched strip was never again taken for a wire (answers lesson 40).
+
+From the Routine cycle of 2 January 2027:
+
+65. **A full shogi set is too fine for 240 px.** Forty pieces about 18 px tall read as dark blobs. Draw part of
+    the board with a few large pieces, so the pointed shape and the writing show.

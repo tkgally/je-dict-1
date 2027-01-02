@@ -553,3 +553,10 @@ of the mouthpiece. Round marks for rootlets read as extra holes; do without them
 - こけし (`kokeshi`): published. Named at once. A ground shadow that read as a scrap of netting was removed.
   Still weak: the flower could pass for a fan or insect; the hair is in hard black patches.
 - 鋸 (`nokogiri`): published. Named a ryoba saw twice. Still weak: the winding can look like a threaded rod; the neck looks stubby.
+
+## 2027-01-02, Routine (second illustrations cycle of the day)
+
+- 将棋盤 (`shogiban`): drafted. Named a shogi board in all three blind checks, but each found the pieces
+  hard to read at 240 px (dark blobs, pentagon shape barely visible). Fixed along the way: star dots, feet that
+  looked stuck on, pieces all one size. A next try might show a few large pieces on one corner of the board.
+- A soy sauce dispenser (醤油差し) was chosen as the second drawing but not drawn: Commons searches returned nothing.
