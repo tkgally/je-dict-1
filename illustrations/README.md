@@ -99,6 +99,8 @@ diagrams in `src/`, built into `svg/`:
 | `kingyobachi` | 金魚鉢 | 27379_kingyobachi (published by the Routine 2026-12-31) |
 | `shuriken` | 手裏剣 | 12851_shuriken (published by the Routine 2026-12-31) |
 | `kusakarigama` | 鎌 | 16402_kama (published by the Routine 2027-01-01) |
+| `kokeshi` | こけし | 34254_kokeshi (published by the Routine 2027-01-02) |
+| `nokogiri` | 鋸 | 05477_nokogiri (published by the Routine 2027-01-02) |
 | `kama` | 釜 | 03880_kama (drafted) |
 
 ## Tools

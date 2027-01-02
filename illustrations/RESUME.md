@@ -80,6 +80,7 @@ to make the drawings look natural.
 - **2026-12-31 (later cycle):** the Routine drew and published 手裏剣 (`shuriken`, waits for Tom's review) and drew 釜 (`kama`), left `drafted`.
 
 - **2027-01-01:** the Routine drew and published 鎌 (`kusakarigama`), which waits for Tom's review.
+- **2027-01-02:** the Routine drew and published こけし (`kokeshi`) and 鋸 (`nokogiri`); both wait for Tom's review.
 
 ## Before working
 
